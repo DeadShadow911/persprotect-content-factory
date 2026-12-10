@@ -1,0 +1,515 @@
+[
+  {
+    "id": "home_ugc",
+    "label_ru": "Смартфон дома",
+    "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+    "formats": [
+      "character_text",
+      "ugc_selfie"
+    ],
+    "personas": [
+      "man_48",
+      "mom_38",
+      "grandpa_68",
+      "dad_52",
+      "widower_62",
+      "grandma_74",
+      "woman_55",
+      "woman_29"
+    ],
+    "scenes": [
+      "S19",
+      "S20"
+    ],
+    "style": "iphone_ugc",
+    "archetype": "peer",
+    "emotions": [
+      "determined",
+      "tired_knowing",
+      "worried"
+    ],
+    "vibe": [
+      "african_american",
+      "east_asian",
+      "latino",
+      "european",
+      "south_asian",
+      "mixed"
+    ],
+    "framing": "half_body",
+    "text_side": "left",
+    "text_density": "hook_sub_cta",
+    "composition_mode": "layout_ref",
+    "typography": "Use a bold rounded sans-serif headline with compact supporting type and a white text plate.",
+    "wardrobe": "casual",
+    "wardrobe_prompt": "plain casual cotton layers",
+    "negative_space_roi": [
+      0.08,
+      0.16,
+      0.38,
+      0.68
+    ],
+    "lighting": "soft window light",
+    "camera": "smartphone"
+  },
+  {
+    "id": "night_flash",
+    "label_ru": "Ночная вспышка",
+    "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+    "formats": [
+      "character_text",
+      "ugc_selfie"
+    ],
+    "personas": [
+      "man_48",
+      "mom_38",
+      "grandpa_68",
+      "dad_52",
+      "widower_62",
+      "grandma_74",
+      "woman_55",
+      "woman_29"
+    ],
+    "scenes": [
+      "S24",
+      "S31"
+    ],
+    "style": "flash_lit",
+    "archetype": "striking",
+    "emotions": [
+      "determined",
+      "worried",
+      "skeptical"
+    ],
+    "vibe": [
+      "african_american",
+      "east_asian",
+      "latino",
+      "european",
+      "south_asian",
+      "mixed"
+    ],
+    "framing": "half_body",
+    "text_side": "bottom",
+    "text_density": "hook_sub_cta",
+    "composition_mode": "controlled",
+    "typography": "Use a heavy condensed headline in white with a single acid-yellow accent; smaller supporting type.",
+    "wardrobe": "streetwear",
+    "wardrobe_prompt": "plain streetwear jacket",
+    "negative_space_roi": [
+      0.08,
+      0.62,
+      0.84,
+      0.3
+    ]
+  },
+  {
+    "id": "car_cinema",
+    "label_ru": "Кино в машине",
+    "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+    "formats": [
+      "character_text",
+      "ugc_selfie"
+    ],
+    "personas": [
+      "man_48",
+      "mom_38",
+      "grandpa_68",
+      "dad_52",
+      "widower_62",
+      "grandma_74",
+      "woman_55",
+      "woman_29"
+    ],
+    "scenes": [
+      "S25"
+    ],
+    "style": "cinematic",
+    "archetype": "aspirational",
+    "emotions": [
+      "determined",
+      "in_control"
+    ],
+    "vibe": [
+      "african_american",
+      "east_asian",
+      "latino",
+      "european",
+      "south_asian",
+      "mixed"
+    ],
+    "framing": "half_body",
+    "text_side": "top",
+    "text_density": "hook_sub_cta",
+    "composition_mode": "controlled",
+    "typography": "Use a restrained elegant serif headline and small sans-serif supporting type in warm ivory.",
+    "wardrobe": "business",
+    "wardrobe_prompt": "unbranded business casual clothes",
+    "negative_space_roi": [
+      0.08,
+      0.08,
+      0.84,
+      0.32
+    ]
+  },
+  {
+    "id": "studio_expert",
+    "label_ru": "Студийный эксперт",
+    "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+    "formats": [
+      "character_text"
+    ],
+    "personas": [
+      "man_48",
+      "mom_38",
+      "grandpa_68",
+      "dad_52",
+      "widower_62",
+      "grandma_74",
+      "woman_55",
+      "woman_29"
+    ],
+    "scenes": [
+      "S19",
+      "S20"
+    ],
+    "style": "natural_daylight",
+    "archetype": "expert",
+    "emotions": [
+      "determined",
+      "in_control"
+    ],
+    "vibe": [
+      "african_american",
+      "east_asian",
+      "latino",
+      "european",
+      "south_asian",
+      "mixed"
+    ],
+    "framing": "half_body",
+    "text_side": "right",
+    "text_density": "hook_sub_cta",
+    "composition_mode": "controlled",
+    "typography": "Use a clear geometric sans-serif headline, navy type on an ivory text zone and a precise editorial hierarchy.",
+    "wardrobe": "business",
+    "wardrobe_prompt": "plain professional blazer, no uniform or badge",
+    "negative_space_roi": [
+      0.54,
+      0.16,
+      0.38,
+      0.68
+    ]
+  },
+  {
+    "id": "editorial_portrait",
+    "label_ru": "Журнальный портрет",
+    "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+    "formats": [
+      "character_text"
+    ],
+    "personas": [
+      "man_48",
+      "mom_38",
+      "grandpa_68",
+      "dad_52",
+      "widower_62",
+      "grandma_74",
+      "woman_55",
+      "woman_29"
+    ],
+    "scenes": [
+      "S26"
+    ],
+    "style": "editorial_magazine",
+    "archetype": "aspirational",
+    "emotions": [
+      "determined",
+      "in_control"
+    ],
+    "vibe": [
+      "african_american",
+      "east_asian",
+      "latino",
+      "european",
+      "south_asian",
+      "mixed"
+    ],
+    "framing": "headshot",
+    "text_side": "left",
+    "text_density": "hook_sub_cta",
+    "composition_mode": "layout_ref",
+    "typography": "Use a high-contrast magazine serif headline with a spacious black-and-white typographic hierarchy.",
+    "wardrobe": "vintage",
+    "wardrobe_prompt": "vintage linen outfit",
+    "negative_space_roi": [
+      0.08,
+      0.16,
+      0.38,
+      0.68
+    ]
+  },
+  {
+    "id": "porch_film",
+    "label_ru": "Плёнка на крыльце",
+    "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+    "formats": [
+      "character_text",
+      "ugc_selfie"
+    ],
+    "personas": [
+      "grandpa_68",
+      "grandma_74",
+      "widower_62"
+    ],
+    "scenes": [
+      "S27",
+      "S31"
+    ],
+    "style": "vintage_film",
+    "archetype": "peer",
+    "emotions": [
+      "determined",
+      "tired_knowing"
+    ],
+    "vibe": [
+      "african_american",
+      "east_asian",
+      "latino",
+      "european",
+      "south_asian",
+      "mixed"
+    ],
+    "framing": "half_body",
+    "text_side": "right",
+    "text_density": "hook_sub_cta",
+    "composition_mode": "controlled",
+    "typography": "Use a warm cream slab-serif headline with muted rust accents and generous line spacing.",
+    "wardrobe": "casual",
+    "wardrobe_prompt": "soft casual knitwear",
+    "negative_space_roi": [
+      0.54,
+      0.16,
+      0.38,
+      0.68
+    ]
+  },
+  {
+    "id": "park_drama",
+    "label_ru": "Драматичный парк",
+    "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+    "formats": [
+      "character_text"
+    ],
+    "personas": [
+      "man_48",
+      "mom_38",
+      "grandpa_68",
+      "dad_52",
+      "widower_62",
+      "grandma_74",
+      "woman_55",
+      "woman_29"
+    ],
+    "scenes": [
+      "S28"
+    ],
+    "style": "dark_dramatic",
+    "archetype": "striking",
+    "emotions": [
+      "determined",
+      "worried"
+    ],
+    "vibe": [
+      "african_american",
+      "east_asian",
+      "latino",
+      "european",
+      "south_asian",
+      "mixed"
+    ],
+    "framing": "full_body",
+    "text_side": "left",
+    "text_density": "story",
+    "composition_mode": "controlled",
+    "typography": "Use a large narrow sans-serif headline in cool white with a small cyan accent and strong size contrast.",
+    "wardrobe": "athletic",
+    "wardrobe_prompt": "simple athletic clothing",
+    "negative_space_roi": [
+      0.08,
+      0.16,
+      0.38,
+      0.68
+    ]
+  },
+  {
+    "id": "object_phone",
+    "label_ru": "Телефон без людей",
+    "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+    "formats": [
+      "alert_card"
+    ],
+    "personas": [],
+    "scenes": [
+      "S29",
+      "S30"
+    ],
+    "style": "dark_dramatic",
+    "archetype": "object",
+    "emotions": [],
+    "vibe": null,
+    "framing": null,
+    "text_side": null,
+    "text_density": "explainer",
+    "composition_mode": "controlled",
+    "typography": "Use an oversized monospaced headline and smaller plain sans-serif supporting lines in pale cyan.",
+    "wardrobe": null,
+    "wardrobe_prompt": null,
+    "negative_space_roi": [
+      0.08,
+      0.62,
+      0.84,
+      0.3
+    ]
+  },
+  {
+    "id": "drawn_peer",
+    "label_ru": "Рисованный герой",
+    "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+    "formats": [
+      "character_text"
+    ],
+    "personas": [
+      "man_48",
+      "mom_38",
+      "grandpa_68",
+      "dad_52",
+      "widower_62",
+      "grandma_74",
+      "woman_55",
+      "woman_29"
+    ],
+    "scenes": [
+      "S28",
+      "S29"
+    ],
+    "style": "flat_illustration",
+    "archetype": "stylized",
+    "emotions": [
+      "determined",
+      "worried",
+      "tired_knowing"
+    ],
+    "vibe": [
+      "african_american",
+      "east_asian",
+      "latino",
+      "european",
+      "south_asian",
+      "mixed"
+    ],
+    "framing": "half_body",
+    "text_side": "bottom",
+    "text_density": "hook_sub_cta",
+    "composition_mode": "controlled",
+    "typography": "Use a friendly hand-lettered headline with simple dark supporting type on a pale peach text zone.",
+    "wardrobe": "streetwear",
+    "wardrobe_prompt": "plain streetwear jacket",
+    "negative_space_roi": [
+      0.08,
+      0.62,
+      0.84,
+      0.3
+    ]
+  },
+  {
+    "id": "ui_alert",
+    "label_ru": "UI-уведомление",
+    "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+    "formats": [
+      "alert_card"
+    ],
+    "personas": [],
+    "scenes": [
+      "S30",
+      "S29"
+    ],
+    "style": "screenshot_ui",
+    "archetype": "object",
+    "emotions": [],
+    "vibe": null,
+    "framing": null,
+    "text_side": null,
+    "text_density": "hook_sub_cta",
+    "composition_mode": "controlled",
+    "typography": "Use a compact monospaced headline and tabular supporting type with teal and off-white UI contrast.",
+    "wardrobe": null,
+    "wardrobe_prompt": null,
+    "negative_space_roi": [
+      0.08,
+      0.62,
+      0.84,
+      0.3
+    ]
+  },
+  {
+    "id": "chat_ui",
+    "label_ru": "Чат",
+    "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+    "formats": [
+      "chat_screenshot"
+    ],
+    "personas": [],
+    "scenes": [
+      "S29",
+      "S30"
+    ],
+    "style": "screenshot_ui",
+    "archetype": "object",
+    "emotions": [],
+    "vibe": null,
+    "framing": null,
+    "text_side": null,
+    "text_density": null,
+    "composition_mode": "controlled",
+    "typography": "Use a rounded chat sans-serif with distinct message spacing and a bold opening line.",
+    "wardrobe": null,
+    "wardrobe_prompt": null,
+    "negative_space_roi": [
+      0.08,
+      0.62,
+      0.84,
+      0.3
+    ]
+  },
+  {
+    "id": "before_after",
+    "label_ru": "Два состояния",
+    "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+    "formats": [
+      "before_after"
+    ],
+    "personas": [],
+    "scenes": [
+      "S04",
+      "S09"
+    ],
+    "style": "flat_illustration",
+    "archetype": "peer",
+    "emotions": [],
+    "vibe": null,
+    "framing": null,
+    "text_side": null,
+    "text_density": "hook_sub_cta",
+    "composition_mode": "controlled",
+    "typography": "Use a bold slab-serif headline with simple sans-serif panel labels and a blue-and-cream split hierarchy.",
+    "wardrobe": null,
+    "wardrobe_prompt": null,
+    "negative_space_roi": [
+      0.08,
+      0.62,
+      0.84,
+      0.3
+    ]
+  }
+]

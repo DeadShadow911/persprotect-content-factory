@@ -1,0 +1,149 @@
+{
+  "id": "A02",
+  "version": 3,
+  "name": "Big notification",
+  "tixu_ref": "T2",
+  "ratios": [
+    "9:16",
+    "4:5",
+    "1:1"
+  ],
+  "layers": [
+    {
+      "id": "hook",
+      "type": "text",
+      "group": "overlay",
+      "role": "hook",
+      "max_lines": 3,
+      "overflow": "error"
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "group": "overlay",
+      "role": "cta",
+      "max_lines": 2,
+      "overflow": "error"
+    },
+    {
+      "id": "labels",
+      "type": "label",
+      "group": "labels",
+      "role": "labels",
+      "max_lines": 1,
+      "overflow": "error"
+    },
+    {
+      "id": "body",
+      "type": "card",
+      "group": "overlay",
+      "role": "formula",
+      "max_lines": 3,
+      "overflow": "error"
+    }
+  ],
+  "role_map": {
+    "PAS": [
+      "problem",
+      "mechanism",
+      "offer",
+      "proof"
+    ],
+    "BAB": [
+      "before",
+      "after",
+      "offer"
+    ],
+    "contrast": [
+      "before",
+      "after",
+      "offer"
+    ],
+    "FAB": [
+      "feature",
+      "advantage",
+      "benefit"
+    ],
+    "HSO": [
+      "story",
+      "offer",
+      "proof"
+    ]
+  },
+  "ui_strings": {
+    "notification": "Unknown caller",
+    "wordmark": "PersProtect"
+  },
+  "states": {
+    "order": "formula",
+    "retain": false
+  },
+  "default_motion": "breathe",
+  "timing": {
+    "first_s": 1,
+    "step_s": 2.5,
+    "fade_s": 0.3
+  },
+  "safe_zone_profile": "unverified_meta_zones",
+  "marker_rule": null,
+  "icons": [
+    "phone",
+    "shield",
+    "list",
+    "envelope",
+    "search",
+    "refresh",
+    "form",
+    "check-request"
+  ],
+  "art_kinds": [
+    "background"
+  ],
+  "no_art": true,
+  "layout_variants": [
+    "notification_focus",
+    "plain_sub",
+    "photo_scenario"
+  ],
+  "default_layout": "notification_focus",
+  "art_requirements": {
+    "photo_scenario": {
+      "kind": "background",
+      "kinds": [
+        "background",
+        "hero"
+      ],
+      "reuse_families": [
+        "A01"
+      ],
+      "rois": [
+        "face_roi when hero"
+      ]
+    }
+  },
+  "layout_ratios": {
+    "photo_scenario": [
+      "9:16",
+      "4:5"
+    ]
+  },
+  "layout_role_maps": {
+    "photo_scenario": {
+      "PAS": [
+        "sub"
+      ],
+      "BAB": [
+        "sub"
+      ],
+      "contrast": [
+        "sub"
+      ],
+      "FAB": [
+        "sub"
+      ],
+      "HSO": [
+        "sub"
+      ]
+    }
+  }
+}

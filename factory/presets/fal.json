@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "currency": "USD",
+  "schema_status": "offline_adapter_contract_requires_live_verification",
+  "models": {
+    "reve": {
+      "endpoint": "fal-ai/reve/text-to-image",
+      "kind": "image",
+      "price_usd": null,
+      "defaults": {"aspect_ratio": "9:16"},
+      "params": [
+        {"name": "prompt", "type": "string", "required": true, "minLength": 1},
+        {"name": "aspect_ratio", "type": "string", "enum": ["1:1", "4:5", "9:16", "16:9"]},
+        {"name": "seed", "type": "integer", "minimum": 0}
+      ]
+    },
+    "krea": {
+      "endpoint": "fal-ai/flux/krea",
+      "kind": "image",
+      "price_usd": null,
+      "defaults": {"image_size": "portrait_16_9"},
+      "params": [
+        {"name": "prompt", "type": "string", "required": true, "minLength": 1},
+        {"name": "image_size", "type": "string", "enum": ["square_hd", "square", "portrait_4_3", "portrait_16_9", "landscape_4_3", "landscape_16_9"]},
+        {"name": "seed", "type": "integer", "minimum": 0}
+      ]
+    },
+    "kling": {
+      "endpoint": "fal-ai/kling-video/v2.1/master/text-to-video",
+      "kind": "video",
+      "price_usd": null,
+      "defaults": {"aspect_ratio": "9:16", "duration": "5", "cfg_scale": 0.5},
+      "params": [
+        {"name": "prompt", "type": "string", "required": true, "minLength": 1},
+        {"name": "aspect_ratio", "type": "string", "enum": ["1:1", "9:16", "16:9"]},
+        {"name": "duration", "type": "string", "enum": ["5", "10"]},
+        {"name": "cfg_scale", "type": "number", "minimum": 0, "maximum": 1},
+        {"name": "negative_prompt", "type": "string"}
+      ]
+    }
+  },
+  "cfg_sweep": {"low": 0.25, "mid": 0.5, "high": 0.75}
+}

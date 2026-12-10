@@ -1,0 +1,26 @@
+{
+  "african_american": {
+    "id": "african_american",
+    "prompt": "African American heritage, natural everyday appearance."
+  },
+  "east_asian": {
+    "id": "east_asian",
+    "prompt": "East Asian heritage, natural everyday appearance."
+  },
+  "latino": {
+    "id": "latino",
+    "prompt": "Latino heritage, natural everyday appearance."
+  },
+  "european": {
+    "id": "european",
+    "prompt": "European heritage, natural everyday appearance."
+  },
+  "south_asian": {
+    "id": "south_asian",
+    "prompt": "South Asian heritage, natural everyday appearance."
+  },
+  "mixed": {
+    "id": "mixed",
+    "prompt": "Mixed heritage, natural everyday appearance."
+  }
+}

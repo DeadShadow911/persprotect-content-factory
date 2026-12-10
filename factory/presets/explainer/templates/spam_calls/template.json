@@ -1,0 +1,133 @@
+{
+ "id": "spam_calls",
+ "title": "Why spam calls never stop (and how PersProtect stops them at the source)",
+ "purpose": "landing",
+ "made_for": "Google Ads landing for spam calls, outputs/google-lp-v2-2026-10-30 (30.10.2026)",
+ "text_source": "approved wording of persprotect.com and quiz spam-a; the statistic is YouMail Robocall Index 2025, its 'Source:' label is drawn in the first scene",
+ "formats": {
+  "wide": {
+   "width": 1280,
+   "height": 720
+  },
+  "square": {
+   "width": 1080,
+   "height": 1080
+  }
+ },
+ "fps": 30,
+ "voice": {
+  "name": "en-US-AndrewNeural",
+  "rate": "-6%"
+ },
+ "pacing": {
+  "lead": 0.7,
+  "gap": 0.45,
+  "gap_after": {
+   "1": 0.7,
+   "4": 0.9,
+   "8": 0.6
+  },
+  "tail": 3.0,
+  "cap_max": 74,
+  "scene_lead": 0.25,
+  "cap_tail": 0.3
+ },
+ "scenes": [
+  "calls",
+  "sale",
+  "brokers",
+  "dialer",
+  "block",
+  "remove",
+  "recheck",
+  "alert",
+  "weeks",
+  "end"
+ ],
+ "script": [
+  {
+   "scene": "calls",
+   "say": "Fifty-two billion robocalls hit U.S. phones last year.",
+   "cap": "52 billion robocalls hit U.S. phones last year."
+  },
+  {
+   "scene": "sale",
+   "say": "Why do they keep calling you? Because your number is for sale.",
+   "cap": "Why do they keep calling you? Because your number is for sale."
+  },
+  {
+   "scene": "brokers",
+   "say": "Data broker sites collect your name, address and phone number, from public records, sign-ups and leaks, and sell them as lists.",
+   "cap": "Data broker sites collect your name, address and phone number — from public records, sign-ups and leaks — and sell them as lists."
+  },
+  {
+   "scene": "dialer",
+   "say": "Scammers buy those lists, and load them into auto-dialers.",
+   "cap": "Scammers buy those lists and load them into auto‑dialers."
+  },
+  {
+   "scene": "block",
+   "say": "Block one number, and tomorrow they call from a new one.",
+   "cap": "Block one number, and tomorrow they call from a new one."
+  },
+  {
+   "scene": "remove",
+   "say": "PersProtect stops it at the source. We remove your details from four hundred ninety-nine sites that sell them.",
+   "cap": "PersProtect stops it at the source. We remove your details from 499 sites that sell them."
+  },
+  {
+   "scene": "recheck",
+   "say": "We check those sites again on a schedule, and remove you again if your details come back.",
+   "cap": "We check those sites again on a schedule, and remove you again if your details come back."
+  },
+  {
+   "scene": "alert",
+   "say": "And we alert you the moment your data leaks.",
+   "cap": "And we alert you the moment your data leaks."
+  },
+  {
+   "scene": "weeks",
+   "say": "Most people notice a real difference in three to six weeks.",
+   "cap": "Most people notice a real difference in 3 to 6 weeks."
+  },
+  {
+   "scene": "end",
+   "say": "Start with a free scan, and find out where your data is exposed.",
+   "cap": "Start with a free scan — find out where your data is exposed."
+  }
+ ],
+ "visual_text": [
+  "52 billion",
+  "robocalls hit U.S. phones last year",
+  "Source: YouMail Robocall Index, 2025",
+  "Why do they keep calling?",
+  "FOR SALE",
+  "Your number is for sale.",
+  "Public records",
+  "Sign-ups",
+  "Leaks",
+  "Data broker sites",
+  "Contact list",
+  "Auto-dialer",
+  "calling…",
+  "Blocked numbers",
+  "Scam Likely",
+  "incoming call…",
+  "Block this caller",
+  "PersProtect stops it at the source",
+  "Found",
+  "Removing",
+  "Removed",
+  "499 sites covered",
+  "Re-checked on a schedule",
+  "Back again",
+  "Removed again",
+  "Your email showed up in a new data leak",
+  "Tap to see what to do next.",
+  "3–6 weeks until most people notice a real difference",
+  "Stop spam calls.",
+  "Find out where your data is exposed.",
+  "Start my free scan",
+  "persprotect.com"
+ ]
+}

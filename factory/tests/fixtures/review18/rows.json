@@ -1,0 +1,32 @@
+[
+ {
+  "label": "A",
+  "concept": "C01",
+  "recipe": "ugc_presenter_sandwich",
+  "n": 1,
+  "duration_s": 25,
+  "ratio": "9:16",
+  "change": {
+   "hook": "H002",
+   "persona": "grandpa_68",
+   "voice": "sterling_fixed",
+   "brand": "off"
+  }
+ },
+ {
+  "label": "B",
+  "base": "A",
+  "n": 1,
+  "change": {
+   "hook": "H004"
+  }
+ },
+ {
+  "label": "C",
+  "base": "A",
+  "n": 1,
+  "change": {
+   "brand": "on"
+  }
+ }
+]

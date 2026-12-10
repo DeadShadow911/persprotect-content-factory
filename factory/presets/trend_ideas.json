@@ -1,0 +1,303 @@
+{
+ "schema": "persprotect.trend-ideas/v1",
+ "note": "Варианты на согласование Max. Завод собирает только идеи, которым Max поставил «Делаем». Оценка AdHeart — сигнал сервиса, а не прибыль. N1–N5: из поисков AdHeart по чужим нишам 04.11.2026 и данных Notion.",
+ "ideas": [
+  {
+   "id": "V1",
+   "type": "video",
+   "name": "Ролик как подкаст",
+   "source": "AdHeart, Cloaked: F04",
+   "why": "Самая высокая средняя оценка среди живых: 77,6. Но 19 объявлений одного бренда.",
+   "ref": {
+    "from": "adheart",
+    "format": "F04"
+   },
+   "how": "Ведущий за микрофоном объясняет одну мысль, крупные субтитры.",
+   "draft": "This is why blocking spam callers never stops them. New numbers, same lists. We ask the sellers to take it down. Start with a free email check.",
+   "cost": "Ролик: кредиты Higgsfield, цена перед запуском"
+  },
+  {
+   "id": "V2",
+   "type": "video",
+   "name": "Селфи от первого лица",
+   "source": "AdHeart: F01",
+   "why": "Оценка 72,1 на 137 живых объявлениях у 3 брендов: самый массовый и устойчивый вид.",
+   "ref": {
+    "from": "adheart",
+    "format": "F01"
+   },
+   "how": "Обычный человек говорит в телефон про свою ситуацию. Актёр, без выдачи за реального клиента.",
+   "draft": "My phone rang eight times before lunch. None were real. Here's what I did first: a free email check with PersProtect.",
+   "cost": "Ролик: кредиты Higgsfield, цена перед запуском"
+  },
+  {
+   "id": "V3",
+   "type": "video",
+   "name": "Сценка",
+   "source": "AdHeart: F06",
+   "why": "Оценка 70,5 на 53 объявлениях у 2 брендов.",
+   "ref": {
+    "from": "adheart",
+    "format": "F06"
+   },
+   "how": "Короткая сцена дома: звонок, родитель почти верит, ребёнок останавливает.",
+   "draft": "Mom, that's not the bank. How did they know your name? Let's check your email. It's free.",
+   "cost": "Ролик: кредиты Higgsfield, больше, чем у селфи"
+  },
+  {
+   "id": "V4",
+   "type": "video",
+   "name": "Показ продукта на экране",
+   "source": "AdHeart, Cloaked: F12",
+   "why": "Оценка 71,3 на 10 объявлениях одного бренда. Runneth: у формата Demo 8,1 % виннеров.",
+   "ref": {
+    "from": "adheart",
+    "format": "F12"
+   },
+   "how": "Запись настоящего квиза и результата проверки, рука с телефоном. Нужна запись с согласия владельца почты.",
+   "draft": "Type your email. See which known breaches it's in. That's the free part.",
+   "cost": "Запись экрана: бесплатно. Нужно от Max: чья почта"
+  },
+  {
+   "id": "V5",
+   "type": "video",
+   "name": "Текст поверх видео",
+   "source": "AdHeart: F18",
+   "why": "Оценка 66,5 на 43 объявлениях у 2 брендов. Самый дешёвый ролик: у завода уже есть такая сборка.",
+   "ref": {
+    "from": "adheart",
+    "format": "F18"
+   },
+   "how": "Спокойное видео-фон и абзац текста, без голоса.",
+   "draft": "You block a number. They call from the next one. Sites may be selling yours. We ask them to take it down. Start with a free email check.",
+   "cost": "Сборка без кредитов, если фон уже есть"
+  },
+  {
+   "id": "S1",
+   "type": "static",
+   "name": "Три шага: как это работает",
+   "source": "AdHeart, Cloaked: F20",
+   "why": "Инфографика: оценка 64,4, лучшая у статики, но всего 6 объявлений.",
+   "ref": {
+    "from": "adheart",
+    "format": "F20",
+    "brand": "Cloaked"
+   },
+   "how": "Кремовый лист, заголовок и три пронумерованных шага.",
+   "draft": "Here's how PersProtect goes after spam calls. First: run the free email check. Then: see what leaked. Then: we ask the sites that sell your number to take it down.",
+   "cost": "0 кредитов"
+  },
+  {
+   "id": "S2",
+   "type": "static",
+   "name": "Метафора с предметом",
+   "source": "AdHeart, Cloaked: F28",
+   "why": "Оценка 60,7 на 6 объявлениях одного бренда. Мысль понятна без слов.",
+   "ref": {
+    "from": "adheart",
+    "format": "F28"
+   },
+   "how": "Фото бытового предмета и короткая мысль внизу на тёмной полосе.",
+   "draft": "Blocking is a thumb on the hose. We go after the lists. Start with a free email check.",
+   "cost": "0 кредитов"
+  },
+  {
+   "id": "S3",
+   "type": "static",
+   "name": "Даже у них украли",
+   "source": "AdHeart, Aura: F17",
+   "why": "Текст на фоне: оценка 62,6 на 58 объявлениях у 5 брендов, самый массовый вид статики. Но Notion: заход «проверь, что утекло» приводит регистрации, а не деньги.",
+   "ref": {
+    "from": "adheart",
+    "format": "F17",
+    "brand": "Aura"
+   },
+   "how": "Крупная фраза и стопка бумаг. Вопрос: какой настоящий случай утечки брать, он должен быть с источником.",
+   "draft": "Even the Pentagon's records leaked. Is your email in a known breach? Free check with PersProtect.",
+   "cost": "0 кредитов. Нужно от Max: можно ли упоминать настоящий случай"
+  },
+  {
+   "id": "R1",
+   "type": "static",
+   "name": "Схема: твоя проблема → что делать",
+   "source": "Runneth, Honeylove: подбор",
+   "why": "Формат из подборки Runneth. Человек сам находит себя в строке, как в нашем квизе.",
+   "ref": {
+    "from": "scout",
+    "n": 85
+   },
+   "how": "Пять строк: что беспокоит → что с этим делаем. Без обещания результата.",
+   "draft": "What's your problem? Too many spam calls → We ask the sellers to take it down. Old password → See if it leaked.",
+   "cost": "0 кредитов"
+  },
+  {
+   "id": "R2",
+   "type": "static",
+   "name": "Плитки",
+   "source": "Runneth, Made In: Bento Grid",
+   "why": "10 примеров у 8 брендов в подборке Runneth.",
+   "ref": {
+    "from": "scout",
+    "n": 78
+   },
+   "how": "Четыре плитки: фраза, фото, фраза, фото. Спокойные цвета.",
+   "draft": "Generations of the same phone number. Copied to lists for years. We ask the sellers to take it down. Start free.",
+   "cost": "0 кредитов"
+  },
+  {
+   "id": "R3",
+   "type": "static",
+   "name": "График без цифр",
+   "source": "Runneth, Hydrant: Line Chart",
+   "why": "В подборке Runneth 2 примера вне распродаж. У нас уже есть близкий образец с двумя кривыми.",
+   "ref": {
+    "from": "scout",
+    "n": 84
+   },
+   "how": "Одна линия: чем дольше у вас номер, тем больше списков. Без чисел на осях.",
+   "draft": "The longer you've had your number, the more lists it may be on. See what's exposed: free email check.",
+   "cost": "0 кредитов"
+  },
+  {
+   "id": "R4",
+   "type": "static",
+   "name": "Подсказки поиска",
+   "source": "Runneth, HUM: Web Search",
+   "why": "Показывает боль словами самого человека. Похожий образец с историей поиска уже оценён Max.",
+   "ref": {
+    "from": "scout",
+    "n": 91
+   },
+   "how": "Строка поиска и варианты запросов, внизу крупный вопрос.",
+   "draft": "Why so many spam calls / How did they get my number / Going through this? Start with a free email check.",
+   "cost": "0 кредитов"
+  },
+  {
+   "id": "R5",
+   "type": "static",
+   "name": "Пост в соцсети",
+   "source": "Runneth, Everlywell: Social Media Mockup",
+   "why": "Выглядит как обычный пост, а не реклама. Нельзя выдавать за настоящего клиента: без имени и лица, под нашим брендом.",
+   "ref": {
+    "from": "scout",
+    "n": 55
+   },
+   "how": "Белая карточка поста на однотонном фоне, от имени PersProtect.",
+   "draft": "Everyone says: don't answer unknown numbers. Fine. But then the doctor ends up in voicemail too. We go after the lists. Free email check first.",
+   "cost": "0 кредитов"
+  },
+  {
+   "id": "R6",
+   "type": "static",
+   "name": "Комментарий над предметом",
+   "source": "Runneth, Mott & Bow: Comment Screenshot",
+   "why": "4 примера вне распродаж. Вопрос про комментарии: отзыв настоящий нужен, выдуманный нельзя.",
+   "ref": {
+    "from": "scout",
+    "n": 93
+   },
+   "how": "Тёмное окно с вопросом и ответом бренда, предмет снизу. Только вопрос людей своими словами, без выдуманного отзыва.",
+   "draft": "Why do I keep getting calls from new numbers? → Sites may sell your number. We ask them to take it down. Start with a free email check.",
+   "cost": "0 кредитов"
+  },
+  {
+   "id": "R7",
+   "type": "static",
+   "name": "Коллаж вырезок",
+   "source": "Runneth, Amazon: Collage",
+   "why": "14 примеров в разделе Collage. Много предметов сразу, глаз цепляется.",
+   "ref": {
+    "from": "scout",
+    "n": 28
+   },
+   "how": "Вырезки на белом: телефон, письмо, карта, ключ, подпись от руки.",
+   "draft": "Everything scammers love. Your number. Your old password. Your street. See what leaked: free email check.",
+   "cost": "0 кредитов"
+  },
+  {
+   "id": "N1",
+   "type": "static",
+   "name": "Фраза на живом фото: «Переехали недавно?»",
+   "source": "AdHeart, Ethos (страховка, чужая ниша) + Notion",
+   "why": "Оценка 86, аудитория близка к нашей. Notion: у плативших недавний переезд или новая работа встречается чаще всех (100 % против 43 %, но плативших всего 13–16).",
+   "ref": {
+    "from": "niche",
+    "domain": "ethos.com",
+    "ad": "1824837845372933",
+    "img": "https://ms-7.adheart.me/img/adheart/teasers/images/6/d/s_1394428772679698_cards_1.jpg",
+    "score": 86
+   },
+   "how": "Документальное фото взрослого с коробками у дома, крупная фраза поверх. Без выдачи актёра за клиента.",
+   "draft": "Moved recently? Sites may already list your new address. That's often when the calls pick up. We ask them to take it down. Start with a free email check.",
+   "cost": "1 кадр по подписке, 0 кредитов"
+  },
+  {
+   "id": "N2",
+   "type": "static",
+   "name": "Большой вопрос на бумаге: «Почему блокировка не помогает?»",
+   "source": "AdHeart, GoodRx (чужая ниша) + Notion",
+   "why": "Оценка 81. Заодно закрывает главную жалобу платящих: люди думают, что купили блокировщик.",
+   "ref": {
+    "from": "niche",
+    "domain": "goodrx.com",
+    "ad": "2161634307815897",
+    "img": "https://ms-5.adheart.me/img/adheart/teasers/images/0/4/s_2161634307815897_cards_0.jpg",
+    "score": 81
+   },
+   "how": "Кремовый лист, огромный заголовок-вопрос, ответ двумя строками, стрелка в углу.",
+   "draft": "WHY DOESN'T BLOCKING WORK ON SPAM CALLS? New numbers keep coming. We go after the lists instead, so calls can ease over time. Start with a free email check.",
+   "cost": "0 кредитов"
+  },
+  {
+   "id": "N3",
+   "type": "static",
+   "name": "«Сделано для тех, кто устал»",
+   "source": "AdHeart, Jitterbug (телефоны, чужая ниша) + Notion",
+   "why": "Оценка 84, тот же возраст, что у нас (средний клиент — 71 год). Notion: люди пробовали сами и бросили.",
+   "ref": {
+    "from": "niche",
+    "domain": "lively.com",
+    "ad": "1661943348801509",
+    "img": "https://ms-7.adheart.me/img/adheart/teasers/images/a/4/s_1661943348801509_cards_0.jpg",
+    "score": 84
+   },
+   "how": "Белый фон, крупный синий текст слева, настоящий экран продукта справа. Экран только настоящий.",
+   "draft": "PersProtect was built for people who tried the opt-out forms and gave up. We file them for you and check again every 30 days. Start with a free email check.",
+   "cost": "0 кредитов. Нужно от Max: можно ли снять настоящий экран кабинета"
+  },
+  {
+   "id": "N4",
+   "type": "static",
+   "name": "Плакат: «Источник, а не звонок»",
+   "source": "AdHeart, SimpliSafe (охрана дома, чужая ниша)",
+   "why": "Оценка 89: короткий плакат «STOP CRIME BEFORE IT STARTS», предмет в центре.",
+   "ref": {
+    "from": "niche",
+    "domain": "simplisafe.com",
+    "ad": "1839657563725817",
+    "img": "https://ms-7.adheart.me/img/adheart/teasers/images/7/9/s_1612597733879834_cards_0.jpg",
+    "score": 89
+   },
+   "how": "Тёмно-синий фон, телефон в центре, две строки крупными буквами сверху и снизу.",
+   "draft": "GO AFTER THE LIST. NOT THE CALLER. Sites may sell your number. We ask them to take it down. Start with a free email check.",
+   "cost": "1 кадр по подписке, 0 кредитов"
+  },
+  {
+   "id": "N5",
+   "type": "static",
+   "name": "Селфи со списком: «Что я сделал»",
+   "source": "AdHeart, Credit Karma (деньги, чужая ниша)",
+   "why": "Оценка 95, вторая по всей выборке среди картинок. Минус: выглядит как личный рассказ, нельзя выдавать актёра за клиента.",
+   "ref": {
+    "from": "niche",
+    "domain": "creditkarma.com",
+    "ad": "1792975698678377",
+    "img": "https://ms-10.adheart.me/img/adheart/teasers/images/5/5/s_1404446875112929_cards_0.jpg",
+    "score": 95
+   },
+   "how": "Кадр как селфи, взрослый человек, крупная подпись поверх, под брендом PersProtect без имени.",
+   "draft": "Things to try when your phone won't quit: stop answering unknown numbers. Go after the lists. Start with a free email check.",
+   "cost": "1 кадр по подписке, 0 кредитов. Нужно от Max: можно ли такой вид с актёром"
+  }
+ ]
+}

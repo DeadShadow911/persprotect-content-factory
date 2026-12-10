@@ -1,0 +1,381 @@
+{
+  "schema": "persprotect.anim-art/v1",
+  "fixture_version": 1,
+  "items": [
+    {
+      "art_id": "art_00_S01_9x16",
+      "file": "assets/anim_art/art_00_S01_9x16.png",
+      "sha256": "1f36cf078eda668968722f5dffa5508fce011a523ba65ea5fdd665aae8116ce9",
+      "ratio": "9:16",
+      "size": [
+        1520,
+        2688
+      ],
+      "scene": "S01",
+      "kind": "background",
+      "provenance": {
+        "provider": "higgsfield",
+        "model": "gpt_image_2_5",
+        "params": {
+          "quality": "high",
+          "resolution": "2k"
+        },
+        "job_id": "a5ec3505-528d-44bd-ab90-6eb20dd26b78",
+        "credits": 2.75,
+        "created": "2026-10-03",
+        "approved_by": "Max (go for paid art, 03.10.2026)"
+      },
+      "text_free": {
+        "ocr": "windows.media.ocr en-US: empty",
+        "visual": "Claude 03.10: no text/logos"
+      },
+      "negative_space": "upper ~40% calm",
+      "surface_norm": null
+    },
+    {
+      "art_id": "art_01_S02_9x16",
+      "file": "assets/anim_art/art_01_S02_9x16.png",
+      "sha256": "c556bcf770540c53ab4048223051e7073f62c3a51d9d4626f54404a449c78f25",
+      "ratio": "9:16",
+      "size": [
+        1520,
+        2688
+      ],
+      "scene": "S02",
+      "kind": "background",
+      "provenance": {
+        "provider": "higgsfield",
+        "model": "gpt_image_2_5",
+        "params": {
+          "quality": "high",
+          "resolution": "2k"
+        },
+        "job_id": "76c3c53c-dc3b-4248-859f-86e1d0558d91",
+        "credits": 2.75,
+        "created": "2026-10-03",
+        "approved_by": "Max (go for paid art, 03.10.2026)"
+      },
+      "text_free": {
+        "ocr": "windows.media.ocr en-US: empty",
+        "visual": "Claude 03.10: no text/logos"
+      },
+      "negative_space": "upper ~40% calm",
+      "surface_norm": null
+    },
+    {
+      "art_id": "art_02_S05_9x16",
+      "file": "assets/anim_art/art_02_S05_9x16.png",
+      "sha256": "fcca33e18880edecc83304f0ff5e933e36b8ed3ba02a7c530827c8ee41fc8f35",
+      "ratio": "9:16",
+      "size": [
+        1520,
+        2688
+      ],
+      "scene": "S05",
+      "kind": "background",
+      "provenance": {
+        "provider": "higgsfield",
+        "model": "gpt_image_2_5",
+        "params": {
+          "quality": "high",
+          "resolution": "2k"
+        },
+        "job_id": "0f7b5ab7-1da0-4b0b-9b58-0abb4f87686f",
+        "credits": 2.75,
+        "created": "2026-10-03",
+        "approved_by": "Max (go for paid art, 03.10.2026)"
+      },
+      "text_free": {
+        "ocr": "windows.media.ocr en-US: empty",
+        "visual": "Claude 03.10: no text/logos"
+      },
+      "negative_space": "upper ~40% calm",
+      "surface_norm": null
+    },
+    {
+      "art_id": "art_03_S08_9x16",
+      "file": "assets/anim_art/art_03_S08_9x16.png",
+      "sha256": "16c6e9b6271dbbf3adb39e068c6e687f3e86819da7031d47c423fe56a04c8ff1",
+      "ratio": "9:16",
+      "size": [
+        1520,
+        2688
+      ],
+      "scene": "S08",
+      "kind": "background",
+      "provenance": {
+        "provider": "higgsfield",
+        "model": "gpt_image_2_5",
+        "params": {
+          "quality": "high",
+          "resolution": "2k"
+        },
+        "job_id": "28a3f010-67a7-49d4-a037-4d8071fea0c7",
+        "credits": 2.75,
+        "created": "2026-10-03",
+        "approved_by": "Max (go for paid art, 03.10.2026)"
+      },
+      "text_free": {
+        "ocr": "windows.media.ocr en-US: empty",
+        "visual": "Claude 03.10: no text/logos"
+      },
+      "negative_space": "upper ~40% calm",
+      "surface_norm": null
+    },
+    {
+      "art_id": "art_04_S15_9x16",
+      "file": "assets/anim_art/art_04_S15_9x16.png",
+      "sha256": "56c2ebb11e5bef1d0cfa1253fa6699760644aa993d2e94aef37494cb7d79e834",
+      "ratio": "9:16",
+      "size": [
+        1520,
+        2688
+      ],
+      "scene": "S15",
+      "kind": "background",
+      "provenance": {
+        "provider": "higgsfield",
+        "model": "gpt_image_2_5",
+        "params": {
+          "quality": "high",
+          "resolution": "2k"
+        },
+        "job_id": "2fe1dfd8-2007-4224-b71a-5b27bea96989",
+        "credits": 2.75,
+        "created": "2026-10-03",
+        "approved_by": "Max (go for paid art, 03.10.2026)"
+      },
+      "text_free": {
+        "ocr": "windows.media.ocr en-US: empty",
+        "visual": "Claude 03.10: no text/logos"
+      },
+      "negative_space": "upper ~40% calm",
+      "surface_norm": null
+    },
+    {
+      "art_id": "art_05_S04_9x16",
+      "file": "assets/anim_art/art_05_S04_9x16.png",
+      "sha256": "77a04d93c1d08b722baa44d26d9e7622cb015af5b37536d5fa36324656ead103",
+      "ratio": "9:16",
+      "size": [
+        1520,
+        2688
+      ],
+      "scene": "S04",
+      "kind": "background",
+      "provenance": {
+        "provider": "higgsfield",
+        "model": "gpt_image_2_5",
+        "params": {
+          "quality": "high",
+          "resolution": "2k"
+        },
+        "job_id": "05ec1f8a-37aa-4596-97db-4392107c5cb6",
+        "credits": 2.75,
+        "created": "2026-10-03",
+        "approved_by": "Max (go for paid art, 03.10.2026)"
+      },
+      "text_free": {
+        "ocr": "windows.media.ocr en-US: empty",
+        "visual": "Claude 03.10: no text/logos"
+      },
+      "negative_space": "upper ~40% calm",
+      "surface_norm": null
+    },
+    {
+      "art_id": "art_06_A04_poster_9x16",
+      "file": "assets/anim_art/art_06_A04_poster_9x16.png",
+      "sha256": "98ebfeb4bcd92bdf1a4047fa2b52d94f38b2ba1356d418d157a9de4c98076f6f",
+      "ratio": "9:16",
+      "size": [
+        1520,
+        2688
+      ],
+      "scene": null,
+      "kind": "surface",
+      "provenance": {
+        "provider": "higgsfield",
+        "model": "gpt_image_2_5",
+        "params": {
+          "quality": "high",
+          "resolution": "2k"
+        },
+        "job_id": "5955b27e-6c84-4f97-8490-8597d27db314",
+        "credits": 2.75,
+        "created": "2026-10-03",
+        "approved_by": "Max (go for paid art, 03.10.2026)"
+      },
+      "text_free": {
+        "ocr": "windows.media.ocr en-US: empty",
+        "visual": "Claude 03.10: no text/logos"
+      },
+      "negative_space": null,
+      "surface_norm": [
+        0.2145,
+        0.2109,
+        0.5697,
+        0.494
+      ]
+    },
+    {
+      "art_id": "art_07_A06_booklet_9x16",
+      "file": "assets/anim_art/art_07_A06_booklet_9x16.png",
+      "sha256": "175cc7fadcf296390e029c9f815a1a9a798574725b2dff1ac42dc92520f69614",
+      "ratio": "9:16",
+      "size": [
+        1520,
+        2688
+      ],
+      "scene": null,
+      "kind": "surface",
+      "provenance": {
+        "provider": "higgsfield",
+        "model": "gpt_image_2_5",
+        "params": {
+          "quality": "high",
+          "resolution": "2k"
+        },
+        "job_id": "5853f4cb-d37a-4447-8a67-cbbf1f68352d",
+        "credits": 2.75,
+        "created": "2026-10-03",
+        "approved_by": "Max (go for paid art, 03.10.2026)"
+      },
+      "text_free": {
+        "ocr": "windows.media.ocr en-US: empty",
+        "visual": "Claude 03.10: no text/logos"
+      },
+      "negative_space": null,
+      "surface_norm": [
+        0.2276,
+        0.2269,
+        0.5283,
+        0.49
+      ]
+    },
+    {
+      "art_id": "art_08_S01_4x5",
+      "file": "assets/anim_art/art_08_S01_4x5.png",
+      "sha256": "db0522e80ec744328298442ef176dfe4d76a31ed65ff6b11f278a6477187ff01",
+      "ratio": "4:5",
+      "size": [
+        1792,
+        2240
+      ],
+      "scene": "S01",
+      "kind": "background",
+      "provenance": {
+        "provider": "higgsfield",
+        "model": "gpt_image_2_5",
+        "params": {
+          "quality": "high",
+          "resolution": "2k"
+        },
+        "job_id": "7bd3ce78-6128-4e76-ac51-9892d6e99dc0",
+        "credits": 2.75,
+        "created": "2026-10-03",
+        "approved_by": "Max (go for paid art, 03.10.2026)"
+      },
+      "text_free": {
+        "ocr": "windows.media.ocr en-US: empty",
+        "visual": "Claude 03.10: no text/logos"
+      },
+      "negative_space": "upper ~40% calm",
+      "surface_norm": null
+    },
+    {
+      "art_id": "art_09_S05_4x5",
+      "file": "assets/anim_art/art_09_S05_4x5.png",
+      "sha256": "8686e98e1910ec02177a34c8bb144dac846303d3c19a6cf5d1e5239cbf21aa91",
+      "ratio": "4:5",
+      "size": [
+        1792,
+        2240
+      ],
+      "scene": "S05",
+      "kind": "background",
+      "provenance": {
+        "provider": "higgsfield",
+        "model": "gpt_image_2_5",
+        "params": {
+          "quality": "high",
+          "resolution": "2k"
+        },
+        "job_id": "da19f161-922d-4d84-a2b4-8ade9ad8cd0d",
+        "credits": 2.75,
+        "created": "2026-10-03",
+        "approved_by": "Max (go for paid art, 03.10.2026)"
+      },
+      "text_free": {
+        "ocr": "windows.media.ocr en-US: empty",
+        "visual": "Claude 03.10: no text/logos"
+      },
+      "negative_space": "upper ~40% calm",
+      "surface_norm": null
+    },
+    {
+      "art_id": "art_10_S15_4x5",
+      "file": "assets/anim_art/art_10_S15_4x5.png",
+      "sha256": "7a353f0870b9bbd419b9f8199a951262c86ebc83cb1e69714d03501b4f8f8d71",
+      "ratio": "4:5",
+      "size": [
+        1792,
+        2240
+      ],
+      "scene": "S15",
+      "kind": "background",
+      "provenance": {
+        "provider": "higgsfield",
+        "model": "gpt_image_2_5",
+        "params": {
+          "quality": "high",
+          "resolution": "2k"
+        },
+        "job_id": "fac7001f-f107-4e96-ac1a-3dd6c5bbe950",
+        "credits": 2.75,
+        "created": "2026-10-03",
+        "approved_by": "Max (go for paid art, 03.10.2026)"
+      },
+      "text_free": {
+        "ocr": "windows.media.ocr en-US: empty",
+        "visual": "Claude 03.10: no text/logos"
+      },
+      "negative_space": "upper ~40% calm",
+      "surface_norm": null
+    },
+    {
+      "art_id": "art_11_A04_poster_4x5",
+      "file": "assets/anim_art/art_11_A04_poster_4x5.png",
+      "sha256": "70eaf66e94b0b442531293a5dba530aea0a64df55afd9da553c1711fb7d71b4c",
+      "ratio": "4:5",
+      "size": [
+        1792,
+        2240
+      ],
+      "scene": null,
+      "kind": "surface",
+      "provenance": {
+        "provider": "higgsfield",
+        "model": "gpt_image_2_5",
+        "params": {
+          "quality": "high",
+          "resolution": "2k"
+        },
+        "job_id": "ed70ce2f-a8a0-4fbb-b2d4-b55cdaf91976",
+        "credits": 2.75,
+        "created": "2026-10-03",
+        "approved_by": "Max (go for paid art, 03.10.2026)"
+      },
+      "text_free": {
+        "ocr": "windows.media.ocr en-US: empty",
+        "visual": "Claude 03.10: no text/logos"
+      },
+      "negative_space": null,
+      "surface_norm": [
+        0.2533,
+        0.1692,
+        0.4911,
+        0.5853
+      ]
+    }
+  ]
+}

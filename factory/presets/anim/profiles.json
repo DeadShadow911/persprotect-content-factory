@@ -1,0 +1,158 @@
+{
+  "font_profile": {
+    "standard": {
+      "hook_px": 132,
+      "body_px": 46,
+      "label_px": 32,
+      "kicker_px": 40,
+      "cta_px": 48,
+      "weight": 600,
+      "honesty_label_px": 44
+    },
+    "bold": {
+      "hook_px": 132,
+      "body_px": 48,
+      "label_px": 34,
+      "kicker_px": 42,
+      "cta_px": 48,
+      "weight": 700,
+      "honesty_label_px": 44
+    },
+    "compact": {
+      "hook_px": 120,
+      "body_px": 46,
+      "label_px": 30,
+      "kicker_px": 38,
+      "cta_px": 46,
+      "weight": 400,
+      "honesty_label_px": 44
+    }
+  },
+  "color_profile": {
+    "brand_light": {
+      "background": "surface_alt",
+      "text": "ink",
+      "card": "white",
+      "highlight": "accent_light",
+      "muted": "body"
+    },
+    "brand_dark": {
+      "background": "ink",
+      "text": "white",
+      "card": "body",
+      "highlight": "accent",
+      "muted": "surface_alt"
+    },
+    "accent_soft": {
+      "background": "surface",
+      "text": "ink",
+      "card": "surface_alt",
+      "highlight": "accent_light",
+      "muted": "body"
+    }
+  },
+  "style_profile": {
+    "light": {
+      "colors": {},
+      "weights": {
+        "hook": 700,
+        "cta": 700,
+        "label": 400
+      },
+      "chrome": {
+        "kicker": "pill",
+        "cta": "brand_white",
+        "cta_shape": "pill",
+        "badge": "circle",
+        "marker": "phrase"
+      }
+    },
+    "ink-dark": {
+      "colors": {
+        "background": "ink",
+        "text": "white",
+        "card": "body"
+      },
+      "weights": {
+        "hook": 700,
+        "cta": 700,
+        "label": 400
+      },
+      "chrome": {
+        "kicker": "eyebrow",
+        "cta": "brand_white",
+        "cta_shape": "printed",
+        "badge": "square",
+        "marker": "none"
+      }
+    },
+    "accent": {
+      "colors": {
+        "background": "accent_light",
+        "text": "ink",
+        "card": "white"
+      },
+      "weights": {
+        "hook": 700,
+        "body": 700,
+        "cta": 700,
+        "label": 400
+      },
+      "chrome": {
+        "kicker": "pill",
+        "cta": "ink_on_accent",
+        "cta_shape": "pill",
+        "badge": "inline",
+        "marker": "phrase"
+      }
+    },
+    "photo-dark": {
+      "colors": {
+        "text": "white",
+        "card": "ink",
+        "background": "ink"
+      },
+      "weights": {
+        "hook": 700,
+        "body": 600,
+        "cta": 700,
+        "label": 400
+      },
+      "chrome": {
+        "kicker": "eyebrow",
+        "cta": "brand_white",
+        "cta_shape": "pill",
+        "badge": "square",
+        "marker": "none"
+      }
+    }
+  },
+  "timing_profile": {
+    "overview": {
+      "overview": true,
+      "first_s": 0,
+      "highlight_first_s": 0,
+      "step_s": 2.5
+    },
+    "hook_intro": {
+      "overview": false,
+      "first_s": 1.5,
+      "highlight_first_s": 1.5,
+      "step_s": 2
+    },
+    "slow20": {
+      "overview": false,
+      "first_s": 1.5,
+      "highlight_first_s": 1.5,
+      "step_s": 3,
+      "cta_at_s": 11.5
+    },
+    "paced15": {
+      "overview": false,
+      "first_s": 1,
+      "highlight_first_s": 1,
+      "step_s": 2,
+      "cta_at_s": 7.5
+    }
+  }
+}

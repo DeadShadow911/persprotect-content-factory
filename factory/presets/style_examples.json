@@ -1,0 +1,31 @@
+[
+  {
+    "yes": "Your number may be listed on sites that sell it.",
+    "no": "Your number is on 499 broker sites."
+  },
+  {
+    "yes": "Fewer listings, fewer ways to reach you.",
+    "no": "Make spam calls stop for good."
+  },
+  {
+    "yes": "Take the free check.",
+    "no": "Free data removal!"
+  },
+  {
+    "yes": "If a scammer fooled you, it's not your fault — details like these are often public.",
+    "no": "Don't be the next idiot who falls for it."
+  },
+  {
+    "yes": "Had the same number for 20 years?",
+    "no": "ATTENTION SENIORS!"
+  },
+  {
+    "yes": "Our app flags scam calls, texts and links — and we remove your listings at the source.",
+    "no": "Never get a scam call again."
+  },
+  {
+    "yes": "Story based on common scam reports.",
+    "no": "(an unlabeled 'real story' with a name and city)",
+    "disclosure_yes": "Dramatization."
+  }
+]

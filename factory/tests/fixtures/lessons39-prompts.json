@@ -1,0 +1,1797 @@
+[
+  {
+    "snapshot": {
+      "archetype": "object",
+      "text_density": "explainer",
+      "text_side": null,
+      "framing": null,
+      "vibe": null,
+      "brand": "off",
+      "angle": "identity_theft",
+      "format": "alert_card",
+      "persona": null,
+      "scene": "S30",
+      "style": "dark_dramatic",
+      "emotion": null,
+      "hook": "Was this you?",
+      "ratio": "1:1",
+      "_explore": true,
+      "profile_id": "object_phone",
+      "effective_render": "dark_dramatic",
+      "hook_id": "H005",
+      "prompt_rev": 3,
+      "disclosure": "omit",
+      "refs": [],
+      "medium": "photo",
+      "scene_source": "explore",
+      "emotion_source": null,
+      "awareness": "PA",
+      "copy": {
+        "hook": "Was this you?",
+        "sub": "Make your details harder to find.",
+        "cta": "Check your email free",
+        "story": null,
+        "labels": [],
+        "awareness": "PA",
+        "explain": [
+          "We send removal requests to sites that list you.",
+          "We re-check every 30 days."
+        ],
+        "bullets": [
+          "Forms handled for you.",
+          "Alerts when listings return."
+        ]
+      },
+      "exploration_profile": {
+        "id": "object_phone",
+        "label_ru": "Телефон без людей",
+        "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+        "formats": [
+          "alert_card"
+        ],
+        "personas": [],
+        "scenes": [
+          "S29",
+          "S30"
+        ],
+        "style": "dark_dramatic",
+        "archetype": "object",
+        "emotions": [],
+        "vibe": null,
+        "framing": null,
+        "text_side": null,
+        "text_density": "explainer",
+        "composition_mode": "controlled",
+        "typography": "Use an oversized monospaced headline and smaller plain sans-serif supporting lines in pale cyan."
+      },
+      "composition_mode": "controlled"
+    },
+    "prompt": "HERO: No people; the phone is the central subject of this alert card ad about identity theft. ENVIRONMENT: A quiet bedroom at night with a wooden bedside surface, a cotton bedspread and a broad plain wall; ambient light outlines the ceramic base of an unmarked lamp; the moment: The phone rests alone beside the other plain objects.; props: a black glass phone, a ceramic lamp base; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use low-key lighting, deep shadows and a cool blue-black palette to convey tension. COMPOSITION: 1:1 frame. Place one generic illustrative advertisement card on a plain background; no portrait, real operating system or branded interface. Keep the supplied overlay inside the card. Arrange only the supplied overlay slots with generous readable spacing. The phone rests alone on the surface. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: On the overlay only, render exactly these strings and nothing else, headline: \"Was this you?\"; subheadline: \"Make your details harder to find.\"; product explanation in these lines: \"We send removal requests to sites that list you.\"; \"We re-check every 30 days.\"; benefit bullets in this order: \"Forms handled for you.\"; \"Alerts when listings return.\"; small rounded button: \"Check your email free\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: Use an oversized monospaced headline and smaller plain sans-serif supporting lines in pale cyan; high contrast and readable hierarchy. Place all supplied text in the empty zone of the scene, never on faces, hands or busy backgrounds. Use a clear hook → sub → explain → bullets → cta hierarchy; this is a paid social ad, not a poster. Present the supplied benefits as readable bullets. QUALITY: a polished paid social ad, not a generic poster; one clear focal point; every overlay string readable on a phone screen at feed size. NEGATIVES: No logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names. no readable text anywhere except the TEXT OVERLAY strings: papers, documents, screens, phones, calendars, signs and labels in the scene stay blank, blurred or abstract; never invent names, phone numbers, emails, addresses, dates or prices; no repeated words; no text over hands, faces or busy high-detail areas."
+  },
+  {
+    "snapshot": {
+      "archetype": "peer",
+      "text_density": "hook_sub_cta",
+      "text_side": null,
+      "framing": null,
+      "vibe": null,
+      "brand": "off",
+      "angle": "spam_calls",
+      "format": "before_after",
+      "persona": null,
+      "scene": "S04",
+      "style": "flat_illustration",
+      "emotion": null,
+      "hook": "Uncomfortable truth about why blocking spam calls is pointless",
+      "ratio": "4:5",
+      "_explore": true,
+      "profile_id": "before_after",
+      "effective_render": "flat_illustration",
+      "hook_id": "H020",
+      "prompt_rev": 3,
+      "disclosure": "omit",
+      "refs": [],
+      "medium": "illustration",
+      "scene_source": "explore",
+      "emotion_source": null,
+      "awareness": "PA",
+      "copy": {
+        "hook": "Uncomfortable truth about why blocking spam calls is pointless",
+        "sub": "We ask the sites that sell your number to take it down, and re-check every 30 days.",
+        "cta": "Take the free check",
+        "story": null,
+        "labels": [
+          "PAPER",
+          "ONLINE"
+        ],
+        "awareness": "PA"
+      },
+      "exploration_profile": {
+        "id": "before_after",
+        "label_ru": "Два состояния",
+        "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+        "formats": [
+          "before_after"
+        ],
+        "personas": [],
+        "scenes": [
+          "S04",
+          "S09"
+        ],
+        "style": "flat_illustration",
+        "archetype": "peer",
+        "emotions": [],
+        "vibe": null,
+        "framing": null,
+        "text_side": null,
+        "text_density": "hook_sub_cta",
+        "composition_mode": "controlled",
+        "typography": "Use a bold slab-serif headline with simple sans-serif panel labels and a blue-and-cream split hierarchy."
+      },
+      "composition_mode": "controlled"
+    },
+    "prompt": "HERO: No people; the message is the central subject of this before / after ad about spam calls. ENVIRONMENT: A simple home study with a desk beneath a bookshelf, using clean rectangular outlines and solid colour blocks around the book and tablet shapes; rendering: simple flat objects with solid colour fills; the moment: a paper phone book next to a tablet with a completely blurred people-search listing; no readable names, addresses or numbers; props: open phone book shape, plain tablet rectangle, pencil cup shape; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use a flat vector illustration with a friendly 3–4 colour palette and no photoreal rendering. COMPOSITION: 4:5 frame. Split the canvas into the two illustrative panels specified below; no portrait or real personal result. Left panel under 'PAPER': a paper phone book. Right panel under 'ONLINE': a blurred people-search listing on a tablet. Arrange only the supplied overlay slots with generous readable spacing. Eye-level medium view of the desk objects; place the open phone book at the left, the tablet upright at the right, and the cup behind them. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: On the overlay only, render exactly these strings and nothing else, headline: \"Uncomfortable truth about why blocking spam calls is pointless\"; subheadline: \"We ask the sites that sell your number to take it down, and re-check every 30 days.\"; small rounded button: \"Take the free check\"; label: \"PAPER\"; label: \"ONLINE\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: Use a bold slab-serif headline with simple sans-serif panel labels and a blue-and-cream split hierarchy; high contrast and readable hierarchy. Place all supplied text in the empty zone of the scene, never on faces, hands or busy backgrounds. Use a clear hook → sub → cta hierarchy; this is a paid social ad, not a poster. QUALITY: a polished paid social ad, not a generic poster; one clear focal point; every overlay string readable on a phone screen at feed size. NEGATIVES: No logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names. no readable text anywhere except the TEXT OVERLAY strings: papers, documents, screens, phones, calendars, signs and labels in the scene stay blank, blurred or abstract; never invent names, phone numbers, emails, addresses, dates or prices; no repeated words; no text over hands, faces or busy high-detail areas."
+  },
+  {
+    "snapshot": {
+      "archetype": "stylized",
+      "text_density": "hook_sub_cta",
+      "text_side": "bottom",
+      "framing": "half_body",
+      "vibe": "european",
+      "brand": "off",
+      "angle": "spam_calls",
+      "format": "character_text",
+      "persona": "grandpa_68",
+      "scene": "S29",
+      "style": "flat_illustration",
+      "emotion": "determined",
+      "hook": "Fake 'Medicare' calls before breakfast again?",
+      "ratio": "9:16",
+      "_explore": true,
+      "profile_id": "drawn_peer",
+      "effective_render": "archetype:stylized",
+      "hook_id": "H069",
+      "prompt_rev": 3,
+      "disclosure": "omit",
+      "refs": [],
+      "medium": "illustration",
+      "scene_source": "explore",
+      "emotion_source": "concept",
+      "awareness": "PA",
+      "copy": {
+        "hook": "Fake 'Medicare' calls before breakfast again?",
+        "sub": "We ask the sites that sell your number to take it down, and re-check every 30 days.",
+        "cta": "Take the free check",
+        "story": null,
+        "labels": [],
+        "awareness": "PA"
+      },
+      "exploration_profile": {
+        "id": "drawn_peer",
+        "label_ru": "Рисованный герой",
+        "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+        "formats": [
+          "character_text"
+        ],
+        "personas": [
+          "man_48",
+          "mom_38",
+          "grandpa_68",
+          "dad_52",
+          "widower_62",
+          "grandma_74",
+          "woman_55",
+          "woman_29"
+        ],
+        "scenes": [
+          "S28",
+          "S29"
+        ],
+        "style": "flat_illustration",
+        "archetype": "stylized",
+        "emotions": [
+          "determined",
+          "worried",
+          "tired_knowing"
+        ],
+        "vibe": [
+          "african_american",
+          "east_asian",
+          "latino",
+          "european",
+          "south_asian",
+          "mixed"
+        ],
+        "framing": "half_body",
+        "text_side": "bottom",
+        "text_density": "hook_sub_cta",
+        "composition_mode": "controlled",
+        "typography": "Use a friendly hand-lettered headline with simple dark supporting type on a pale peach text zone."
+      },
+      "composition_mode": "controlled"
+    },
+    "prompt": "HERO: An adult man aged 65–75 with a stocky build, thinning silver hair and a plaid shirt, no celebrity likeness, looking determined and focused, sitting upright with a steady, deliberate posture, in an everyday moment of considering personal data privacy. An original illustrated animated-series character with expressive drawn features. European heritage, natural everyday appearance. Synthetic adult face with no celebrity likeness. ENVIRONMENT: A simple drawing of a modest workspace with a wooden desk, a linen desk mat and an uncluttered wall, with ambient light outlining the blank surface beside the adult, with solid colour blocks.; rendering: simple flat objects with solid colour fills; the moment: the adult sits upright beside the desk considering the device; props: an abstract phone shape, a plain accessory shape; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use an original animated-series illustration with drawn outlines, soft colour blocks and no photographic rendering. COMPOSITION: 9:16 frame. Place the adult character and the supplied overlay in separate clear areas; use the expression and posture specified in HERO. Place the hero away from the bottom text area; extended negative space inside the scene on the bottom, the head, torso and required hands kept inside the frame. Arrange only the supplied overlay slots with generous readable spacing. Use half-body framing. The adult remains beside the described props, the device screen facing away from the viewer. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: On the overlay only, render exactly these strings and nothing else, headline: \"Fake 'Medicare' calls before breakfast again?\"; subheadline: \"We ask the sites that sell your number to take it down, and re-check every 30 days.\"; small rounded button: \"Take the free check\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: Use a friendly hand-lettered headline with simple dark supporting type on a pale peach text zone; high contrast and readable hierarchy. Place all supplied text in the empty zone of the scene, never on faces, hands or busy backgrounds. Use a clear hook → sub → cta hierarchy; this is a paid social ad, not a poster. QUALITY: a polished paid social ad, not a generic poster; one clear focal point; every overlay string readable on a phone screen at feed size. NEGATIVES: No logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names. no readable text anywhere except the TEXT OVERLAY strings: papers, documents, screens, phones, calendars, signs and labels in the scene stay blank, blurred or abstract; never invent names, phone numbers, emails, addresses, dates or prices; no repeated words; no text over hands, faces or busy high-detail areas."
+  },
+  {
+    "snapshot": {
+      "archetype": "aspirational",
+      "text_density": "hook_sub_cta",
+      "text_side": "top",
+      "framing": "half_body",
+      "vibe": "east_asian",
+      "brand": "off",
+      "angle": "spam_calls",
+      "format": "character_text",
+      "persona": "mom_38",
+      "scene": "S25",
+      "style": "cinematic",
+      "emotion": "in_control",
+      "hook": "HOW TO GET RID OF SPAM CALLS",
+      "ratio": "1:1",
+      "_explore": true,
+      "profile_id": "car_cinema",
+      "effective_render": "cinematic",
+      "hook_id": "H002",
+      "prompt_rev": 3,
+      "disclosure": "omit",
+      "refs": [],
+      "medium": "photo",
+      "scene_source": "explore",
+      "emotion_source": "concept",
+      "awareness": "PA",
+      "copy": {
+        "hook": "HOW TO GET RID OF SPAM CALLS",
+        "sub": "Blocking hides one caller. The lists they buy from still have the number. We ask those sites to take it down.",
+        "cta": "Take the free check",
+        "story": null,
+        "labels": [],
+        "awareness": "PA"
+      },
+      "exploration_profile": {
+        "id": "car_cinema",
+        "label_ru": "Кино в машине",
+        "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+        "formats": [
+          "character_text",
+          "ugc_selfie"
+        ],
+        "personas": [
+          "man_48",
+          "mom_38",
+          "grandpa_68",
+          "dad_52",
+          "widower_62",
+          "grandma_74",
+          "woman_55",
+          "woman_29"
+        ],
+        "scenes": [
+          "S25"
+        ],
+        "style": "cinematic",
+        "archetype": "aspirational",
+        "emotions": [
+          "determined",
+          "in_control"
+        ],
+        "vibe": [
+          "african_american",
+          "east_asian",
+          "latino",
+          "european",
+          "south_asian",
+          "mixed"
+        ],
+        "framing": "half_body",
+        "text_side": "top",
+        "text_density": "hook_sub_cta",
+        "composition_mode": "controlled",
+        "typography": "Use a restrained elegant serif headline and small sans-serif supporting type in warm ivory."
+      },
+      "composition_mode": "controlled"
+    },
+    "prompt": "HERO: An adult woman aged 40–50 with an average build, dark hair tied back and a plain sweater, no celebrity likeness, looking quietly confident and in control, with an upright, unhurried posture, in an everyday moment of considering personal data privacy. The composed, in-control version of the viewer in everyday clothing. East Asian heritage, natural everyday appearance. Synthetic adult face with no celebrity likeness. ENVIRONMENT: The passenger seat of a safely parked car at night, with a cloth seat, a steel door trim and a broad dark window; ambient light outlines the seat back; the moment: the adult sits in the parked car holding the device below the chin; props: a black glass phone, a cotton seat cover; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use cinematic soft contrast, filmic colour and a DSLR camera feel with realistic skin. COMPOSITION: 1:1 frame. Place the adult character and the supplied overlay in separate clear areas; use the expression and posture specified in HERO. Place the hero away from the top text area; extended negative space inside the scene on the top, the head, torso and required hands kept inside the frame. Arrange only the supplied overlay slots with generous readable spacing. Use half-body framing. The adult remains beside the described props, the device screen facing away from the viewer. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: On the overlay only, render exactly these strings and nothing else, headline: \"HOW TO GET RID OF SPAM CALLS\"; subheadline: \"Blocking hides one caller. The lists they buy from still have the number. We ask those sites to take it down.\"; small rounded button: \"Take the free check\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: Use a restrained elegant serif headline and small sans-serif supporting type in warm ivory; high contrast and readable hierarchy. Place all supplied text in the empty zone of the scene, never on faces, hands or busy backgrounds. Use a clear hook → sub → cta hierarchy; this is a paid social ad, not a poster. QUALITY: a polished paid social ad, not a generic poster; one clear focal point; every overlay string readable on a phone screen at feed size. NEGATIVES: No logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names. no readable text anywhere except the TEXT OVERLAY strings: papers, documents, screens, phones, calendars, signs and labels in the scene stay blank, blurred or abstract; never invent names, phone numbers, emails, addresses, dates or prices; no repeated words; no text over hands, faces or busy high-detail areas."
+  },
+  {
+    "snapshot": {
+      "archetype": "peer",
+      "text_density": "hook_sub_cta",
+      "text_side": "right",
+      "framing": "half_body",
+      "vibe": "mixed",
+      "brand": "off",
+      "angle": "spam_calls",
+      "format": "character_text",
+      "persona": "widower_62",
+      "scene": "S27",
+      "style": "vintage_film",
+      "emotion": "tired_knowing",
+      "hook": "3 years blocking spam calls like an idiot",
+      "ratio": "4:5",
+      "_explore": true,
+      "profile_id": "porch_film",
+      "effective_render": "vintage_film",
+      "hook_id": "H004",
+      "prompt_rev": 3,
+      "disclosure": "omit",
+      "refs": [],
+      "medium": "photo",
+      "scene_source": "explore",
+      "emotion_source": "concept",
+      "awareness": "PA",
+      "copy": {
+        "hook": "3 years blocking spam calls like an idiot",
+        "sub": "Three years of blocking one number at a time. The calls never slowed, because the lists still had the number.",
+        "cta": "Take the free check",
+        "story": null,
+        "labels": [],
+        "awareness": "PA"
+      },
+      "exploration_profile": {
+        "id": "porch_film",
+        "label_ru": "Плёнка на крыльце",
+        "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+        "formats": [
+          "character_text",
+          "ugc_selfie"
+        ],
+        "personas": [
+          "grandpa_68",
+          "grandma_74",
+          "widower_62"
+        ],
+        "scenes": [
+          "S27",
+          "S31"
+        ],
+        "style": "vintage_film",
+        "archetype": "peer",
+        "emotions": [
+          "determined",
+          "tired_knowing"
+        ],
+        "vibe": [
+          "african_american",
+          "east_asian",
+          "latino",
+          "european",
+          "south_asian",
+          "mixed"
+        ],
+        "framing": "half_body",
+        "text_side": "right",
+        "text_density": "hook_sub_cta",
+        "composition_mode": "controlled",
+        "typography": "Use a warm cream slab-serif headline with muted rust accents and generous line spacing."
+      },
+      "composition_mode": "controlled"
+    },
+    "prompt": "HERO: An adult man around 62 with a lean build, short gray hair, a plain sweater, no celebrity likeness, looking tired with a knowing expression, with a patient, self-aware posture, in an everyday moment of considering personal data privacy. Mixed heritage, natural everyday appearance. Synthetic adult face with no celebrity likeness. ENVIRONMENT: A residential porch at dusk with a wooden railing, a wicker seat and an uncluttered wall; ambient light touches the linen cushion; the moment: the adult pauses beside the railing with an upright posture; props: a black glass phone, a linen cushion; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use vintage film grain, an analog camera look and warm muted colours with realistic skin. COMPOSITION: 4:5 frame. Place the adult character and the supplied overlay in separate clear areas; use the expression and posture specified in HERO. Place the hero away from the right text area; extended negative space inside the scene on the right, the head, torso and required hands kept inside the frame. Arrange only the supplied overlay slots with generous readable spacing. Use half-body framing. The adult remains beside the described props, the device screen facing away from the viewer. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: On the overlay only, render exactly these strings and nothing else, headline: \"3 years blocking spam calls like an idiot\"; subheadline: \"Three years of blocking one number at a time. The calls never slowed, because the lists still had the number.\"; small rounded button: \"Take the free check\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: Use a warm cream slab-serif headline with muted rust accents and generous line spacing; high contrast and readable hierarchy. Place all supplied text in the empty zone of the scene, never on faces, hands or busy backgrounds. Use a clear hook → sub → cta hierarchy; this is a paid social ad, not a poster. QUALITY: a polished paid social ad, not a generic poster; one clear focal point; every overlay string readable on a phone screen at feed size. NEGATIVES: No logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names. no readable text anywhere except the TEXT OVERLAY strings: papers, documents, screens, phones, calendars, signs and labels in the scene stay blank, blurred or abstract; never invent names, phone numbers, emails, addresses, dates or prices; no repeated words; no text over hands, faces or busy high-detail areas."
+  },
+  {
+    "snapshot": {
+      "archetype": "object",
+      "text_density": "hook_sub_cta",
+      "text_side": null,
+      "framing": null,
+      "vibe": null,
+      "brand": "off",
+      "angle": "spam_calls",
+      "format": "alert_card",
+      "persona": null,
+      "scene": "S30",
+      "style": "screenshot_ui",
+      "emotion": null,
+      "hook": "Why are fake 'Medicare' calls back this month?",
+      "ratio": "9:16",
+      "_explore": true,
+      "profile_id": "ui_alert",
+      "effective_render": "screenshot_ui",
+      "hook_id": "H089",
+      "prompt_rev": 3,
+      "disclosure": "omit",
+      "refs": [],
+      "medium": "ui",
+      "scene_source": "explore",
+      "emotion_source": null,
+      "awareness": "PA",
+      "copy": {
+        "hook": "Why are fake 'Medicare' calls back this month?",
+        "sub": "We ask the sites that sell your number to take it down, and re-check every 30 days.",
+        "cta": "Take the free check",
+        "story": null,
+        "labels": [],
+        "awareness": "PA"
+      },
+      "exploration_profile": {
+        "id": "ui_alert",
+        "label_ru": "UI-уведомление",
+        "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+        "formats": [
+          "alert_card"
+        ],
+        "personas": [],
+        "scenes": [
+          "S30",
+          "S29"
+        ],
+        "style": "screenshot_ui",
+        "archetype": "object",
+        "emotions": [],
+        "vibe": null,
+        "framing": null,
+        "text_side": null,
+        "text_density": "hook_sub_cta",
+        "composition_mode": "controlled",
+        "typography": "Use a compact monospaced headline and tabular supporting type with teal and off-white UI contrast."
+      },
+      "composition_mode": "controlled"
+    },
+    "prompt": "HERO: No people; the phone is the central subject of this alert card ad about spam calls. ENVIRONMENT: A simple drawing of a quiet bedroom at night with a wooden bedside surface, a cotton bedspread and a broad plain wall; ambient light outlines the ceramic base of an unmarked lamp, with solid colour blocks.; rendering: flat shapes, generic icons and solid colours; the moment: The phone rests alone beside the other plain objects.; props: an abstract phone shape, a plain accessory shape; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use a flat UI mock with high contrast, without real brand UI. COMPOSITION: 9:16 frame. Place one generic illustrative advertisement card on a plain background; no portrait, real operating system or branded interface. Keep the supplied overlay inside the card. Arrange only the supplied overlay slots with generous readable spacing. An abstract phone shape rests alone. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: On the overlay only, render exactly these strings and nothing else, headline: \"Why are fake 'Medicare' calls back this month?\"; subheadline: \"We ask the sites that sell your number to take it down, and re-check every 30 days.\"; small rounded button: \"Take the free check\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: Use a compact monospaced headline and tabular supporting type with teal and off-white UI contrast; high contrast and readable hierarchy. Place all supplied text in the empty zone of the scene, never on faces, hands or busy backgrounds. Use a clear hook → sub → cta hierarchy; this is a paid social ad, not a poster. QUALITY: a polished paid social ad, not a generic poster; one clear focal point; every overlay string readable on a phone screen at feed size. NEGATIVES: No logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names. no readable text anywhere except the TEXT OVERLAY strings: papers, documents, screens, phones, calendars, signs and labels in the scene stay blank, blurred or abstract; never invent names, phone numbers, emails, addresses, dates or prices; no repeated words; no text over hands, faces or busy high-detail areas."
+  },
+  {
+    "snapshot": {
+      "archetype": "peer",
+      "text_density": "hook_sub_cta",
+      "text_side": "left",
+      "framing": "half_body",
+      "vibe": "latino",
+      "brand": "off",
+      "angle": "identity_theft",
+      "format": "character_text",
+      "persona": "woman_29",
+      "scene": "S19",
+      "style": "iphone_ugc",
+      "emotion": "worried",
+      "hook": "Was this you?",
+      "ratio": "1:1",
+      "_explore": true,
+      "profile_id": "home_ugc",
+      "effective_render": "iphone_ugc",
+      "hook_id": "H005",
+      "prompt_rev": 3,
+      "disclosure": "omit",
+      "refs": [],
+      "medium": "photo",
+      "scene_source": "explore",
+      "emotion_source": "concept",
+      "awareness": "PA",
+      "copy": {
+        "hook": "Was this you?",
+        "sub": "A convincing scam usually starts with details that were public. See which known breaches had your email.",
+        "cta": "Take the free check",
+        "story": null,
+        "labels": [],
+        "awareness": "PA"
+      },
+      "exploration_profile": {
+        "id": "home_ugc",
+        "label_ru": "Смартфон дома",
+        "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+        "formats": [
+          "character_text",
+          "ugc_selfie"
+        ],
+        "personas": [
+          "man_48",
+          "mom_38",
+          "grandpa_68",
+          "dad_52",
+          "widower_62",
+          "grandma_74",
+          "woman_55",
+          "woman_29"
+        ],
+        "scenes": [
+          "S19",
+          "S20"
+        ],
+        "style": "iphone_ugc",
+        "archetype": "peer",
+        "emotions": [
+          "determined",
+          "tired_knowing",
+          "worried"
+        ],
+        "vibe": [
+          "african_american",
+          "east_asian",
+          "latino",
+          "european",
+          "south_asian",
+          "mixed"
+        ],
+        "framing": "half_body",
+        "text_side": "left",
+        "text_density": "hook_sub_cta",
+        "composition_mode": "layout_ref",
+        "typography": "Use a bold rounded sans-serif headline with compact supporting type and a white text plate."
+      },
+      "composition_mode": "controlled"
+    },
+    "prompt": "HERO: An adult woman aged 25–34 with a slim build, wavy brown hair and a casual denim jacket, no celebrity likeness, looking worried and attentive, with shoulders slightly raised and hands held close, during concern about exposed identity details. Latino heritage, natural everyday appearance. Synthetic adult face with no celebrity likeness. ENVIRONMENT: The lived-in home living room, seated on a neutral fabric sofa beside a low wooden side table, soft natural light from a nearby window; the moment: the protagonist looking at a smartphone at home; props: a black glass smartphone with an indistinct screen, a neutral fabric sofa cushion, a plain ceramic mug on the low wooden side table; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use a candid smartphone photo, natural window light, slight grain and realistic skin, with no studio look. COMPOSITION: 1:1 frame. Place the adult character and the supplied overlay in separate clear areas; use the expression and posture specified in HERO. Place the hero away from the left text area; extended negative space inside the scene on the left, the head, torso and required hands kept inside the frame. Arrange only the supplied overlay slots with generous readable spacing. Use half-body framing. The seated protagonist looks at a smartphone held naturally; keep the phone and hands clear of the text area. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: On the overlay only, render exactly these strings and nothing else, headline: \"Was this you?\"; subheadline: \"A convincing scam usually starts with details that were public. See which known breaches had your email.\"; small rounded button: \"Take the free check\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: Use a bold rounded sans-serif headline with compact supporting type and a white text plate; high contrast and readable hierarchy. Place all supplied text in the empty zone of the scene, never on faces, hands or busy backgrounds. Use a clear hook → sub → cta hierarchy; this is a paid social ad, not a poster. QUALITY: a polished paid social ad, not a generic poster; one clear focal point; every overlay string readable on a phone screen at feed size. NEGATIVES: No logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names. no readable text anywhere except the TEXT OVERLAY strings: papers, documents, screens, phones, calendars, signs and labels in the scene stay blank, blurred or abstract; never invent names, phone numbers, emails, addresses, dates or prices; no repeated words; no text over hands, faces or busy high-detail areas."
+  },
+  {
+    "snapshot": {
+      "archetype": "object",
+      "text_density": null,
+      "text_side": null,
+      "framing": null,
+      "vibe": null,
+      "brand": "off",
+      "angle": "spam_calls",
+      "format": "chat_screenshot",
+      "persona": null,
+      "scene": "S29",
+      "style": "screenshot_ui",
+      "emotion": null,
+      "hook": "Uncomfortable truth about why blocking spam calls is pointless",
+      "ratio": "4:5",
+      "_explore": true,
+      "profile_id": "chat_ui",
+      "effective_render": "screenshot_ui",
+      "hook_id": "H020",
+      "prompt_rev": 3,
+      "disclosure": "omit",
+      "refs": [],
+      "medium": "ui",
+      "scene_source": "explore",
+      "emotion_source": null,
+      "awareness": "PA",
+      "copy": {
+        "hook": "Uncomfortable truth about why blocking spam calls is pointless",
+        "sub": null,
+        "cta": "Take the free check",
+        "story": [
+          "incoming: Did you get another one of those calls today?",
+          "outgoing: Three before lunch. Blocking does nothing.",
+          "incoming: Someone is selling our numbers. Check who has yours."
+        ],
+        "labels": [],
+        "awareness": "PA"
+      },
+      "exploration_profile": {
+        "id": "chat_ui",
+        "label_ru": "Чат",
+        "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+        "formats": [
+          "chat_screenshot"
+        ],
+        "personas": [],
+        "scenes": [
+          "S29",
+          "S30"
+        ],
+        "style": "screenshot_ui",
+        "archetype": "object",
+        "emotions": [],
+        "vibe": null,
+        "framing": null,
+        "text_side": null,
+        "text_density": null,
+        "composition_mode": "controlled",
+        "typography": "Use a rounded chat sans-serif with distinct message spacing and a bold opening line."
+      },
+      "composition_mode": "controlled"
+    },
+    "prompt": "HERO: No people; the phone is the central subject of this chat screenshot ad about spam calls. ENVIRONMENT: A simple drawing of a modest workspace with a wooden desk, a linen desk mat and an uncluttered wall, with ambient light outlining the blank surface beside the adult, with solid colour blocks.; rendering: flat shapes, generic icons and solid colours; the moment: The phone rests alone beside the other plain objects.; props: an abstract phone shape, a plain accessory shape; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use a flat UI mock with high contrast, without real brand UI. COMPOSITION: 4:5 frame. Build a generic messenger composition with three plain bubbles in the given order and directions (incoming on the left, outgoing on the right), no branded interface, no timestamps, no sender names and no avatars; a long line may wrap inside its bubble. Leave negative space for the headline above the bubbles and for the button below them,. An abstract phone shape rests on a plain surface. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: On the overlay only, render exactly these strings and nothing else, headline: \"Uncomfortable truth about why blocking spam calls is pointless\"; chat bubbles in this order: incoming bubble \"Did you get another one of those calls today?\"; outgoing bubble \"Three before lunch. Blocking does nothing.\"; incoming bubble \"Someone is selling our numbers. Check who has yours.\"; small rounded button: \"Take the free check\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: Use a rounded chat sans-serif with distinct message spacing and a bold opening line; high contrast and readable hierarchy. Place all supplied text in the empty zone of the scene, never on faces, hands or busy backgrounds. Use a clear hook → story → cta hierarchy; this is a paid social ad, not a poster. QUALITY: a polished paid social ad, not a generic poster; one clear focal point; every overlay string readable on a phone screen at feed size. NEGATIVES: No logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names. no readable text anywhere except the TEXT OVERLAY strings: papers, documents, screens, phones, calendars, signs and labels in the scene stay blank, blurred or abstract; never invent names, phone numbers, emails, addresses, dates or prices; no repeated words; no text over hands, faces or busy high-detail areas."
+  },
+  {
+    "snapshot": {
+      "archetype": "aspirational",
+      "text_density": "hook_sub_cta",
+      "text_side": "left",
+      "framing": "headshot",
+      "vibe": "south_asian",
+      "brand": "off",
+      "angle": "spam_calls",
+      "format": "character_text",
+      "persona": "man_48",
+      "scene": "S26",
+      "style": "editorial",
+      "emotion": "determined",
+      "hook": "Mom mentioned another fake 'Medicare' call.",
+      "ratio": "9:16",
+      "_explore": true,
+      "profile_id": "editorial_portrait",
+      "effective_render": "editorial",
+      "hook_id": "H145",
+      "prompt_rev": 3,
+      "disclosure": "omit",
+      "refs": [],
+      "medium": "photo",
+      "scene_source": "explore",
+      "emotion_source": "concept",
+      "awareness": "PA",
+      "copy": {
+        "hook": "Mom mentioned another fake 'Medicare' call.",
+        "sub": "We ask the sites that sell your number to take it down, and re-check every 30 days.",
+        "cta": "Take the free check",
+        "story": null,
+        "labels": [],
+        "awareness": "PA"
+      },
+      "exploration_profile": {
+        "id": "editorial_portrait",
+        "label_ru": "Журнальный портрет",
+        "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+        "formats": [
+          "character_text"
+        ],
+        "personas": [
+          "man_48",
+          "mom_38",
+          "grandpa_68",
+          "dad_52",
+          "widower_62",
+          "grandma_74",
+          "woman_55",
+          "woman_29"
+        ],
+        "scenes": [
+          "S26"
+        ],
+        "style": "editorial",
+        "archetype": "aspirational",
+        "emotions": [
+          "determined",
+          "in_control"
+        ],
+        "vibe": [
+          "african_american",
+          "east_asian",
+          "latino",
+          "european",
+          "south_asian",
+          "mixed"
+        ],
+        "framing": "headshot",
+        "text_side": "left",
+        "text_density": "hook_sub_cta",
+        "composition_mode": "layout_ref",
+        "typography": "Use a high-contrast magazine serif headline with a spacious black-and-white typographic hierarchy."
+      },
+      "composition_mode": "controlled"
+    },
+    "prompt": "HERO: An adult man aged 50–62 with a sturdy build, short brown hair and a plain work shirt, no celebrity likeness, looking determined and focused, sitting upright with a steady, deliberate posture, in an everyday moment of considering personal data privacy. The composed, in-control version of the viewer in everyday clothing. South Asian heritage, natural everyday appearance. Synthetic adult face with no celebrity likeness. ENVIRONMENT: A plain seamless backdrop with generous empty space, subtle light across the neutral surface and a clean cotton collar; a brass accent and a linen edge remain outside the portrait crop; the moment: the adult faces the viewer with a steady posture; props: a cotton collar, a linen edge outside the crop; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use a clean studio portrait, soft key light and a neutral background for a premium finish. COMPOSITION: 9:16 frame. Place the adult character and the supplied overlay in separate clear areas; use the expression and posture specified in HERO. Place the hero away from the left text area; extended negative space inside the scene on the left, the whole head and shoulders kept inside the frame. Arrange only the supplied overlay slots with generous readable spacing. Use headshot framing. The adult faces the viewer with the complete head and shoulders visible. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: On the overlay only, render exactly these strings and nothing else, headline: \"Mom mentioned another fake 'Medicare' call.\"; subheadline: \"We ask the sites that sell your number to take it down, and re-check every 30 days.\"; small rounded button: \"Take the free check\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: Use a high-contrast magazine serif headline with a spacious black-and-white typographic hierarchy; high contrast and readable hierarchy. Place all supplied text in the empty zone of the scene, never on faces, hands or busy backgrounds. Use a clear hook → sub → cta hierarchy; this is a paid social ad, not a poster. QUALITY: a polished paid social ad, not a generic poster; one clear focal point; every overlay string readable on a phone screen at feed size. NEGATIVES: No logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names. no readable text anywhere except the TEXT OVERLAY strings: papers, documents, screens, phones, calendars, signs and labels in the scene stay blank, blurred or abstract; never invent names, phone numbers, emails, addresses, dates or prices; no repeated words; no text over hands, faces or busy high-detail areas."
+  },
+  {
+    "snapshot": {
+      "archetype": "striking",
+      "text_density": "hook_sub_cta",
+      "text_side": "left",
+      "framing": "full_body",
+      "vibe": "east_asian",
+      "brand": "off",
+      "angle": "spam_calls",
+      "format": "character_text",
+      "persona": "dad_52",
+      "scene": "S28",
+      "style": "dark_dramatic",
+      "emotion": "worried",
+      "hook": "YOU BLOCKED THE NUMBERS. YOU REGISTERED ON DO NOT CALL. YOU DOWNLOADED SPAM FILTERS. THE CALLS DIDN'T STOP.",
+      "ratio": "1:1",
+      "_explore": true,
+      "profile_id": "park_drama",
+      "effective_render": "dark_dramatic",
+      "hook_id": "H003",
+      "prompt_rev": 3,
+      "disclosure": "omit",
+      "refs": [],
+      "medium": "photo",
+      "scene_source": "explore",
+      "emotion_source": "concept",
+      "awareness": "PA",
+      "copy": {
+        "hook": "YOU BLOCKED THE NUMBERS. YOU REGISTERED ON DO NOT CALL. YOU DOWNLOADED SPAM FILTERS. THE CALLS DIDN'T STOP.",
+        "sub": "The lists that sell your number do not.",
+        "cta": "Take the free check",
+        "story": null,
+        "labels": [],
+        "awareness": "PA"
+      },
+      "exploration_profile": {
+        "id": "park_drama",
+        "label_ru": "Драматичный парк",
+        "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+        "formats": [
+          "character_text"
+        ],
+        "personas": [
+          "man_48",
+          "mom_38",
+          "grandpa_68",
+          "dad_52",
+          "widower_62",
+          "grandma_74",
+          "woman_55",
+          "woman_29"
+        ],
+        "scenes": [
+          "S28"
+        ],
+        "style": "dark_dramatic",
+        "archetype": "striking",
+        "emotions": [
+          "determined",
+          "worried"
+        ],
+        "vibe": [
+          "african_american",
+          "east_asian",
+          "latino",
+          "european",
+          "south_asian",
+          "mixed"
+        ],
+        "framing": "full_body",
+        "text_side": "left",
+        "text_density": "hook_sub_cta",
+        "composition_mode": "controlled",
+        "typography": "Use a large narrow sans-serif headline in cool white with a small cyan accent and strong size contrast."
+      },
+      "composition_mode": "controlled"
+    },
+    "prompt": "HERO: An adult man aged 45–58 with an average build, salt-and-pepper hair and a plain polo shirt, no celebrity likeness, looking worried and attentive, with shoulders slightly raised and hands held close, in an everyday moment of considering personal data privacy. An unusual, memorable but respectful look: a geometric scarf and sculptural earrings, preserving the specified hair and age. East Asian heritage, natural everyday appearance. Synthetic adult face with no celebrity likeness. ENVIRONMENT: A quiet public park beside a wooden bench and a plain path, with a broad open area beside the adult; ambient light touches the cotton clothing and the steel bench frame; the moment: the adult stands beside the bench with a deliberate posture; props: a black glass phone, a cotton bag; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use low-key lighting, deep shadows and a cool blue-black palette to convey tension. COMPOSITION: 1:1 frame. Place the adult character and the supplied overlay in separate clear areas; use the expression and posture specified in HERO. Place the hero away from the left text area; extended negative space inside the scene on the left, the whole silhouette kept inside the frame. Arrange only the supplied overlay slots with generous readable spacing. Use full-body framing. The adult remains beside the described props, the device screen facing away from the viewer. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: On the overlay only, render exactly these strings and nothing else, headline: \"YOU BLOCKED THE NUMBERS. YOU REGISTERED ON DO NOT CALL. YOU DOWNLOADED SPAM FILTERS. THE CALLS DIDN'T STOP.\"; subheadline: \"The lists that sell your number do not.\"; small rounded button: \"Take the free check\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: Use a large narrow sans-serif headline in cool white with a small cyan accent and strong size contrast; high contrast and readable hierarchy. Place all supplied text in the empty zone of the scene, never on faces, hands or busy backgrounds. Use a clear hook → sub → cta hierarchy; this is a paid social ad, not a poster. QUALITY: a polished paid social ad, not a generic poster; one clear focal point; every overlay string readable on a phone screen at feed size. NEGATIVES: No logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names. no readable text anywhere except the TEXT OVERLAY strings: papers, documents, screens, phones, calendars, signs and labels in the scene stay blank, blurred or abstract; never invent names, phone numbers, emails, addresses, dates or prices; no repeated words; no text over hands, faces or busy high-detail areas."
+  },
+  {
+    "snapshot": {
+      "archetype": "expert",
+      "text_density": "hook_sub_cta",
+      "text_side": "right",
+      "framing": "headshot",
+      "vibe": "mixed",
+      "brand": "off",
+      "angle": "spam_calls",
+      "format": "character_text",
+      "persona": "grandma_74",
+      "scene": "S26",
+      "style": "studio",
+      "emotion": "in_control",
+      "hook": "HOW TO GET RID OF SPAM CALLS",
+      "ratio": "4:5",
+      "_explore": true,
+      "profile_id": "studio_expert",
+      "effective_render": "studio",
+      "hook_id": "H002",
+      "prompt_rev": 3,
+      "disclosure": "omit",
+      "refs": [],
+      "medium": "photo",
+      "scene_source": "explore",
+      "emotion_source": "concept",
+      "awareness": "PA",
+      "copy": {
+        "hook": "HOW TO GET RID OF SPAM CALLS",
+        "sub": "Blocking hides one caller. The lists they buy from still have the number. We ask those sites to take it down.",
+        "cta": "Take the free check",
+        "story": null,
+        "labels": [],
+        "awareness": "PA"
+      },
+      "exploration_profile": {
+        "id": "studio_expert",
+        "label_ru": "Студийный эксперт",
+        "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+        "formats": [
+          "character_text"
+        ],
+        "personas": [
+          "man_48",
+          "mom_38",
+          "grandpa_68",
+          "dad_52",
+          "widower_62",
+          "grandma_74",
+          "woman_55",
+          "woman_29"
+        ],
+        "scenes": [
+          "S26"
+        ],
+        "style": "studio",
+        "archetype": "expert",
+        "emotions": [
+          "determined",
+          "in_control"
+        ],
+        "vibe": [
+          "african_american",
+          "east_asian",
+          "latino",
+          "european",
+          "south_asian",
+          "mixed"
+        ],
+        "framing": "headshot",
+        "text_side": "right",
+        "text_density": "hook_sub_cta",
+        "composition_mode": "controlled",
+        "typography": "Use a clear geometric sans-serif headline, navy type on an ivory text zone and a precise editorial hierarchy."
+      },
+      "composition_mode": "controlled"
+    },
+    "prompt": "HERO: An adult woman around 74 with soft white curls, a floral blouse and glasses, no celebrity likeness, looking quietly confident and in control, with an upright, unhurried posture, in an everyday moment of considering personal data privacy. A trustworthy plain-clothes explainer, approachable and composed, wearing an ordinary knit shirt; no uniform, no badge, no lanyard, no agency, FTC or police resemblance. Mixed heritage, natural everyday appearance. Synthetic adult face with no celebrity likeness. ENVIRONMENT: A plain seamless backdrop with generous empty space, subtle light across the neutral surface and a clean cotton collar; a brass accent and a linen edge remain outside the portrait crop; the moment: the adult faces the viewer with a steady posture; props: a cotton collar, a linen edge outside the crop; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use studio realism with studio-quality soft key light and a DSLR camera feel with realistic skin. COMPOSITION: 4:5 frame. Place the adult character and the supplied overlay in separate clear areas; use the expression and posture specified in HERO. Place the hero away from the right text area; extended negative space inside the scene on the right, the whole head and shoulders kept inside the frame. Arrange only the supplied overlay slots with generous readable spacing. Use headshot framing. The adult faces the viewer with the complete head and shoulders visible. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: On the overlay only, render exactly these strings and nothing else, headline: \"HOW TO GET RID OF SPAM CALLS\"; subheadline: \"Blocking hides one caller. The lists they buy from still have the number. We ask those sites to take it down.\"; small rounded button: \"Take the free check\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: Use a clear geometric sans-serif headline, navy type on an ivory text zone and a precise editorial hierarchy; high contrast and readable hierarchy. Place all supplied text in the empty zone of the scene, never on faces, hands or busy backgrounds. Use a clear hook → sub → cta hierarchy; this is a paid social ad, not a poster. QUALITY: a polished paid social ad, not a generic poster; one clear focal point; every overlay string readable on a phone screen at feed size. NEGATIVES: No logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names. no readable text anywhere except the TEXT OVERLAY strings: papers, documents, screens, phones, calendars, signs and labels in the scene stay blank, blurred or abstract; never invent names, phone numbers, emails, addresses, dates or prices; no repeated words; no text over hands, faces or busy high-detail areas."
+  },
+  {
+    "snapshot": {
+      "archetype": "striking",
+      "text_density": "hook_sub_cta",
+      "text_side": "bottom",
+      "framing": "half_body",
+      "vibe": "latino",
+      "brand": "off",
+      "angle": "spam_calls",
+      "format": "ugc_selfie",
+      "persona": "woman_55",
+      "scene": "S24",
+      "style": "flash_lit",
+      "emotion": "skeptical",
+      "hook": "Fake 'Medicare' calls pick up this season.",
+      "ratio": "9:16",
+      "_explore": true,
+      "profile_id": "night_flash",
+      "effective_render": "flash_lit",
+      "hook_id": "H113",
+      "prompt_rev": 3,
+      "disclosure": "omit",
+      "refs": [],
+      "medium": "photo",
+      "scene_source": "explore",
+      "emotion_source": "concept",
+      "awareness": "PA",
+      "copy": {
+        "hook": "Fake 'Medicare' calls pick up this season.",
+        "sub": "We ask the sites that sell your number to take it down, and re-check every 30 days.",
+        "cta": "Take the free check",
+        "story": null,
+        "labels": [],
+        "awareness": "PA"
+      },
+      "exploration_profile": {
+        "id": "night_flash",
+        "label_ru": "Ночная вспышка",
+        "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+        "formats": [
+          "character_text",
+          "ugc_selfie"
+        ],
+        "personas": [
+          "man_48",
+          "mom_38",
+          "grandpa_68",
+          "dad_52",
+          "widower_62",
+          "grandma_74",
+          "woman_55",
+          "woman_29"
+        ],
+        "scenes": [
+          "S24",
+          "S31"
+        ],
+        "style": "flash_lit",
+        "archetype": "striking",
+        "emotions": [
+          "determined",
+          "worried",
+          "skeptical"
+        ],
+        "vibe": [
+          "african_american",
+          "east_asian",
+          "latino",
+          "european",
+          "south_asian",
+          "mixed"
+        ],
+        "framing": "half_body",
+        "text_side": "bottom",
+        "text_density": "hook_sub_cta",
+        "composition_mode": "controlled",
+        "typography": "Use a heavy condensed headline in white with a single acid-yellow accent; smaller supporting type."
+      },
+      "composition_mode": "controlled"
+    },
+    "prompt": "HERO: An adult woman in her mid-60s with an average build, shoulder-length silver-gray hair, reading glasses and a casual cardigan, no celebrity likeness, looking skeptical, with a natural, steady posture, in an everyday moment of considering personal data privacy. An unusual, memorable but respectful look: a geometric scarf and sculptural earrings, preserving the specified hair and age. Latino heritage, natural everyday appearance. Synthetic adult face with no celebrity likeness. ENVIRONMENT: A residential entrance at night with a plain door, a brass handle and a broad uncluttered wall beside the adult, the porch lamp illuminating the threshold; the moment: the adult pauses beside the entrance with a steady upright posture; props: a black glass phone, a steel key ring; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use harsh direct flash, a vintage party aesthetic and a candid smartphone camera feel with realistic skin. COMPOSITION: 9:16 frame. Place the adult character and the supplied overlay in separate clear areas; use the expression and posture specified in HERO. Place the hero away from the bottom text area; extended negative space inside the scene on the bottom, the head, torso and required hands kept inside the frame. Arrange only the supplied overlay slots with generous readable spacing. Use half-body framing. The adult remains beside the described props, the device screen facing away from the viewer. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: On the overlay only, render exactly these strings and nothing else, headline: \"Fake 'Medicare' calls pick up this season.\"; subheadline: \"We ask the sites that sell your number to take it down, and re-check every 30 days.\"; small rounded button: \"Take the free check\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: Use a heavy condensed headline in white with a single acid-yellow accent; smaller supporting type; high contrast and readable hierarchy. Place all supplied text in the empty zone of the scene, never on faces, hands or busy backgrounds. Use a clear hook → sub → cta hierarchy; this is a paid social ad, not a poster. QUALITY: a polished paid social ad, not a generic poster; one clear focal point; every overlay string readable on a phone screen at feed size. NEGATIVES: No logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names. no readable text anywhere except the TEXT OVERLAY strings: papers, documents, screens, phones, calendars, signs and labels in the scene stay blank, blurred or abstract; never invent names, phone numbers, emails, addresses, dates or prices; no repeated words; no text over hands, faces or busy high-detail areas."
+  },
+  {
+    "snapshot": {
+      "archetype": "peer",
+      "text_density": "hook_sub_cta",
+      "text_side": null,
+      "framing": null,
+      "vibe": null,
+      "brand": "off",
+      "angle": "spam_calls",
+      "format": "before_after",
+      "persona": null,
+      "scene": "S09",
+      "style": "flat_illustration",
+      "emotion": null,
+      "hook": "Uncomfortable truth about why blocking spam calls is pointless",
+      "ratio": "1:1",
+      "_explore": true,
+      "profile_id": "before_after",
+      "effective_render": "flat_illustration",
+      "hook_id": "H020",
+      "prompt_rev": 3,
+      "disclosure": "omit",
+      "refs": [],
+      "medium": "illustration",
+      "scene_source": "explore",
+      "emotion_source": null,
+      "awareness": "PA",
+      "copy": {
+        "hook": "Uncomfortable truth about why blocking spam calls is pointless",
+        "sub": "We ask the sites that sell your number to take it down, and re-check every 30 days.",
+        "cta": "Take the free check",
+        "story": null,
+        "labels": [
+          "BEFORE",
+          "AFTER",
+          "Removal requested"
+        ],
+        "awareness": "PA"
+      },
+      "exploration_profile": {
+        "id": "before_after",
+        "label_ru": "Два состояния",
+        "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+        "formats": [
+          "before_after"
+        ],
+        "personas": [],
+        "scenes": [
+          "S04",
+          "S09"
+        ],
+        "style": "flat_illustration",
+        "archetype": "peer",
+        "emotions": [],
+        "vibe": null,
+        "framing": null,
+        "text_side": null,
+        "text_density": "hook_sub_cta",
+        "composition_mode": "controlled",
+        "typography": "Use a bold slab-serif headline with simple sans-serif panel labels and a blue-and-cream split hierarchy."
+      },
+      "composition_mode": "controlled"
+    },
+    "prompt": "HERO: No people; the message is the central subject of this before / after ad about spam calls. ENVIRONMENT: A simple workspace corner with a listing card and request envelope arranged on a plain solid colour surface, using clean outlines and separated flat shapes; rendering: simple flat objects with solid colour fills; the moment: a blurred illustrative listing card with lines greyed out to suggest a removal request; no readable personal details and no claim of completed removal; props: listing card shape with indistinct lines, request envelope shape, small binder clip shape; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use a flat vector illustration with a friendly 3–4 colour palette and no photoreal rendering. COMPOSITION: 1:1 frame. Split the canvas into the two illustrative panels specified below; no portrait or real personal result. Left panel under 'BEFORE': a blurred illustrative listing. Right panel under 'AFTER': the same listing greyed out. The right panel has the illustrative stamp 'Removal requested'. Arrange only the supplied overlay slots with generous readable spacing. Overhead close view. Keep the scene objects clear of the supplied overlay. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: On the overlay only, render exactly these strings and nothing else, headline: \"Uncomfortable truth about why blocking spam calls is pointless\"; subheadline: \"We ask the sites that sell your number to take it down, and re-check every 30 days.\"; small rounded button: \"Take the free check\"; label: \"BEFORE\"; label: \"AFTER\"; label: \"Removal requested\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: Use a bold slab-serif headline with simple sans-serif panel labels and a blue-and-cream split hierarchy; high contrast and readable hierarchy. Place all supplied text in the empty zone of the scene, never on faces, hands or busy backgrounds. Use a clear hook → sub → cta hierarchy; this is a paid social ad, not a poster. QUALITY: a polished paid social ad, not a generic poster; one clear focal point; every overlay string readable on a phone screen at feed size. NEGATIVES: No logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names. no readable text anywhere except the TEXT OVERLAY strings: papers, documents, screens, phones, calendars, signs and labels in the scene stay blank, blurred or abstract; never invent names, phone numbers, emails, addresses, dates or prices; no repeated words; no text over hands, faces or busy high-detail areas."
+  },
+  {
+    "snapshot": {
+      "archetype": "aspirational",
+      "text_density": "hook_sub_cta",
+      "text_side": "left",
+      "framing": "headshot",
+      "vibe": "african_american",
+      "brand": "off",
+      "angle": "spam_calls",
+      "format": "character_text",
+      "persona": "dad_52",
+      "scene": "S26",
+      "style": "editorial",
+      "emotion": "determined",
+      "hook": "3 years blocking spam calls like an idiot",
+      "ratio": "4:5",
+      "_explore": true,
+      "profile_id": "editorial_portrait",
+      "effective_render": "editorial",
+      "hook_id": "H004",
+      "prompt_rev": 3,
+      "disclosure": "omit",
+      "refs": [],
+      "medium": "photo",
+      "scene_source": "explore",
+      "emotion_source": "concept",
+      "awareness": "PA",
+      "copy": {
+        "hook": "3 years blocking spam calls like an idiot",
+        "sub": "Three years of blocking one number at a time. The calls never slowed, because the lists still had the number.",
+        "cta": "Take the free check",
+        "story": null,
+        "labels": [],
+        "awareness": "PA"
+      },
+      "exploration_profile": {
+        "id": "editorial_portrait",
+        "label_ru": "Журнальный портрет",
+        "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+        "formats": [
+          "character_text"
+        ],
+        "personas": [
+          "man_48",
+          "mom_38",
+          "grandpa_68",
+          "dad_52",
+          "widower_62",
+          "grandma_74",
+          "woman_55",
+          "woman_29"
+        ],
+        "scenes": [
+          "S26"
+        ],
+        "style": "editorial",
+        "archetype": "aspirational",
+        "emotions": [
+          "determined",
+          "in_control"
+        ],
+        "vibe": [
+          "african_american",
+          "east_asian",
+          "latino",
+          "european",
+          "south_asian",
+          "mixed"
+        ],
+        "framing": "headshot",
+        "text_side": "left",
+        "text_density": "hook_sub_cta",
+        "composition_mode": "layout_ref",
+        "typography": "Use a high-contrast magazine serif headline with a spacious black-and-white typographic hierarchy."
+      },
+      "composition_mode": "controlled"
+    },
+    "prompt": "HERO: An adult man aged 45–58 with an average build, salt-and-pepper hair and a plain polo shirt, no celebrity likeness, looking determined and focused, sitting upright with a steady, deliberate posture, in an everyday moment of considering personal data privacy. The composed, in-control version of the viewer in everyday clothing. African American heritage, natural everyday appearance. Synthetic adult face with no celebrity likeness. ENVIRONMENT: A plain seamless backdrop with generous empty space, subtle light across the neutral surface and a clean cotton collar; a brass accent and a linen edge remain outside the portrait crop; the moment: the adult faces the viewer with a steady posture; props: a cotton collar, a linen edge outside the crop; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use a clean studio portrait, soft key light and a neutral background for a premium finish. COMPOSITION: 4:5 frame. Place the adult character and the supplied overlay in separate clear areas; use the expression and posture specified in HERO. Place the hero away from the left text area; extended negative space inside the scene on the left, the whole head and shoulders kept inside the frame. Arrange only the supplied overlay slots with generous readable spacing. Use headshot framing. The adult faces the viewer with the complete head and shoulders visible. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: On the overlay only, render exactly these strings and nothing else, headline: \"3 years blocking spam calls like an idiot\"; subheadline: \"Three years of blocking one number at a time. The calls never slowed, because the lists still had the number.\"; small rounded button: \"Take the free check\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: Use a high-contrast magazine serif headline with a spacious black-and-white typographic hierarchy; high contrast and readable hierarchy. Place all supplied text in the empty zone of the scene, never on faces, hands or busy backgrounds. Use a clear hook → sub → cta hierarchy; this is a paid social ad, not a poster. QUALITY: a polished paid social ad, not a generic poster; one clear focal point; every overlay string readable on a phone screen at feed size. NEGATIVES: No logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names. no readable text anywhere except the TEXT OVERLAY strings: papers, documents, screens, phones, calendars, signs and labels in the scene stay blank, blurred or abstract; never invent names, phone numbers, emails, addresses, dates or prices; no repeated words; no text over hands, faces or busy high-detail areas."
+  },
+  {
+    "snapshot": {
+      "archetype": "striking",
+      "text_density": "hook_sub_cta",
+      "text_side": "left",
+      "framing": "full_body",
+      "vibe": "european",
+      "brand": "off",
+      "angle": "spam_calls",
+      "format": "character_text",
+      "persona": "widower_62",
+      "scene": "S28",
+      "style": "dark_dramatic",
+      "emotion": "worried",
+      "hook": "Getting spam calls? Check if your info was exposed",
+      "ratio": "9:16",
+      "_explore": true,
+      "profile_id": "park_drama",
+      "effective_render": "dark_dramatic",
+      "hook_id": "H001",
+      "prompt_rev": 3,
+      "disclosure": "omit",
+      "refs": [],
+      "medium": "photo",
+      "scene_source": "explore",
+      "emotion_source": "concept",
+      "awareness": "PA",
+      "copy": {
+        "hook": "Getting spam calls? Check if your info was exposed",
+        "sub": "We ask the sites that sell your number to take it down, and re-check every 30 days.",
+        "cta": "Take the free check",
+        "story": null,
+        "labels": [],
+        "awareness": "PA"
+      },
+      "exploration_profile": {
+        "id": "park_drama",
+        "label_ru": "Драматичный парк",
+        "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+        "formats": [
+          "character_text"
+        ],
+        "personas": [
+          "man_48",
+          "mom_38",
+          "grandpa_68",
+          "dad_52",
+          "widower_62",
+          "grandma_74",
+          "woman_55",
+          "woman_29"
+        ],
+        "scenes": [
+          "S28"
+        ],
+        "style": "dark_dramatic",
+        "archetype": "striking",
+        "emotions": [
+          "determined",
+          "worried"
+        ],
+        "vibe": [
+          "african_american",
+          "east_asian",
+          "latino",
+          "european",
+          "south_asian",
+          "mixed"
+        ],
+        "framing": "full_body",
+        "text_side": "left",
+        "text_density": "hook_sub_cta",
+        "composition_mode": "controlled",
+        "typography": "Use a large narrow sans-serif headline in cool white with a small cyan accent and strong size contrast."
+      },
+      "composition_mode": "controlled"
+    },
+    "prompt": "HERO: An adult man around 62 with a lean build, short gray hair, a plain sweater, no celebrity likeness, looking worried and attentive, with shoulders slightly raised and hands held close, in an everyday moment of considering personal data privacy. An unusual, memorable but respectful look: a geometric scarf and sculptural earrings, preserving the specified hair and age. European heritage, natural everyday appearance. Synthetic adult face with no celebrity likeness. ENVIRONMENT: A quiet public park beside a wooden bench and a plain path, with a broad open area beside the adult; ambient light touches the cotton clothing and the steel bench frame; the moment: the adult stands beside the bench with a deliberate posture; props: a black glass phone, a cotton bag; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use low-key lighting, deep shadows and a cool blue-black palette to convey tension. COMPOSITION: 9:16 frame. Place the adult character and the supplied overlay in separate clear areas; use the expression and posture specified in HERO. Place the hero away from the left text area; extended negative space inside the scene on the left, the whole silhouette kept inside the frame. Arrange only the supplied overlay slots with generous readable spacing. Use full-body framing. The adult remains beside the described props, the device screen facing away from the viewer. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: On the overlay only, render exactly these strings and nothing else, headline: \"Getting spam calls? Check if your info was exposed\"; subheadline: \"We ask the sites that sell your number to take it down, and re-check every 30 days.\"; small rounded button: \"Take the free check\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: Use a large narrow sans-serif headline in cool white with a small cyan accent and strong size contrast; high contrast and readable hierarchy. Place all supplied text in the empty zone of the scene, never on faces, hands or busy backgrounds. Use a clear hook → sub → cta hierarchy; this is a paid social ad, not a poster. QUALITY: a polished paid social ad, not a generic poster; one clear focal point; every overlay string readable on a phone screen at feed size. NEGATIVES: No logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names. no readable text anywhere except the TEXT OVERLAY strings: papers, documents, screens, phones, calendars, signs and labels in the scene stay blank, blurred or abstract; never invent names, phone numbers, emails, addresses, dates or prices; no repeated words; no text over hands, faces or busy high-detail areas."
+  },
+  {
+    "snapshot": {
+      "archetype": "striking",
+      "text_density": "hook_sub_cta",
+      "text_side": "bottom",
+      "framing": "half_body",
+      "vibe": "mixed",
+      "brand": "off",
+      "angle": "spam_calls",
+      "format": "character_text",
+      "persona": "man_48",
+      "scene": "S31",
+      "style": "flash_lit",
+      "emotion": "skeptical",
+      "hook": "YOU BLOCKED THE NUMBERS. YOU REGISTERED ON DO NOT CALL. YOU DOWNLOADED SPAM FILTERS. THE CALLS DIDN'T STOP.",
+      "ratio": "1:1",
+      "_explore": true,
+      "profile_id": "night_flash",
+      "effective_render": "flash_lit",
+      "hook_id": "H003",
+      "prompt_rev": 3,
+      "disclosure": "omit",
+      "refs": [],
+      "medium": "photo",
+      "scene_source": "explore",
+      "emotion_source": "concept",
+      "awareness": "PA",
+      "copy": {
+        "hook": "YOU BLOCKED THE NUMBERS. YOU REGISTERED ON DO NOT CALL. YOU DOWNLOADED SPAM FILTERS. THE CALLS DIDN'T STOP.",
+        "sub": "The lists that sell your number do not.",
+        "cta": "Take the free check",
+        "story": null,
+        "labels": [],
+        "awareness": "PA"
+      },
+      "exploration_profile": {
+        "id": "night_flash",
+        "label_ru": "Ночная вспышка",
+        "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+        "formats": [
+          "character_text",
+          "ugc_selfie"
+        ],
+        "personas": [
+          "man_48",
+          "mom_38",
+          "grandpa_68",
+          "dad_52",
+          "widower_62",
+          "grandma_74",
+          "woman_55",
+          "woman_29"
+        ],
+        "scenes": [
+          "S24",
+          "S31"
+        ],
+        "style": "flash_lit",
+        "archetype": "striking",
+        "emotions": [
+          "determined",
+          "worried",
+          "skeptical"
+        ],
+        "vibe": [
+          "african_american",
+          "east_asian",
+          "latino",
+          "european",
+          "south_asian",
+          "mixed"
+        ],
+        "framing": "half_body",
+        "text_side": "bottom",
+        "text_density": "hook_sub_cta",
+        "composition_mode": "controlled",
+        "typography": "Use a heavy condensed headline in white with a single acid-yellow accent; smaller supporting type."
+      },
+      "composition_mode": "controlled"
+    },
+    "prompt": "HERO: An adult man aged 50–62 with a sturdy build, short brown hair and a plain work shirt, no celebrity likeness, looking skeptical, with a natural, steady posture, in an everyday moment of considering personal data privacy. An unusual, memorable but respectful look: a geometric scarf and sculptural earrings, preserving the specified hair and age. Mixed heritage, natural everyday appearance. Synthetic adult face with no celebrity likeness. ENVIRONMENT: A residential path beside a steel mailbox with a wooden fence, a wide plain wall and ambient light across the cotton sleeve of the adult; the moment: the adult stands beside the closed mailbox with a steady posture; props: a black glass phone, a plain paper envelope; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use harsh direct flash, a vintage party aesthetic and a candid smartphone camera feel with realistic skin. COMPOSITION: 1:1 frame. Place the adult character and the supplied overlay in separate clear areas; use the expression and posture specified in HERO. Place the hero away from the bottom text area; extended negative space inside the scene on the bottom, the head, torso and required hands kept inside the frame. Arrange only the supplied overlay slots with generous readable spacing. Use half-body framing. The adult remains beside the described props, the device screen facing away from the viewer. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: On the overlay only, render exactly these strings and nothing else, headline: \"YOU BLOCKED THE NUMBERS. YOU REGISTERED ON DO NOT CALL. YOU DOWNLOADED SPAM FILTERS. THE CALLS DIDN'T STOP.\"; subheadline: \"The lists that sell your number do not.\"; small rounded button: \"Take the free check\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: Use a heavy condensed headline in white with a single acid-yellow accent; smaller supporting type; high contrast and readable hierarchy. Place all supplied text in the empty zone of the scene, never on faces, hands or busy backgrounds. Use a clear hook → sub → cta hierarchy; this is a paid social ad, not a poster. QUALITY: a polished paid social ad, not a generic poster; one clear focal point; every overlay string readable on a phone screen at feed size. NEGATIVES: No logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names. no readable text anywhere except the TEXT OVERLAY strings: papers, documents, screens, phones, calendars, signs and labels in the scene stay blank, blurred or abstract; never invent names, phone numbers, emails, addresses, dates or prices; no repeated words; no text over hands, faces or busy high-detail areas."
+  },
+  {
+    "snapshot": {
+      "archetype": "object",
+      "text_density": null,
+      "text_side": null,
+      "framing": null,
+      "vibe": null,
+      "brand": "off",
+      "angle": "spam_calls",
+      "format": "chat_screenshot",
+      "persona": null,
+      "scene": "S30",
+      "style": "screenshot_ui",
+      "emotion": null,
+      "hook": "Uncomfortable truth about why blocking spam calls is pointless",
+      "ratio": "4:5",
+      "_explore": true,
+      "profile_id": "chat_ui",
+      "effective_render": "screenshot_ui",
+      "hook_id": "H020",
+      "prompt_rev": 3,
+      "disclosure": "omit",
+      "refs": [],
+      "medium": "ui",
+      "scene_source": "explore",
+      "emotion_source": null,
+      "awareness": "PA",
+      "copy": {
+        "hook": "Uncomfortable truth about why blocking spam calls is pointless",
+        "sub": null,
+        "cta": "Take the free check",
+        "story": [
+          "incoming: Did you get another one of those calls today?",
+          "outgoing: Three before lunch. Blocking does nothing.",
+          "incoming: Someone is selling our numbers. Check who has yours."
+        ],
+        "labels": [],
+        "awareness": "PA"
+      },
+      "exploration_profile": {
+        "id": "chat_ui",
+        "label_ru": "Чат",
+        "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+        "formats": [
+          "chat_screenshot"
+        ],
+        "personas": [],
+        "scenes": [
+          "S29",
+          "S30"
+        ],
+        "style": "screenshot_ui",
+        "archetype": "object",
+        "emotions": [],
+        "vibe": null,
+        "framing": null,
+        "text_side": null,
+        "text_density": null,
+        "composition_mode": "controlled",
+        "typography": "Use a rounded chat sans-serif with distinct message spacing and a bold opening line."
+      },
+      "composition_mode": "controlled"
+    },
+    "prompt": "HERO: No people; the phone is the central subject of this chat screenshot ad about spam calls. ENVIRONMENT: A simple drawing of a quiet bedroom at night with a wooden bedside surface, a cotton bedspread and a broad plain wall; ambient light outlines the ceramic base of an unmarked lamp, with solid colour blocks.; rendering: flat shapes, generic icons and solid colours; the moment: The phone rests alone beside the other plain objects.; props: an abstract phone shape, a plain accessory shape; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use a flat UI mock with high contrast, without real brand UI. COMPOSITION: 4:5 frame. Build a generic messenger composition with three plain bubbles in the given order and directions (incoming on the left, outgoing on the right), no branded interface, no timestamps, no sender names and no avatars; a long line may wrap inside its bubble. Leave negative space for the headline above the bubbles and for the button below them,. An abstract phone shape rests on a plain surface. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: On the overlay only, render exactly these strings and nothing else, headline: \"Uncomfortable truth about why blocking spam calls is pointless\"; chat bubbles in this order: incoming bubble \"Did you get another one of those calls today?\"; outgoing bubble \"Three before lunch. Blocking does nothing.\"; incoming bubble \"Someone is selling our numbers. Check who has yours.\"; small rounded button: \"Take the free check\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: Use a rounded chat sans-serif with distinct message spacing and a bold opening line; high contrast and readable hierarchy. Place all supplied text in the empty zone of the scene, never on faces, hands or busy backgrounds. Use a clear hook → story → cta hierarchy; this is a paid social ad, not a poster. QUALITY: a polished paid social ad, not a generic poster; one clear focal point; every overlay string readable on a phone screen at feed size. NEGATIVES: No logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names. no readable text anywhere except the TEXT OVERLAY strings: papers, documents, screens, phones, calendars, signs and labels in the scene stay blank, blurred or abstract; never invent names, phone numbers, emails, addresses, dates or prices; no repeated words; no text over hands, faces or busy high-detail areas."
+  },
+  {
+    "snapshot": {
+      "archetype": "stylized",
+      "text_density": "hook_sub_cta",
+      "text_side": "bottom",
+      "framing": "half_body",
+      "vibe": "latino",
+      "brand": "off",
+      "angle": "leaks",
+      "format": "character_text",
+      "persona": "grandpa_68",
+      "scene": "S28",
+      "style": "flat_illustration",
+      "emotion": "tired_knowing",
+      "hook": "Check if your logins were exposed",
+      "ratio": "9:16",
+      "_explore": true,
+      "profile_id": "drawn_peer",
+      "effective_render": "archetype:stylized",
+      "hook_id": "H006",
+      "prompt_rev": 3,
+      "disclosure": "omit",
+      "refs": [],
+      "medium": "illustration",
+      "scene_source": "explore",
+      "emotion_source": "concept",
+      "awareness": "PA",
+      "copy": {
+        "hook": "Check if your logins were exposed",
+        "sub": "We show which known breaches your email appeared in and ask the sites that list your details to take them down.",
+        "cta": "Take the free check",
+        "story": null,
+        "labels": [],
+        "awareness": "PA"
+      },
+      "exploration_profile": {
+        "id": "drawn_peer",
+        "label_ru": "Рисованный герой",
+        "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+        "formats": [
+          "character_text"
+        ],
+        "personas": [
+          "man_48",
+          "mom_38",
+          "grandpa_68",
+          "dad_52",
+          "widower_62",
+          "grandma_74",
+          "woman_55",
+          "woman_29"
+        ],
+        "scenes": [
+          "S28",
+          "S29"
+        ],
+        "style": "flat_illustration",
+        "archetype": "stylized",
+        "emotions": [
+          "determined",
+          "worried",
+          "tired_knowing"
+        ],
+        "vibe": [
+          "african_american",
+          "east_asian",
+          "latino",
+          "european",
+          "south_asian",
+          "mixed"
+        ],
+        "framing": "half_body",
+        "text_side": "bottom",
+        "text_density": "hook_sub_cta",
+        "composition_mode": "controlled",
+        "typography": "Use a friendly hand-lettered headline with simple dark supporting type on a pale peach text zone."
+      },
+      "composition_mode": "controlled"
+    },
+    "prompt": "HERO: An adult man aged 65–75 with a stocky build, thinning silver hair and a plaid shirt, no celebrity likeness, looking tired with a knowing expression, with a patient, self-aware posture, in an everyday moment of considering personal data privacy. An original illustrated animated-series character with expressive drawn features. Latino heritage, natural everyday appearance. Synthetic adult face with no celebrity likeness. ENVIRONMENT: A simple drawing of a quiet public park beside a wooden bench and a plain path, with a broad open area beside the adult; ambient light touches the cotton clothing and the steel bench frame, with solid colour blocks.; rendering: simple flat objects with solid colour fills; the moment: the adult stands beside the bench with a deliberate posture; props: an abstract phone shape, a plain accessory shape; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use an original animated-series illustration with drawn outlines, soft colour blocks and no photographic rendering. COMPOSITION: 9:16 frame. Place the adult character and the supplied overlay in separate clear areas; use the expression and posture specified in HERO. Place the hero away from the bottom text area; extended negative space inside the scene on the bottom, the head, torso and required hands kept inside the frame. Arrange only the supplied overlay slots with generous readable spacing. Use half-body framing. The adult remains beside the described props, the device screen facing away from the viewer. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: On the overlay only, render exactly these strings and nothing else, headline: \"Check if your logins were exposed\"; subheadline: \"We show which known breaches your email appeared in and ask the sites that list your details to take them down.\"; small rounded button: \"Take the free check\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: Use a friendly hand-lettered headline with simple dark supporting type on a pale peach text zone; high contrast and readable hierarchy. Place all supplied text in the empty zone of the scene, never on faces, hands or busy backgrounds. Use a clear hook → sub → cta hierarchy; this is a paid social ad, not a poster. QUALITY: a polished paid social ad, not a generic poster; one clear focal point; every overlay string readable on a phone screen at feed size. NEGATIVES: No logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names. no readable text anywhere except the TEXT OVERLAY strings: papers, documents, screens, phones, calendars, signs and labels in the scene stay blank, blurred or abstract; never invent names, phone numbers, emails, addresses, dates or prices; no repeated words; no text over hands, faces or busy high-detail areas."
+  },
+  {
+    "snapshot": {
+      "archetype": "peer",
+      "text_density": "hook_sub_cta",
+      "text_side": "left",
+      "framing": "half_body",
+      "vibe": "african_american",
+      "brand": "off",
+      "angle": "identity_theft",
+      "format": "character_text",
+      "persona": "grandma_74",
+      "scene": "S19",
+      "style": "iphone_ugc",
+      "emotion": "determined",
+      "hook": "Was this you?",
+      "ratio": "1:1",
+      "_explore": true,
+      "profile_id": "home_ugc",
+      "effective_render": "iphone_ugc",
+      "hook_id": "H005",
+      "prompt_rev": 3,
+      "disclosure": "omit",
+      "refs": [],
+      "medium": "photo",
+      "scene_source": "explore",
+      "emotion_source": "concept",
+      "awareness": "PA",
+      "copy": {
+        "hook": "Was this you?",
+        "sub": "A convincing scam usually starts with details that were public. See which known breaches had your email.",
+        "cta": "Take the free check",
+        "story": null,
+        "labels": [],
+        "awareness": "PA"
+      },
+      "exploration_profile": {
+        "id": "home_ugc",
+        "label_ru": "Смартфон дома",
+        "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+        "formats": [
+          "character_text",
+          "ugc_selfie"
+        ],
+        "personas": [
+          "man_48",
+          "mom_38",
+          "grandpa_68",
+          "dad_52",
+          "widower_62",
+          "grandma_74",
+          "woman_55",
+          "woman_29"
+        ],
+        "scenes": [
+          "S19",
+          "S20"
+        ],
+        "style": "iphone_ugc",
+        "archetype": "peer",
+        "emotions": [
+          "determined",
+          "tired_knowing",
+          "worried"
+        ],
+        "vibe": [
+          "african_american",
+          "east_asian",
+          "latino",
+          "european",
+          "south_asian",
+          "mixed"
+        ],
+        "framing": "half_body",
+        "text_side": "left",
+        "text_density": "hook_sub_cta",
+        "composition_mode": "layout_ref",
+        "typography": "Use a bold rounded sans-serif headline with compact supporting type and a white text plate."
+      },
+      "composition_mode": "controlled"
+    },
+    "prompt": "HERO: An adult woman around 74 with soft white curls, a floral blouse and glasses, no celebrity likeness, looking determined and focused, sitting upright with a steady, deliberate posture, during concern about exposed identity details. African American heritage, natural everyday appearance. Synthetic adult face with no celebrity likeness. ENVIRONMENT: The lived-in home living room, seated on a neutral fabric sofa beside a low wooden side table, soft natural light from a nearby window; the moment: the protagonist looking at a smartphone at home; props: a black glass smartphone with an indistinct screen, a neutral fabric sofa cushion, a plain ceramic mug on the low wooden side table; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use a candid smartphone photo, natural window light, slight grain and realistic skin, with no studio look. COMPOSITION: 1:1 frame. Place the adult character and the supplied overlay in separate clear areas; use the expression and posture specified in HERO. Place the hero away from the left text area; extended negative space inside the scene on the left, the head, torso and required hands kept inside the frame. Arrange only the supplied overlay slots with generous readable spacing. Use half-body framing. The seated protagonist looks at a smartphone held naturally; keep the phone and hands clear of the text area. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: On the overlay only, render exactly these strings and nothing else, headline: \"Was this you?\"; subheadline: \"A convincing scam usually starts with details that were public. See which known breaches had your email.\"; small rounded button: \"Take the free check\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: Use a bold rounded sans-serif headline with compact supporting type and a white text plate; high contrast and readable hierarchy. Place all supplied text in the empty zone of the scene, never on faces, hands or busy backgrounds. Use a clear hook → sub → cta hierarchy; this is a paid social ad, not a poster. QUALITY: a polished paid social ad, not a generic poster; one clear focal point; every overlay string readable on a phone screen at feed size. NEGATIVES: No logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names. no readable text anywhere except the TEXT OVERLAY strings: papers, documents, screens, phones, calendars, signs and labels in the scene stay blank, blurred or abstract; never invent names, phone numbers, emails, addresses, dates or prices; no repeated words; no text over hands, faces or busy high-detail areas."
+  },
+  {
+    "snapshot": {
+      "archetype": "expert",
+      "text_density": "hook_sub_cta",
+      "text_side": "right",
+      "framing": "headshot",
+      "vibe": "east_asian",
+      "brand": "off",
+      "angle": "spam_calls",
+      "format": "character_text",
+      "persona": "mom_38",
+      "scene": "S26",
+      "style": "studio",
+      "emotion": "in_control",
+      "hook": "HOW TO GET RID OF SPAM CALLS",
+      "ratio": "4:5",
+      "_explore": true,
+      "profile_id": "studio_expert",
+      "effective_render": "studio",
+      "hook_id": "H002",
+      "prompt_rev": 3,
+      "disclosure": "omit",
+      "refs": [],
+      "medium": "photo",
+      "scene_source": "explore",
+      "emotion_source": "concept",
+      "awareness": "PA",
+      "copy": {
+        "hook": "HOW TO GET RID OF SPAM CALLS",
+        "sub": "Blocking hides one caller. The lists they buy from still have the number. We ask those sites to take it down.",
+        "cta": "Take the free check",
+        "story": null,
+        "labels": [],
+        "awareness": "PA"
+      },
+      "exploration_profile": {
+        "id": "studio_expert",
+        "label_ru": "Студийный эксперт",
+        "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+        "formats": [
+          "character_text"
+        ],
+        "personas": [
+          "man_48",
+          "mom_38",
+          "grandpa_68",
+          "dad_52",
+          "widower_62",
+          "grandma_74",
+          "woman_55",
+          "woman_29"
+        ],
+        "scenes": [
+          "S26"
+        ],
+        "style": "studio",
+        "archetype": "expert",
+        "emotions": [
+          "determined",
+          "in_control"
+        ],
+        "vibe": [
+          "african_american",
+          "east_asian",
+          "latino",
+          "european",
+          "south_asian",
+          "mixed"
+        ],
+        "framing": "headshot",
+        "text_side": "right",
+        "text_density": "hook_sub_cta",
+        "composition_mode": "controlled",
+        "typography": "Use a clear geometric sans-serif headline, navy type on an ivory text zone and a precise editorial hierarchy."
+      },
+      "composition_mode": "controlled"
+    },
+    "prompt": "HERO: An adult woman aged 40–50 with an average build, dark hair tied back and a plain sweater, no celebrity likeness, looking quietly confident and in control, with an upright, unhurried posture, in an everyday moment of considering personal data privacy. A trustworthy plain-clothes explainer, approachable and composed, wearing an ordinary knit shirt; no uniform, no badge, no lanyard, no agency, FTC or police resemblance. East Asian heritage, natural everyday appearance. Synthetic adult face with no celebrity likeness. ENVIRONMENT: A plain seamless backdrop with generous empty space, subtle light across the neutral surface and a clean cotton collar; a brass accent and a linen edge remain outside the portrait crop; the moment: the adult faces the viewer with a steady posture; props: a cotton collar, a linen edge outside the crop; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use studio realism with studio-quality soft key light and a DSLR camera feel with realistic skin. COMPOSITION: 4:5 frame. Place the adult character and the supplied overlay in separate clear areas; use the expression and posture specified in HERO. Place the hero away from the right text area; extended negative space inside the scene on the right, the whole head and shoulders kept inside the frame. Arrange only the supplied overlay slots with generous readable spacing. Use headshot framing. The adult faces the viewer with the complete head and shoulders visible. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: On the overlay only, render exactly these strings and nothing else, headline: \"HOW TO GET RID OF SPAM CALLS\"; subheadline: \"Blocking hides one caller. The lists they buy from still have the number. We ask those sites to take it down.\"; small rounded button: \"Take the free check\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: Use a clear geometric sans-serif headline, navy type on an ivory text zone and a precise editorial hierarchy; high contrast and readable hierarchy. Place all supplied text in the empty zone of the scene, never on faces, hands or busy backgrounds. Use a clear hook → sub → cta hierarchy; this is a paid social ad, not a poster. QUALITY: a polished paid social ad, not a generic poster; one clear focal point; every overlay string readable on a phone screen at feed size. NEGATIVES: No logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names. no readable text anywhere except the TEXT OVERLAY strings: papers, documents, screens, phones, calendars, signs and labels in the scene stay blank, blurred or abstract; never invent names, phone numbers, emails, addresses, dates or prices; no repeated words; no text over hands, faces or busy high-detail areas."
+  },
+  {
+    "snapshot": {
+      "archetype": "aspirational",
+      "text_density": "hook_sub_cta",
+      "text_side": "top",
+      "framing": "half_body",
+      "vibe": "european",
+      "brand": "off",
+      "angle": "scammers",
+      "format": "character_text",
+      "persona": "woman_55",
+      "scene": "S25",
+      "style": "cinematic",
+      "emotion": "in_control",
+      "hook": "My daughter messaged me twice. It wasn't my daughter.",
+      "ratio": "9:16",
+      "_explore": true,
+      "profile_id": "car_cinema",
+      "effective_render": "cinematic",
+      "hook_id": "H010",
+      "prompt_rev": 3,
+      "disclosure": "omit",
+      "refs": [],
+      "medium": "photo",
+      "scene_source": "explore",
+      "emotion_source": "concept",
+      "awareness": "PA",
+      "copy": {
+        "hook": "My daughter messaged me twice. It wasn't my daughter.",
+        "sub": "We ask the sites that sell your name, street and family details to take them down.",
+        "cta": "Take the free check",
+        "story": null,
+        "labels": [],
+        "awareness": "PA"
+      },
+      "exploration_profile": {
+        "id": "car_cinema",
+        "label_ru": "Кино в машине",
+        "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+        "formats": [
+          "character_text",
+          "ugc_selfie"
+        ],
+        "personas": [
+          "man_48",
+          "mom_38",
+          "grandpa_68",
+          "dad_52",
+          "widower_62",
+          "grandma_74",
+          "woman_55",
+          "woman_29"
+        ],
+        "scenes": [
+          "S25"
+        ],
+        "style": "cinematic",
+        "archetype": "aspirational",
+        "emotions": [
+          "determined",
+          "in_control"
+        ],
+        "vibe": [
+          "african_american",
+          "east_asian",
+          "latino",
+          "european",
+          "south_asian",
+          "mixed"
+        ],
+        "framing": "half_body",
+        "text_side": "top",
+        "text_density": "hook_sub_cta",
+        "composition_mode": "controlled",
+        "typography": "Use a restrained elegant serif headline and small sans-serif supporting type in warm ivory."
+      },
+      "composition_mode": "controlled"
+    },
+    "prompt": "HERO: An adult woman in her mid-60s with an average build, shoulder-length silver-gray hair, reading glasses and a casual cardigan, no celebrity likeness, looking quietly confident and in control, with an upright, unhurried posture, in an everyday moment of considering personal data privacy. The composed, in-control version of the viewer in everyday clothing. European heritage, natural everyday appearance. Synthetic adult face with no celebrity likeness. ENVIRONMENT: The passenger seat of a safely parked car at night, with a cloth seat, a steel door trim and a broad dark window; ambient light outlines the seat back; the moment: the adult sits in the parked car holding the device below the chin; props: a black glass phone, a cotton seat cover; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use cinematic soft contrast, filmic colour and a DSLR camera feel with realistic skin. COMPOSITION: 9:16 frame. Place the adult character and the supplied overlay in separate clear areas; use the expression and posture specified in HERO. Place the hero away from the top text area; extended negative space inside the scene on the top, the head, torso and required hands kept inside the frame. Arrange only the supplied overlay slots with generous readable spacing. Use half-body framing. The adult remains beside the described props, the device screen facing away from the viewer. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: On the overlay only, render exactly these strings and nothing else, headline: \"My daughter messaged me twice. It wasn't my daughter.\"; subheadline: \"We ask the sites that sell your name, street and family details to take them down.\"; small rounded button: \"Take the free check\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: Use a restrained elegant serif headline and small sans-serif supporting type in warm ivory; high contrast and readable hierarchy. Place all supplied text in the empty zone of the scene, never on faces, hands or busy backgrounds. Use a clear hook → sub → cta hierarchy; this is a paid social ad, not a poster. QUALITY: a polished paid social ad, not a generic poster; one clear focal point; every overlay string readable on a phone screen at feed size. NEGATIVES: No logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names. no readable text anywhere except the TEXT OVERLAY strings: papers, documents, screens, phones, calendars, signs and labels in the scene stay blank, blurred or abstract; never invent names, phone numbers, emails, addresses, dates or prices; no repeated words; no text over hands, faces or busy high-detail areas."
+  },
+  {
+    "snapshot": {
+      "archetype": "peer",
+      "text_density": "hook_sub_cta",
+      "text_side": "right",
+      "framing": "half_body",
+      "vibe": "south_asian",
+      "brand": "off",
+      "angle": "spam_calls",
+      "format": "character_text",
+      "persona": "grandpa_68",
+      "scene": "S31",
+      "style": "vintage_film",
+      "emotion": "determined",
+      "hook": "3 years blocking spam calls like an idiot",
+      "ratio": "1:1",
+      "_explore": true,
+      "profile_id": "porch_film",
+      "effective_render": "vintage_film",
+      "hook_id": "H004",
+      "prompt_rev": 3,
+      "disclosure": "omit",
+      "refs": [],
+      "medium": "photo",
+      "scene_source": "explore",
+      "emotion_source": "concept",
+      "awareness": "PA",
+      "copy": {
+        "hook": "3 years blocking spam calls like an idiot",
+        "sub": "Three years of blocking one number at a time. The calls never slowed, because the lists still had the number.",
+        "cta": "Take the free check",
+        "story": null,
+        "labels": [],
+        "awareness": "PA"
+      },
+      "exploration_profile": {
+        "id": "porch_film",
+        "label_ru": "Плёнка на крыльце",
+        "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+        "formats": [
+          "character_text",
+          "ugc_selfie"
+        ],
+        "personas": [
+          "grandpa_68",
+          "grandma_74",
+          "widower_62"
+        ],
+        "scenes": [
+          "S27",
+          "S31"
+        ],
+        "style": "vintage_film",
+        "archetype": "peer",
+        "emotions": [
+          "determined",
+          "tired_knowing"
+        ],
+        "vibe": [
+          "african_american",
+          "east_asian",
+          "latino",
+          "european",
+          "south_asian",
+          "mixed"
+        ],
+        "framing": "half_body",
+        "text_side": "right",
+        "text_density": "hook_sub_cta",
+        "composition_mode": "controlled",
+        "typography": "Use a warm cream slab-serif headline with muted rust accents and generous line spacing."
+      },
+      "composition_mode": "controlled"
+    },
+    "prompt": "HERO: An adult man aged 65–75 with a stocky build, thinning silver hair and a plaid shirt, no celebrity likeness, looking determined and focused, sitting upright with a steady, deliberate posture, in an everyday moment of considering personal data privacy. South Asian heritage, natural everyday appearance. Synthetic adult face with no celebrity likeness. ENVIRONMENT: A residential path beside a steel mailbox with a wooden fence, a wide plain wall and ambient light across the cotton sleeve of the adult; the moment: the adult stands beside the closed mailbox with a steady posture; props: a black glass phone, a plain paper envelope; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use vintage film grain, an analog camera look and warm muted colours with realistic skin. COMPOSITION: 1:1 frame. Place the adult character and the supplied overlay in separate clear areas; use the expression and posture specified in HERO. Place the hero away from the right text area; extended negative space inside the scene on the right, the head, torso and required hands kept inside the frame. Arrange only the supplied overlay slots with generous readable spacing. Use half-body framing. The adult remains beside the described props, the device screen facing away from the viewer. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: On the overlay only, render exactly these strings and nothing else, headline: \"3 years blocking spam calls like an idiot\"; subheadline: \"Three years of blocking one number at a time. The calls never slowed, because the lists still had the number.\"; small rounded button: \"Take the free check\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: Use a warm cream slab-serif headline with muted rust accents and generous line spacing; high contrast and readable hierarchy. Place all supplied text in the empty zone of the scene, never on faces, hands or busy backgrounds. Use a clear hook → sub → cta hierarchy; this is a paid social ad, not a poster. QUALITY: a polished paid social ad, not a generic poster; one clear focal point; every overlay string readable on a phone screen at feed size. NEGATIVES: No logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names. no readable text anywhere except the TEXT OVERLAY strings: papers, documents, screens, phones, calendars, signs and labels in the scene stay blank, blurred or abstract; never invent names, phone numbers, emails, addresses, dates or prices; no repeated words; no text over hands, faces or busy high-detail areas."
+  },
+  {
+    "snapshot": {
+      "archetype": "object",
+      "text_density": "explainer",
+      "text_side": null,
+      "framing": null,
+      "vibe": null,
+      "brand": "off",
+      "angle": "spam_calls",
+      "format": "alert_card",
+      "persona": null,
+      "scene": "S29",
+      "style": "dark_dramatic",
+      "emotion": null,
+      "hook": "F*CK SPAM CALLS",
+      "ratio": "9:16",
+      "_explore": true,
+      "profile_id": "object_phone",
+      "effective_render": "dark_dramatic",
+      "hook_id": "H037",
+      "prompt_rev": 3,
+      "disclosure": "omit",
+      "refs": [],
+      "medium": "photo",
+      "scene_source": "explore",
+      "emotion_source": null,
+      "awareness": "PA",
+      "copy": {
+        "hook": "F*CK SPAM CALLS",
+        "sub": "Go beyond blocking calls.",
+        "cta": "Check your email free",
+        "story": null,
+        "labels": [],
+        "awareness": "PA",
+        "explain": [
+          "We send removal requests to sites that list you.",
+          "We re-check every 30 days."
+        ],
+        "bullets": [
+          "Forms handled for you.",
+          "Alerts when listings return."
+        ]
+      },
+      "exploration_profile": {
+        "id": "object_phone",
+        "label_ru": "Телефон без людей",
+        "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+        "formats": [
+          "alert_card"
+        ],
+        "personas": [],
+        "scenes": [
+          "S29",
+          "S30"
+        ],
+        "style": "dark_dramatic",
+        "archetype": "object",
+        "emotions": [],
+        "vibe": null,
+        "framing": null,
+        "text_side": null,
+        "text_density": "explainer",
+        "composition_mode": "controlled",
+        "typography": "Use an oversized monospaced headline and smaller plain sans-serif supporting lines in pale cyan."
+      },
+      "composition_mode": "controlled"
+    },
+    "prompt": "HERO: No people; the phone is the central subject of this alert card ad about spam calls. ENVIRONMENT: A modest workspace with a wooden desk, a linen desk mat and an uncluttered wall, with ambient light outlining the blank surface beside the adult; the moment: The phone rests alone beside the other plain objects.; props: a black glass phone, a ceramic pen cup; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use low-key lighting, deep shadows and a cool blue-black palette to convey tension. COMPOSITION: 9:16 frame. Place one generic illustrative advertisement card on a plain background; no portrait, real operating system or branded interface. Keep the supplied overlay inside the card. Arrange only the supplied overlay slots with generous readable spacing. The phone rests alone on the surface. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: On the overlay only, render exactly these strings and nothing else, headline: \"F*CK SPAM CALLS\"; subheadline: \"Go beyond blocking calls.\"; product explanation in these lines: \"We send removal requests to sites that list you.\"; \"We re-check every 30 days.\"; benefit bullets in this order: \"Forms handled for you.\"; \"Alerts when listings return.\"; small rounded button: \"Check your email free\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: Use an oversized monospaced headline and smaller plain sans-serif supporting lines in pale cyan; high contrast and readable hierarchy. Place all supplied text in the empty zone of the scene, never on faces, hands or busy backgrounds. Use a clear hook → sub → explain → bullets → cta hierarchy; this is a paid social ad, not a poster. Present the supplied benefits as readable bullets. QUALITY: a polished paid social ad, not a generic poster; one clear focal point; every overlay string readable on a phone screen at feed size. NEGATIVES: No logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names. no readable text anywhere except the TEXT OVERLAY strings: papers, documents, screens, phones, calendars, signs and labels in the scene stay blank, blurred or abstract; never invent names, phone numbers, emails, addresses, dates or prices; no repeated words; no text over hands, faces or busy high-detail areas."
+  },
+  {
+    "snapshot": {
+      "archetype": "object",
+      "text_density": "hook_sub_cta",
+      "text_side": null,
+      "framing": null,
+      "vibe": null,
+      "brand": "off",
+      "angle": "scammers",
+      "format": "alert_card",
+      "persona": null,
+      "scene": "S30",
+      "style": "screenshot_ui",
+      "emotion": null,
+      "hook": "I told my husband it was a joke. It wasn't.",
+      "ratio": "9:16",
+      "_explore": true,
+      "profile_id": "ui_alert",
+      "effective_render": "screenshot_ui",
+      "hook_id": "H007",
+      "prompt_rev": 3,
+      "disclosure": "omit",
+      "refs": [],
+      "medium": "ui",
+      "scene_source": "explore",
+      "emotion_source": null,
+      "awareness": "PA",
+      "copy": {
+        "hook": "I told my husband it was a joke. It wasn't.",
+        "sub": "We ask the sites that sell your name, street and family details to take them down.",
+        "cta": "Take the free check",
+        "story": null,
+        "labels": [],
+        "awareness": "PA"
+      },
+      "exploration_profile": {
+        "id": "ui_alert",
+        "label_ru": "UI-уведомление",
+        "lesson_ref": "урок 1: стиль, тип героя, окружение, кадр, пустая зона и иерархия; урок 3: разные визуальные структуры набора",
+        "formats": [
+          "alert_card"
+        ],
+        "personas": [],
+        "scenes": [
+          "S30",
+          "S29"
+        ],
+        "style": "screenshot_ui",
+        "archetype": "object",
+        "emotions": [],
+        "vibe": null,
+        "framing": null,
+        "text_side": null,
+        "text_density": "hook_sub_cta",
+        "composition_mode": "controlled",
+        "typography": "Use a compact monospaced headline and tabular supporting type with teal and off-white UI contrast."
+      },
+      "composition_mode": "controlled"
+    },
+    "prompt": "HERO: No people; the phone is the central subject of this alert card ad about scammers. ENVIRONMENT: A simple drawing of a quiet bedroom at night with a wooden bedside surface, a cotton bedspread and a broad plain wall; ambient light outlines the ceramic base of an unmarked lamp, with solid colour blocks.; rendering: flat shapes, generic icons and solid colours; the moment: The phone rests alone beside the other plain objects.; props: an abstract phone shape, a plain accessory shape; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use a flat UI mock with high contrast, without real brand UI. COMPOSITION: 9:16 frame. Place one generic illustrative advertisement card on a plain background; no portrait, real operating system or branded interface. Keep the supplied overlay inside the card. Arrange only the supplied overlay slots with generous readable spacing. An abstract phone shape rests alone. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: On the overlay only, render exactly these strings and nothing else, headline: \"I told my husband it was a joke. It wasn't.\"; subheadline: \"We ask the sites that sell your name, street and family details to take them down.\"; small rounded button: \"Take the free check\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: Use a compact monospaced headline and tabular supporting type with teal and off-white UI contrast; high contrast and readable hierarchy. Place all supplied text in the empty zone of the scene, never on faces, hands or busy backgrounds. Use a clear hook → sub → cta hierarchy; this is a paid social ad, not a poster. QUALITY: a polished paid social ad, not a generic poster; one clear focal point; every overlay string readable on a phone screen at feed size. NEGATIVES: No logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names. no readable text anywhere except the TEXT OVERLAY strings: papers, documents, screens, phones, calendars, signs and labels in the scene stay blank, blurred or abstract; never invent names, phone numbers, emails, addresses, dates or prices; no repeated words; no text over hands, faces or busy high-detail areas."
+  }
+]

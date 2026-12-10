@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "lesson": "../AI generation/ai-kreativ-challenge/urok-16/lesson.md",
+  "dossier": "../outputs/dossier-v2-2026-11-06/DOSSIER.md",
+  "note_ru": "Урок 16: анимационная история с маскотом. Сценарий — черновик агента до слов Max; машина проверяет урок и линтер досье. Клипы — платно, по «go» Max; бесплатно — аниматик (подписи + голос Microsoft).",
+  "beats": [
+    {"id": "belief", "title_ru": "ложное убеждение", "rule_en": "a firm, almost fatal inner verdict — a judgment, not a thought"},
+    {"id": "loop", "title_ru": "замкнутый цикл", "rule_en": "cause → reaction → worsening → reinforcement: the belief creates the problem"},
+    {"id": "insight", "title_ru": "прозрение", "rule_en": "a simple, concrete realization of the real cause"},
+    {"id": "discovery", "title_ru": "находка", "rule_en": "the product as a lens to see, not a fix; it negates the belief"},
+    {"id": "new_state", "title_ru": "новое состояние", "rule_en": "at least one clear contrast with before"},
+    {"id": "cta", "title_ru": "мягкий призыв", "rule_en": "a gentle invitation to explore (a short check)"}
+  ],
+  "words": [120, 180],
+  "modes": ["confession", "realization", "quiet_observation"],
+  "lenses": ["frustration", "shame", "fatigue", "worry", "pride"],
+  "banned": {
+    "clinical": ["trauma", "anxiety", "therapy", "therapist", "diagnos", "disorder", "mental health", "healing", "ptsd"],
+    "advice": ["you should", "you need to", "you must", "you have to"],
+    "hype": ["act now", "hurry", "limited time", "don't miss", "guarantee", "100%", "instantly", "forever", "never again", "once and for all"]
+  },
+  "lens_verbs": ["see", "saw", "look", "showed", "shows", "find out", "found out", "check", "learn"],
+  "fix_verbs": ["fixed", "fixes", "solved", "solves", "stopped the calls", "made it stop", "got rid of", "cured"],
+  "beliefs": [
+    {"id": "block_it", "belief_en": "If I block enough numbers, it will finally stop.",
+     "dossier_line": 184, "quote": "Blocking failed: 91% of payers tried it",
+     "me": "a small round phone-shaped mascot with tired eyes", "antagonist": "a swarm of buzzing number-bugs that respawn from a printed list",
+     "allegory": "swatting bugs one by one while the list keeps printing new ones"},
+    {"id": "nothing_to_steal", "belief_en": "Nobody would bother with someone like me.",
+     "dossier_line": 646, "quote": "\"I have nothing worth stealing.\"",
+     "me": "a modest little house mascot with a porch light", "antagonist": "a smooth-talking shadow with a clipboard that already knows the house's name",
+     "allegory": "a shadow reading the house's details off a public notice board"},
+    {"id": "my_fault", "belief_en": "If a scammer got through, it was my fault.",
+     "dossier_line": 499, "quote": "Shame climate",
+     "me": "a shy wool-sweater mascot that hides its face", "antagonist": "a pointing finger-cloud that whispers blame",
+     "allegory": "a lock that was never broken — the key was copied from a listing taped outside"}
+  ],
+  "video": {
+    "models": {"seedance_2_5": {"max_s": 15, "credits_per_s": 7, "note_ru": "английский; 720p, котировка 04.11.2026"},
+               "kling3_0": {"max_s": 10, "credits_per_s": 2, "note_ru": "дешевле; без речи маскота"},
+               "minimax_h3": {"max_s": 10, "credits_per_s": null, "note_ru": "для русской речи (урок); у нас рынок США — не нужен"}},
+    "default": "kling3_0",
+    "words_per_second": 2.4,
+    "style_en": "soft 3D animated mascot short, warm pastel palette, simple readable shapes, gentle camera moves",
+    "no_text_en": "No text, letters, captions, logos or watermarks in the frame; captions are added later."
+  },
+  "voice": {"engine": "edge-tts (Microsoft, free)", "voice": "en-US-AndrewNeural", "rate": "-6%"}
+}

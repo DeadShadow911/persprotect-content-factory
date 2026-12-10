@@ -1,0 +1,252 @@
+{
+ "version": 1,
+ "lesson": "L6",
+ "sources": {
+  "lesson": "../AI generation/ai-kreativ-challenge/urok-6/lesson.md"
+ },
+ "note": "Lesson 6 emotional-hook catalog. The hero is a synthetic adult actor (never presented as a real customer); every spoken line and the optional caption are exact bank strings; no screen, letter or sign in the frame carries readable text; no ending shows a product screen or a result. Edit only in a development task with tests.",
+ "emotions": {
+  "crying": {
+   "label_ru": "плач",
+   "face": "tears running, lips pressed together, eyes red and wet",
+   "body": "shoulders shaking, one hand pressed to the mouth",
+   "sound": "a shaky breath and a quiet sob",
+   "valence": "negative",
+   "endings": [
+    "calm",
+    "decision",
+    "contrast"
+   ],
+   "body_selfie": "shoulders shaking, the other hand pressed to the mouth"
+  },
+  "anger": {
+   "label_ru": "злость",
+   "face": "jaw clenched, brows drawn hard together, nostrils flared",
+   "body": "a sharp exhale, fist tapping the table, shoulders squared",
+   "sound": "a frustrated huff",
+   "valence": "negative",
+   "endings": [
+    "calm",
+    "decision",
+    "contrast"
+   ],
+   "body_selfie": "a sharp exhale, the other hand tapping the table hard"
+  },
+  "breakdown": {
+   "label_ru": "срыв",
+   "face": "eyes squeezed shut, mouth open in an overwhelmed groan",
+   "body": "both hands pushing into the hair, slumping forward over the table",
+   "sound": "an overwhelmed groan",
+   "valence": "negative",
+   "endings": [
+    "calm",
+    "decision",
+    "contrast"
+   ],
+   "body_selfie": "the other hand pushing into the hair, slumping toward the lens"
+  },
+  "relief_laugh": {
+   "label_ru": "смех облегчения",
+   "face": "a disbelieving laugh breaking through damp eyes",
+   "body": "head tipping back, a hand dropping onto the chest",
+   "sound": "a breathless laugh of relief",
+   "valence": "positive",
+   "endings": [
+    "decision"
+   ],
+   "body_selfie": "head tipping back, the other hand dropping onto the chest"
+  },
+  "joy": {
+   "label_ru": "искреннее ликование",
+   "face": "a wide, genuine grin, eyes bright",
+   "body": "both fists rising in a small, private celebration",
+   "sound": "a short happy exclamation without words",
+   "valence": "positive",
+   "endings": [
+    "decision"
+   ],
+   "body_selfie": "the other fist rising in a small, private celebration"
+  }
+ },
+ "positive_rule_ru": "Положительная эмоция не связывается с результатом продукта: финал только «решение» (герой начинает действовать), без экрана продукта, без «звонки прекратились» и без итога проверки.",
+ "situations": {
+  "spam_calls": {
+   "scene": "a kitchen table at dinner time, a phone buzzing nonstop face-up beside an untouched plate, its screen glowing with no readable text",
+   "trigger": "the phone buzzes again",
+   "emotions": [
+    "anger",
+    "breakdown",
+    "crying",
+    "relief_laugh"
+   ],
+   "consequences": {
+    "anger": "the hero shoves the buzzing phone under a cushion and the fork clatters onto the plate",
+    "breakdown": "the dinner sits cold while the phone keeps buzzing across the table",
+    "crying": "the hero turns the phone face-down and the hand on it trembles",
+    "relief_laugh": "the hero sets the phone aside and the room goes quiet for a moment"
+   }
+  },
+  "scammers": {
+   "scene": "a living room in the afternoon, a phone just put down on the side table after a call, family photos in soft focus behind",
+   "trigger": "the call has just ended",
+   "emotions": [
+    "crying",
+    "breakdown",
+    "anger",
+    "relief_laugh",
+    "joy"
+   ],
+   "consequences": {
+    "crying": "the hero's hand shakes as it lets go of the phone, a tissue crumpled in the other hand",
+    "breakdown": "the hero sinks into the armchair, the phone sliding off the cushion",
+    "anger": "the hero slaps the phone face-down onto the side table",
+    "relief_laugh": "the hero lets out the breath they held and leans back",
+    "joy": "the hero laughs and claps once, the phone left untouched on the side table"
+   }
+  },
+  "data_brokers": {
+   "scene": "a home office in the evening, a laptop open with a screen of unreadable blurred listings, curtains half open to a dark street",
+   "trigger": "the hero leans back from the laptop",
+   "emotions": [
+    "anger",
+    "crying",
+    "breakdown"
+   ],
+   "consequences": {
+    "anger": "the hero snaps the laptop shut and pulls the curtains closed",
+    "crying": "the hero covers the lower half of the face, staring at the closed curtains",
+    "breakdown": "the hero pushes away from the desk, the chair rolling back"
+   }
+  },
+  "identity_theft": {
+   "scene": "a dining table with opened envelopes and folded letters whose print is not readable, a pen and reading glasses",
+   "trigger": "the hero unfolds another letter",
+   "emotions": [
+    "breakdown",
+    "anger",
+    "crying"
+   ],
+   "consequences": {
+    "breakdown": "letters fan out across the table as the hero drops them",
+    "anger": "the hero crumples an envelope and drops it on the pile",
+    "crying": "the hero takes off the reading glasses and presses the eyes"
+   }
+  },
+  "leaks": {
+   "scene": "a couch in a lamp-lit room, a phone in hand lighting up again and again with notifications whose text is not readable",
+   "trigger": "the phone lights up again",
+   "emotions": [
+    "anger",
+    "breakdown",
+    "crying"
+   ],
+   "consequences": {
+    "anger": "the hero tosses the phone onto the couch cushion, it keeps lighting up",
+    "breakdown": "the hero buries the face in a throw pillow while the phone lights up beside them",
+    "crying": "the hero turns the phone over and pulls the knees up"
+   }
+  },
+  "fake_sites": {
+   "scene": "a bright kitchen counter, a phone and a bank card side by side, a grocery bag behind",
+   "trigger": "the hero looks from the phone to the card",
+   "emotions": [
+    "crying",
+    "anger",
+    "breakdown",
+    "relief_laugh",
+    "joy"
+   ],
+   "consequences": {
+    "crying": "the hero slides the bank card away and holds a hand over the mouth",
+    "anger": "the hero flips the bank card face-down and pushes the phone away",
+    "breakdown": "the hero leans both elbows on the counter, head in the hands",
+    "relief_laugh": "the hero sets the card down untouched and lets out a laugh",
+    "joy": "the hero pumps a fist and tucks the bank card back into the wallet"
+   }
+  }
+ },
+ "endings": {
+  "calm": {
+   "label_ru": "успокоение",
+   "action": "the hero takes one slow, deep breath, lowers the shoulders and sits back, quiet",
+   "rest": "the hero sits still and calm, eyes open, the room quiet"
+  },
+  "decision": {
+   "label_ru": "решение",
+   "action": "the hero wipes the face, sits up straight and reaches for the laptop with a determined look",
+   "rest": "the hero sits upright with a steady, determined expression, hands resting on the closed laptop lid"
+  },
+  "contrast": {
+   "label_ru": "контраст «до/после»",
+   "action": "the hero straightens the table, sets the phone face-down out of reach and exhales",
+   "rest": "the same table, now tidy, the hero composed and still; no screen and no result are shown"
+  }
+ },
+ "perspectives": {
+  "first_person": {
+   "label_ru": "от первого лица («я», «у меня»)",
+   "camera": "a handheld front-facing phone camera at arm's length, the hero framed from the chest up and glancing into the lens",
+   "pronouns": "first",
+   "camera_key": "handheld"
+  },
+  "third_person": {
+   "label_ru": "от третьего лица (снимает наблюдатель)",
+   "camera": "a handheld phone camera held by someone across the room, the hero in a medium close-up, never addressing the lens",
+   "pronouns": "third",
+   "camera_key": "handheld"
+  }
+ },
+ "speech": {
+  "none": {
+   "label_ru": "без речи и объяснений",
+   "sound": "natural room sound only: the hero's breathing and the sounds of the scene; no voice, no words, no music"
+  },
+  "speech": {
+   "label_ru": "с речью: 1–2 фразы контекста → месседж → развязка",
+   "context_min": 1,
+   "context_max": 2
+  }
+ },
+ "staging": "vertical 9:16, real domestic interior, available light, natural skin texture, a real-looking adult hero, the face large in frame, an unpolished accidental-looking phone clip — not an advertisement",
+ "first_frame_rule": "the first frame already shows the emotion at its peak: the hook is the emotion itself, readable within the first two seconds",
+ "durations": [
+  8,
+  10,
+  12,
+  15
+ ],
+ "caption_words": [
+  3,
+  12
+ ],
+ "line_words": [
+  2,
+  14
+ ],
+ "line_roles_ru": "Контекст, месседж и подпись — строки банка без слова «free» (free — только в CTA-развязке); первое лицо не говорит о герое в третьем лице, наблюдатель не говорит «я/мой».",
+ "qc": {
+  "hook_seconds": 2.0,
+  "speech_not_before": 1.8,
+  "ocr_step_seconds": 0.5,
+  "duration_tolerance": 0.5,
+  "ratio": [
+   9,
+   16
+  ],
+  "ratio_tolerance": 0.02
+ },
+ "catalog_rules": {
+  "forbidden_prose": [
+   "real customer",
+   "testimonial",
+   "calls stopped",
+   "calls stop",
+   "no more calls",
+   "protected",
+   "guaranteed",
+   "safe now",
+   "removed",
+   "deleted"
+  ]
+ }
+}

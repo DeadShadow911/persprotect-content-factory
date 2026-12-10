@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "note_ru": "Посты урока 17. status: draft — написал агент, в работу не идут; approved — только командой `factory.py longread approve` по словам Max. Шаги (beats) — номера абзацев с нуля; абзацы разделены пустой строкой.",
+  "posts": [
+    {
+      "id": "A",
+      "status": "draft",
+      "by": "claude",
+      "created_at": "2026-11-23",
+      "persona": "woman_55",
+      "hook_style": "specific_moment",
+      "proof_format": "before_after",
+      "visual_mode": "ultra_native",
+      "lens": "embarrassment",
+      "image_prompt": "A smartphone photo of a worn wooden kitchen table in morning light: a phone lying face down, a coffee mug, a folded napkin; candid, slightly off-center, no people, no text.",
+      "text": "The phone rang at 6:40 this morning. Again.\n\nI've had the same number for thirty-one years. My students used to call it. My sister calls it every Sunday. Now it mostly rings for people I've never met: a warranty that doesn't exist, a bank I don't use, a recorded voice that already knows my first name.\n\nHere's what I didn't tell anyone. I started to feel careless, like I must have done something wrong to end up on every list in the country.\n\nSo I did what everyone suggests. I blocked numbers every night. I signed up for the Do Not Call Registry. I stopped answering anything I didn't recognize, even the pharmacy once.\n\nThen one sentence changed how I saw it: blocking never touches the lists my number comes from.\n\nBefore, I chased numbers one at a time and felt like I was losing. After, I understood where the calls start, and I stopped blaming myself.\n\nHere's the simple version of what PersProtect does. First, a short quiz about what's happening. Second, a free check of your email against known data breaches, in plain English. Third, if you join, they file removal requests with the sites that list people's names, phones and addresses, as your authorized agent in the US, and they keep checking, because listings come back.\n\nIf this sounds like your mornings, take the short quiz and start with the free email check.",
+      "beats": {
+        "hook": [
+          0
+        ],
+        "scene": [
+          1
+        ],
+        "thought": [
+          2
+        ],
+        "tried": [
+          3
+        ],
+        "turn": [
+          4
+        ],
+        "proof": [
+          5
+        ],
+        "how": [
+          6
+        ],
+        "cta": [
+          7
+        ]
+      }
+    },
+    {
+      "id": "B",
+      "status": "draft",
+      "by": "claude",
+      "created_at": "2026-11-23",
+      "persona": "man_48",
+      "hook_style": "contrarian_reframe",
+      "proof_format": "timeline",
+      "visual_mode": "ultra_native",
+      "lens": "frustration",
+      "image_prompt": "A smartphone photo of a home desk: an open laptop with a blank screen, a notebook with a pen, a phone beside it; daylight from a window, candid angle, no people, no text.",
+      "text": "I spent two years blocking spam calls. It was the wrong fight.\n\nI'm the guy who reads the fine print. Spreadsheets for every big purchase, three tabs open before I buy a toaster. So when the calls started piling up, I treated it like a project.\n\nThe part I don't love admitting: it got under my skin. Every new number felt like someone was laughing at my system.\n\nI tried a call-blocking app, my carrier's filter, the Do Not Call Registry, and a rule that unknown numbers go straight to voicemail. Each one helped for about a week.\n\nWhat finally clicked: the calls aren't the source. The lists are.\n\nWeek one, I read how a name and a phone number travel between sites that sell them. Week two, I ran a free check of my email and saw which known breaches it was in. Week three, I stopped measuring success by how many numbers I had blocked.\n\nHere is how PersProtect works, in plain terms. You answer a short quiz. You get a free check of your email against known data breaches. If you join, they send removal requests to the sites that list your details, as your authorized agent in the US, and they keep checking over time.\n\nIf you like to understand a problem before you pay for anything, take the short quiz and see what the free email check shows.",
+      "beats": {
+        "hook": [
+          0
+        ],
+        "scene": [
+          1
+        ],
+        "thought": [
+          2
+        ],
+        "tried": [
+          3
+        ],
+        "turn": [
+          4
+        ],
+        "proof": [
+          5
+        ],
+        "how": [
+          6
+        ],
+        "cta": [
+          7
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "status": "draft",
+      "by": "claude",
+      "created_at": "2026-11-23",
+      "persona": "grandma_74",
+      "hook_style": "confession",
+      "proof_format": "before_after",
+      "visual_mode": "ultra_native",
+      "lens": "shame",
+      "image_prompt": "A smartphone photo of a handwritten letter in an open envelope on a wooden table, a cup of tea beside it, soft window light; candid, no people, no readable text.",
+      "text": "I almost sent money to a man who said he was my grandson.\n\nHe knew my grandson's name. He knew the town we used to live in. His voice was rushed and scared, and he said please don't tell Mom.\n\nAfterwards I felt foolish for a long time. I didn't tell my daughter for two weeks.\n\nI changed my passwords. I stopped answering the phone. I told myself to be more careful and to trust nobody.\n\nThe turning point was one question from my daughter: how did he know all that?\n\nHe didn't guess. Those details were listed online. Before, I thought the mistake was mine. After, I understood the details came from somewhere, and that somewhere can be asked to take them down.\n\nThis is what PersProtect does, as simply as I can put it. A short quiz first. Then a free check of your email against known data breaches. If you join, they file removal requests with the sites that list people's details, as your authorized agent in the US, and they keep checking afterwards.\n\nIf a call like that ever shook you, you are not foolish. Take the short quiz and start with the free email check.",
+      "beats": {
+        "hook": [
+          0
+        ],
+        "scene": [
+          1
+        ],
+        "thought": [
+          2
+        ],
+        "tried": [
+          3
+        ],
+        "turn": [
+          4
+        ],
+        "proof": [
+          5
+        ],
+        "how": [
+          6
+        ],
+        "cta": [
+          7
+        ]
+      }
+    }
+  ]
+}

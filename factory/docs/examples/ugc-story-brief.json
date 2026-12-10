@@ -1,0 +1,25 @@
+{
+  "product": {
+    "name": "PersProtect", "type": "web_service", "story_status": "synthetic_demonstrator",
+    "basis": "Synthetic demonstration of the selected web interface; no customer history.",
+    "benefit": "Removal requests filed for you, no opt-out forms",
+    "funnel": "identity-b", "promise": "What brings you here today?"
+  },
+  "audience": {"situation": "desk_check", "angle": "leaks"},
+  "concept": "desk_demo",
+  "models": [
+    {"model": "kling_o3_image_reference", "surface": "higgsfield", "ratio": "9:16"},
+    {"model": "seedance_2_0", "surface": "higgsfield", "ratio": "9:16"}
+  ],
+  "speech": {
+    "mode": "split", "language": "en", "delivery": "natural",
+    "text": "We re-check every 30 days. Take the free check",
+    "segments": [
+      {"text": "We re-check every 30 days. ", "role": "body", "delivery": "ON CAMERA"},
+      {"text": "Take the free check", "role": "cta", "delivery": "ON CAMERA"}
+    ]
+  },
+  "scale": {"locations": 1, "angles": 1, "actions": 1},
+  "references": "missing",
+  "recording": {"structure": "continuous", "broll": false}
+}

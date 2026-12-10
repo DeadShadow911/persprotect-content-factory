@@ -1,0 +1,1391 @@
+{
+ "items": {
+  "AIF_049_v1_9x16": {
+   "angle": "identity_theft",
+   "hook": "Your information may have been exposed without you even knowing.",
+   "persona": "exposure_woman_75",
+   "style": "iphone_ugc",
+   "scene": "S23",
+   "emotion": "mild_concern",
+   "format": "character_text",
+   "ratio": "9:16",
+   "archetype": "peer",
+   "text_density": null,
+   "text_side": "bottom",
+   "framing": "half_body",
+   "vibe": null,
+   "brand": "on",
+   "hook_id": "H172",
+   "copy": {
+    "hook": "Your information may have been exposed without you even knowing.",
+    "sub": null,
+    "cta": "Take the free check with PersProtect.",
+    "story": null,
+    "labels": [],
+    "awareness": "PA"
+   },
+   "awareness": "PA",
+   "scene_source": "change",
+   "emotion_source": "concept",
+   "effective_snapshot": {
+    "archetype": "peer",
+    "text_density": null,
+    "text_side": "bottom",
+    "framing": "half_body",
+    "vibe": null,
+    "brand": "on",
+    "angle": "identity_theft",
+    "format": "character_text",
+    "hook": "Your information may have been exposed without you even knowing.",
+    "persona": "exposure_woman_75",
+    "style": "iphone_ugc",
+    "scene": "S23",
+    "emotion": "mild_concern",
+    "ratio": "9:16",
+    "formula": "HSO",
+    "medium": "photo",
+    "visual_profile": {
+     "id": "exposure_fullframe_serif",
+     "headline_font": "A large high-contrast serif headline",
+     "layout": "Full-frame photographic poster; the photograph fills the canvas, not a left/right split panel. Large headline lower-left in a readable reserved zone; separate bottom CTA strip. Do not cover the face or phone.",
+     "format": "character_text",
+     "ratio": "9:16",
+     "text_side": "bottom",
+     "framing": "half_body",
+     "medium": "photo"
+    },
+    "hook_id": "H172",
+    "scene_source": "change",
+    "emotion_source": "concept",
+    "awareness": "PA",
+    "copy": {
+     "hook": "Your information may have been exposed without you even knowing.",
+     "sub": null,
+     "cta": "Take the free check with PersProtect.",
+     "story": null,
+     "labels": [],
+     "awareness": "PA"
+    }
+   },
+   "concept_ref": "C27",
+   "formula": "HSO",
+   "formula_status": "intended",
+   "parent_id": null,
+   "changed": {},
+   "locked": [
+    "hook",
+    "persona",
+    "style",
+    "scene",
+    "emotion",
+    "format",
+    "ratio",
+    "archetype",
+    "text_density",
+    "text_side",
+    "framing",
+    "vibe",
+    "brand"
+   ],
+   "vary": null,
+   "kind": "base",
+   "index": 0,
+   "id": "AIF_049_v1_9x16",
+   "concept": "AIF_049",
+   "prompt": "HERO: An adult woman, casting age intent 75 years, average build, natural everyday appearance, a plain neutral sweater, no celebrity likeness, a mildly worried, attentive expression, not alarmed, with naturally lowered shoulders and a comfortable posture, looking at a smartphone at home, with only mild concern. ENVIRONMENT: The lived-in home living room, seated on a neutral fabric sofa beside a low wooden side table, soft natural light from a nearby window; the moment: the protagonist looking at a smartphone at home; props: a black glass smartphone with an indistinct screen, a neutral fabric sofa cushion, a plain ceramic mug on the low wooden side table; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use a candid smartphone photo, natural window light, slight grain and realistic skin, with no studio look. COMPOSITION: 9:16 frame. Full-frame photographic poster; the photograph fills the canvas, not a left/right split panel. Large headline lower-left in a readable reserved zone; separate bottom CTA strip. Do not cover the face or phone. Place the hero away from the bottom text area; extended negative space inside the scene on the bottom, the head, torso and required hands kept inside the frame. Use half-body framing. The seated protagonist looks at a smartphone held naturally; keep the face, phone and hands clear of the lower-left text area and separate bottom strip. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: On the overlay only, render exactly these strings and nothing else, headline: \"Your information may have been exposed without you even knowing.\"; small rounded button: \"Take the free check with PersProtect.\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: A large high-contrast serif headline; palette: ink #16181B, body #363B41, accent #0E93B8 with light accent #16AAD2, surfaces #FBFCFD and #F4F6F8, danger #C23B3B for warning accents only, success #0E8A5E; CTA button: solid #0E93B8 rounded button with white text; high contrast, clear hierarchy, text never over the face. NEGATIVES: No logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no unrequested brand names; render PersProtect only as written in the supplied CTA.",
+   "signal": "draft",
+   "model": "chatgpt_imagegen",
+   "params": {},
+   "model_reason": "override",
+   "est_credits": 0,
+   "risk_flags": [],
+   "reroll": false,
+   "same_prompt": false,
+   "experiment": "base",
+   "batch_id": "AIF-20261006-005",
+   "job_id": "8077f203-92af-4421-b9f6-2ecbb3f3a898",
+   "status": "completed",
+   "url": "chatgpt://generated/8077f203-92af-4421-b9f6-2ecbb3f3a898",
+   "error": null,
+   "local_path": "img/AIF_049_v1_9x16.png",
+   "verdict": null,
+   "never_submitted": false,
+   "verdict_job": null,
+   "verdict_at": null,
+   "executor": "chatgpt_codex",
+   "billing": "chatgpt_subscription",
+   "native_size": [
+    941,
+    1672
+   ],
+   "session_id": "01a11178-c471-7273-b547-08a5247b4d43",
+   "low_res": true,
+   "native_path": "img/AIF_049_v1_9x16.png",
+   "upscaled_path": "chatgpt/AIF_049_v1_9x16/upscaled.png",
+   "upscaled_sha256": "717fa0dc1426e6e5f7cb01a5cc4258ca0fcfda6ee395bd91a9288169f55c8e45",
+   "ingested_at": "2026-10-06T16:49:16+03:00",
+   "image": {
+    "width": 941,
+    "height": 1672,
+    "ratio": "9:16",
+    "ratio_ok": true,
+    "bytes": 2183386,
+    "verified": true,
+    "check": "png-full"
+   },
+   "text_check": {
+    "status": "pass",
+    "issues": [],
+    "ocr_lines": [
+     "Your information",
+     "may have been",
+     "exposed without",
+     "you even knowing.",
+     "Take the free check with PersProtect."
+    ],
+    "checked_at": "2026-10-06T16:49:21+03:00",
+    "engine": "windows.media.ocr en-US"
+   }
+  },
+  "AIF_051_v1_1x1": {
+   "angle": "spam_calls",
+   "hook": "HOW TO GET RID OF SPAM CALLS",
+   "persona": "woman_55",
+   "style": "iphone_ugc",
+   "scene": "S11",
+   "emotion": "tired_knowing",
+   "format": "character_text",
+   "ratio": "1:1",
+   "archetype": "peer",
+   "text_density": null,
+   "text_side": null,
+   "framing": null,
+   "vibe": null,
+   "brand": "off",
+   "hook_id": "H002",
+   "copy": {
+    "hook": "HOW TO GET RID OF SPAM CALLS",
+    "labels": [],
+    "cta": "Check your email free.",
+    "sub": "Blocking hides one caller. Unwanted calls can still arrive. People-search sites may list personal details. We file removal requests for you."
+   },
+   "awareness": "PA",
+   "scene_source": "concept",
+   "emotion_source": "concept",
+   "effective_snapshot": {
+    "archetype": "peer",
+    "text_density": null,
+    "text_side": null,
+    "framing": null,
+    "vibe": null,
+    "brand": "off",
+    "angle": "spam_calls",
+    "format": "character_text",
+    "hook": "HOW TO GET RID OF SPAM CALLS",
+    "persona": "woman_55",
+    "style": "iphone_ugc",
+    "scene": "S11",
+    "emotion": "tired_knowing",
+    "ratio": "1:1",
+    "formula": "PAS",
+    "prompt_rev": 2,
+    "disclosure": "omit",
+    "refs": [
+     {
+      "id": "R110",
+      "role": "layout",
+      "path": "assets/refs/R110.png",
+      "sha256": "2f58204d9c7d9ff9f4a6513c679497b44195d236c248ce5eb9cc86b83594e6e7"
+     },
+     {
+      "id": "R156",
+      "role": "style",
+      "path": "assets/refs/R156.jpg",
+      "sha256": "d7271d9d45c1d26d49a2ace3238f0ee775649b8c0aab446933ab7f32b555c182"
+     }
+    ],
+    "medium": "photo",
+    "hook_id": "H002",
+    "scene_source": "concept",
+    "emotion_source": "concept",
+    "awareness": "PA",
+    "copy": {
+     "hook": "HOW TO GET RID OF SPAM CALLS",
+     "labels": [],
+     "cta": "Check your email free.",
+     "sub": "Blocking hides one caller. Unwanted calls can still arrive. People-search sites may list personal details. We file removal requests for you."
+    },
+    "_static_formula": true,
+    "formula_ast": [
+     {
+      "id": "hook",
+      "semantic_role": "hook",
+      "line_ids": [
+       "hook"
+      ],
+      "text": "HOW TO GET RID OF SPAM CALLS",
+      "source": "dossier:A1/video-adaptation/hook",
+      "visual_subject": "presenter",
+      "scene": "S11",
+      "time_state": "before",
+      "performance": {},
+      "required": true,
+      "optional": false,
+      "duration_budget_s": 3.0,
+      "label_requirements": []
+     },
+     {
+      "id": "problem",
+      "semantic_role": "problem",
+      "line_ids": [
+       "problem"
+      ],
+      "text": "Blocking hides one caller.",
+      "source": "concept:C01/static; DOSSIER section 9: removal requests, no opt-out forms, re-checks; section 7: control and next step; BRIEF-20 static adaptation/problem",
+      "visual_subject": "blocking",
+      "scene": "S11",
+      "time_state": "before",
+      "performance": {},
+      "required": true,
+      "optional": false,
+      "duration_budget_s": 1.9,
+      "label_requirements": []
+     },
+     {
+      "id": "pain",
+      "semantic_role": "pain",
+      "line_ids": [
+       "pain"
+      ],
+      "text": "Unwanted calls can still arrive.",
+      "source": "concept:C01/static; DOSSIER section 9: removal requests, no opt-out forms, re-checks; section 7: control and next step; BRIEF-20 static adaptation/pain",
+      "visual_subject": "unwanted_call",
+      "scene": "S11",
+      "time_state": "before",
+      "performance": {},
+      "required": true,
+      "optional": false,
+      "duration_budget_s": 2.7,
+      "label_requirements": []
+     },
+     {
+      "id": "mechanism",
+      "semantic_role": "mechanism",
+      "line_ids": [
+       "mechanism"
+      ],
+      "text": "People-search sites may list personal details.",
+      "source": "concept:C01/static; DOSSIER section 9: removal requests, no opt-out forms, re-checks; section 7: control and next step; BRIEF-20 static adaptation/mechanism",
+      "visual_subject": "listings",
+      "scene": "S11",
+      "time_state": "before",
+      "performance": {},
+      "required": true,
+      "optional": false,
+      "duration_budget_s": 4.2,
+      "label_requirements": []
+     },
+     {
+      "id": "offer",
+      "semantic_role": "offer",
+      "line_ids": [
+       "offer"
+      ],
+      "text": "We file removal requests for you.",
+      "source": "concept:C01/static; DOSSIER section 9: removal requests, no opt-out forms, re-checks; section 7: control and next step; BRIEF-20 static adaptation/offer",
+      "visual_subject": "requests",
+      "scene": "S11",
+      "time_state": "after",
+      "performance": {},
+      "required": true,
+      "optional": false,
+      "duration_budget_s": 6.5,
+      "label_requirements": []
+     },
+     {
+      "id": "cta",
+      "semantic_role": "cta",
+      "line_ids": [
+       "cta"
+      ],
+      "text": "Check your email free.",
+      "source": "concept:C01/static; DOSSIER section 9: removal requests, no opt-out forms, re-checks; section 7: control and next step; BRIEF-20 static adaptation/cta",
+      "visual_subject": "cta",
+      "scene": "S11",
+      "time_state": "after",
+      "performance": {},
+      "required": true,
+      "optional": false,
+      "duration_budget_s": 1.9,
+      "label_requirements": []
+     }
+    ]
+   },
+   "concept_ref": "C01",
+   "formula": "PAS",
+   "formula_status": "implemented",
+   "parent_id": null,
+   "changed": {},
+   "locked": [
+    "hook",
+    "persona",
+    "style",
+    "scene",
+    "emotion",
+    "format",
+    "ratio",
+    "archetype",
+    "text_density",
+    "text_side",
+    "framing",
+    "vibe",
+    "brand",
+    "formula",
+    "model"
+   ],
+   "vary": null,
+   "kind": "base",
+   "prompt_rev": 2,
+   "disclosure": "omit",
+   "refs": [
+    {
+     "id": "R110",
+     "role": "layout",
+     "path": "assets/refs/R110.png",
+     "sha256": "2f58204d9c7d9ff9f4a6513c679497b44195d236c248ce5eb9cc86b83594e6e7"
+    },
+    {
+     "id": "R156",
+     "role": "style",
+     "path": "assets/refs/R156.jpg",
+     "sha256": "d7271d9d45c1d26d49a2ace3238f0ee775649b8c0aab446933ab7f32b555c182"
+    }
+   ],
+   "index": 0,
+   "id": "AIF_051_v1_1x1",
+   "concept": "AIF_051",
+   "prompt": "HERO: An adult woman in her mid-60s with an average build, shoulder-length silver-gray hair, reading glasses and a casual cardigan, no celebrity likeness, looking tired with a knowing expression, with a patient, self-aware posture, during a morning of repeated unwanted calls. ENVIRONMENT: a lived-in kitchen at the breakfast table beneath the window over the sink, with soft morning light touching the chair back and a warmer reflection from the wooden counter across the breakfast place; the moment: the hero has just answered another unknown call; props: black glass phone held at the ear, white ceramic coffee mug, linen napkin beside a toast plate; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use a candid smartphone photo, natural window light, slight grain and realistic skin, with no studio look. COMPOSITION: 1:1 frame. Copy the layout of Image 1: the position and size of the person, the container that holds the text (card, plate, panel or bubble), the button, the empty space and the reading order. Place the TEXT OVERLAY strings inside that container where Image 1 has its text; keep safe margins of at least 8%. TEXT OVERLAY: on the overlay only, render exactly these strings and nothing else, headline: \"HOW TO GET RID OF SPAM CALLS\"; subheadline: \"Blocking hides one caller. Unwanted calls can still arrive. People-search sites may list personal details. We file removal requests for you.\"; small rounded button: \"Check your email free.\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: bold sans-serif headline, high contrast against the background, clear hierarchy from headline to subheadline to button, text never over the face. QUALITY: a polished paid social ad, not a generic poster; one clear focal point; every overlay string readable on a phone screen at feed size. REFERENCE IMAGES: Image 1 is a LAYOUT reference: follow its composition, element placement, spacing and visual hierarchy only. Do not copy its text, logos, brand marks, people or product. Image 2 is a STYLE reference: match its color palette, lighting, rendering and typographic feel only. Do not copy its text, logos, layout details or people. NEGATIVES: no logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names. no readable text anywhere except the TEXT OVERLAY strings: papers, documents, screens, phones, calendars, signs and labels in the scene stay blank, blurred or abstract; never invent names, phone numbers, emails, addresses, dates or prices; no repeated words; no text over hands, faces or busy high-detail areas.",
+   "signal": "proven",
+   "model": "chatgpt_imagegen",
+   "params": {},
+   "model_reason": "override",
+   "est_credits": 0,
+   "risk_flags": [],
+   "reroll": false,
+   "same_prompt": false,
+   "experiment": "base",
+   "batch_id": "AIF-20261006-007",
+   "job_id": "82dca09e-641a-4f6b-8124-8606bb374f60",
+   "status": "completed",
+   "url": "chatgpt://generated/82dca09e-641a-4f6b-8124-8606bb374f60",
+   "error": null,
+   "local_path": "img/AIF_051_v1_1x1.png",
+   "verdict": null,
+   "never_submitted": false,
+   "verdict_job": null,
+   "verdict_at": null,
+   "executor": "chatgpt_codex",
+   "billing": "chatgpt_subscription",
+   "native_size": [
+    1254,
+    1254
+   ],
+   "session_id": "01a11283-0d13-7bf0-b96a-e0e05b319e94",
+   "low_res": false,
+   "native_path": "img/AIF_051_v1_1x1.png",
+   "ingested_at": "2026-10-06T21:44:08+03:00",
+   "image": {
+    "width": 1254,
+    "height": 1254,
+    "ratio": "1:1",
+    "ratio_ok": true,
+    "bytes": 2066962,
+    "verified": true,
+    "check": "png-full"
+   },
+   "text_check": {
+    "status": "pass",
+    "issues": [],
+    "ocr_lines": [
+     "HOW TO GET RID",
+     "OF SPAM CALLS",
+     "Blocking hides one caller. Unwanted calls",
+     "can still arrive. People-search sites may list",
+     "personal details. We file removal requests",
+     "for you.",
+     "Check your email free."
+    ],
+    "visible_policy_version": "forbidden-visible-v3:965792bccf4c3b24486c93bf5e406608ff52a36ca580b270735fe89a9ad64772",
+    "checked_at": "2026-10-06T21:44:23+03:00",
+    "engine": "windows.media.ocr en-US"
+   },
+   "critic": {
+    "transcript": [
+     "HOW TO GET RID",
+     "OF SPAM CALLS",
+     "Blocking hides one caller. Unwanted calls",
+     "can still arrive. People-search sites may list",
+     "personal details. We file removal requests",
+     "for you.",
+     "Check your email free."
+    ],
+    "extra_text": [],
+    "scores": {
+     "hook_thumbnail": 5,
+     "single_focus": 4,
+     "anatomy": 5,
+     "kept": 2,
+     "meaning_match": 5,
+     "native_ad": 3,
+     "offer_clarity": 4
+    },
+    "fix_ru": "Вернуть круглую вставку с бытовой сценой звонка, чтобы сохранить ключевую структуру референса и проверяемую композицию ставки.",
+    "text_exact": true,
+    "recommended": false,
+    "status": "hard_defect",
+    "rank_score": 21,
+    "forbidden_text": [],
+    "checked_at": "2026-10-06T21:44:45+03:00",
+    "id": "AIF_051_v1_1x1",
+    "image_sha256": "b2e7935ae7de3bd2120d3cbe58bf495645b48f7f09d1ed9e97347173e5b24cac",
+    "request_sha256": "488569a3dca1deddeedf7bf269114a9c2283de1859c063e3b0512f4449590a01",
+    "bet_sha256": "c413ca0ed3c43a142e68e0f553afdcab782c44aefbaca494c34142870bda51ee",
+    "review_version": 2
+   }
+  },
+  "AIF_052_v1_1x1": {
+   "angle": "spam_calls",
+   "hook": "Uncomfortable truth about why blocking spam calls is pointless",
+   "persona": "woman_55",
+   "style": "iphone_ugc",
+   "scene": "S11",
+   "emotion": "tired_knowing",
+   "format": "character_text",
+   "ratio": "1:1",
+   "archetype": "peer",
+   "text_density": null,
+   "text_side": null,
+   "framing": null,
+   "vibe": null,
+   "brand": "off",
+   "hook_id": "H020",
+   "copy": {
+    "hook": "Uncomfortable truth about why blocking spam calls is pointless",
+    "labels": [],
+    "cta": "Check your email free.",
+    "sub": "Blocking hides one caller. Unwanted calls can still arrive. People-search sites may list personal details. We file removal requests for you."
+   },
+   "awareness": "PA",
+   "scene_source": "concept",
+   "emotion_source": "concept",
+   "effective_snapshot": {
+    "archetype": "peer",
+    "text_density": null,
+    "text_side": null,
+    "framing": null,
+    "vibe": null,
+    "brand": "off",
+    "angle": "spam_calls",
+    "format": "character_text",
+    "hook": "Uncomfortable truth about why blocking spam calls is pointless",
+    "persona": "woman_55",
+    "style": "iphone_ugc",
+    "scene": "S11",
+    "emotion": "tired_knowing",
+    "ratio": "1:1",
+    "formula": "PAS",
+    "prompt_rev": 2,
+    "disclosure": "omit",
+    "refs": [
+     {
+      "id": "R110",
+      "role": "layout",
+      "path": "assets/refs/R110.png",
+      "sha256": "2f58204d9c7d9ff9f4a6513c679497b44195d236c248ce5eb9cc86b83594e6e7"
+     },
+     {
+      "id": "R156",
+      "role": "style",
+      "path": "assets/refs/R156.jpg",
+      "sha256": "d7271d9d45c1d26d49a2ace3238f0ee775649b8c0aab446933ab7f32b555c182"
+     }
+    ],
+    "medium": "photo",
+    "hook_id": "H020",
+    "scene_source": "concept",
+    "emotion_source": "concept",
+    "awareness": "PA",
+    "copy": {
+     "hook": "Uncomfortable truth about why blocking spam calls is pointless",
+     "labels": [],
+     "cta": "Check your email free.",
+     "sub": "Blocking hides one caller. Unwanted calls can still arrive. People-search sites may list personal details. We file removal requests for you."
+    },
+    "_static_formula": true,
+    "formula_ast": [
+     {
+      "id": "hook",
+      "semantic_role": "hook",
+      "line_ids": [
+       "hook"
+      ],
+      "text": "Uncomfortable truth about why blocking spam calls is pointless",
+      "source": "dossier:A1/video-adaptation/hook",
+      "visual_subject": "presenter",
+      "scene": "S11",
+      "time_state": "before",
+      "performance": {},
+      "required": true,
+      "optional": false,
+      "duration_budget_s": 3.8,
+      "label_requirements": []
+     },
+     {
+      "id": "problem",
+      "semantic_role": "problem",
+      "line_ids": [
+       "problem"
+      ],
+      "text": "Blocking hides one caller.",
+      "source": "concept:C01/static; DOSSIER section 9: removal requests, no opt-out forms, re-checks; section 7: control and next step; BRIEF-20 static adaptation/problem",
+      "visual_subject": "blocking",
+      "scene": "S11",
+      "time_state": "before",
+      "performance": {},
+      "required": true,
+      "optional": false,
+      "duration_budget_s": 1.9,
+      "label_requirements": []
+     },
+     {
+      "id": "pain",
+      "semantic_role": "pain",
+      "line_ids": [
+       "pain"
+      ],
+      "text": "Unwanted calls can still arrive.",
+      "source": "concept:C01/static; DOSSIER section 9: removal requests, no opt-out forms, re-checks; section 7: control and next step; BRIEF-20 static adaptation/pain",
+      "visual_subject": "unwanted_call",
+      "scene": "S11",
+      "time_state": "before",
+      "performance": {},
+      "required": true,
+      "optional": false,
+      "duration_budget_s": 2.7,
+      "label_requirements": []
+     },
+     {
+      "id": "mechanism",
+      "semantic_role": "mechanism",
+      "line_ids": [
+       "mechanism"
+      ],
+      "text": "People-search sites may list personal details.",
+      "source": "concept:C01/static; DOSSIER section 9: removal requests, no opt-out forms, re-checks; section 7: control and next step; BRIEF-20 static adaptation/mechanism",
+      "visual_subject": "listings",
+      "scene": "S11",
+      "time_state": "before",
+      "performance": {},
+      "required": true,
+      "optional": false,
+      "duration_budget_s": 4.2,
+      "label_requirements": []
+     },
+     {
+      "id": "offer",
+      "semantic_role": "offer",
+      "line_ids": [
+       "offer"
+      ],
+      "text": "We file removal requests for you.",
+      "source": "concept:C01/static; DOSSIER section 9: removal requests, no opt-out forms, re-checks; section 7: control and next step; BRIEF-20 static adaptation/offer",
+      "visual_subject": "requests",
+      "scene": "S11",
+      "time_state": "after",
+      "performance": {},
+      "required": true,
+      "optional": false,
+      "duration_budget_s": 6.5,
+      "label_requirements": []
+     },
+     {
+      "id": "cta",
+      "semantic_role": "cta",
+      "line_ids": [
+       "cta"
+      ],
+      "text": "Check your email free.",
+      "source": "concept:C01/static; DOSSIER section 9: removal requests, no opt-out forms, re-checks; section 7: control and next step; BRIEF-20 static adaptation/cta",
+      "visual_subject": "cta",
+      "scene": "S11",
+      "time_state": "after",
+      "performance": {},
+      "required": true,
+      "optional": false,
+      "duration_budget_s": 1.9,
+      "label_requirements": []
+     }
+    ]
+   },
+   "concept_ref": "C01",
+   "formula": "PAS",
+   "formula_status": "implemented",
+   "parent_id": null,
+   "changed": {
+    "hook": [
+     "HOW TO GET RID OF SPAM CALLS",
+     "Uncomfortable truth about why blocking spam calls is pointless"
+    ]
+   },
+   "locked": [
+    "persona",
+    "style",
+    "scene",
+    "emotion",
+    "format",
+    "ratio",
+    "archetype",
+    "text_density",
+    "text_side",
+    "framing",
+    "vibe",
+    "brand",
+    "formula",
+    "model"
+   ],
+   "vary": "hook",
+   "kind": "variation",
+   "prompt_rev": 2,
+   "disclosure": "omit",
+   "refs": [
+    {
+     "id": "R110",
+     "role": "layout",
+     "path": "assets/refs/R110.png",
+     "sha256": "2f58204d9c7d9ff9f4a6513c679497b44195d236c248ce5eb9cc86b83594e6e7"
+    },
+    {
+     "id": "R156",
+     "role": "style",
+     "path": "assets/refs/R156.jpg",
+     "sha256": "d7271d9d45c1d26d49a2ace3238f0ee775649b8c0aab446933ab7f32b555c182"
+    }
+   ],
+   "index": 1,
+   "id": "AIF_052_v1_1x1",
+   "concept": "AIF_052",
+   "prompt": "HERO: An adult woman in her mid-60s with an average build, shoulder-length silver-gray hair, reading glasses and a casual cardigan, no celebrity likeness, looking tired with a knowing expression, with a patient, self-aware posture, during a morning of repeated unwanted calls. ENVIRONMENT: a lived-in kitchen at the breakfast table beneath the window over the sink, with soft morning light touching the chair back and a warmer reflection from the wooden counter across the breakfast place; the moment: the hero has just answered another unknown call; props: black glass phone held at the ear, white ceramic coffee mug, linen napkin beside a toast plate; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use a candid smartphone photo, natural window light, slight grain and realistic skin, with no studio look. COMPOSITION: 1:1 frame. Copy the layout of Image 1: the position and size of the person, the container that holds the text (card, plate, panel or bubble), the button, the empty space and the reading order. Place the TEXT OVERLAY strings inside that container where Image 1 has its text; keep safe margins of at least 8%. TEXT OVERLAY: on the overlay only, render exactly these strings and nothing else, headline: \"Uncomfortable truth about why blocking spam calls is pointless\"; subheadline: \"Blocking hides one caller. Unwanted calls can still arrive. People-search sites may list personal details. We file removal requests for you.\"; small rounded button: \"Check your email free.\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: bold sans-serif headline, high contrast against the background, clear hierarchy from headline to subheadline to button, text never over the face. QUALITY: a polished paid social ad, not a generic poster; one clear focal point; every overlay string readable on a phone screen at feed size. REFERENCE IMAGES: Image 1 is a LAYOUT reference: follow its composition, element placement, spacing and visual hierarchy only. Do not copy its text, logos, brand marks, people or product. Image 2 is a STYLE reference: match its color palette, lighting, rendering and typographic feel only. Do not copy its text, logos, layout details or people. NEGATIVES: no logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names. no readable text anywhere except the TEXT OVERLAY strings: papers, documents, screens, phones, calendars, signs and labels in the scene stay blank, blurred or abstract; never invent names, phone numbers, emails, addresses, dates or prices; no repeated words; no text over hands, faces or busy high-detail areas.",
+   "signal": "promising",
+   "model": "chatgpt_imagegen",
+   "params": {},
+   "model_reason": "override",
+   "est_credits": 0,
+   "risk_flags": [],
+   "reroll": false,
+   "same_prompt": false,
+   "experiment": "hook-1",
+   "base_ref": "AIF_051_v1_1x1",
+   "batch_id": "AIF-20261006-007",
+   "job_id": "92a40287-3b3e-4b1d-bae6-19f0017d390c",
+   "status": "completed",
+   "url": "chatgpt://generated/92a40287-3b3e-4b1d-bae6-19f0017d390c",
+   "error": null,
+   "local_path": "img/AIF_052_v1_1x1.png",
+   "verdict": null,
+   "never_submitted": false,
+   "verdict_job": null,
+   "verdict_at": null,
+   "executor": "chatgpt_codex",
+   "billing": "chatgpt_subscription",
+   "native_size": [
+    1254,
+    1254
+   ],
+   "session_id": "01a11284-3278-7ff0-a38d-0d8e8ecc14fe",
+   "low_res": false,
+   "native_path": "img/AIF_052_v1_1x1.png",
+   "ingested_at": "2026-10-06T21:44:12+03:00",
+   "image": {
+    "width": 1254,
+    "height": 1254,
+    "ratio": "1:1",
+    "ratio_ok": true,
+    "bytes": 2077031,
+    "verified": true,
+    "check": "png-full"
+   },
+   "text_check": {
+    "status": "pass",
+    "issues": [],
+    "ocr_lines": [
+     "Uncomfortable truth",
+     "about why blocking",
+     "spam calls is pointless",
+     "Blocking hides one caller. Unwanted calls can",
+     "still arrive. People-search sites may list personal",
+     "details. We file removal requests for you.",
+     "Check your email free."
+    ],
+    "visible_policy_version": "forbidden-visible-v3:965792bccf4c3b24486c93bf5e406608ff52a36ca580b270735fe89a9ad64772",
+    "checked_at": "2026-10-06T21:44:24+03:00",
+    "engine": "windows.media.ocr en-US"
+   },
+   "critic": {
+    "transcript": [
+     "Uncomfortable truth",
+     "about why blocking",
+     "spam calls is pointless",
+     "Blocking hides one caller. Unwanted calls can",
+     "still arrive. People-search sites may list personal",
+     "details. We file removal requests for you.",
+     "Check your email free."
+    ],
+    "extra_text": [],
+    "scores": {
+     "hook_thumbnail": 4,
+     "single_focus": 3,
+     "anatomy": 5,
+     "kept": 2,
+     "meaning_match": 4,
+     "native_ad": 3,
+     "offer_clarity": 3
+    },
+    "fix_ru": "Вернуть круглую вставку с бытовой сценой звонка и крупный нижний заголовок, чтобы сохранить заданную композицию референса.",
+    "text_exact": true,
+    "recommended": false,
+    "status": "hard_defect",
+    "rank_score": 17,
+    "forbidden_text": [],
+    "checked_at": "2026-10-06T21:45:07+03:00",
+    "id": "AIF_052_v1_1x1",
+    "image_sha256": "551a947a2944842a14e1a1c89a2fe7d94db6f2af507d0c8e093fec99f9f91579",
+    "request_sha256": "bd2ab2b6554bcf3bbc77e5650f3d3cd1902f6b17e178c0d9c0d9312edd4d7c82",
+    "bet_sha256": "c413ca0ed3c43a142e68e0f553afdcab782c44aefbaca494c34142870bda51ee",
+    "review_version": 2
+   }
+  },
+  "AIF_053_v1_1x1": {
+   "angle": "spam_calls",
+   "hook": "Getting spam calls? Check if your info was exposed",
+   "persona": "woman_55",
+   "style": "iphone_ugc",
+   "scene": "S11",
+   "emotion": "tired_knowing",
+   "format": "character_text",
+   "ratio": "1:1",
+   "archetype": "peer",
+   "text_density": null,
+   "text_side": null,
+   "framing": null,
+   "vibe": null,
+   "brand": "off",
+   "hook_id": "H001",
+   "copy": {
+    "hook": "Getting spam calls? Check if your info was exposed",
+    "labels": [],
+    "cta": "Check your email free.",
+    "sub": "Blocking hides one caller. Unwanted calls can still arrive. People-search sites may list personal details. We file removal requests for you."
+   },
+   "awareness": "PA",
+   "scene_source": "concept",
+   "emotion_source": "concept",
+   "effective_snapshot": {
+    "archetype": "peer",
+    "text_density": null,
+    "text_side": null,
+    "framing": null,
+    "vibe": null,
+    "brand": "off",
+    "angle": "spam_calls",
+    "format": "character_text",
+    "hook": "Getting spam calls? Check if your info was exposed",
+    "persona": "woman_55",
+    "style": "iphone_ugc",
+    "scene": "S11",
+    "emotion": "tired_knowing",
+    "ratio": "1:1",
+    "formula": "PAS",
+    "prompt_rev": 2,
+    "disclosure": "omit",
+    "refs": [
+     {
+      "id": "R110",
+      "role": "layout",
+      "path": "assets/refs/R110.png",
+      "sha256": "2f58204d9c7d9ff9f4a6513c679497b44195d236c248ce5eb9cc86b83594e6e7"
+     },
+     {
+      "id": "R156",
+      "role": "style",
+      "path": "assets/refs/R156.jpg",
+      "sha256": "d7271d9d45c1d26d49a2ace3238f0ee775649b8c0aab446933ab7f32b555c182"
+     }
+    ],
+    "medium": "photo",
+    "hook_id": "H001",
+    "scene_source": "concept",
+    "emotion_source": "concept",
+    "awareness": "PA",
+    "copy": {
+     "hook": "Getting spam calls? Check if your info was exposed",
+     "labels": [],
+     "cta": "Check your email free.",
+     "sub": "Blocking hides one caller. Unwanted calls can still arrive. People-search sites may list personal details. We file removal requests for you."
+    },
+    "_static_formula": true,
+    "formula_ast": [
+     {
+      "id": "hook",
+      "semantic_role": "hook",
+      "line_ids": [
+       "hook"
+      ],
+      "text": "Getting spam calls? Check if your info was exposed",
+      "source": "dossier:A1/video-adaptation/hook",
+      "visual_subject": "presenter",
+      "scene": "S11",
+      "time_state": "before",
+      "performance": {},
+      "required": true,
+      "optional": false,
+      "duration_budget_s": 3.8,
+      "label_requirements": []
+     },
+     {
+      "id": "problem",
+      "semantic_role": "problem",
+      "line_ids": [
+       "problem"
+      ],
+      "text": "Blocking hides one caller.",
+      "source": "concept:C01/static; DOSSIER section 9: removal requests, no opt-out forms, re-checks; section 7: control and next step; BRIEF-20 static adaptation/problem",
+      "visual_subject": "blocking",
+      "scene": "S11",
+      "time_state": "before",
+      "performance": {},
+      "required": true,
+      "optional": false,
+      "duration_budget_s": 1.9,
+      "label_requirements": []
+     },
+     {
+      "id": "pain",
+      "semantic_role": "pain",
+      "line_ids": [
+       "pain"
+      ],
+      "text": "Unwanted calls can still arrive.",
+      "source": "concept:C01/static; DOSSIER section 9: removal requests, no opt-out forms, re-checks; section 7: control and next step; BRIEF-20 static adaptation/pain",
+      "visual_subject": "unwanted_call",
+      "scene": "S11",
+      "time_state": "before",
+      "performance": {},
+      "required": true,
+      "optional": false,
+      "duration_budget_s": 2.7,
+      "label_requirements": []
+     },
+     {
+      "id": "mechanism",
+      "semantic_role": "mechanism",
+      "line_ids": [
+       "mechanism"
+      ],
+      "text": "People-search sites may list personal details.",
+      "source": "concept:C01/static; DOSSIER section 9: removal requests, no opt-out forms, re-checks; section 7: control and next step; BRIEF-20 static adaptation/mechanism",
+      "visual_subject": "listings",
+      "scene": "S11",
+      "time_state": "before",
+      "performance": {},
+      "required": true,
+      "optional": false,
+      "duration_budget_s": 4.2,
+      "label_requirements": []
+     },
+     {
+      "id": "offer",
+      "semantic_role": "offer",
+      "line_ids": [
+       "offer"
+      ],
+      "text": "We file removal requests for you.",
+      "source": "concept:C01/static; DOSSIER section 9: removal requests, no opt-out forms, re-checks; section 7: control and next step; BRIEF-20 static adaptation/offer",
+      "visual_subject": "requests",
+      "scene": "S11",
+      "time_state": "after",
+      "performance": {},
+      "required": true,
+      "optional": false,
+      "duration_budget_s": 6.5,
+      "label_requirements": []
+     },
+     {
+      "id": "cta",
+      "semantic_role": "cta",
+      "line_ids": [
+       "cta"
+      ],
+      "text": "Check your email free.",
+      "source": "concept:C01/static; DOSSIER section 9: removal requests, no opt-out forms, re-checks; section 7: control and next step; BRIEF-20 static adaptation/cta",
+      "visual_subject": "cta",
+      "scene": "S11",
+      "time_state": "after",
+      "performance": {},
+      "required": true,
+      "optional": false,
+      "duration_budget_s": 1.9,
+      "label_requirements": []
+     }
+    ]
+   },
+   "concept_ref": "C01",
+   "formula": "PAS",
+   "formula_status": "implemented",
+   "parent_id": null,
+   "changed": {
+    "hook": [
+     "HOW TO GET RID OF SPAM CALLS",
+     "Getting spam calls? Check if your info was exposed"
+    ]
+   },
+   "locked": [
+    "persona",
+    "style",
+    "scene",
+    "emotion",
+    "format",
+    "ratio",
+    "archetype",
+    "text_density",
+    "text_side",
+    "framing",
+    "vibe",
+    "brand",
+    "formula",
+    "model"
+   ],
+   "vary": "hook",
+   "kind": "variation",
+   "prompt_rev": 2,
+   "disclosure": "omit",
+   "refs": [
+    {
+     "id": "R110",
+     "role": "layout",
+     "path": "assets/refs/R110.png",
+     "sha256": "2f58204d9c7d9ff9f4a6513c679497b44195d236c248ce5eb9cc86b83594e6e7"
+    },
+    {
+     "id": "R156",
+     "role": "style",
+     "path": "assets/refs/R156.jpg",
+     "sha256": "d7271d9d45c1d26d49a2ace3238f0ee775649b8c0aab446933ab7f32b555c182"
+    }
+   ],
+   "index": 2,
+   "id": "AIF_053_v1_1x1",
+   "concept": "AIF_053",
+   "prompt": "HERO: An adult woman in her mid-60s with an average build, shoulder-length silver-gray hair, reading glasses and a casual cardigan, no celebrity likeness, looking tired with a knowing expression, with a patient, self-aware posture, during a morning of repeated unwanted calls. ENVIRONMENT: a lived-in kitchen at the breakfast table beneath the window over the sink, with soft morning light touching the chair back and a warmer reflection from the wooden counter across the breakfast place; the moment: the hero has just answered another unknown call; props: black glass phone held at the ear, white ceramic coffee mug, linen napkin beside a toast plate; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use a candid smartphone photo, natural window light, slight grain and realistic skin, with no studio look. COMPOSITION: 1:1 frame. Copy the layout of Image 1: the position and size of the person, the container that holds the text (card, plate, panel or bubble), the button, the empty space and the reading order. Place the TEXT OVERLAY strings inside that container where Image 1 has its text; keep safe margins of at least 8%. TEXT OVERLAY: on the overlay only, render exactly these strings and nothing else, headline: \"Getting spam calls? Check if your info was exposed\"; subheadline: \"Blocking hides one caller. Unwanted calls can still arrive. People-search sites may list personal details. We file removal requests for you.\"; small rounded button: \"Check your email free.\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: bold sans-serif headline, high contrast against the background, clear hierarchy from headline to subheadline to button, text never over the face. QUALITY: a polished paid social ad, not a generic poster; one clear focal point; every overlay string readable on a phone screen at feed size. REFERENCE IMAGES: Image 1 is a LAYOUT reference: follow its composition, element placement, spacing and visual hierarchy only. Do not copy its text, logos, brand marks, people or product. Image 2 is a STYLE reference: match its color palette, lighting, rendering and typographic feel only. Do not copy its text, logos, layout details or people. NEGATIVES: no logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names. no readable text anywhere except the TEXT OVERLAY strings: papers, documents, screens, phones, calendars, signs and labels in the scene stay blank, blurred or abstract; never invent names, phone numbers, emails, addresses, dates or prices; no repeated words; no text over hands, faces or busy high-detail areas.",
+   "signal": "test",
+   "model": "chatgpt_imagegen",
+   "params": {},
+   "model_reason": "override",
+   "est_credits": 0,
+   "risk_flags": [],
+   "reroll": false,
+   "same_prompt": false,
+   "experiment": "hook-2",
+   "base_ref": "AIF_051_v1_1x1",
+   "batch_id": "AIF-20261006-007",
+   "job_id": "5b83e2aa-e537-418e-88ca-8d3e33eb8d2c",
+   "status": "completed",
+   "url": "chatgpt://generated/5b83e2aa-e537-418e-88ca-8d3e33eb8d2c",
+   "error": null,
+   "local_path": "img/AIF_053_v1_1x1.png",
+   "verdict": null,
+   "never_submitted": false,
+   "verdict_job": null,
+   "verdict_at": null,
+   "executor": "chatgpt_codex",
+   "billing": "chatgpt_subscription",
+   "native_size": [
+    1254,
+    1254
+   ],
+   "session_id": "01a11285-5bce-7751-aafb-24f40ff7dbed",
+   "low_res": false,
+   "native_path": "img/AIF_053_v1_1x1.png",
+   "ingested_at": "2026-10-06T21:44:15+03:00",
+   "image": {
+    "width": 1254,
+    "height": 1254,
+    "ratio": "1:1",
+    "ratio_ok": true,
+    "bytes": 2080990,
+    "verified": true,
+    "check": "png-full"
+   },
+   "text_check": {
+    "status": "pass",
+    "issues": [],
+    "ocr_lines": [
+     "Getting spam calls?",
+     "Check if your info",
+     "was exposed",
+     "Blocking hides one caller. Unwanted calls can",
+     "still arrive. People-search sites may list personal",
+     "details. We file removal requests for you.",
+     "Check your email free."
+    ],
+    "visible_policy_version": "forbidden-visible-v3:965792bccf4c3b24486c93bf5e406608ff52a36ca580b270735fe89a9ad64772",
+    "checked_at": "2026-10-06T21:44:24+03:00",
+    "engine": "windows.media.ocr en-US"
+   },
+   "critic": {
+    "transcript": [
+     "Getting spam calls?",
+     "Check if your info",
+     "was exposed",
+     "Blocking hides one caller. Unwanted calls can",
+     "still arrive. People-search sites may list personal",
+     "details. We file removal requests for you.",
+     "Check your email free."
+    ],
+    "extra_text": [],
+    "scores": {
+     "hook_thumbnail": 5,
+     "single_focus": 4,
+     "anatomy": 5,
+     "kept": 3,
+     "meaning_match": 5,
+     "native_ad": 3,
+     "offer_clarity": 4
+    },
+    "fix_ru": "Вернуть круглую вставку с бытовой сценой звонка, сохранив крупный заголовок внизу: ключевой элемент композиции референса отсутствует.",
+    "text_exact": true,
+    "recommended": false,
+    "status": "hard_defect",
+    "rank_score": 21,
+    "forbidden_text": [],
+    "checked_at": "2026-10-06T21:45:27+03:00",
+    "id": "AIF_053_v1_1x1",
+    "image_sha256": "64c96e87fc379d9a3d0b842742d8de657a0b33e5d26c8af136d1af228d37ab9e",
+    "request_sha256": "7416f4bc5363d2df016e0619dccfc3a3aa53046308ad2125073ff3d9f5657c7e",
+    "bet_sha256": "c413ca0ed3c43a142e68e0f553afdcab782c44aefbaca494c34142870bda51ee",
+    "review_version": 2
+   }
+  },
+  "AIF_054_v1_1x1": {
+   "angle": "spam_calls",
+   "hook": "You blocked them. They called from a new number.",
+   "persona": "woman_55",
+   "style": "iphone_ugc",
+   "scene": "S11",
+   "emotion": "tired_knowing",
+   "format": "character_text",
+   "ratio": "1:1",
+   "archetype": "peer",
+   "text_density": null,
+   "text_side": null,
+   "framing": null,
+   "vibe": null,
+   "brand": "off",
+   "hook_id": "H067",
+   "copy": {
+    "hook": "You blocked them. They called from a new number.",
+    "labels": [],
+    "cta": "Check your email free.",
+    "sub": "Blocking hides one caller. Unwanted calls can still arrive. People-search sites may list personal details. We file removal requests for you."
+   },
+   "awareness": "PA",
+   "scene_source": "concept",
+   "emotion_source": "concept",
+   "effective_snapshot": {
+    "archetype": "peer",
+    "text_density": null,
+    "text_side": null,
+    "framing": null,
+    "vibe": null,
+    "brand": "off",
+    "angle": "spam_calls",
+    "format": "character_text",
+    "hook": "You blocked them. They called from a new number.",
+    "persona": "woman_55",
+    "style": "iphone_ugc",
+    "scene": "S11",
+    "emotion": "tired_knowing",
+    "ratio": "1:1",
+    "formula": "PAS",
+    "prompt_rev": 2,
+    "disclosure": "omit",
+    "refs": [
+     {
+      "id": "R110",
+      "role": "layout",
+      "path": "assets/refs/R110.png",
+      "sha256": "2f58204d9c7d9ff9f4a6513c679497b44195d236c248ce5eb9cc86b83594e6e7"
+     },
+     {
+      "id": "R156",
+      "role": "style",
+      "path": "assets/refs/R156.jpg",
+      "sha256": "d7271d9d45c1d26d49a2ace3238f0ee775649b8c0aab446933ab7f32b555c182"
+     }
+    ],
+    "medium": "photo",
+    "hook_id": "H067",
+    "scene_source": "concept",
+    "emotion_source": "concept",
+    "awareness": "PA",
+    "copy": {
+     "hook": "You blocked them. They called from a new number.",
+     "labels": [],
+     "cta": "Check your email free.",
+     "sub": "Blocking hides one caller. Unwanted calls can still arrive. People-search sites may list personal details. We file removal requests for you."
+    },
+    "_static_formula": true,
+    "formula_ast": [
+     {
+      "id": "hook",
+      "semantic_role": "hook",
+      "line_ids": [
+       "hook"
+      ],
+      "text": "You blocked them. They called from a new number.",
+      "source": "dossier:A1/video-adaptation/hook",
+      "visual_subject": "presenter",
+      "scene": "S11",
+      "time_state": "before",
+      "performance": {},
+      "required": true,
+      "optional": false,
+      "duration_budget_s": 3.8,
+      "label_requirements": []
+     },
+     {
+      "id": "problem",
+      "semantic_role": "problem",
+      "line_ids": [
+       "problem"
+      ],
+      "text": "Blocking hides one caller.",
+      "source": "concept:C01/static; DOSSIER section 9: removal requests, no opt-out forms, re-checks; section 7: control and next step; BRIEF-20 static adaptation/problem",
+      "visual_subject": "blocking",
+      "scene": "S11",
+      "time_state": "before",
+      "performance": {},
+      "required": true,
+      "optional": false,
+      "duration_budget_s": 1.9,
+      "label_requirements": []
+     },
+     {
+      "id": "pain",
+      "semantic_role": "pain",
+      "line_ids": [
+       "pain"
+      ],
+      "text": "Unwanted calls can still arrive.",
+      "source": "concept:C01/static; DOSSIER section 9: removal requests, no opt-out forms, re-checks; section 7: control and next step; BRIEF-20 static adaptation/pain",
+      "visual_subject": "unwanted_call",
+      "scene": "S11",
+      "time_state": "before",
+      "performance": {},
+      "required": true,
+      "optional": false,
+      "duration_budget_s": 2.7,
+      "label_requirements": []
+     },
+     {
+      "id": "mechanism",
+      "semantic_role": "mechanism",
+      "line_ids": [
+       "mechanism"
+      ],
+      "text": "People-search sites may list personal details.",
+      "source": "concept:C01/static; DOSSIER section 9: removal requests, no opt-out forms, re-checks; section 7: control and next step; BRIEF-20 static adaptation/mechanism",
+      "visual_subject": "listings",
+      "scene": "S11",
+      "time_state": "before",
+      "performance": {},
+      "required": true,
+      "optional": false,
+      "duration_budget_s": 4.2,
+      "label_requirements": []
+     },
+     {
+      "id": "offer",
+      "semantic_role": "offer",
+      "line_ids": [
+       "offer"
+      ],
+      "text": "We file removal requests for you.",
+      "source": "concept:C01/static; DOSSIER section 9: removal requests, no opt-out forms, re-checks; section 7: control and next step; BRIEF-20 static adaptation/offer",
+      "visual_subject": "requests",
+      "scene": "S11",
+      "time_state": "after",
+      "performance": {},
+      "required": true,
+      "optional": false,
+      "duration_budget_s": 6.5,
+      "label_requirements": []
+     },
+     {
+      "id": "cta",
+      "semantic_role": "cta",
+      "line_ids": [
+       "cta"
+      ],
+      "text": "Check your email free.",
+      "source": "concept:C01/static; DOSSIER section 9: removal requests, no opt-out forms, re-checks; section 7: control and next step; BRIEF-20 static adaptation/cta",
+      "visual_subject": "cta",
+      "scene": "S11",
+      "time_state": "after",
+      "performance": {},
+      "required": true,
+      "optional": false,
+      "duration_budget_s": 1.9,
+      "label_requirements": []
+     }
+    ]
+   },
+   "concept_ref": "C01",
+   "formula": "PAS",
+   "formula_status": "implemented",
+   "parent_id": null,
+   "changed": {
+    "hook": [
+     "HOW TO GET RID OF SPAM CALLS",
+     "You blocked them. They called from a new number."
+    ]
+   },
+   "locked": [
+    "persona",
+    "style",
+    "scene",
+    "emotion",
+    "format",
+    "ratio",
+    "archetype",
+    "text_density",
+    "text_side",
+    "framing",
+    "vibe",
+    "brand",
+    "formula",
+    "model"
+   ],
+   "vary": "hook",
+   "kind": "variation",
+   "prompt_rev": 2,
+   "disclosure": "omit",
+   "refs": [
+    {
+     "id": "R110",
+     "role": "layout",
+     "path": "assets/refs/R110.png",
+     "sha256": "2f58204d9c7d9ff9f4a6513c679497b44195d236c248ce5eb9cc86b83594e6e7"
+    },
+    {
+     "id": "R156",
+     "role": "style",
+     "path": "assets/refs/R156.jpg",
+     "sha256": "d7271d9d45c1d26d49a2ace3238f0ee775649b8c0aab446933ab7f32b555c182"
+    }
+   ],
+   "index": 3,
+   "id": "AIF_054_v1_1x1",
+   "concept": "AIF_054",
+   "prompt": "HERO: An adult woman in her mid-60s with an average build, shoulder-length silver-gray hair, reading glasses and a casual cardigan, no celebrity likeness, looking tired with a knowing expression, with a patient, self-aware posture, during a morning of repeated unwanted calls. ENVIRONMENT: a lived-in kitchen at the breakfast table beneath the window over the sink, with soft morning light touching the chair back and a warmer reflection from the wooden counter across the breakfast place; the moment: the hero has just answered another unknown call; props: black glass phone held at the ear, white ceramic coffee mug, linen napkin beside a toast plate; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use a candid smartphone photo, natural window light, slight grain and realistic skin, with no studio look. COMPOSITION: 1:1 frame. Copy the layout of Image 1: the position and size of the person, the container that holds the text (card, plate, panel or bubble), the button, the empty space and the reading order. Place the TEXT OVERLAY strings inside that container where Image 1 has its text; keep safe margins of at least 8%. TEXT OVERLAY: on the overlay only, render exactly these strings and nothing else, headline: \"You blocked them. They called from a new number.\"; subheadline: \"Blocking hides one caller. Unwanted calls can still arrive. People-search sites may list personal details. We file removal requests for you.\"; small rounded button: \"Check your email free.\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: bold sans-serif headline, high contrast against the background, clear hierarchy from headline to subheadline to button, text never over the face. QUALITY: a polished paid social ad, not a generic poster; one clear focal point; every overlay string readable on a phone screen at feed size. REFERENCE IMAGES: Image 1 is a LAYOUT reference: follow its composition, element placement, spacing and visual hierarchy only. Do not copy its text, logos, brand marks, people or product. Image 2 is a STYLE reference: match its color palette, lighting, rendering and typographic feel only. Do not copy its text, logos, layout details or people. NEGATIVES: no logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names. no readable text anywhere except the TEXT OVERLAY strings: papers, documents, screens, phones, calendars, signs and labels in the scene stay blank, blurred or abstract; never invent names, phone numbers, emails, addresses, dates or prices; no repeated words; no text over hands, faces or busy high-detail areas.",
+   "signal": "dossier",
+   "model": "chatgpt_imagegen",
+   "params": {},
+   "model_reason": "override",
+   "est_credits": 0,
+   "risk_flags": [],
+   "reroll": false,
+   "same_prompt": false,
+   "experiment": "hook-3",
+   "base_ref": "AIF_051_v1_1x1",
+   "batch_id": "AIF-20261006-007",
+   "job_id": "0c7ffc4f-2df9-4fbe-8169-3ba67251ba49",
+   "status": "completed",
+   "url": "chatgpt://generated/0c7ffc4f-2df9-4fbe-8169-3ba67251ba49",
+   "error": null,
+   "local_path": "img/AIF_054_v1_1x1.png",
+   "verdict": null,
+   "never_submitted": false,
+   "verdict_job": null,
+   "verdict_at": null,
+   "executor": "chatgpt_codex",
+   "billing": "chatgpt_subscription",
+   "native_size": [
+    1254,
+    1254
+   ],
+   "session_id": "01a11286-93be-7fd1-ba7a-6e5e5392b7c7",
+   "low_res": false,
+   "native_path": "img/AIF_054_v1_1x1.png",
+   "ingested_at": "2026-10-06T21:44:19+03:00",
+   "image": {
+    "width": 1254,
+    "height": 1254,
+    "ratio": "1:1",
+    "ratio_ok": true,
+    "bytes": 2068446,
+    "verified": true,
+    "check": "png-full"
+   },
+   "text_check": {
+    "status": "pass",
+    "issues": [],
+    "ocr_lines": [
+     "You blocked them,",
+     "They called from",
+     "a new number.",
+     "Blocking hides one caller. Unwanted calls can still",
+     "arrive. People-search sites may list personal details.",
+     "We file removal requests for you.",
+     "Check your email free."
+    ],
+    "visible_policy_version": "forbidden-visible-v3:965792bccf4c3b24486c93bf5e406608ff52a36ca580b270735fe89a9ad64772",
+    "checked_at": "2026-10-06T21:44:25+03:00",
+    "engine": "windows.media.ocr en-US"
+   },
+   "critic": {
+    "transcript": [
+     "You blocked them.",
+     "They called from",
+     "a new number.",
+     "Blocking hides one caller. Unwanted calls can still",
+     "arrive. People-search sites may list personal details.",
+     "We file removal requests for you.",
+     "Check your email free."
+    ],
+    "extra_text": [],
+    "scores": {
+     "hook_thumbnail": 5,
+     "single_focus": 4,
+     "anatomy": 5,
+     "kept": 3,
+     "meaning_match": 5,
+     "native_ad": 3,
+     "offer_clarity": 4
+    },
+    "fix_ru": "Вернуть круглую вставку с бытовой сценой звонка, сохранив крупный нижний заголовок: ключевая структура референса сейчас отсутствует.",
+    "text_exact": true,
+    "recommended": false,
+    "status": "hard_defect",
+    "rank_score": 21,
+    "forbidden_text": [],
+    "checked_at": "2026-10-06T21:45:48+03:00",
+    "id": "AIF_054_v1_1x1",
+    "image_sha256": "48c88459a0049d5f38211f445c0524259e1b6cb808a89dd9f037f18365d9eaae",
+    "request_sha256": "33238a4a237ed2e27e87e2f3ddcefbc112104fe6da0ad0116980ee20ec227d18",
+    "bet_sha256": "c413ca0ed3c43a142e68e0f553afdcab782c44aefbaca494c34142870bda51ee",
+    "review_version": 2
+   }
+  }
+ },
+ "next_concept": 55
+}

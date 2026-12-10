@@ -1,0 +1,640 @@
+[
+  {
+    "angle": "spam_calls",
+    "hook": "HOW TO GET RID OF SPAM CALLS",
+    "persona": "woman_55",
+    "style": "iphone_ugc",
+    "scene": "S11",
+    "emotion": "tired_knowing",
+    "format": "character_text",
+    "ratio": "1:1",
+    "hook_id": "H002",
+    "copy": {
+      "hook": "HOW TO GET RID OF SPAM CALLS",
+      "sub": "Blocking hides one caller. The lists they buy from still have the number. We ask those sites to take it down.",
+      "cta": "Take the free check",
+      "story": null,
+      "labels": [],
+      "awareness": "PA"
+    },
+    "awareness": "PA",
+    "scene_source": "concept",
+    "emotion_source": "concept",
+    "effective_snapshot": {
+      "angle": "spam_calls",
+      "format": "character_text",
+      "hook": "HOW TO GET RID OF SPAM CALLS",
+      "persona": "woman_55",
+      "style": "iphone_ugc",
+      "scene": "S11",
+      "emotion": "tired_knowing",
+      "ratio": "1:1",
+      "hook_id": "H002",
+      "scene_source": "concept",
+      "emotion_source": "concept",
+      "awareness": "PA",
+      "copy": {
+        "hook": "HOW TO GET RID OF SPAM CALLS",
+        "sub": "Blocking hides one caller. The lists they buy from still have the number. We ask those sites to take it down.",
+        "cta": "Take the free check",
+        "story": null,
+        "labels": [],
+        "awareness": "PA"
+      }
+    },
+    "concept_ref": "C01",
+    "formula": "PAS",
+    "formula_status": "intended",
+    "parent_id": null,
+    "changed": {},
+    "locked": [
+      "hook",
+      "persona",
+      "style",
+      "scene",
+      "emotion",
+      "format",
+      "ratio"
+    ],
+    "vary": null,
+    "kind": "base",
+    "index": 0,
+    "id": "AIF_031_v1_1x1",
+    "concept": "AIF_031",
+    "prompt": "HERO: An adult woman in her mid-60s with an average build, shoulder-length silver-gray hair, reading glasses and a casual cardigan, no celebrity likeness, looking tired with a knowing expression, with a patient, self-aware posture, during a morning of repeated unwanted calls. ENVIRONMENT: a lived-in kitchen at the breakfast table beneath the window over the sink, with soft morning light touching the chair back and a warmer reflection from the wooden counter across the breakfast place; the moment: the hero has just answered another unknown call; props: black glass phone held at the ear, white ceramic coffee mug, linen napkin beside a toast plate; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use a candid smartphone photo, natural window light, slight grain and realistic skin, with no studio look. COMPOSITION: 1:1 frame. Place the relatable adult portrait on one side and reserve clear negative space on the other for the headline and supporting copy. Keep all text and essential details within safe margins of at least 8% on every edge. Eye-level half-body shot, 35mm phone-camera feel; the seated hero has answered the call with the phone at the ear, free hand resting beside the mug. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: on the overlay only, render exactly these strings and nothing else, headline: \"HOW TO GET RID OF SPAM CALLS\"; subheadline: \"Blocking hides one caller. The lists they buy from still have the number. We ask those sites to take it down.\"; small rounded button: \"Take the free check\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: bold sans-serif headline, high contrast against the background, clear hierarchy from headline to subheadline to button, text never over the face. NEGATIVES: no logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names.",
+    "signal": "proven",
+    "model": "nano_banana_pro",
+    "params": {
+      "resolution": "1k"
+    },
+    "est_credits": 2,
+    "risk_flags": [],
+    "reroll": false,
+    "same_prompt": false
+  },
+  {
+    "angle": "spam_calls",
+    "hook": "3 years blocking spam calls like an idiot",
+    "persona": "woman_55",
+    "style": "iphone_ugc",
+    "scene": "S11",
+    "emotion": "tired_knowing",
+    "format": "character_text",
+    "ratio": "1:1",
+    "hook_id": "H004",
+    "copy": {
+      "hook": "3 years blocking spam calls like an idiot",
+      "sub": "Blocking hides one caller. The lists they buy from still have the number. We ask those sites to take it down.",
+      "cta": "Take the free check",
+      "story": null,
+      "labels": [],
+      "awareness": "PA"
+    },
+    "awareness": "PA",
+    "scene_source": "concept",
+    "emotion_source": "concept",
+    "effective_snapshot": {
+      "angle": "spam_calls",
+      "format": "character_text",
+      "hook": "3 years blocking spam calls like an idiot",
+      "persona": "woman_55",
+      "style": "iphone_ugc",
+      "scene": "S11",
+      "emotion": "tired_knowing",
+      "ratio": "1:1",
+      "hook_id": "H004",
+      "scene_source": "concept",
+      "emotion_source": "concept",
+      "awareness": "PA",
+      "copy": {
+        "hook": "3 years blocking spam calls like an idiot",
+        "sub": "Blocking hides one caller. The lists they buy from still have the number. We ask those sites to take it down.",
+        "cta": "Take the free check",
+        "story": null,
+        "labels": [],
+        "awareness": "PA"
+      }
+    },
+    "concept_ref": "C01",
+    "formula": "PAS",
+    "formula_status": "intended",
+    "parent_id": null,
+    "changed": {
+      "hook": [
+        "HOW TO GET RID OF SPAM CALLS",
+        "3 years blocking spam calls like an idiot"
+      ]
+    },
+    "locked": [
+      "persona",
+      "style",
+      "scene",
+      "emotion",
+      "format",
+      "ratio"
+    ],
+    "vary": "hook",
+    "kind": "variation",
+    "index": 1,
+    "id": "AIF_032_v1_1x1",
+    "concept": "AIF_032",
+    "prompt": "HERO: An adult woman in her mid-60s with an average build, shoulder-length silver-gray hair, reading glasses and a casual cardigan, no celebrity likeness, looking tired with a knowing expression, with a patient, self-aware posture, during a morning of repeated unwanted calls. ENVIRONMENT: a lived-in kitchen at the breakfast table beneath the window over the sink, with soft morning light touching the chair back and a warmer reflection from the wooden counter across the breakfast place; the moment: the hero has just answered another unknown call; props: black glass phone held at the ear, white ceramic coffee mug, linen napkin beside a toast plate; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use a candid smartphone photo, natural window light, slight grain and realistic skin, with no studio look. COMPOSITION: 1:1 frame. Place the relatable adult portrait on one side and reserve clear negative space on the other for the headline and supporting copy. Keep all text and essential details within safe margins of at least 8% on every edge. Eye-level half-body shot, 35mm phone-camera feel; the seated hero has answered the call with the phone at the ear, free hand resting beside the mug. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: on the overlay only, render exactly these strings and nothing else, headline: \"3 years blocking spam calls like an idiot\"; subheadline: \"Blocking hides one caller. The lists they buy from still have the number. We ask those sites to take it down.\"; small rounded button: \"Take the free check\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: bold sans-serif headline, high contrast against the background, clear hierarchy from headline to subheadline to button, text never over the face. NEGATIVES: no logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names.",
+    "signal": "proven",
+    "model": "nano_banana_pro",
+    "params": {
+      "resolution": "1k"
+    },
+    "est_credits": 2,
+    "risk_flags": [
+      "self_deprecating_tone"
+    ],
+    "reroll": false,
+    "same_prompt": false
+  },
+  {
+    "angle": "spam_calls",
+    "hook": "HOW TO GET RID OF SPAM CALLS",
+    "persona": "grandpa_68",
+    "style": "iphone_ugc",
+    "scene": "S11",
+    "emotion": "tired_knowing",
+    "format": "character_text",
+    "ratio": "1:1",
+    "hook_id": "H002",
+    "copy": {
+      "hook": "HOW TO GET RID OF SPAM CALLS",
+      "sub": "Blocking hides one caller. The lists they buy from still have the number. We ask those sites to take it down.",
+      "cta": "Take the free check",
+      "story": null,
+      "labels": [],
+      "awareness": "PA"
+    },
+    "awareness": "PA",
+    "scene_source": "concept",
+    "emotion_source": "concept",
+    "effective_snapshot": {
+      "angle": "spam_calls",
+      "format": "character_text",
+      "hook": "HOW TO GET RID OF SPAM CALLS",
+      "persona": "grandpa_68",
+      "style": "iphone_ugc",
+      "scene": "S11",
+      "emotion": "tired_knowing",
+      "ratio": "1:1",
+      "hook_id": "H002",
+      "scene_source": "concept",
+      "emotion_source": "concept",
+      "awareness": "PA",
+      "copy": {
+        "hook": "HOW TO GET RID OF SPAM CALLS",
+        "sub": "Blocking hides one caller. The lists they buy from still have the number. We ask those sites to take it down.",
+        "cta": "Take the free check",
+        "story": null,
+        "labels": [],
+        "awareness": "PA"
+      }
+    },
+    "concept_ref": "C01",
+    "formula": "PAS",
+    "formula_status": "intended",
+    "parent_id": null,
+    "changed": {},
+    "locked": [
+      "hook",
+      "persona",
+      "style",
+      "scene",
+      "emotion",
+      "format",
+      "ratio"
+    ],
+    "vary": null,
+    "kind": "base",
+    "index": 0,
+    "id": "AIF_033_v1_1x1",
+    "concept": "AIF_033",
+    "prompt": "HERO: An adult man aged 65–75 with a stocky build, thinning silver hair and a plaid shirt, no celebrity likeness, looking tired with a knowing expression, with a patient, self-aware posture, during a morning of repeated unwanted calls. ENVIRONMENT: a lived-in kitchen at the breakfast table beneath the window over the sink, with soft morning light touching the chair back and a warmer reflection from the wooden counter across the breakfast place; the moment: the hero has just answered another unknown call; props: black glass phone held at the ear, white ceramic coffee mug, linen napkin beside a toast plate; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use a candid smartphone photo, natural window light, slight grain and realistic skin, with no studio look. COMPOSITION: 1:1 frame. Place the relatable adult portrait on one side and reserve clear negative space on the other for the headline and supporting copy. Keep all text and essential details within safe margins of at least 8% on every edge. Eye-level half-body shot, 35mm phone-camera feel; the seated hero has answered the call with the phone at the ear, free hand resting beside the mug. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: on the overlay only, render exactly these strings and nothing else, headline: \"HOW TO GET RID OF SPAM CALLS\"; subheadline: \"Blocking hides one caller. The lists they buy from still have the number. We ask those sites to take it down.\"; small rounded button: \"Take the free check\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: bold sans-serif headline, high contrast against the background, clear hierarchy from headline to subheadline to button, text never over the face. NEGATIVES: no logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names.",
+    "signal": "proven",
+    "model": "nano_banana_pro",
+    "params": {
+      "resolution": "1k"
+    },
+    "est_credits": 2,
+    "risk_flags": [],
+    "reroll": false,
+    "same_prompt": false
+  },
+  {
+    "angle": "spam_calls",
+    "hook": "3 years blocking spam calls like an idiot",
+    "persona": "grandpa_68",
+    "style": "iphone_ugc",
+    "scene": "S11",
+    "emotion": "tired_knowing",
+    "format": "character_text",
+    "ratio": "1:1",
+    "hook_id": "H004",
+    "copy": {
+      "hook": "3 years blocking spam calls like an idiot",
+      "sub": "Blocking hides one caller. The lists they buy from still have the number. We ask those sites to take it down.",
+      "cta": "Take the free check",
+      "story": null,
+      "labels": [],
+      "awareness": "PA"
+    },
+    "awareness": "PA",
+    "scene_source": "concept",
+    "emotion_source": "concept",
+    "effective_snapshot": {
+      "angle": "spam_calls",
+      "format": "character_text",
+      "hook": "3 years blocking spam calls like an idiot",
+      "persona": "grandpa_68",
+      "style": "iphone_ugc",
+      "scene": "S11",
+      "emotion": "tired_knowing",
+      "ratio": "1:1",
+      "hook_id": "H004",
+      "scene_source": "concept",
+      "emotion_source": "concept",
+      "awareness": "PA",
+      "copy": {
+        "hook": "3 years blocking spam calls like an idiot",
+        "sub": "Blocking hides one caller. The lists they buy from still have the number. We ask those sites to take it down.",
+        "cta": "Take the free check",
+        "story": null,
+        "labels": [],
+        "awareness": "PA"
+      }
+    },
+    "concept_ref": "C01",
+    "formula": "PAS",
+    "formula_status": "intended",
+    "parent_id": null,
+    "changed": {
+      "hook": [
+        "HOW TO GET RID OF SPAM CALLS",
+        "3 years blocking spam calls like an idiot"
+      ]
+    },
+    "locked": [
+      "persona",
+      "style",
+      "scene",
+      "emotion",
+      "format",
+      "ratio"
+    ],
+    "vary": "hook",
+    "kind": "variation",
+    "index": 1,
+    "id": "AIF_034_v1_1x1",
+    "concept": "AIF_034",
+    "prompt": "HERO: An adult man aged 65–75 with a stocky build, thinning silver hair and a plaid shirt, no celebrity likeness, looking tired with a knowing expression, with a patient, self-aware posture, during a morning of repeated unwanted calls. ENVIRONMENT: a lived-in kitchen at the breakfast table beneath the window over the sink, with soft morning light touching the chair back and a warmer reflection from the wooden counter across the breakfast place; the moment: the hero has just answered another unknown call; props: black glass phone held at the ear, white ceramic coffee mug, linen napkin beside a toast plate; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use a candid smartphone photo, natural window light, slight grain and realistic skin, with no studio look. COMPOSITION: 1:1 frame. Place the relatable adult portrait on one side and reserve clear negative space on the other for the headline and supporting copy. Keep all text and essential details within safe margins of at least 8% on every edge. Eye-level half-body shot, 35mm phone-camera feel; the seated hero has answered the call with the phone at the ear, free hand resting beside the mug. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: on the overlay only, render exactly these strings and nothing else, headline: \"3 years blocking spam calls like an idiot\"; subheadline: \"Blocking hides one caller. The lists they buy from still have the number. We ask those sites to take it down.\"; small rounded button: \"Take the free check\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: bold sans-serif headline, high contrast against the background, clear hierarchy from headline to subheadline to button, text never over the face. NEGATIVES: no logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names.",
+    "signal": "proven",
+    "model": "nano_banana_pro",
+    "params": {
+      "resolution": "1k"
+    },
+    "est_credits": 2,
+    "risk_flags": [
+      "self_deprecating_tone"
+    ],
+    "reroll": false,
+    "same_prompt": false
+  },
+  {
+    "angle": "spam_calls",
+    "hook": "F*CK SPAM CALLS",
+    "persona": null,
+    "style": "screenshot_ui",
+    "scene": "S14",
+    "emotion": null,
+    "format": "alert_card",
+    "ratio": "1:1",
+    "hook_id": "H037",
+    "copy": {
+      "hook": "F*CK SPAM CALLS",
+      "sub": "Blocking hides one caller. We ask the sites that sell your number to take it down, and re-check every 30 days.",
+      "cta": "Take the free check",
+      "story": null,
+      "labels": [
+        "Illustrative example"
+      ],
+      "awareness": "PA"
+    },
+    "awareness": "PA",
+    "scene_source": "concept",
+    "emotion_source": null,
+    "effective_snapshot": {
+      "angle": "spam_calls",
+      "format": "alert_card",
+      "hook": "F*CK SPAM CALLS",
+      "persona": null,
+      "style": "screenshot_ui",
+      "scene": "S14",
+      "emotion": null,
+      "ratio": "1:1",
+      "hook_id": "H037",
+      "scene_source": "concept",
+      "emotion_source": null,
+      "awareness": "PA",
+      "copy": {
+        "hook": "F*CK SPAM CALLS",
+        "sub": "Blocking hides one caller. We ask the sites that sell your number to take it down, and re-check every 30 days.",
+        "cta": "Take the free check",
+        "story": null,
+        "labels": [
+          "Illustrative example"
+        ],
+        "awareness": "PA"
+      }
+    },
+    "concept_ref": "C02",
+    "formula": "PAS",
+    "formula_status": "intended",
+    "parent_id": null,
+    "changed": {},
+    "locked": [
+      "hook",
+      "persona",
+      "style",
+      "scene",
+      "emotion",
+      "format",
+      "ratio"
+    ],
+    "vary": null,
+    "kind": "base",
+    "index": 0,
+    "id": "AIF_035_v1_1x1",
+    "concept": "AIF_035",
+    "prompt": "HERO: no people; the message is the central subject of this alert card ad about spam calls. ENVIRONMENT: a plain solid colour notification area with generous empty space inside a large card, using clean rectangular shapes and a separate button beneath the supporting line; rendering: flat shapes, generic icons and solid colours; the moment: a static illustrative notification card about unwanted calls; props: flat notification card shape, dark button rectangle, plain backing rectangle; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use a flat UI mock with generic system fonts and high contrast, without real brand UI. COMPOSITION: 1:1 frame. Place one generic security alert card in the foreground on a plain dark or light background, without reproducing any real operating system or branded interface and without any portrait. Reserve negative space inside the card for the headline and supporting text, keeping safe margins of at least 8% on every edge. The card is clearly an advertisement illustration, not a real personal notification or scan result. Straight-on graphic close view; center one oversized headline on the flat notification card with one supporting line and one button beneath. Keep the card flat; no OS or brand look-alike. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: on the overlay only, render exactly these strings and nothing else, headline: \"F*CK SPAM CALLS\"; subheadline: \"Blocking hides one caller. We ask the sites that sell your number to take it down, and re-check every 30 days.\"; small rounded button: \"Take the free check\"; label: \"Illustrative example\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: bold sans-serif headline, high contrast against the background, clear hierarchy from headline to subheadline to button. NEGATIVES: no logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names.",
+    "signal": "winner",
+    "model": "gpt_image_2_5",
+    "params": {
+      "resolution": "1k",
+      "quality": "high"
+    },
+    "est_credits": 1.5,
+    "risk_flags": [
+      "profanity"
+    ],
+    "reroll": false,
+    "same_prompt": false
+  },
+  {
+    "angle": "spam_calls",
+    "hook": "Uncomfortable truth about why blocking spam calls is pointless",
+    "persona": null,
+    "style": "screenshot_ui",
+    "scene": "S14",
+    "emotion": null,
+    "format": "alert_card",
+    "ratio": "1:1",
+    "hook_id": "H020",
+    "copy": {
+      "hook": "Uncomfortable truth about why blocking spam calls is pointless",
+      "sub": "Blocking hides one caller. We ask the sites that sell your number to take it down, and re-check every 30 days.",
+      "cta": "Take the free check",
+      "story": null,
+      "labels": [
+        "Illustrative example"
+      ],
+      "awareness": "PA"
+    },
+    "awareness": "PA",
+    "scene_source": "concept",
+    "emotion_source": null,
+    "effective_snapshot": {
+      "angle": "spam_calls",
+      "format": "alert_card",
+      "hook": "Uncomfortable truth about why blocking spam calls is pointless",
+      "persona": null,
+      "style": "screenshot_ui",
+      "scene": "S14",
+      "emotion": null,
+      "ratio": "1:1",
+      "hook_id": "H020",
+      "scene_source": "concept",
+      "emotion_source": null,
+      "awareness": "PA",
+      "copy": {
+        "hook": "Uncomfortable truth about why blocking spam calls is pointless",
+        "sub": "Blocking hides one caller. We ask the sites that sell your number to take it down, and re-check every 30 days.",
+        "cta": "Take the free check",
+        "story": null,
+        "labels": [
+          "Illustrative example"
+        ],
+        "awareness": "PA"
+      }
+    },
+    "concept_ref": "C02",
+    "formula": "PAS",
+    "formula_status": "intended",
+    "parent_id": null,
+    "changed": {
+      "hook": [
+        "F*CK SPAM CALLS",
+        "Uncomfortable truth about why blocking spam calls is pointless"
+      ]
+    },
+    "locked": [
+      "persona",
+      "style",
+      "scene",
+      "emotion",
+      "format",
+      "ratio"
+    ],
+    "vary": "hook",
+    "kind": "variation",
+    "index": 1,
+    "id": "AIF_036_v1_1x1",
+    "concept": "AIF_036",
+    "prompt": "HERO: no people; the message is the central subject of this alert card ad about spam calls. ENVIRONMENT: a plain solid colour notification area with generous empty space inside a large card, using clean rectangular shapes and a separate button beneath the supporting line; rendering: flat shapes, generic icons and solid colours; the moment: a static illustrative notification card about unwanted calls; props: flat notification card shape, dark button rectangle, plain backing rectangle; SCREEN: no readable text on any screen. LIGHTING AND RENDER: Use a flat UI mock with generic system fonts and high contrast, without real brand UI. COMPOSITION: 1:1 frame. Place one generic security alert card in the foreground on a plain dark or light background, without reproducing any real operating system or branded interface and without any portrait. Reserve negative space inside the card for the headline and supporting text, keeping safe margins of at least 8% on every edge. The card is clearly an advertisement illustration, not a real personal notification or scan result. Straight-on graphic close view; center one oversized headline on the flat notification card with one supporting line and one button beneath. Keep the card flat; no OS or brand look-alike. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: on the overlay only, render exactly these strings and nothing else, headline: \"Uncomfortable truth about why blocking spam calls is pointless\"; subheadline: \"Blocking hides one caller. We ask the sites that sell your number to take it down, and re-check every 30 days.\"; small rounded button: \"Take the free check\"; label: \"Illustrative example\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: bold sans-serif headline, high contrast against the background, clear hierarchy from headline to subheadline to button. NEGATIVES: no logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names.",
+    "signal": "promising",
+    "model": "gpt_image_2_5",
+    "params": {
+      "resolution": "1k",
+      "quality": "high"
+    },
+    "est_credits": 1.5,
+    "risk_flags": [],
+    "reroll": false,
+    "same_prompt": false
+  },
+  {
+    "angle": "spam_calls",
+    "hook": "Blocking: one number at a time. Removal: at the source.",
+    "persona": null,
+    "style": "flat_illustration",
+    "scene": "S03",
+    "emotion": null,
+    "format": "before_after",
+    "ratio": "1:1",
+    "hook_id": "H108",
+    "copy": {
+      "hook": "Blocking: one number at a time. Removal: at the source.",
+      "sub": "Blocking hides one caller. We ask the sites that sell your number to take it down, and re-check every 30 days.",
+      "cta": "See your real result first",
+      "story": null,
+      "labels": [
+        "BLOCKING",
+        "SOURCE",
+        "Illustrative example",
+        "Removal requested"
+      ],
+      "awareness": "SA"
+    },
+    "awareness": "SA",
+    "scene_source": "concept",
+    "emotion_source": null,
+    "effective_snapshot": {
+      "angle": "spam_calls",
+      "format": "before_after",
+      "hook": "Blocking: one number at a time. Removal: at the source.",
+      "persona": null,
+      "style": "flat_illustration",
+      "scene": "S03",
+      "emotion": null,
+      "ratio": "1:1",
+      "hook_id": "H108",
+      "scene_source": "concept",
+      "emotion_source": null,
+      "awareness": "SA",
+      "copy": {
+        "hook": "Blocking: one number at a time. Removal: at the source.",
+        "sub": "Blocking hides one caller. We ask the sites that sell your number to take it down, and re-check every 30 days.",
+        "cta": "See your real result first",
+        "story": null,
+        "labels": [
+          "BLOCKING",
+          "SOURCE",
+          "Illustrative example",
+          "Removal requested"
+        ],
+        "awareness": "SA"
+      }
+    },
+    "concept_ref": "C10",
+    "formula": "contrast",
+    "formula_status": "intended",
+    "parent_id": null,
+    "changed": {},
+    "locked": [
+      "hook",
+      "persona",
+      "style",
+      "scene",
+      "emotion",
+      "format",
+      "ratio"
+    ],
+    "vary": null,
+    "kind": "base",
+    "index": 0,
+    "id": "AIF_037_v1_1x1",
+    "concept": "AIF_037",
+    "prompt": "HERO: no people; the message is the central subject of this before / after ad about spam calls. ENVIRONMENT: a simple home study with a side table beside a reading chair, drawn in broad solid colour blocks with a plain empty wall behind the paired objects; rendering: simple flat objects with solid colour fills; the moment: a generic phone call-log illustration with indistinct rows; props: phone rectangle with a generic caller icon, source listing card with indistinct detail lines, plain request envelope shape; SCREEN: any phone screen shows only the generic words 'Unknown' and nothing else readable. LIGHTING AND RENDER: Use a flat vector illustration with a friendly 3–4 colour palette and no photoreal rendering. COMPOSITION: 1:1 frame. Split the canvas into the two illustrative panels specified below; no portrait or real personal result. Left panel under 'BLOCKING': a crossed-out generic caller icon on a plain phone rectangle. Right panel under 'SOURCE': a flat source listing card with blurred personal details. The right panel has the illustrative stamp 'Removal requested'. Top-down close view of the paired objects; align the crossed-out caller icon at the left and the source request at the right. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: on the overlay only, render exactly these strings and nothing else, headline: \"Blocking: one number at a time. Removal: at the source.\"; subheadline: \"Blocking hides one caller. We ask the sites that sell your number to take it down, and re-check every 30 days.\"; small rounded button: \"See your real result first\"; label: \"BLOCKING\"; label: \"SOURCE\"; label: \"Illustrative example\"; label: \"Removal requested\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: bold sans-serif headline, high contrast against the background, clear hierarchy from headline to subheadline to button. NEGATIVES: no logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names.",
+    "signal": "dossier",
+    "model": "gpt_image_2_5",
+    "params": {
+      "resolution": "1k",
+      "quality": "high"
+    },
+    "est_credits": 1.5,
+    "risk_flags": [],
+    "reroll": false,
+    "same_prompt": false
+  },
+  {
+    "angle": "spam_calls",
+    "hook": "Old way: hang up. New way: the source.",
+    "persona": null,
+    "style": "flat_illustration",
+    "scene": "S03",
+    "emotion": null,
+    "format": "before_after",
+    "ratio": "1:1",
+    "hook_id": "H112",
+    "copy": {
+      "hook": "Old way: hang up. New way: the source.",
+      "sub": "Blocking hides one caller. We ask the sites that sell your number to take it down, and re-check every 30 days.",
+      "cta": "See your real result first",
+      "story": null,
+      "labels": [
+        "BLOCKING",
+        "SOURCE",
+        "Illustrative example",
+        "Removal requested"
+      ],
+      "awareness": "SA"
+    },
+    "awareness": "SA",
+    "scene_source": "concept",
+    "emotion_source": null,
+    "effective_snapshot": {
+      "angle": "spam_calls",
+      "format": "before_after",
+      "hook": "Old way: hang up. New way: the source.",
+      "persona": null,
+      "style": "flat_illustration",
+      "scene": "S03",
+      "emotion": null,
+      "ratio": "1:1",
+      "hook_id": "H112",
+      "scene_source": "concept",
+      "emotion_source": null,
+      "awareness": "SA",
+      "copy": {
+        "hook": "Old way: hang up. New way: the source.",
+        "sub": "Blocking hides one caller. We ask the sites that sell your number to take it down, and re-check every 30 days.",
+        "cta": "See your real result first",
+        "story": null,
+        "labels": [
+          "BLOCKING",
+          "SOURCE",
+          "Illustrative example",
+          "Removal requested"
+        ],
+        "awareness": "SA"
+      }
+    },
+    "concept_ref": "C10",
+    "formula": "contrast",
+    "formula_status": "intended",
+    "parent_id": null,
+    "changed": {
+      "hook": [
+        "Blocking: one number at a time. Removal: at the source.",
+        "Old way: hang up. New way: the source."
+      ]
+    },
+    "locked": [
+      "persona",
+      "style",
+      "scene",
+      "emotion",
+      "format",
+      "ratio"
+    ],
+    "vary": "hook",
+    "kind": "variation",
+    "index": 1,
+    "id": "AIF_038_v1_1x1",
+    "concept": "AIF_038",
+    "prompt": "HERO: no people; the message is the central subject of this before / after ad about spam calls. ENVIRONMENT: a simple home study with a side table beside a reading chair, drawn in broad solid colour blocks with a plain empty wall behind the paired objects; rendering: simple flat objects with solid colour fills; the moment: a generic phone call-log illustration with indistinct rows; props: phone rectangle with a generic caller icon, source listing card with indistinct detail lines, plain request envelope shape; SCREEN: any phone screen shows only the generic words 'Unknown' and nothing else readable. LIGHTING AND RENDER: Use a flat vector illustration with a friendly 3–4 colour palette and no photoreal rendering. COMPOSITION: 1:1 frame. Split the canvas into the two illustrative panels specified below; no portrait or real personal result. Left panel under 'BLOCKING': a crossed-out generic caller icon on a plain phone rectangle. Right panel under 'SOURCE': a flat source listing card with blurred personal details. The right panel has the illustrative stamp 'Removal requested'. Top-down close view of the paired objects; align the crossed-out caller icon at the left and the source request at the right. Leave explicit negative space for the text and keep safe margins of at least 8%. TEXT OVERLAY: on the overlay only, render exactly these strings and nothing else, headline: \"Old way: hang up. New way: the source.\"; subheadline: \"Blocking hides one caller. We ask the sites that sell your number to take it down, and re-check every 30 days.\"; small rounded button: \"See your real result first\"; label: \"BLOCKING\"; label: \"SOURCE\"; label: \"Illustrative example\"; label: \"Removal requested\". Render the text exactly as written, correct spelling, no extra words. TYPOGRAPHY: bold sans-serif headline, high contrast against the background, clear hierarchy from headline to subheadline to button. NEGATIVES: no logos, no watermarks, no brand UI, no real app screenshots, no celebrity likeness, no children's faces, no distorted hands, no extra fingers, no gibberish text, no misspelled words, no brand names.",
+    "signal": "dossier",
+    "model": "gpt_image_2_5",
+    "params": {
+      "resolution": "1k",
+      "quality": "high"
+    },
+    "est_credits": 1.5,
+    "risk_flags": [],
+    "reroll": false,
+    "same_prompt": false
+  }
+]

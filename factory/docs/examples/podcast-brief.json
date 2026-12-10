@@ -1,0 +1,22 @@
+{
+ "format": "podcast",
+ "setting": "warm_studio",
+ "model": "kling3_0",
+ "ratio": "9:16",
+ "delivery": "natural",
+ "direction": "SP",
+ "title": "Spam calls: why blocking fails",
+ "people": {
+  "A": {"look": "a man of about 58 with short gray hair, a trimmed gray beard and a navy crewneck sweater over a white T-shirt"},
+  "B": {"look": "a woman of about 62 with short silver hair, thin dark-framed glasses and a rust-colored knit cardigan over a dark top"}
+ },
+ "turns": [
+  {"speaker": "A", "text": "Why do the spam calls never stop?", "emotion": "tired, curious", "role": "hook"},
+  {"speaker": "B", "text": "Because blocking never touches the lists. Your number may be on sites that sell it.", "emotion": "calm, sure", "reaction": "listens, raises his eyebrows"},
+  {"speaker": "A", "text": "So what can you do about those lists?", "emotion": "curious"},
+  {"speaker": "B", "text": "You can ask each site to take it down, or PersProtect can file those requests for you.", "emotion": "warm", "reaction": "listens and nods"},
+  {"speaker": "A", "text": "Where do people start?", "emotion": "curious", "role": "cta"},
+  {"speaker": "B", "text": "With a free email check. About two minutes. No card.", "emotion": "warm, simple", "reaction": "smiles slightly", "role": "cta"}
+ ],
+ "copy_approval": null
+}

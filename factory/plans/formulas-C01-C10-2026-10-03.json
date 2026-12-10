@@ -1,0 +1,108 @@
+[
+ {
+  "concept": "C01",
+  "label": "C01-PAS",
+  "n": 1,
+  "ratios": [
+   "1:1"
+  ],
+  "change": {
+   "formula": "PAS",
+   "text_density": "explainer"
+  }
+ },
+ {
+  "concept": "C01",
+  "label": "C01-BAB",
+  "n": 1,
+  "ratios": [
+   "1:1"
+  ],
+  "change": {
+   "formula": "BAB",
+   "text_density": "explainer"
+  },
+  "base": "C01-PAS"
+ },
+ {
+  "concept": "C01",
+  "label": "C01-FAB",
+  "n": 1,
+  "ratios": [
+   "1:1"
+  ],
+  "change": {
+   "formula": "FAB",
+   "text_density": "explainer"
+  },
+  "base": "C01-PAS"
+ },
+ {
+  "concept": "C01",
+  "label": "C01-contrast",
+  "n": 1,
+  "ratios": [
+   "1:1"
+  ],
+  "change": {
+   "formula": "contrast",
+   "text_density": "explainer"
+  },
+  "base": "C01-PAS"
+ },
+ {
+  "concept": "C10",
+  "label": "C10-PAS",
+  "n": 1,
+  "ratios": [
+   "1:1"
+  ],
+  "change": {
+   "formula": "PAS",
+   "text_density": "explainer",
+   "format": "alert_card"
+  }
+ },
+ {
+  "concept": "C10",
+  "label": "C10-BAB",
+  "n": 1,
+  "ratios": [
+   "1:1"
+  ],
+  "change": {
+   "formula": "BAB",
+   "text_density": "explainer",
+   "format": "alert_card"
+  },
+  "base": "C10-PAS"
+ },
+ {
+  "concept": "C10",
+  "label": "C10-FAB",
+  "n": 1,
+  "ratios": [
+   "1:1"
+  ],
+  "change": {
+   "formula": "FAB",
+   "text_density": "explainer",
+   "format": "alert_card"
+  },
+  "base": "C10-PAS"
+ },
+ {
+  "concept": "C10",
+  "label": "C10-contrast",
+  "n": 1,
+  "ratios": [
+   "1:1"
+  ],
+  "change": {
+   "formula": "contrast",
+   "text_density": "explainer",
+   "format": "alert_card"
+  },
+  "base": "C10-PAS"
+ }
+]

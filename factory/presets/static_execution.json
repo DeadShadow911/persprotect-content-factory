@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "novelty_min": 1,
+  "min_pairwise_distance": 3,
+  "own_share": 0.7,
+  "verified_facts": {},
+  "text_layouts": {
+    "side_column": {
+      "id": "side_column",
+      "name_ru": "Боковая колонка",
+      "box": [
+        0.06,
+        0.12,
+        0.42,
+        0.64
+      ],
+      "decoration": "column"
+    },
+    "top_headline": {
+      "id": "top_headline",
+      "name_ru": "Заголовок сверху",
+      "box": [
+        0.07,
+        0.06,
+        0.86,
+        0.33
+      ],
+      "decoration": "top"
+    },
+    "bottom_band": {
+      "id": "bottom_band",
+      "name_ru": "Нижняя сплошная плашка",
+      "box": [
+        0.06,
+        0.51,
+        0.88,
+        0.31
+      ],
+      "decoration": "band"
+    },
+    "center_overlay": {
+      "id": "center_overlay",
+      "name_ru": "Текст по центру на затемнении",
+      "box": [
+        0.12,
+        0.3,
+        0.76,
+        0.43
+      ],
+      "decoration": "shade"
+    },
+    "title_card": {
+      "id": "title_card",
+      "name_ru": "Белая карточка поверх фото",
+      "box": [
+        0.12,
+        0.28,
+        0.76,
+        0.45
+      ],
+      "decoration": "card"
+    },
+    "highlight_strips": {
+      "id": "highlight_strips",
+      "name_ru": "Строки с маркером",
+      "box": [
+        0.07,
+        0.13,
+        0.82,
+        0.54
+      ],
+      "decoration": "marker"
+    },
+    "magazine_cover": {
+      "id": "magazine_cover",
+      "name_ru": "Журнальная обложка",
+      "box": [
+        0.06,
+        0.07,
+        0.88,
+        0.48
+      ],
+      "decoration": "cover"
+    },
+    "notes_frame": {
+      "id": "notes_frame",
+      "name_ru": "Рамка заметки",
+      "box": [
+        0.12,
+        0.12,
+        0.76,
+        0.68
+      ],
+      "decoration": "note"
+    },
+    "editorial_split": {
+      "id": "editorial_split",
+      "name_ru": "Фото и колонка статьи",
+      "box": [
+        0.52,
+        0.09,
+        0.42,
+        0.73
+      ],
+      "decoration": "editorial"
+    },
+    "letter": {
+      "id": "letter",
+      "name_ru": "Письмо абзацами",
+      "box": [
+        0.1,
+        0.11,
+        0.8,
+        0.7
+      ],
+      "decoration": "letter"
+    },
+    "timeline_list": {
+      "id": "timeline_list",
+      "name_ru": "Вертикальная последовательность",
+      "box": [
+        0.15,
+        0.12,
+        0.77,
+        0.66
+      ],
+      "decoration": "timeline"
+    },
+    "day_list": {
+      "id": "day_list",
+      "name_ru": "Карточки списка",
+      "box": [
+        0.1,
+        0.12,
+        0.8,
+        0.66
+      ],
+      "decoration": "list"
+    },
+    "two_column_compare": {
+      "id": "two_column_compare",
+      "name_ru": "Две колонки",
+      "box": [
+        0.07,
+        0.12,
+        0.86,
+        0.66
+      ],
+      "decoration": "compare"
+    },
+    "held_sign": {
+      "id": "held_sign",
+      "name_ru": "Табличка в руках",
+      "box": [
+        0.16,
+        0.42,
+        0.68,
+        0.38
+      ],
+      "decoration": "sign"
+    },
+    "inset_card": {
+      "id": "inset_card",
+      "name_ru": "Врезка-карточка",
+      "box": [
+        0.48,
+        0.32,
+        0.46,
+        0.49
+      ],
+      "decoration": "inset"
+    },
+    "circle_quiz": {
+      "id": "circle_quiz",
+      "name_ru": "Круглая врезка и вопрос",
+      "box": [
+        0.08,
+        0.47,
+        0.84,
+        0.35
+      ],
+      "decoration": "circle"
+    }
+  },
+  "typography": {
+    "sans": {
+      "id": "sans",
+      "name_ru": "Жирный гротеск",
+      "file": "Geist-Bold.ttf",
+      "license": "OFL.txt",
+      "css": "font-weight:700;",
+      "fallback": "sans"
+    },
+    "serif": {
+      "id": "serif",
+      "name_ru": "Редакционная антиква",
+      "file": "SourceSerif4-Regular.ttf",
+      "license": "SourceSerif4-OFL.txt",
+      "css": "font-weight:400;",
+      "fallback": "sans"
+    },
+    "mono": {
+      "id": "mono",
+      "name_ru": "Моноширинный чек",
+      "file": "IBMPlexMono-Regular.ttf",
+      "license": "IBMPlexMono-OFL.txt",
+      "css": "letter-spacing:.015em;",
+      "fallback": "sans"
+    },
+    "handwritten": {
+      "id": "handwritten",
+      "name_ru": "Рукописный",
+      "file": "PatrickHand-Regular.ttf",
+      "license": "PatrickHand-OFL.txt",
+      "css": "transform:rotate(-1deg);",
+      "fallback": "sans"
+    },
+    "meme_caps": {
+      "id": "meme_caps",
+      "name_ru": "Мем, капс с обводкой",
+      "file": "Oswald-Regular.ttf",
+      "license": "Oswald-OFL.txt",
+      "css": "text-transform:uppercase;font-weight:700;letter-spacing:.02em;",
+      "fallback": "sans"
+    },
+    "condensed": {
+      "id": "condensed",
+      "name_ru": "Узкий капс",
+      "file": "BarlowCondensed-Bold.ttf",
+      "license": "BarlowCondensed-OFL.txt",
+      "css": "text-transform:uppercase;letter-spacing:-.025em;",
+      "fallback": "sans"
+    },
+    "slab": {
+      "id": "slab",
+      "name_ru": "Брусковая антиква",
+      "file": "ZillaSlab-SemiBold.ttf",
+      "license": "ZillaSlab-OFL.txt",
+      "css": "font-weight:600;",
+      "fallback": "sans"
+    },
+    "outlined": {
+      "id": "outlined",
+      "name_ru": "Контурный гротеск",
+      "file": "Geist-Bold.ttf",
+      "license": "OFL.txt",
+      "css": "-webkit-text-stroke:1px currentColor;letter-spacing:.025em;",
+      "fallback": "sans"
+    }
+  }
+}

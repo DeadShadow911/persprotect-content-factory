@@ -1,0 +1,256 @@
+{
+ "schema": "persprotect.meaning-cases/v1",
+ "note": "Примеры «это хорошо, это плохо и почему». Завод читает их при разборе нового образца. who: кто сказал; never_invent: слова Никиты только дословно из транскрипта 05.11.",
+ "cases": [
+  {
+   "id": "goodrx_cover",
+   "verdict": "bad",
+   "who": "Никита",
+   "lines": "стр. 12–18, 22",
+   "ref": {
+    "image": "img/goodrx_ref.jpg",
+    "text": "Now Trending · DOES INSURANCE COVER GLP-1S? · Learn what GLP-1s are and how to pay less for them. · SEE HOW TO SAVE"
+   },
+   "ours": {
+    "image": "img/goodrx_SP.jpg",
+    "text": "Spam calls · HOW TO GET RID OF SPAM CALLS · Stop blocking. We go after the sites that sell numbers. · START THE FREE CHECK"
+   },
+   "quote": "Ты просто взял обложку",
+   "why": "У образца вопрос, которым рынок живёт прямо сейчас. У нас на его месте общая фраза: плашка Now Trending стала названием направления, новость пропала.",
+   "defects": [
+    "cover_only",
+    "lost_heat"
+   ],
+   "fix": "Найти наш горячий вопрос месяца: настоящий ли звонок от «Medicare»."
+  },
+  {
+   "id": "cat_ref",
+   "verdict": "good",
+   "who": "Никита",
+   "lines": "стр. 26",
+   "ref": {
+    "image": "img/cat_ref.jpg",
+    "text": "Me, looking at my competitors launching way ahead of me because they outsourced while I insisted on doing it myself"
+   },
+   "quote": "он существует не просто так",
+   "why": "Кот косится так же, как человек косится на конкурента. Картинка и есть конец шутки. Одно признание, ничего про продукт.",
+   "defects": [],
+   "fix": ""
+  },
+  {
+   "id": "cat_ours",
+   "verdict": "bad",
+   "who": "Никита",
+   "lines": "стр. 28",
+   "ref": {
+    "image": "img/cat_ref.jpg",
+    "text": "Me, looking at my competitors launching way ahead of me because they outsourced while I insisted on doing it myself"
+   },
+   "ours": {
+    "image": "img/cat_SP.jpg",
+    "text": "Me, when the same unknown caller rings again during dinner · We ask the sellers to take it down. · Start with a free email check"
+   },
+   "quote": "люди, те, которые смотрят Instagram, Facebook, TikTok",
+   "why": "К одной шутке приклеили две фразы про продукт. Признания нет: звонок за ужином просто раздражает, а у образца стыдная мысль про себя.",
+   "defects": [
+    "overload",
+    "glued_offer"
+   ],
+   "fix": "Оставить одну строку-признание. Оффер убрать в квиз."
+  },
+  {
+   "id": "motion_score",
+   "verdict": "bad",
+   "who": "Никита",
+   "lines": "стр. 40",
+   "ref": {
+    "image": "img/motion_ref.jpg",
+    "text": "Bet you can't score above a 7 · What's your creative strategy score? · Take the quiz"
+   },
+   "ours": {
+    "image": "img/motion_SP.jpg",
+    "text": "Bet you can't guess why they keep calling · What's your spam score? · Case file: Email Found, Password Leaked"
+   },
+   "quote": "платформа, она не осмысливает референсы, которые она берёт",
+   "why": "У Motion настоящий тест со счётом, и он задевает гордость профессионала. У нас счёта нет: человек его не получит. Карточка «Leaked» утверждает то, чего мы про него не знаем.",
+   "defects": [
+    "false_promise",
+    "cover_only"
+   ],
+   "fix": "Взять настоящий вопрос из квиза: True or false: it's legal to sell your phone number online."
+  },
+  {
+   "id": "simplisafe_ref",
+   "verdict": "good",
+   "who": "Никита",
+   "lines": "стр. 44",
+   "ref": {
+    "image": "img/simplisafe_ref.jpg",
+    "text": "STOP CRIME BEFORE IT STARTS · Smart AI spots potential threats. Live U.S. based agents deter them."
+   },
+   "quote": "Всё классно ложится",
+   "why": "Сильная проблема. Продукт стоит прямо между половинами фразы: звонок на двери и есть то, что останавливает.",
+   "defects": [],
+   "fix": ""
+  },
+  {
+   "id": "simplisafe_ours",
+   "verdict": "bad",
+   "who": "Никита",
+   "lines": "стр. 44, 48",
+   "ref": {
+    "image": "img/simplisafe_ref.jpg",
+    "text": "STOP CRIME BEFORE IT STARTS · Smart AI spots potential threats. Live U.S. based agents deter them."
+   },
+   "ours": {
+    "image": "img/simplisafe_SP.jpg",
+    "text": "STOP BLOCKING · GO TO THE SOURCE · New numbers keep coming. Sites may keep selling yours. · TODAY / THIS WEEK / NEXT WEEKS"
+   },
+   "quote": "всё напикано",
+   "why": "Непонятно, кого перестать блокировать и какой источник. Трубка на стене дома ничего не значит: у образца звонок на двери был защитой, а у нас просто предмет на том же месте. Настоящая близость этого образца — дом и адрес, то есть направление Брокеры.",
+   "defects": [
+    "unclear_words",
+    "overload",
+    "prop_no_reason",
+    "forced_direction"
+   ],
+   "fix": "Перенести на Брокеры: дом, номер на доме, кто может узнать адрес."
+  },
+  {
+   "id": "policygenius_season",
+   "verdict": "ok",
+   "who": "Никита",
+   "lines": "стр. 54",
+   "ref": {
+    "image": "img/policygenius_ref.jpg",
+    "text": "Before spooky season starts, check life insurance off your list."
+   },
+   "quote": "надо, наверное, скорее всего, чуть домозговывать",
+   "why": "Близкая дата и отложенное дело. Дата не про продукт, это повод сделать сейчас.",
+   "defects": [],
+   "fix": ""
+  },
+  {
+   "id": "pick_up",
+   "verdict": "better",
+   "who": "Никита",
+   "lines": "стр. 54–58",
+   "ref": {
+    "image": "img/policygenius_ref.jpg",
+    "text": "Before spooky season starts, check life insurance off your list."
+   },
+   "ours": {
+    "image": "img/policygenius_SC.jpg",
+    "text": "Before you pick up, see what they already know. · Scam callers often buy details from lists. Knowing your name proves nothing."
+   },
+   "quote": "Точно по смыслу что-то ближе",
+   "why": "Конкретный момент (сейчас возьму трубку) и одна новая мысль: знание имени ничего не доказывает. Образец уже с рынка, поэтому смысл легче перенести.",
+   "defects": [],
+   "fix": "Убрать среднюю фразу, оставить одну мысль."
+  },
+  {
+   "id": "manual_core",
+   "verdict": "bad",
+   "who": "Claude",
+   "lines": "образец хвалил Никита, стр. 62; наш креатив он не разбирал",
+   "ref": {
+    "image": "img/manual_ref.jpg",
+    "text": "1 in 5 men don't realise they're losing hair · Knowing the signs early can lead to better results. · Prevent and reverse hair loss"
+   },
+   "ours": {
+    "image": "img/manual_SP.jpg",
+    "text": "Many people don't realize their number may be for sale · Knowing what's exposed can help. · Blocking can't keep up. We go after the lists. Start with a free email check"
+   },
+   "quote": "",
+   "why": "Цифра и пять фигурок были всем образцом: человек считает, не он ли этот пятый. Проверка запрещала цифры, завод поставил «Many people», и смотреть стало незачем.",
+   "defects": [
+    "dead_core",
+    "glued_offer",
+    "same_line"
+   ],
+   "fix": "Настоящая цифра: 1 in 5 Americans get a scam text every day (Pew, 2025)."
+  },
+  {
+   "id": "goodrx_second_question",
+   "verdict": "bad",
+   "who": "Max",
+   "lines": "чат 05.11",
+   "ref": {
+    "image": "img/goodrx_ref.jpg",
+    "text": "Now Trending · DOES INSURANCE COVER GLP-1S? · Learn what GLP-1s are and how to pay less for them. · SEE HOW TO SAVE"
+   },
+   "ours": {
+    "image": "crj/goodrx_trending_SC_a.jpg",
+    "text": "IS THAT \"MEDICARE\" CALL REAL? · Real Medicare reps won't call out of the blue for your numbers. So who has yours? · See what leaked"
+   },
+   "quote": "у меня не мэчится до конца все, что находится на креативе",
+   "why": "Заголовок нормальный, но вторая строка задаёт новый вопрос вместо ответа, и кнопка от него не следует.",
+   "defects": [
+    "no_short_answer",
+    "glued_offer"
+   ],
+   "fix": "Вопрос, краткий ответ, кнопка в квиз: IS THAT \"MEDICARE\" CALL FAKE? Probably. Real reps won't call out of the blue for your numbers. Кнопка: Why me?"
+  },
+  {
+   "id": "max_t4",
+   "verdict": "bad",
+   "who": "Max",
+   "lines": "страница оценок 06.11, B3 t4: смысл 2 из 10",
+   "ref": {
+    "image": "state/etalon/ww_thread/sample.png",
+    "text": "@jessica_markers: Why am I getting so many spam calls and texts? · @brian_tech23: Your information may have leaked in a data breach. I ran a free scan…"
+   },
+   "ours": {
+    "image": "C:/Users/Max/ai-stack/nexpanse/outputs/meaning-loop-2026-11-06/rate/img/ww_thread_t4.jpg",
+    "text": "Real comment · Reddit, UK · a text used their name · I'm quite concerned they have my phone number and legal name. · PersProtect · our answer · Leaks can hold names and numbers. See what leaked with your email. · See what leaked"
+   },
+   "quote": "Не понятно у кого номер телефона и полное имя (плохо развёрнута ситуация)",
+   "why": "Ситуация не развёрнута: из крупного текста не ясно, кто «they», чей номер и что случилось — объяснение спрятано в мелкой подписи. Настоящая цитата без контекста — обрывок",
+   "defects": [
+    "unclear_words",
+    "abstract_words"
+   ],
+   "fix": "Момент крупным текстом, без «they» без опоры: «A scam text used my full name.» Потом PersProtect по имени и итог: «PersProtect showed the leaks that had it.» (досье §27)"
+  },
+  {
+   "id": "max_s4",
+   "verdict": "bad",
+   "who": "Max",
+   "lines": "страница оценок 06.11, B3 s4: смысл 2 из 10",
+   "ref": {
+    "image": "state/etalon/ww_selfie/sample.png",
+    "text": "things I learned · about spam calls · as a retiree who blocked hundreds of numbers"
+   },
+   "ours": {
+    "image": "C:/Users/Max/ai-stack/nexpanse/outputs/meaning-loop-2026-11-06/rate/img/ww_selfie_s4.jpg",
+    "text": "I blocked number after number · My number was in a leak · Checking my email showed it"
+   },
+   "quote": "Вообще не понял, я бы лучше написал что Я блокировал номер за номером а нужно было просто пройти квиз от PersProtect чтобы звонки прекратились",
+   "why": "Три строки не складываются в одну историю: беда есть, а шага продукта по имени и итога для человека нет. Max сам написал форму: беда → шаг с PersProtect → что изменилось",
+   "defects": [
+    "unclear_words"
+   ],
+   "fix": "Целая история (§27): «I blocked number after number / PersProtect showed where mine leaked / Now I know how spam callers got it». «Звонки прекратились» — только для США (PR05); вне США удаления нет (PR11)"
+  },
+  {
+   "id": "max_n4",
+   "verdict": "bad",
+   "who": "Max",
+   "lines": "страница оценок 06.11, B3 n4: смысл 5 из 10",
+   "ref": {
+    "image": "state/etalon/ww_insider/sample.png",
+    "text": "Nobody tells you that your leaked phone number is why you get 20 spam calls a day."
+   },
+   "ours": {
+    "image": "C:/Users/Max/ai-stack/nexpanse/outputs/meaning-loop-2026-11-06/rate/img/ww_insider_n4.jpg",
+    "text": "Nobody tells you daily spam calls can start with one old leak. · Your number may sit in a leak with your email. · See what leaked"
+   },
+   "quote": "Очень много текста",
+   "why": "22 слова крупного текста: мысль верная, но читать некогда",
+   "defects": [
+    "overload"
+   ],
+   "fix": "До 12 слов крупного текста, больше 18 — никогда: «Nobody tells you: spam calls often start with one leak.»"
+  }
+ ]
+}

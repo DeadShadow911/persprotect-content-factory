@@ -1,0 +1,9 @@
+{
+ "images_per_week": 300,
+ "images_per_bet": 4,
+ "critic": true,
+ "strategist_model": null,
+ "critic_model": null,
+ "strategist_effort": "high",
+ "critic_effort": "medium"
+}

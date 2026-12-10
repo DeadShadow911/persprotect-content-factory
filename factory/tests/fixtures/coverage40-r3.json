@@ -1,0 +1,4138 @@
+{
+ "version": 1,
+ "scoring": "implemented=1; partial=0.5; missing=decided_out=0; denominator=all",
+ "items": [
+  {
+   "id": "L0.1",
+   "audit_id": "0.1",
+   "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:4",
+   "title_ru": "Контекст-файл продукта (marketing dossier) как якорь всех генераций",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "research context",
+     "research objections",
+     "cp context"
+    ],
+    "presets": [
+     "presets/angles.json",
+     "presets/hooks.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_static_profile_axes_are_in_generated_prompts"
+    ],
+    "functions": [
+     "explore.plan"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Новый explore и CP: досье/банк/путь покупки в контексте каждого шага",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_static_profile_axes_are_in_generated_prompts",
+     "function": "explore.plan",
+     "assertion": "self.assertTrue(all((i['research']['source_sha256'] == plan['research_context']['source_sha256'] for i in items)))",
+     "observes": "items",
+     "requirement": "Контекст-файл продукта (marketing dossier) как якорь всех генераций"
+    }
+   ]
+  },
+  {
+   "id": "L0.2",
+   "audit_id": "0.2",
+   "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:70",
+   "title_ru": "Голос клиента (Reddit, отзывы, VoC-фразы)",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "research context",
+     "research objections",
+     "cp context"
+    ],
+    "presets": [
+     "presets/angles.json",
+     "presets/hooks.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_static_profile_axes_are_in_generated_prompts"
+    ],
+    "functions": [
+     "explore.plan"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Новый explore и CP: досье/банк/путь покупки в контексте каждого шага",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_static_profile_axes_are_in_generated_prompts",
+     "function": "explore.plan",
+     "assertion": "self.assertTrue(plan['research_context']['voc'])",
+     "observes": "plan['research_context']['voc']",
+     "requirement": "Голос клиента (Reddit, отзывы, VoC-фразы)"
+    }
+   ]
+  },
+  {
+   "id": "L0.3",
+   "audit_id": "0.3",
+   "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:80",
+   "title_ru": "«So What?»-цепочка feature→эмоция, JTBD, «что люди покупают»",
+   "status": "partial",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [
+     "presets/guardrails.json"
+    ],
+    "tests": [
+     "factory.tests.test_lessons_research.Research.test_4c_so_what_advisory_no_ad_copy_creation"
+    ]
+   },
+   "default_in_mass": false,
+   "decision": "4C/So What и банковские feature/benefit роли работают; отдельная проверенная JTBD→эмоция цепочка отсутствует."
+  },
+  {
+   "id": "L0.4",
+   "audit_id": "0.4",
+   "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:267",
+   "title_ru": "Персоны с болями и ситуационными моментами",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [
+     "presets/angles.json",
+     "presets/hooks.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_persona_situation_is_used_without_a_scene_override",
+     "factory.tests.test_fix39_acceptance.Acceptance.test_persona_cast_and_bank_metadata_reach_planning"
+    ],
+    "functions": [
+     "prompt_builder.build_prompt",
+     "factory.plan_items"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Существующий производственный путь: plan/pack",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_persona_situation_is_used_without_a_scene_override",
+     "function": "prompt_builder.build_prompt",
+     "assertion": "self.assertIn(person['situations'][sum(map(ord, hook)) % len(person['situations'])], prompt)",
+     "observes": "prompt",
+     "requirement": "Персоны с болями и ситуационными моментами"
+    },
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_persona_cast_and_bank_metadata_reach_planning",
+     "function": "factory.plan_items",
+     "assertion": "self.assertIn('during a morning of repeated unwanted calls', item['prompt'])",
+     "observes": "item['prompt']",
+     "requirement": "Персоны с болями и ситуационными моментами"
+    }
+   ]
+  },
+  {
+   "id": "L0.5",
+   "audit_id": "0.5",
+   "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:283",
+   "title_ru": "Transformation map before→after",
+   "status": "partial",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [
+     "presets/angles.json",
+     "presets/hooks.json"
+    ],
+    "tests": [
+     "factory.tests.test_static_formula.StaticFormulaTests.test_story_and_illustrative_panel_reading_order"
+    ],
+    "functions": [
+     "factory.plan_items"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Существующий производственный путь: plan/pack",
+   "evidence": [
+    {
+     "test": "factory.tests.test_static_formula.StaticFormulaTests.test_story_and_illustrative_panel_reading_order",
+     "function": "factory.plan_items",
+     "assertion": "self.assertEqual(item['copy']['panel_labels'], [b['text'] for b in ast[1:3]])",
+     "observes": "item['copy']['panel_labels']",
+     "requirement": "Transformation map before→after"
+    }
+   ],
+   "decision": "REVIEW-40-r3: ?????????????? ???????????; ????????? ??? ? ??????????? ?????????????? ????? ??????????."
+  },
+  {
+   "id": "L0.6",
+   "audit_id": "0.6",
+   "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:323",
+   "title_ru": "Путь trigger-to-purchase",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "research context",
+     "research objections",
+     "cp context"
+    ],
+    "presets": [
+     "presets/angles.json",
+     "presets/hooks.json"
+    ],
+    "tests": [
+     "factory.tests.test_lessons_research.Research.test_dossier_context_objections_and_journey_are_sourced"
+    ],
+    "functions": [
+     "lesson_research.journey"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Новый explore и CP: досье/банк/путь покупки в контексте каждого шага",
+   "evidence": [
+    {
+     "test": "factory.tests.test_lessons_research.Research.test_dossier_context_objections_and_journey_are_sourced",
+     "function": "lesson_research.journey",
+     "assertion": "self.assertEqual(list(bet['trigger_to_purchase']), ['trigger', 'first_action', 'comparison', 'proof', 'purchase', 'friction'])",
+     "observes": "bet['trigger_to_purchase']",
+     "requirement": "Путь trigger-to-purchase"
+    }
+   ]
+  },
+  {
+   "id": "L0.7",
+   "audit_id": "0.7",
+   "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:177",
+   "title_ru": "Конкуренты + рекламные библиотеки",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [
+     "presets/angles.json",
+     "presets/hooks.json"
+    ],
+    "tests": [
+     "factory.tests.test_brief37.CPTests.test_import_offline_mislabel_dedup_and_metadata"
+    ],
+    "functions": [
+     "cp_library.library"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Существующий производственный путь: plan/pack",
+   "evidence": [
+    {
+     "test": "factory.tests.test_brief37.CPTests.test_import_offline_mislabel_dedup_and_metadata",
+     "function": "cp_library.library",
+     "assertion": "self.assertEqual(row['allowed_roles'], ['layout', 'style'])",
+     "observes": "row['allowed_roles']",
+     "requirement": "Конкуренты + рекламные библиотеки"
+    }
+   ]
+  },
+  {
+   "id": "L0.8",
+   "audit_id": "0.8",
+   "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:384",
+   "title_ru": "Уровни осознанности (Schwartz) → стратегия, подзаголовок, CTA",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24",
+     "plan --angle spam_calls --n 4 --awareness MA"
+    ],
+    "presets": [
+     "presets/angles.json",
+     "presets/visual_profiles.json"
+    ],
+    "tests": [
+     "factory.tests.test_lessons_research.Research.test_most_aware_and_research_applied_to_new_explore"
+    ],
+    "functions": [
+     "prompt_builder.make_copy"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Разведка: банковская осознанность, story-дуга и метафоры подходящих профилей",
+   "evidence": [
+    {
+     "test": "factory.tests.test_lessons_research.Research.test_most_aware_and_research_applied_to_new_explore",
+     "function": "prompt_builder.make_copy",
+     "assertion": "self.assertEqual(copy['cta'], p['angles']['spam_calls']['ma_cta'])",
+     "observes": "copy['cta']",
+     "requirement": "Уровни осознанности (Schwartz) → стратегия, подзаголовок, CTA"
+    }
+   ]
+  },
+  {
+   "id": "L0.9",
+   "audit_id": "0.9",
+   "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:1139",
+   "title_ru": "UVP / differentiation / возражения (acknowledge→reframe)",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "research context",
+     "research objections",
+     "cp context"
+    ],
+    "presets": [
+     "presets/angles.json",
+     "presets/hooks.json"
+    ],
+    "tests": [
+     "factory.tests.test_lessons_research.Research.test_dossier_context_objections_and_journey_are_sourced"
+    ],
+    "functions": [
+     "lesson_research.bank_objections"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Новый explore и CP: досье/банк/путь покупки в контексте каждого шага",
+   "evidence": [
+    {
+     "test": "factory.tests.test_lessons_research.Research.test_dossier_context_objections_and_journey_are_sourced",
+     "function": "lesson_research.bank_objections",
+     "assertion": "self.assertIn(pair['reframe'], p['angles'][pair['angle']].values())",
+     "observes": "pair['reframe']",
+     "requirement": "UVP / differentiation / возражения (acknowledge→reframe)"
+    }
+   ]
+  },
+  {
+   "id": "L0.10",
+   "audit_id": "0.10",
+   "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:44",
+   "title_ru": "Messaging strings (problem/solution/benefit/mechanism/proof)",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [
+     "presets/angles.json",
+     "presets/hooks.json"
+    ],
+    "tests": [
+     "factory.tests.test_static_formula.StaticFormulaTests.test_all_formulas_explainer_map_roles_to_lines_and_bullets"
+    ],
+    "functions": [
+     "factory.plan_items"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Существующий производственный путь: plan/pack",
+   "evidence": [
+    {
+     "test": "factory.tests.test_static_formula.StaticFormulaTests.test_all_formulas_explainer_map_roles_to_lines_and_bullets",
+     "function": "factory.plan_items",
+     "assertion": "self.assertEqual(len(item['copy']['explain']), 2)",
+     "observes": "item['copy']['explain']",
+     "requirement": "Messaging strings (problem/solution/benefit/mechanism/proof)"
+    }
+   ]
+  },
+  {
+   "id": "L0.11",
+   "audit_id": "0.11",
+   "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:589",
+   "title_ru": "Tone & voice + стоп-слова (game-changer, very, really, just…)",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [
+     "presets/angles.json",
+     "presets/hooks.json"
+    ],
+    "tests": [
+     "factory.tests.test_lint.LintTests.test_forbidden_words_and_boundaries"
+    ],
+    "functions": [
+     "lint.lint_item"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Существующий производственный путь: plan/pack",
+   "evidence": [
+    {
+     "test": "factory.tests.test_lint.LintTests.test_forbidden_words_and_boundaries",
+     "function": "lint.lint_item",
+     "assertion": "self.assertEqual(self.rules('REALLY a digital footprint')['forbidden_words'], 'block')",
+     "observes": "self.rules('REALLY a digital footprint')['forbidden_words']",
+     "requirement": "Tone & voice + стоп-слова (game-changer, very, really, just…)"
+    }
+   ]
+  },
+  {
+   "id": "L0.12",
+   "audit_id": "0.12",
+   "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:598",
+   "title_ru": "Психологические триггеры и стеки",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "research context",
+     "research objections",
+     "cp context"
+    ],
+    "presets": [
+     "presets/angles.json",
+     "presets/hooks.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_static_profile_axes_are_in_generated_prompts"
+    ],
+    "functions": [
+     "explore.plan"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Новый explore и CP: досье/банк/путь покупки в контексте каждого шага",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_static_profile_axes_are_in_generated_prompts",
+     "function": "explore.plan",
+     "assertion": "self.assertTrue(plan['research_context']['triggers'])",
+     "observes": "plan['research_context']['triggers']",
+     "requirement": "Психологические триггеры и стеки"
+    }
+   ]
+  },
+  {
+   "id": "L0.13",
+   "audit_id": "0.13",
+   "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:648",
+   "title_ru": "12–25 маркетинговых углов (тип/персона/осознанность/формула)",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "research context",
+     "research objections",
+     "cp context"
+    ],
+    "presets": [
+     "presets/angles.json",
+     "presets/hooks.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_static_profile_axes_are_in_generated_prompts"
+    ],
+    "functions": [
+     "explore.plan"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Новый explore и CP: досье/банк/путь покупки в контексте каждого шага",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_static_profile_axes_are_in_generated_prompts",
+     "function": "explore.plan",
+     "assertion": "self.assertEqual(len(plan['research_context']['angles']), 24)",
+     "observes": "plan['research_context']['angles']",
+     "requirement": "12–25 маркетинговых углов (тип/персона/осознанность/формула)"
+    }
+   ]
+  },
+  {
+   "id": "L0.14",
+   "audit_id": "0.14",
+   "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:693",
+   "title_ru": "Банк хуков 40–80 по типам, 3–10 слов, с тегом осознанности",
+   "status": "partial",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [
+     "presets/angles.json",
+     "presets/hooks.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_persona_cast_and_bank_metadata_reach_planning"
+    ],
+    "functions": [
+     "factory.plan_items"
+    ]
+   },
+   "default_in_mass": false,
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_persona_cast_and_bank_metadata_reach_planning",
+     "function": "factory.plan_items",
+     "assertion": "self.assertEqual(item['hook_id'], next((h['id'] for h in p['hooks'] if h['text'] == item['hook'])))",
+     "observes": "item['hook_id']",
+     "requirement": "Банк хуков 40–80 по типам, 3–10 слов, с тегом осознанности"
+    }
+   ],
+   "decision": "Банк и выбор существующих хуков работают. Отдельный банк 40–80 коротких хуков с обязательным тегом осознанности не проверен: в общем банке 172 строки, часть без awareness."
+  },
+  {
+   "id": "L0.15",
+   "audit_id": "0.15",
+   "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:843",
+   "title_ru": "Эмоциональные сюжеты/дуги (Guilt→Pride…)",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24",
+     "plan --angle spam_calls --n 4 --awareness MA"
+    ],
+    "presets": [
+     "presets/angles.json",
+     "presets/visual_profiles.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39.Fix39.test_story_arc_nonempty_and_recommendation_is_executed"
+    ],
+    "functions": [
+     "explore.plan"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Разведка: банковская осознанность, story-дуга и метафоры подходящих профилей",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39.Fix39.test_story_arc_nonempty_and_recommendation_is_executed",
+     "function": "explore.plan",
+     "assertion": "self.assertTrue(stories)",
+     "observes": "stories",
+     "requirement": "Эмоциональные сюжеты/дуги (Guilt→Pride…)"
+    },
+    {
+     "test": "factory.tests.test_fix39.Fix39.test_story_arc_nonempty_and_recommendation_is_executed",
+     "function": "explore.plan",
+     "assertion": "self.assertTrue(all(('emotional arc' in i['prompt'] for i in stories)))",
+     "observes": "stories",
+     "requirement": "Эмоциональные сюжеты/дуги (Guilt→Pride…)"
+    }
+   ]
+  },
+  {
+   "id": "L0.16",
+   "audit_id": "0.16",
+   "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:894",
+   "title_ru": "Иерархия тестов: hook > angle > format > offer",
+   "status": "partial",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [
+     "presets/angles.json",
+     "presets/hooks.json"
+    ],
+    "tests": [
+     "factory.tests.test_brief37.CPTests.test_real_pack_oracle_one_axis_no_write"
+    ]
+   },
+   "default_in_mass": false,
+   "decision": "Одна ось исполняется в CP; полный приоритет hook→angle→format→offer не проверен отдельным тестом."
+  },
+  {
+   "id": "L0.17",
+   "audit_id": "0.17",
+   "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:905",
+   "title_ru": "Форматы под угол (text-heavy, before/after, screenshot, meme, infographic, UGC)",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "research context",
+     "research objections",
+     "cp context"
+    ],
+    "presets": [
+     "presets/angles.json",
+     "presets/hooks.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39.Fix39.test_story_arc_nonempty_and_recommendation_is_executed"
+    ],
+    "functions": [
+     "explore.plan"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Новый explore и CP: досье/банк/путь покупки в контексте каждого шага",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39.Fix39.test_story_arc_nonempty_and_recommendation_is_executed",
+     "function": "explore.plan",
+     "assertion": "self.assertNotEqual(a, b)",
+     "observes": "b",
+     "requirement": "Форматы под угол (text-heavy, before/after, screenshot, meme, infographic, UGC)"
+    }
+   ]
+  },
+  {
+   "id": "L0.18",
+   "audit_id": "0.18",
+   "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:928",
+   "title_ru": "Формулы PAS/BAB/HSO/FAB (+contrast)",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [
+     "presets/angles.json",
+     "presets/hooks.json"
+    ],
+    "tests": [
+     "factory.tests.test_static_formula.StaticFormulaTests.test_each_formula_in_character_alert_and_meme_formats"
+    ],
+    "functions": [
+     "factory.plan_items"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Существующий производственный путь: plan/pack",
+   "evidence": [
+    {
+     "test": "factory.tests.test_static_formula.StaticFormulaTests.test_each_formula_in_character_alert_and_meme_formats",
+     "function": "factory.plan_items",
+     "assertion": "self.assertEqual(roles, S.FORMULAS[formula])",
+     "observes": "roles",
+     "requirement": "Формулы PAS/BAB/HSO/FAB (+contrast)"
+    }
+   ]
+  },
+  {
+   "id": "L0.19",
+   "audit_id": "0.19",
+   "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:965",
+   "title_ru": "Визуальные метафоры",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24",
+     "plan --angle spam_calls --n 4 --awareness MA"
+    ],
+    "presets": [
+     "presets/angles.json",
+     "presets/visual_profiles.json"
+    ],
+    "tests": [
+     "factory.tests.test_lessons_research.Research.test_most_aware_and_research_applied_to_new_explore"
+    ],
+    "functions": [
+     "explore.plan"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Разведка: банковская осознанность, story-дуга и метафоры подходящих профилей",
+   "evidence": [
+    {
+     "test": "factory.tests.test_lessons_research.Research.test_most_aware_and_research_applied_to_new_explore",
+     "function": "explore.plan",
+     "assertion": "self.assertTrue(any((i['effective_snapshot'].get('research_direction', {}).get('metaphor') for i in plan['items'])))",
+     "observes": "plan['items']",
+     "requirement": "Визуальные метафоры"
+    }
+   ]
+  },
+  {
+   "id": "L0.20",
+   "audit_id": "0.20",
+   "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:84",
+   "title_ru": "Правило чисел/claims (только подтверждённые числа)",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [
+     "presets/angles.json",
+     "presets/hooks.json"
+    ],
+    "tests": [
+     "factory.tests.test_static_formula.StaticFormulaTests.test_guardrails_numbers_only_from_proof_and_free_only_cta"
+    ],
+    "functions": [
+     "factory.lint_items"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Существующий производственный путь: plan/pack",
+   "evidence": [
+    {
+     "test": "factory.tests.test_static_formula.StaticFormulaTests.test_guardrails_numbers_only_from_proof_and_free_only_cta",
+     "function": "factory.lint_items",
+     "assertion": "self.assertTrue(planner.lint_items([item], p, False)[1])",
+     "observes": "planner.lint_items([item], p, False)[1]",
+     "requirement": "Правило чисел/claims (только подтверждённые числа)"
+    }
+   ]
+  },
+  {
+   "id": "L0.21",
+   "audit_id": "0.21",
+   "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:1160",
+   "title_ru": "Quality bar 4C / «So What?»-тест / Meta-спеки primary text",
+   "status": "partial",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [
+     "presets/guardrails.json"
+    ],
+    "tests": [
+     "factory.tests.test_lessons_research.Research.test_4c_so_what_advisory_no_ad_copy_creation"
+    ],
+    "functions": [
+     "lesson_research.quality"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Новые explore-планы: 4C/So What предупреждения линтера",
+   "evidence": [
+    {
+     "test": "factory.tests.test_lessons_research.Research.test_4c_so_what_advisory_no_ad_copy_creation",
+     "function": "lesson_research.quality",
+     "assertion": "self.assertEqual(set(R.quality(copy)), {'clear', 'concise', 'compelling', 'credible', 'so_what'})",
+     "observes": "R.quality(copy)",
+     "requirement": "Quality bar 4C / «So What?»-тест / Meta-спеки primary text"
+    }
+   ],
+   "decision": "REVIEW-40-r3: ?????????????? ???????????; ????????? ??? ? ??????????? ?????????????? ????? ??????????."
+  },
+  {
+   "id": "L1.1",
+   "audit_id": "1.1",
+   "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:6",
+   "title_ru": "Шаблон «персонаж + текст»",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_static_profile_axes_are_in_generated_prompts"
+    ],
+    "functions": [
+     "explore.plan"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Существующий производственный путь: plan/pack",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_static_profile_axes_are_in_generated_prompts",
+     "function": "explore.plan",
+     "assertion": "self.assertTrue(any((i['format'] == 'character_text' and 'HERO:' in i['prompt'] and ('TEXT OVERLAY:' in i['prompt']) for i in items)))",
+     "observes": "items",
+     "requirement": "Шаблон «персонаж + текст»"
+    }
+   ]
+  },
+  {
+   "id": "L1.2",
+   "audit_id": "1.2",
+   "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:12",
+   "title_ru": "6 типов персонажа: идентификация/аспирация/эксперт/странный/не человек/стилизованный",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_static_profile_axes_are_in_generated_prompts"
+    ],
+    "functions": [
+     "explore.plan"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Существующий производственный путь: plan/pack",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_static_profile_axes_are_in_generated_prompts",
+     "function": "explore.plan",
+     "assertion": "self.assertTrue({'peer', 'expert', 'striking', 'object', 'stylized', 'aspirational'} <= {i['archetype'] for i in items})",
+     "observes": "items",
+     "requirement": "6 типов персонажа: идентификация/аспирация/эксперт/странный/не человек/стилизованный"
+    }
+   ]
+  },
+  {
+   "id": "L1.3",
+   "audit_id": "1.3",
+   "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:111",
+   "title_ru": "Способ 1: мета-промпт (8 вопросов) → один промпт с секциями HERO/ENV/LIGHT/COMPOSITION/TEXT/TYPOGRAPHY/NEGATIVES",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "studio quiz --file quiz.json"
+    ],
+    "presets": [],
+    "tests": [
+     "factory.tests.test_fix39_workflows.Workflows.test_studio_eight_questions_end_in_real_prompt"
+    ],
+    "functions": [
+     "lesson_quiz.static_step"
+    ]
+   },
+   "default_in_mass": false,
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_workflows.Workflows.test_studio_eight_questions_end_in_real_prompt",
+     "function": "lesson_quiz.static_step",
+     "assertion": "self.assertIn(section, result['item']['prompt'])",
+     "observes": "result['item']['prompt']",
+     "requirement": "Способ 1: мета-промпт (8 вопросов) → один промпт с секциями HERO/ENV/LIGHT/COMPOSITION/TEXT/TYPOGRAPHY/NEGATIVES"
+    }
+   ]
+  },
+  {
+   "id": "L1.4",
+   "audit_id": "1.4",
+   "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:121",
+   "title_ru": "Q1: референс раскладки (layout ref, «не копировать текст/лого»)",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "refs import-lessons --dry",
+     "plan --explore --n 24"
+    ],
+    "presets": [
+     "presets/refs_map.json"
+    ],
+    "tests": [
+     "factory.tests.test_lessons_statics.Statics.test_lesson_refs_capped_unique_compatible"
+    ],
+    "functions": [
+     "explore.plan"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "После импорта: refs подходящего формата, ≤50%, уникальные, layout/style",
+   "evidence": [
+    {
+     "test": "factory.tests.test_lessons_statics.Statics.test_lesson_refs_capped_unique_compatible",
+     "function": "explore.plan",
+     "assertion": "self.assertLessEqual(len(used), 12)",
+     "observes": "used",
+     "requirement": "Q1: референс раскладки (layout ref, «не копировать текст/лого»)"
+    },
+    {
+     "test": "factory.tests.test_lessons_statics.Statics.test_lesson_refs_capped_unique_compatible",
+     "function": "explore.plan",
+     "assertion": "self.assertTrue(all(('Do not copy its text, logos' in i['prompt'] for i in plan['items'] if i.get('refs'))))",
+     "observes": "plan['items']",
+     "requirement": "Q1: референс раскладки (layout ref, «не копировать текст/лого»)"
+    }
+   ]
+  },
+  {
+   "id": "L1.5",
+   "audit_id": "1.5",
+   "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:173",
+   "title_ru": "Иерархия hook → sub → объяснение 2–3 строки → буллеты 2–4 → CTA",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24 --model-route auto"
+    ],
+    "presets": [
+     "presets/styles.json",
+     "presets/visual_profiles.json",
+     "presets/model_routing.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_static_profile_axes_are_in_generated_prompts"
+    ],
+    "functions": [
+     "explore.plan"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Студийная разведка: профиль одежды/света/камеры/типографики, explainer и подсказка модели",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_static_profile_axes_are_in_generated_prompts",
+     "function": "explore.plan",
+     "assertion": "self.assertTrue(any(('benefit bullets' in i['prompt'] and len(i['copy'].get('bullets', [])) >= 2 for i in items)))",
+     "observes": "items",
+     "requirement": "Иерархия hook → sub → объяснение 2–3 строки → буллеты 2–4 → CTA"
+    }
+   ]
+  },
+  {
+   "id": "L1.6",
+   "audit_id": "1.6",
+   "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:181",
+   "title_ru": "Safe zones; текст не на лицах/руках/шумных зонах; «polished paid social ad, не постер»; без мелкого текста",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "critic --batch out/BATCH"
+    ],
+    "presets": [],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_static_profile_axes_are_in_generated_prompts"
+    ],
+    "functions": [
+     "explore.plan"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Hermes проверка разведки: advisory-критик с точным файлом; финальный verdict только человек",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_static_profile_axes_are_in_generated_prompts",
+     "function": "explore.plan",
+     "assertion": "self.assertTrue(all(('never on faces, hands' in i['prompt'] for i in items)))",
+     "observes": "items",
+     "requirement": "Safe zones; текст не на лицах/руках/шумных зонах; «polished paid social ad, не постер»; без мелкого текста"
+    }
+   ]
+  },
+  {
+   "id": "L1.7",
+   "audit_id": "1.7",
+   "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:143",
+   "title_ru": "Дисклеймер да/нет",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [],
+    "tests": [
+     "factory.tests.test_concepts.ProductionConceptTests.test_rev2_omit_all_concept_formats"
+    ],
+    "functions": [
+     "factory.plan_items"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Существующий производственный путь: plan/pack",
+   "evidence": [
+    {
+     "test": "factory.tests.test_concepts.ProductionConceptTests.test_rev2_omit_all_concept_formats",
+     "function": "factory.plan_items",
+     "assertion": "self.assertEqual(item['effective_snapshot']['disclosure'], 'omit')",
+     "observes": "item['effective_snapshot']['disclosure']",
+     "requirement": "Дисклеймер да/нет"
+    }
+   ]
+  },
+  {
+   "id": "L1.8",
+   "audit_id": "1.8",
+   "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:176",
+   "title_ru": "Typography notes (шрифт, иерархия, акценты)",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24 --model-route auto"
+    ],
+    "presets": [
+     "presets/styles.json",
+     "presets/visual_profiles.json",
+     "presets/model_routing.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_static_profile_axes_are_in_generated_prompts"
+    ],
+    "functions": [
+     "explore.plan"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Студийная разведка: профиль одежды/света/камеры/типографики, explainer и подсказка модели",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_static_profile_axes_are_in_generated_prompts",
+     "function": "explore.plan",
+     "assertion": "self.assertTrue(all((i['effective_snapshot']['exploration_profile']['typography'].rstrip('.') in i['prompt'] for i in items)))",
+     "observes": "items",
+     "requirement": "Typography notes (шрифт, иерархия, акценты)"
+    }
+   ]
+  },
+  {
+   "id": "L1.9",
+   "audit_id": "1.9",
+   "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:219",
+   "title_ru": "Способ 2: персонаж отдельно с negative space + текст в редакторе",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 8 --method compose",
+     "compose --from AIF_001_v1_9x16 --hooks 2",
+     "anim still --batch out/BATCH"
+    ],
+    "presets": [
+     "presets/visual_profiles.json"
+    ],
+    "tests": [
+     "factory.tests.test_lessons_statics.Statics.test_compose_background_is_textless_and_needs_approval"
+    ],
+    "functions": [
+     "lessons_static.compose"
+    ]
+   },
+   "default_in_mass": false,
+   "availability_note": "Исполняется по отдельному запросу/переключателю; в числитель default не включено.",
+   "evidence": [
+    {
+     "test": "factory.tests.test_lessons_statics.Statics.test_compose_background_is_textless_and_needs_approval",
+     "function": "lessons_static.compose",
+     "assertion": "self.assertEqual(len(result['items']), 4)",
+     "observes": "result['items']",
+     "requirement": "Способ 2: персонаж отдельно с negative space + текст в редакторе"
+    }
+   ]
+  },
+  {
+   "id": "L1.10",
+   "audit_id": "1.10",
+   "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:244",
+   "title_ru": "Где negative space: left/right/top/bottom, внутри сцены, без кропа",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 8 --method compose",
+     "compose --from AIF_001_v1_9x16 --hooks 2",
+     "anim still --batch out/BATCH"
+    ],
+    "presets": [
+     "presets/visual_profiles.json"
+    ],
+    "tests": [
+     "factory.tests.test_lessons_statics.Statics.test_compose_background_is_textless_and_needs_approval"
+    ],
+    "functions": [
+     "explore.plan"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Hermes способ 2: textless → approve → compose → anim still QA → свой verdict",
+   "evidence": [
+    {
+     "test": "factory.tests.test_lessons_statics.Statics.test_compose_background_is_textless_and_needs_approval",
+     "function": "explore.plan",
+     "assertion": "self.assertEqual(it['compose_roi'], it['effective_snapshot']['exploration_profile']['negative_space_roi'])",
+     "observes": "it['compose_roi']",
+     "requirement": "Где negative space: left/right/top/bottom, внутри сцены, без кропа"
+    }
+   ]
+  },
+  {
+   "id": "L1.11",
+   "audit_id": "1.11",
+   "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:235",
+   "title_ru": "Внешность: пол, возраст, лицо, телосложение",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_persona_cast_and_bank_metadata_reach_planning"
+    ],
+    "functions": [
+     "factory.plan_items"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Существующий производственный путь: plan/pack",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_persona_cast_and_bank_metadata_reach_planning",
+     "function": "factory.plan_items",
+     "assertion": "self.assertIn('mid-60s', item['prompt'])",
+     "observes": "item['prompt']",
+     "requirement": "Внешность: пол, возраст, лицо, телосложение"
+    }
+   ]
+  },
+  {
+   "id": "L1.12",
+   "audit_id": "1.12",
+   "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:236",
+   "title_ru": "Этничность / вайб",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [],
+    "tests": [
+     "factory.tests.test_brief11.LessonControlsTests.test_all_vibes_are_neutral_and_default_is_not_random"
+    ],
+    "functions": [
+     "factory.plan_items"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Существующий производственный путь: plan/pack",
+   "evidence": [
+    {
+     "test": "factory.tests.test_brief11.LessonControlsTests.test_all_vibes_are_neutral_and_default_is_not_random",
+     "function": "factory.plan_items",
+     "assertion": "self.assertIn(descriptor['prompt'], co.prompt_sections(item['prompt'])['HERO'])",
+     "observes": "item['prompt']",
+     "requirement": "Этничность / вайб"
+    }
+   ]
+  },
+  {
+   "id": "L1.13",
+   "audit_id": "1.13",
+   "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:237",
+   "title_ru": "Стиль одежды (casual/athletic/business/vintage/streetwear)",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24 --model-route auto"
+    ],
+    "presets": [
+     "presets/styles.json",
+     "presets/visual_profiles.json",
+     "presets/model_routing.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_static_profile_axes_are_in_generated_prompts"
+    ],
+    "functions": [
+     "explore.plan"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Студийная разведка: профиль одежды/света/камеры/типографики, explainer и подсказка модели",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_static_profile_axes_are_in_generated_prompts",
+     "function": "explore.plan",
+     "assertion": "self.assertTrue(all((i['effective_snapshot']['exploration_profile']['wardrobe_prompt'] in i['prompt'] for i in people)))",
+     "observes": "people",
+     "requirement": "Стиль одежды (casual/athletic/business/vintage/streetwear)"
+    }
+   ]
+  },
+  {
+   "id": "L1.14",
+   "audit_id": "1.14",
+   "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:238",
+   "title_ru": "Настроение / характер",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [],
+    "tests": [
+     "factory.tests.test_brief11.LessonControlsTests.test_every_new_axis_is_isolated_lint_clean_and_rendered"
+    ],
+    "functions": [
+     "factory.plan_items"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Существующий производственный путь: plan/pack",
+   "evidence": [
+    {
+     "test": "factory.tests.test_brief11.LessonControlsTests.test_every_new_axis_is_isolated_lint_clean_and_rendered",
+     "function": "factory.plan_items",
+     "assertion": "self.assertEqual(len(items), len({i['prompt'] for i in items}))",
+     "observes": "items",
+     "requirement": "Настроение / характер"
+    }
+   ]
+  },
+  {
+   "id": "L1.15",
+   "audit_id": "1.15",
+   "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:260",
+   "title_ru": "8 стилей изображения (studio, natural daylight, UGC, low-lit, flash, cinematic, editorial, vintage film)",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24 --model-route auto"
+    ],
+    "presets": [
+     "presets/styles.json",
+     "presets/visual_profiles.json",
+     "presets/model_routing.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_static_profile_axes_are_in_generated_prompts"
+    ],
+    "functions": [
+     "explore.plan"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Студийная разведка: профиль одежды/света/камеры/типографики, explainer и подсказка модели",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_static_profile_axes_are_in_generated_prompts",
+     "function": "explore.plan",
+     "assertion": "self.assertGreaterEqual(len({i['style'] for i in items}), 8)",
+     "observes": "items",
+     "requirement": "8 стилей изображения (studio, natural daylight, UGC, low-lit, flash, cinematic, editorial, vintage film)"
+    }
+   ]
+  },
+  {
+   "id": "L1.16",
+   "audit_id": "1.16",
+   "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:241",
+   "title_ru": "Свет и камера (smartphone/DSLR/film) как отдельный выбор",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24 --model-route auto"
+    ],
+    "presets": [
+     "presets/styles.json",
+     "presets/visual_profiles.json",
+     "presets/model_routing.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39.Fix39.test_camera_and_light_are_selectable_prompt_values"
+    ],
+    "functions": [
+     "explore.plan"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Студийная разведка: профиль одежды/света/камеры/типографики, explainer и подсказка модели",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39.Fix39.test_camera_and_light_are_selectable_prompt_values",
+     "function": "explore.plan",
+     "assertion": "self.assertTrue(all(('Light direction: soft studio light. Camera: film.' in i['prompt'] for i in a['items'])))",
+     "observes": "a['items']",
+     "requirement": "Свет и камера (smartphone/DSLR/film) как отдельный выбор"
+    }
+   ]
+  },
+  {
+   "id": "L1.17",
+   "audit_id": "1.17",
+   "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:242",
+   "title_ru": "Фон / окружение",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [],
+    "tests": [
+     "factory.tests.test_brief12.Brief12Tests.test_08_staging_materials_light_shot_and_legacy_average"
+    ],
+    "functions": [
+     "factory.plan_items"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Существующий производственный путь: plan/pack",
+   "evidence": [
+    {
+     "test": "factory.tests.test_brief12.Brief12Tests.test_08_staging_materials_light_shot_and_legacy_average",
+     "function": "factory.plan_items",
+     "assertion": "self.assertGreaterEqual(words, 45 if item['persona'] else 25)",
+     "observes": "words",
+     "requirement": "Фон / окружение"
+    }
+   ]
+  },
+  {
+   "id": "L1.18",
+   "audit_id": "1.18",
+   "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:243",
+   "title_ru": "Кадрирование headshot/half/full",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [],
+    "tests": [
+     "factory.tests.test_brief11.LessonControlsTests.test_side_and_framing_replace_competing_layout_instructions"
+    ],
+    "functions": [
+     "factory.plan_items"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Существующий производственный путь: plan/pack",
+   "evidence": [
+    {
+     "test": "factory.tests.test_brief11.LessonControlsTests.test_side_and_framing_replace_competing_layout_instructions",
+     "function": "factory.plan_items",
+     "assertion": "self.assertIn('Use half-body framing.', comp)",
+     "observes": "comp",
+     "requirement": "Кадрирование headshot/half/full"
+    }
+   ]
+  },
+  {
+   "id": "L1.19",
+   "audit_id": "1.19",
+   "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:245",
+   "title_ru": "Совпадение с референсом персонажа (identity)",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "refs list"
+    ],
+    "presets": [
+     "presets/personas.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_r2.Fix2.test_persona_reference_reaches_pack_and_preserves_face",
+     "factory.tests.test_fix39_r2.Fix2.test_explore_layout_keeps_persona_identity"
+    ],
+    "functions": [
+     "pack.plan_pack",
+     "explore.plan"
+    ]
+   },
+   "default_in_mass": false,
+   "availability_note": "Исполняется по отдельному запросу/переключателю; в числитель default не включено.",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_r2.Fix2.test_persona_reference_reaches_pack_and_preserves_face",
+     "function": "pack.plan_pack",
+     "assertion": "self.assertEqual([(r['id'], r['role'], r['sha256']) for r in item['refs']], [(ref['id'], 'identity', ref['sha256'])])",
+     "observes": "item['refs']",
+     "requirement": "The plan attaches the approved identity file and its exact SHA."
+    },
+    {
+     "test": "factory.tests.test_fix39_r2.Fix2.test_persona_reference_reaches_pack_and_preserves_face",
+     "function": "pack.plan_pack",
+     "assertion": "self.assertIn('keep this exact person identical (face', item['prompt'])",
+     "observes": "item['prompt']",
+     "requirement": "The generation prompt preserves the referenced face."
+    },
+    {
+     "test": "factory.tests.test_fix39_r2.Fix2.test_explore_layout_keeps_persona_identity",
+     "function": "explore.plan",
+     "assertion": "self.assertTrue(all({r['role'] for r in item['refs']} == {'layout','identity'} for item in paired))",
+     "observes": "paired",
+     "requirement": "Explore layout selection preserves the persona identity attachment."
+    }
+   ]
+  },
+  {
+   "id": "L1.20",
+   "audit_id": "1.20",
+   "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:333",
+   "title_ru": "Выбор модели под задачу (+ GPT Image для объёмного текста)",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24 --model-route auto"
+    ],
+    "presets": [
+     "presets/styles.json",
+     "presets/visual_profiles.json",
+     "presets/model_routing.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_r2.Fix2.test_model_routing_task_to_model",
+     "factory.tests.test_fix39_r2.Fix2.test_model_tasks_reach_explore_and_cli"
+    ],
+    "functions": [
+     "lessons_static.advice",
+     "explore.plan"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Студийная разведка: профиль одежды/света/камеры/типографики, explainer и подсказка модели",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_r2.Fix2.test_model_routing_task_to_model",
+     "function": "lessons_static.advice",
+     "assertion": "self.assertEqual((result['task'], result['model']), (task, route['model']))",
+     "observes": "result['model']",
+     "requirement": "All routing table tasks select the specified model."
+    },
+    {
+     "test": "factory.tests.test_fix39_r2.Fix2.test_model_tasks_reach_explore_and_cli",
+     "function": "explore.plan",
+     "assertion": "self.assertTrue(all(i['model_advice']['task'] == task for i in result['items']))",
+     "observes": "result['items']",
+     "requirement": "Explicit model tasks reach the real explore plan and CLI."
+    }
+   ]
+  },
+  {
+   "id": "L1.21",
+   "audit_id": "1.21",
+   "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:336",
+   "title_ru": "Дешёвый тест промпта (NanoBanana 2 Lite)",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py prompt-test --file request.json"
+    ],
+    "presets": [
+     "presets/model_routing.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39.Fix39.test_hint_is_not_a_request_quote_and_lite_path"
+    ],
+    "functions": [
+     "lesson_models.prompt_test"
+    ]
+   },
+   "default_in_mass": false,
+   "availability_note": "Исполняется по отдельному запросу/переключателю; в числитель default не включено.",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39.Fix39.test_hint_is_not_a_request_quote_and_lite_path",
+     "function": "lesson_models.prompt_test",
+     "assertion": "self.assertEqual(lite['items'][0]['model'], 'nano_banana_2_lite')",
+     "observes": "lite['items'][0]['model']",
+     "requirement": "Дешёвый тест промпта (NanoBanana 2 Lite)"
+    }
+   ]
+  },
+  {
+   "id": "L1.22",
+   "audit_id": "1.22",
+   "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:352",
+   "title_ru": "«Vary Person» — другой персонаж в той же гамме",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "iterate --vary-person AIF_001_v1_9x16"
+    ],
+    "presets": [],
+    "tests": [
+     "factory.tests.test_lessons_statics.Statics.test_vary_person_hash_bound_only_hero_two_edits"
+    ],
+    "functions": [
+     "lessons_static.vary_person"
+    ]
+   },
+   "default_in_mass": false,
+   "availability_note": "Исполняется по отдельному запросу/переключателю; в числитель default не включено.",
+   "evidence": [
+    {
+     "test": "factory.tests.test_lessons_statics.Statics.test_vary_person_hash_bound_only_hero_two_edits",
+     "function": "lessons_static.vary_person",
+     "assertion": "self.assertIn('Vary Person', variant['items'][0]['prompt'])",
+     "observes": "variant['items'][0]['prompt']",
+     "requirement": "«Vary Person» — другой персонаж в той же гамме"
+    }
+   ]
+  },
+  {
+   "id": "L1.23",
+   "audit_id": "1.23",
+   "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:354",
+   "title_ru": "Style reference («use image 1 as style reference»)",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "refs import-lessons --dry",
+     "plan --explore --n 24"
+    ],
+    "presets": [
+     "presets/refs_map.json"
+    ],
+    "tests": [
+     "factory.tests.test_lessons_statics.Statics.test_import_examples_dry_idempotent_no_identity"
+    ],
+    "functions": [
+     "refs.registry"
+    ]
+   },
+   "default_in_mass": false,
+   "availability_note": "Исполняется по отдельному запросу/переключателю; в числитель default не включено.",
+   "evidence": [
+    {
+     "test": "factory.tests.test_lessons_statics.Statics.test_import_examples_dry_idempotent_no_identity",
+     "function": "refs.registry",
+     "assertion": "self.assertTrue(all((r['allowed_roles'] == ['layout', 'style'] and r['source'].startswith('lesson:urok-') for r in rows)))",
+     "observes": "rows",
+     "requirement": "Style reference («use image 1 as style reference»)"
+    }
+   ]
+  },
+  {
+   "id": "L1.24",
+   "audit_id": "1.24",
+   "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:353",
+   "title_ru": "Готовые пресеты стилизации генераторов",
+   "status": "partial",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24 --model-route auto"
+    ],
+    "presets": [
+     "presets/styles.json",
+     "presets/visual_profiles.json",
+     "presets/model_routing.json"
+    ],
+    "tests": [
+     "factory.tests.test_lessons_statics.Statics.test_profile_controls_and_model_advice_are_free"
+    ]
+   },
+   "default_in_mass": false,
+   "decision": "Локальные стили работают. Полученного get_presets-совместимого каталога Higgsfield нет в локальных схемах/пресетах; без сети не выдумываем ID."
+  },
+  {
+   "id": "L1.25",
+   "audit_id": "1.25",
+   "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:360",
+   "title_ru": "Доработка в image-editor (NB/Seedream/Qwen Edit/Kontext), смена формата эдитом, «в Seedream ≤1–2 правки»",
+   "status": "partial",
+   "implementation": {
+    "commands": [
+     "vif.py image-edit --from AIF_001_v1_9x16 --model flux_kontext --instruction fix"
+    ],
+    "presets": [
+     "presets/model_routing.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_r2.Fix2.test_image_edit_fetch_approve_edit_chain"
+    ],
+    "functions": [
+     "hf_cli.fetch_batch",
+     "lesson_models.image_edit"
+    ]
+   },
+   "default_in_mass": false,
+   "availability_note": "Исполняется по отдельному запросу/переключателю; в числитель default не включено.",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_r2.Fix2.test_image_edit_fetch_approve_edit_chain",
+     "function": "hf_cli.fetch_batch",
+     "assertion": "self.assertEqual(batch['items'][0]['edit_depth'], depth)",
+     "observes": "batch['items']",
+     "requirement": "Fetched first and second edits enter the ordinary static allocator/registry."
+    },
+    {
+     "test": "factory.tests.test_fix39_r2.Fix2.test_image_edit_fetch_approve_edit_chain",
+     "function": "lesson_models.image_edit",
+     "assertion": "self.assertEqual(plan['items'][0]['bound_media'][0]['sha256'], previous_sha)",
+     "observes": "plan['items']",
+     "requirement": "The second edit binds pixels of the actual first result after its own approval."
+    }
+   ],
+   "decision": "REVIEW-40-r3: ?????????????? ???????????; ????????? ??? ? ??????????? ?????????????? ????? ??????????."
+  },
+  {
+   "id": "L1.26",
+   "audit_id": "1.26",
+   "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:346",
+   "title_ru": "Ракурсы/позы через Higgsfield Angles / Qwen edit",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py avatar stage --file approved.json --operation angles --image actor.png",
+     "vif.py image-edit --from AIF_001_v1_9x16 --model 3d_jutsu_angles --instruction angle"
+    ],
+    "presets": [],
+    "tests": [
+     "factory.tests.test_lessons_physical.Avatar.test_conversation_speakers_ctas_captions_and_approval"
+    ],
+    "functions": [
+     "lesson_avatar.stage"
+    ]
+   },
+   "default_in_mass": false,
+   "availability_note": "Исполняется по отдельному запросу/переключателю; в числитель default не включено.",
+   "evidence": [
+    {
+     "test": "factory.tests.test_lessons_physical.Avatar.test_conversation_speakers_ctas_captions_and_approval",
+     "function": "lesson_avatar.stage",
+     "assertion": "self.assertEqual(A.stage(approved, 'angles', {'image': str(frame)})['model'], '3d_jutsu_angles')",
+     "observes": "A.stage(approved, 'angles', {'image': str(frame)})['model']",
+     "requirement": "Ракурсы/позы через Higgsfield Angles / Qwen edit"
+    }
+   ]
+  },
+  {
+   "id": "L1.27",
+   "audit_id": "1.27",
+   "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:349",
+   "title_ru": "Экспериментировать с неожиданными персонажами",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_static_profile_axes_are_in_generated_prompts"
+    ],
+    "functions": [
+     "explore.plan"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Существующий производственный путь: plan/pack",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_static_profile_axes_are_in_generated_prompts",
+     "function": "explore.plan",
+     "assertion": "self.assertTrue(any((i['archetype'] == 'object' and 'HERO:' in i['prompt'] for i in items)))",
+     "observes": "items",
+     "requirement": "Экспериментировать с неожиданными персонажами"
+    }
+   ]
+  },
+  {
+   "id": "L2.1",
+   "audit_id": "2.1",
+   "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:6",
+   "title_ru": "Говорящая UGC-голова как формат",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py recipes list"
+    ],
+    "presets": [
+     "presets/video/recipes.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_legacy_video_stages_and_three_alternative_hooks"
+    ],
+    "functions": [
+     "vif_plan.stage_jobs"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Существующий производственный путь: vif plan/assemble",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_legacy_video_stages_and_three_alternative_hooks",
+     "function": "vif_plan.stage_jobs",
+     "assertion": "self.assertEqual(by['lipsync_a']['model'], 'wan2_7')",
+     "observes": "by['lipsync_a']['model']",
+     "requirement": "Говорящая UGC-голова как формат"
+    }
+   ]
+  },
+  {
+   "id": "L2.2",
+   "audit_id": "2.2",
+   "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:7",
+   "title_ru": "Аватар как хук или в углу поверх видеоряда (PiP)",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py avatar draft --angle spam_calls",
+     "vif.py avatar pip --file approved.json --avatar actor.mp4 --broll broll.mp4"
+    ],
+    "presets": [],
+    "tests": [
+     "factory.tests.test_fix39_workflows.Workflows.test_pip_calls_actual_assembly_with_approved_captions"
+    ],
+    "functions": [
+     "lesson_local.pip"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Hermes аватар: короткие фразы, 1 самоисправление, 3 спикера/CTA, 3–5 слов, PiP",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_workflows.Workflows.test_pip_calls_actual_assembly_with_approved_captions",
+     "function": "lesson_local.pip",
+     "assertion": "self.assertEqual(batch['items'][0]['operation'], 'pip')",
+     "observes": "batch['items'][0]['operation']",
+     "requirement": "Аватар как хук или в углу поверх видеоряда (PiP)"
+    }
+   ]
+  },
+  {
+   "id": "L2.3",
+   "audit_id": "2.3",
+   "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:74",
+   "title_ru": "Бриф сценария (9 вопросов)",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py avatar quiz"
+    ],
+    "presets": [],
+    "tests": [
+     "factory.tests.test_fix39_workflows.Workflows.test_avatar_nine_question_brief_and_script_structure"
+    ],
+    "functions": [
+     "lesson_avatar.quiz",
+     "lesson_avatar.draft"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Hermes аватар: короткие фразы, 1 самоисправление, 3 спикера/CTA, 3–5 слов, PiP",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_workflows.Workflows.test_avatar_nine_question_brief_and_script_structure",
+     "function": "lesson_avatar.quiz",
+     "assertion": "self.assertEqual(len(result['questions']), 9)",
+     "observes": "result['questions']",
+     "requirement": "Бриф сценария (9 вопросов)"
+    },
+    {
+     "test": "factory.tests.test_fix39_workflows.Workflows.test_avatar_nine_question_brief_and_script_structure",
+     "function": "lesson_avatar.draft",
+     "assertion": "self.assertEqual(draft['brief']['speaker'], 'not sure')",
+     "observes": "draft['brief']['speaker']",
+     "requirement": "Бриф сценария (9 вопросов)"
+    }
+   ]
+  },
+  {
+   "id": "L2.4",
+   "audit_id": "2.4",
+   "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:120",
+   "title_ru": "3 варианта SPEAKER_PROFILE при «not sure»",
+   "status": "partial",
+   "implementation": {
+    "commands": [
+     "vif.py avatar draft --angle spam_calls",
+     "vif.py avatar pip --file approved.json --avatar actor.mp4 --broll broll.mp4"
+    ],
+    "presets": [],
+    "tests": [
+     "factory.tests.test_lessons_physical.Avatar.test_conversation_speakers_ctas_captions_and_approval"
+    ],
+    "functions": [
+     "lesson_avatar.draft"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Hermes аватар: короткие фразы, 1 самоисправление, 3 спикера/CTA, 3–5 слов, PiP",
+   "evidence": [
+    {
+     "test": "factory.tests.test_lessons_physical.Avatar.test_conversation_speakers_ctas_captions_and_approval",
+     "function": "lesson_avatar.draft",
+     "assertion": "self.assertEqual(len(draft['speakers']), 3)",
+     "observes": "draft['speakers']",
+     "requirement": "3 варианта SPEAKER_PROFILE при «not sure»"
+    }
+   ],
+   "decision": "REVIEW-40-r3: ?????????????? ???????????; ????????? ??? ? ??????????? ?????????????? ????? ??????????."
+  },
+  {
+   "id": "L2.5",
+   "audit_id": "2.5",
+   "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:147",
+   "title_ru": "Структура HOOK → PAIN → SOLUTION → TRUST/PROOF → CTA",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py recipes list"
+    ],
+    "presets": [
+     "presets/video/recipes.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_workflows.Workflows.test_avatar_nine_question_brief_and_script_structure"
+    ],
+    "functions": [
+     "lesson_avatar.draft"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Существующий производственный путь: vif plan/assemble",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_workflows.Workflows.test_avatar_nine_question_brief_and_script_structure",
+     "function": "lesson_avatar.draft",
+     "assertion": "self.assertEqual([s['role'] for s in draft['sections']], ['HOOK', 'PAIN', 'SOLUTION', 'PROOF', 'CTA'])",
+     "observes": "draft['sections']",
+     "requirement": "Структура HOOK → PAIN → SOLUTION → TRUST/PROOF → CTA"
+    }
+   ]
+  },
+  {
+   "id": "L2.6",
+   "audit_id": "2.6",
+   "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:176",
+   "title_ru": "Разговорный стиль: короткие фразы, филлеры, 1–2 самоисправления",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py avatar draft --angle spam_calls",
+     "vif.py avatar pip --file approved.json --avatar actor.mp4 --broll broll.mp4"
+    ],
+    "presets": [],
+    "tests": [
+     "factory.tests.test_fix39_workflows.Workflows.test_avatar_nine_question_brief_and_script_structure"
+    ],
+    "functions": [
+     "lesson_avatar.draft"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Hermes аватар: короткие фразы, 1 самоисправление, 3 спикера/CTA, 3–5 слов, PiP",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_workflows.Workflows.test_avatar_nine_question_brief_and_script_structure",
+     "function": "lesson_avatar.draft",
+     "assertion": "self.assertEqual(draft['lines'], [s['text'] for s in draft['sections'][:-1]])",
+     "observes": "draft['lines']",
+     "requirement": "Разговорный стиль: короткие фразы, филлеры, 1–2 самоисправления"
+    }
+   ]
+  },
+  {
+   "id": "L2.7",
+   "audit_id": "2.7",
+   "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:203",
+   "title_ru": "3 альтернативных хука",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py recipes list"
+    ],
+    "presets": [
+     "presets/video/recipes.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_legacy_video_stages_and_three_alternative_hooks"
+    ],
+    "functions": [
+     "vif_plan.plan_video_outputs"
+    ]
+   },
+   "default_in_mass": false,
+   "availability_note": "Исполняется по отдельному запросу/переключателю; в числитель default не включено.",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_legacy_video_stages_and_three_alternative_hooks",
+     "function": "vif_plan.plan_video_outputs",
+     "assertion": "self.assertEqual(len({o['hook'] for o in outputs}), 3)",
+     "observes": "outputs",
+     "requirement": "3 альтернативных хука"
+    }
+   ]
+  },
+  {
+   "id": "L2.8",
+   "audit_id": "2.8",
+   "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:207",
+   "title_ru": "3 альтернативных CTA",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py avatar draft --angle spam_calls",
+     "vif.py avatar pip --file approved.json --avatar actor.mp4 --broll broll.mp4"
+    ],
+    "presets": [],
+    "tests": [
+     "factory.tests.test_lessons_physical.Avatar.test_conversation_speakers_ctas_captions_and_approval"
+    ],
+    "functions": [
+     "lesson_avatar.draft"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Hermes аватар: короткие фразы, 1 самоисправление, 3 спикера/CTA, 3–5 слов, PiP",
+   "evidence": [
+    {
+     "test": "factory.tests.test_lessons_physical.Avatar.test_conversation_speakers_ctas_captions_and_approval",
+     "function": "lesson_avatar.draft",
+     "assertion": "self.assertEqual(len(draft['ctas']), 3)",
+     "observes": "draft['ctas']",
+     "requirement": "3 альтернативных CTA"
+    }
+   ]
+  },
+  {
+   "id": "L2.9",
+   "audit_id": "2.9",
+   "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:212",
+   "title_ru": "Экранный текст 3–5 слов (боль/результат/оффер)",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py avatar draft --angle spam_calls",
+     "vif.py avatar pip --file approved.json --avatar actor.mp4 --broll broll.mp4"
+    ],
+    "presets": [],
+    "tests": [
+     "factory.tests.test_fix39_workflows.Workflows.test_pip_calls_actual_assembly_with_approved_captions"
+    ],
+    "functions": [
+     "lesson_local.pip"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Hermes аватар: короткие фразы, 1 самоисправление, 3 спикера/CTA, 3–5 слов, PiP",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_workflows.Workflows.test_pip_calls_actual_assembly_with_approved_captions",
+     "function": "lesson_local.pip",
+     "assertion": "self.assertEqual(batch['items'][0]['captions'], ['I checked my phone'])",
+     "observes": "batch['items'][0]['captions']",
+     "requirement": "Экранный текст 3–5 слов (боль/результат/оффер)"
+    }
+   ]
+  },
+  {
+   "id": "L2.10",
+   "audit_id": "2.10",
+   "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:222",
+   "title_ru": "Промпт персонажа: внешность, одежда, сеттинг, medium close-up на уровне глаз, мягкий свет, реалистичность, лицо видно",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py recipes list"
+    ],
+    "presets": [
+     "presets/video/recipes.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_legacy_video_stages_and_three_alternative_hooks"
+    ],
+    "functions": [
+     "vif_plan.stage_jobs"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Существующий производственный путь: vif plan/assemble",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_legacy_video_stages_and_three_alternative_hooks",
+     "function": "vif_plan.stage_jobs",
+     "assertion": "self.assertIn('eye-level', by['character']['prompt'])",
+     "observes": "by['character']['prompt']",
+     "requirement": "Промпт персонажа: внешность, одежда, сеттинг, medium close-up на уровне глаз, мягкий свет, реалистичность, лицо видно"
+    }
+   ]
+  },
+  {
+   "id": "L2.11",
+   "audit_id": "2.11",
+   "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:54",
+   "title_ru": "Доверие через профессию / «медиаприсутствие»",
+   "status": "decided_out",
+   "implementation": {
+    "commands": [
+     "vif.py recipes list"
+    ],
+    "presets": [
+     "presets/video/recipes.json"
+    ],
+    "tests": []
+   },
+   "default_in_mass": false,
+   "decision": "Не переносим выдуманные квалификации и медиаприсутствие в PersProtect. Синтетические нейтральные профили доступны; утверждения о профессии/доверии требуют подтверждённых материалов."
+  },
+  {
+   "id": "L2.12",
+   "audit_id": "2.12",
+   "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:318",
+   "title_ru": "Войсовер TTS (ElevenLabs)",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py recipes list"
+    ],
+    "presets": [
+     "presets/video/recipes.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_legacy_video_stages_and_three_alternative_hooks"
+    ],
+    "functions": [
+     "vif_plan.stage_jobs"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Существующий производственный путь: vif plan/assemble",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_legacy_video_stages_and_three_alternative_hooks",
+     "function": "vif_plan.stage_jobs",
+     "assertion": "self.assertEqual(by['voice_a']['params']['dialogue'][0]['text'], outputs[0]['script']['segments']['a'])",
+     "observes": "by['voice_a']['params']['dialogue'][0]['text']",
+     "requirement": "Войсовер TTS (ElevenLabs)"
+    }
+   ]
+  },
+  {
+   "id": "L2.13",
+   "audit_id": "2.13",
+   "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:405",
+   "title_ru": "Voice Design по описанию, Enhance-эмоции, описание акустики помещения",
+   "status": "partial",
+   "implementation": {
+    "commands": [
+     "vif.py recipes list"
+    ],
+    "presets": [
+     "presets/video/recipes.json"
+    ],
+    "tests": []
+   },
+   "default_in_mass": false,
+   "decision": "MCP create_voice из задания не равен CLI generate. В hf_cli реализованы model get/generate cost/create/get/list; create_voice и его цена/схема локально отсутствуют. Акустика, voice_change и dubbing работают; создание голоса по описанию не реализовано."
+  },
+  {
+   "id": "L2.14",
+   "audit_id": "2.14",
+   "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:349",
+   "title_ru": "Липсинк и лимиты длины (8–15 с)",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py recipes list"
+    ],
+    "presets": [
+     "presets/video/recipes.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_legacy_video_stages_and_three_alternative_hooks"
+    ],
+    "functions": [
+     "vif_plan.stage_jobs"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Существующий производственный путь: vif plan/assemble",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_legacy_video_stages_and_three_alternative_hooks",
+     "function": "vif_plan.stage_jobs",
+     "assertion": "self.assertLessEqual(by['lipsync_a']['params']['duration'], 15)",
+     "observes": "by['lipsync_a']['params']['duration']",
+     "requirement": "Липсинк и лимиты длины (8–15 с)"
+    }
+   ]
+  },
+  {
+   "id": "L2.15",
+   "audit_id": "2.15",
+   "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:389",
+   "title_ru": "Автосубтитры (как CapCut)",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py recipes list"
+    ],
+    "presets": [
+     "presets/video/recipes.json"
+    ],
+    "tests": [
+     "factory.tests.test_vif_edit.TextChecks.test_captions_from_words"
+    ],
+    "functions": [
+     "vif_edit.captions_from_words"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Существующий производственный путь: vif plan/assemble",
+   "evidence": [
+    {
+     "test": "factory.tests.test_vif_edit.TextChecks.test_captions_from_words",
+     "function": "vif_edit.captions_from_words",
+     "assertion": "self.assertEqual(cues[0]['text'], 'Stop blocking spam calls.')",
+     "observes": "cues[0]['text']",
+     "requirement": "Автосубтитры (как CapCut)"
+    }
+   ]
+  },
+  {
+   "id": "L2.16",
+   "audit_id": "2.16",
+   "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:401",
+   "title_ru": "Несколько ракурсов/поз героя для разнообразия видеоряда",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py avatar stage --file approved.json --operation angles --image actor.png",
+     "vif.py image-edit --from AIF_001_v1_9x16 --model 3d_jutsu_angles --instruction angle"
+    ],
+    "presets": [],
+    "tests": [
+     "factory.tests.test_lessons_physical.Avatar.test_conversation_speakers_ctas_captions_and_approval"
+    ],
+    "functions": [
+     "lesson_avatar.stage"
+    ]
+   },
+   "default_in_mass": false,
+   "availability_note": "Исполняется по отдельному запросу/переключателю; в числитель default не включено.",
+   "evidence": [
+    {
+     "test": "factory.tests.test_lessons_physical.Avatar.test_conversation_speakers_ctas_captions_and_approval",
+     "function": "lesson_avatar.stage",
+     "assertion": "self.assertEqual(A.stage(approved, 'angles', {'image': str(frame)})['model'], '3d_jutsu_angles')",
+     "observes": "A.stage(approved, 'angles', {'image': str(frame)})['model']",
+     "requirement": "Несколько ракурсов/поз героя для разнообразия видеоряда"
+    }
+   ]
+  },
+  {
+   "id": "L2.17",
+   "audit_id": "2.17",
+   "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:403",
+   "title_ru": "Избегать golden hour",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [
+     "presets/visual_profiles.json"
+    ],
+    "tests": [
+     "factory.tests.test_lessons_physical.Avatar.test_conversation_speakers_ctas_captions_and_approval"
+    ],
+    "functions": [
+     "lesson_avatar.stage"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Профили света: естественный/комнатный свет без навязанного golden hour",
+   "evidence": [
+    {
+     "test": "factory.tests.test_lessons_physical.Avatar.test_conversation_speakers_ctas_captions_and_approval",
+     "function": "lesson_avatar.stage",
+     "assertion": "self.assertIn('avoid golden hour', spec['prompt'])",
+     "observes": "spec['prompt']",
+     "requirement": "Избегать golden hour"
+    }
+   ]
+  },
+  {
+   "id": "L3.1",
+   "audit_id": "3.1",
+   "source": "../AI generation/ai-kreativ-challenge/urok-3/lesson.md:1",
+   "title_ru": "Pinterest-коллаж 9:16 (info_grid)",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [
+     "presets/grids.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_grid_defaults_and_dominance_are_rendered"
+    ],
+    "functions": [
+     "prompt_builder.build_grid_prompt"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Существующий производственный путь: grids/plan",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_grid_defaults_and_dominance_are_rendered",
+     "function": "prompt_builder.build_grid_prompt",
+     "assertion": "self.assertIn('1080x1920', prompt)",
+     "observes": "prompt",
+     "requirement": "Pinterest-коллаж 9:16 (info_grid)"
+    }
+   ]
+  },
+  {
+   "id": "L3.2",
+   "audit_id": "3.2",
+   "source": "../AI generation/ai-kreativ-challenge/urok-3/lesson.md:230",
+   "title_ru": "6 фреймворков: Challenge / Tricks / Test / Matrix / Myths / Wildcard",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [
+     "presets/grids.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_grid_defaults_and_dominance_are_rendered"
+    ],
+    "functions": [
+     "lessons_grids.example_set"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Существующий производственный путь: grids/plan",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_grid_defaults_and_dominance_are_rendered",
+     "function": "lessons_grids.example_set",
+     "assertion": "self.assertEqual(len({r['framework'] for r in rows}), 6)",
+     "observes": "rows",
+     "requirement": "6 фреймворков: Challenge / Tricks / Test / Matrix / Myths / Wildcard"
+    }
+   ]
+  },
+  {
+   "id": "L3.3",
+   "audit_id": "3.3",
+   "source": "../AI generation/ai-kreativ-challenge/urok-3/lesson.md:229",
+   "title_ru": "Генерация 6 новых концептов мета-промптом урока",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "grids draft --angle spam_calls --n 6",
+     "grids approve GD_ID --evidence Max",
+     "plan --explore --n 24 --with-grids"
+    ],
+    "presets": [
+     "presets/grids.json"
+    ],
+    "tests": [
+     "factory.tests.test_lessons_statics.Grids.test_draft_approve_and_explore_quota"
+    ],
+    "functions": [
+     "lessons_grids.draft"
+    ]
+   },
+   "default_in_mass": false,
+   "availability_note": "Исполняется по отдельному запросу/переключателю; в числитель default не включено.",
+   "evidence": [
+    {
+     "test": "factory.tests.test_lessons_statics.Grids.test_draft_approve_and_explore_quota",
+     "function": "lessons_grids.draft",
+     "assertion": "self.assertTrue(all((r['status'] == 'draft' and r['use'] is False for r in rows)))",
+     "observes": "rows",
+     "requirement": "Генерация 6 новых концептов мета-промптом урока"
+    }
+   ]
+  },
+  {
+   "id": "L3.4",
+   "audit_id": "3.4",
+   "source": "../AI generation/ai-kreativ-challenge/urok-3/lesson.md:238",
+   "title_ru": "Правила разнообразия сета (≥1 cinematic, minimalist, pastel, photo-like, emotional; ≥2 anti-tips; разная логика сегментации)",
+   "status": "partial",
+   "implementation": {
+    "commands": [
+     "grids check-set",
+     "grids draft --angle spam_calls --n 6"
+    ],
+    "presets": [
+     "presets/grids.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_r2.Fix2.test_grid_diversity_compares_tile_content"
+    ],
+    "functions": [
+     "lessons_grids.check_set"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Каждый новый сет: разнообразие и сегментация, короткие заголовки, anti-tips по содержанию",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_r2.Fix2.test_grid_diversity_compares_tile_content",
+     "function": "lessons_grids.check_set",
+     "assertion": "self.assertTrue(any('content' in e for e in G.check_set(rows, p)))",
+     "observes": "G.check_set(rows, p)",
+     "requirement": "Duplicate tile content is refused despite distinct labels/styles and reordered tiles."
+    }
+   ],
+   "decision": "REVIEW-40-r3: ?????????????? ???????????; ????????? ??? ? ??????????? ?????????????? ????? ??????????."
+  },
+  {
+   "id": "L3.5",
+   "audit_id": "3.5",
+   "source": "../AI generation/ai-kreativ-challenge/urok-3/lesson.md:63",
+   "title_ru": "4–6 плиток (по умолчанию 5)",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [
+     "presets/grids.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_grid_validation_catches_each_tile_contract"
+    ],
+    "functions": [
+     "concepts.validate_grids"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Существующий производственный путь: grids/plan",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_grid_validation_catches_each_tile_contract",
+     "function": "concepts.validate_grids",
+     "assertion": "self.assertTrue(C.validate_grids(bad))",
+     "observes": "C.validate_grids(bad)",
+     "requirement": "4–6 плиток (по умолчанию 5)"
+    }
+   ]
+  },
+  {
+   "id": "L3.6",
+   "audit_id": "3.6",
+   "source": "../AI generation/ai-kreativ-challenge/urok-3/lesson.md:265",
+   "title_ru": "Заголовок плитки 1–3 слова",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "grids check-set",
+     "grids draft --angle spam_calls --n 6"
+    ],
+    "presets": [
+     "presets/grids.json"
+    ],
+    "tests": [
+     "factory.tests.test_lessons_statics.Grids.test_set_content_not_self_declared_labels"
+    ],
+    "functions": [
+     "lessons_grids.check_set"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Каждый новый сет: разнообразие и сегментация, короткие заголовки, anti-tips по содержанию",
+   "evidence": [
+    {
+     "test": "factory.tests.test_lessons_statics.Grids.test_set_content_not_self_declared_labels",
+     "function": "lessons_grids.check_set",
+     "assertion": "self.assertEqual(G.check_set(rows, load_presets()), [])",
+     "observes": "G.check_set(rows, load_presets())",
+     "requirement": "Заголовок плитки 1–3 слова"
+    }
+   ]
+  },
+  {
+   "id": "L3.7",
+   "audit_id": "3.7",
+   "source": "../AI generation/ai-kreativ-challenge/urok-3/lesson.md:74",
+   "title_ru": "≤3 строк на плитку, 7–9 слов в строке",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [
+     "presets/grids.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_grid_validation_catches_each_tile_contract"
+    ],
+    "functions": [
+     "concepts.validate_grids"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Существующий производственный путь: grids/plan",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_grid_validation_catches_each_tile_contract",
+     "function": "concepts.validate_grids",
+     "assertion": "self.assertTrue(errors, field)",
+     "observes": "errors",
+     "requirement": "≤3 строк на плитку, 7–9 слов в строке"
+    }
+   ]
+  },
+  {
+   "id": "L3.8",
+   "audit_id": "3.8",
+   "source": "../AI generation/ai-kreativ-challenge/urok-3/lesson.md:41",
+   "title_ru": "Иконка на каждую плитку",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [
+     "presets/grids.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_grid_validation_catches_each_tile_contract"
+    ],
+    "functions": [
+     "concepts.validate_grids"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Существующий производственный путь: grids/plan",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_grid_validation_catches_each_tile_contract",
+     "function": "concepts.validate_grids",
+     "assertion": "self.assertTrue(errors, field)",
+     "observes": "errors",
+     "requirement": "Иконка на каждую плитку"
+    }
+   ]
+  },
+  {
+   "id": "L3.9",
+   "audit_id": "3.9",
+   "source": "../AI generation/ai-kreativ-challenge/urok-3/lesson.md:281",
+   "title_ru": "Финальная плитка доминирует и сводит смысл",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [
+     "presets/grids.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_grid_defaults_and_dominance_are_rendered"
+    ],
+    "functions": [
+     "prompt_builder.build_grid_prompt"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Существующий производственный путь: grids/plan",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_grid_defaults_and_dominance_are_rendered",
+     "function": "prompt_builder.build_grid_prompt",
+     "assertion": "self.assertIn('largest, bottom', prompt)",
+     "observes": "prompt",
+     "requirement": "Финальная плитка доминирует и сводит смысл"
+    }
+   ]
+  },
+  {
+   "id": "L3.10",
+   "audit_id": "3.10",
+   "source": "../AI generation/ai-kreativ-challenge/urok-3/lesson.md:348",
+   "title_ru": "Финальный промпт урока: заголовок сверху, блоки, zoom-worthy, CTA снизу",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [
+     "presets/grids.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_grid_defaults_and_dominance_are_rendered"
+    ],
+    "functions": [
+     "prompt_builder.build_grid_prompt"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Существующий производственный путь: grids/plan",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_grid_defaults_and_dominance_are_rendered",
+     "function": "prompt_builder.build_grid_prompt",
+     "assertion": "self.assertIn('zoom-worthy', prompt)",
+     "observes": "prompt",
+     "requirement": "Финальный промпт урока: заголовок сверху, блоки, zoom-worthy, CTA снизу"
+    }
+   ]
+  },
+  {
+   "id": "L3.11",
+   "audit_id": "3.11",
+   "source": "../AI generation/ai-kreativ-challenge/urok-3/lesson.md:50",
+   "title_ru": "Defaults: asymmetric collage, cartoon realism, vibrant warm, friendly sans, line icons",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "grids check-set",
+     "grids draft --angle spam_calls --n 6"
+    ],
+    "presets": [
+     "presets/grids.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_grid_defaults_and_dominance_are_rendered"
+    ],
+    "functions": [
+     "prompt_builder.build_grid_prompt"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Каждый новый сет: разнообразие и сегментация, короткие заголовки, anti-tips по содержанию",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_grid_defaults_and_dominance_are_rendered",
+     "function": "prompt_builder.build_grid_prompt",
+     "assertion": "self.assertIn('asymmetric collage', prompt)",
+     "observes": "prompt",
+     "requirement": "Defaults: asymmetric collage, cartoon realism, vibrant warm, friendly sans, line icons"
+    },
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_grid_defaults_and_dominance_are_rendered",
+     "function": "prompt_builder.build_grid_prompt",
+     "assertion": "self.assertIn('simple line icons', prompt)",
+     "observes": "prompt",
+     "requirement": "Defaults: asymmetric collage, cartoon realism, vibrant warm, friendly sans, line icons"
+    }
+   ]
+  },
+  {
+   "id": "L3.12",
+   "audit_id": "3.12",
+   "source": "../AI generation/ai-kreativ-challenge/urok-3/lesson.md:64",
+   "title_ru": "Оси настроек (composition, style, color vibe, emotion, tone, typography, icon style, headline style)",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "grids check-set",
+     "grids draft --angle spam_calls --n 6"
+    ],
+    "presets": [
+     "presets/grids.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39.Fix39.test_grid_effective_fields_and_no_generic_copy"
+    ],
+    "functions": [
+     "prompt_builder.build_grid_prompt"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Каждый новый сет: разнообразие и сегментация, короткие заголовки, anti-tips по содержанию",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39.Fix39.test_grid_effective_fields_and_no_generic_copy",
+     "function": "prompt_builder.build_grid_prompt",
+     "assertion": "self.assertIn(g['look'][key], prompt)",
+     "observes": "prompt",
+     "requirement": "Оси настроек (composition, style, color vibe, emotion, tone, typography, icon style, headline style)"
+    }
+   ]
+  },
+  {
+   "id": "L3.13",
+   "audit_id": "3.13",
+   "source": "../AI generation/ai-kreativ-challenge/urok-3/lesson.md:299",
+   "title_ru": "Текст: без общих фраз; любопытство, контраст, узнавание",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "grids check-set",
+     "grids draft --angle spam_calls --n 6"
+    ],
+    "presets": [
+     "presets/grids.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39.Fix39.test_grid_effective_fields_and_no_generic_copy"
+    ],
+    "functions": [
+     "lessons_grids.check_set"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Каждый новый сет: разнообразие и сегментация, короткие заголовки, anti-tips по содержанию",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39.Fix39.test_grid_effective_fields_and_no_generic_copy",
+     "function": "lessons_grids.check_set",
+     "assertion": "self.assertTrue(any(('generic' in e for e in G.check_set(bad, p))))",
+     "observes": "G.check_set(bad, p)",
+     "requirement": "Текст: без общих фраз; любопытство, контраст, узнавание"
+    }
+   ]
+  },
+  {
+   "id": "L3.14",
+   "audit_id": "3.14",
+   "source": "../AI generation/ai-kreativ-challenge/urok-3/lesson.md:364",
+   "title_ru": "Модель: Nano Banana 2 / GPT Image 2",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "grids draft --angle spam_calls --n 6",
+     "grids approve GD_ID --evidence Max",
+     "plan --explore --n 24 --with-grids"
+    ],
+    "presets": [
+     "presets/grids.json"
+    ],
+    "tests": [
+     "factory.tests.test_grid.GridTests.test_library_and_default_model"
+    ],
+    "functions": [
+     "factory.plan_items"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Hermes новые инфографики: draft → проверки → слова Max → ≤20% approved",
+   "evidence": [
+    {
+     "test": "factory.tests.test_grid.GridTests.test_library_and_default_model",
+     "function": "factory.plan_items",
+     "assertion": "self.assertEqual(self.item(model='grid')['model'], 'gpt_image_2')",
+     "observes": "self.item(model='grid')['model']",
+     "requirement": "Модель: Nano Banana 2 / GPT Image 2"
+    }
+   ]
+  },
+  {
+   "id": "L3.15",
+   "audit_id": "3.15",
+   "source": "../AI generation/ai-kreativ-challenge/urok-3/lesson.md:192",
+   "title_ru": "Do/don't: без мед. обещаний, преувеличений, мусора, нечитаемого",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [
+     "presets/grids.json"
+    ],
+    "tests": [
+     "factory.tests.test_grid.GridTests.test_forbidden_tile_text_blocks_plan"
+    ],
+    "functions": [
+     "factory.lint_items"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Существующий производственный путь: grids/plan",
+   "evidence": [
+    {
+     "test": "factory.tests.test_grid.GridTests.test_forbidden_tile_text_blocks_plan",
+     "function": "factory.lint_items",
+     "assertion": "self.assertTrue(F.lint_items([item], p, False)[1])",
+     "observes": "F.lint_items([item], p, False)[1]",
+     "requirement": "Do/don't: без мед. обещаний, преувеличений, мусора, нечитаемого"
+    }
+   ]
+  },
+  {
+   "id": "KL.1",
+   "audit_id": "V1",
+   "source": "../AI generation/ai-kreativ-challenge/files/001.txt:97",
+   "title_ru": "Думать шотами: multi-shot coverage wide→medium→close→reaction→final",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py video-prompt --model seedance_2_0 --file presets/video/lesson_prompt.json"
+    ],
+    "presets": [
+     "presets/video/lesson_prompt.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39.Fix39.test_single_timeline_and_real_shot_directions"
+    ],
+    "functions": [
+     "video_prompts.build"
+    ]
+   },
+   "default_in_mass": false,
+   "availability_note": "Исполняется по отдельному запросу/переключателю; в числитель default не включено.",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39.Fix39.test_single_timeline_and_real_shot_directions",
+     "function": "video_prompts.build",
+     "assertion": "self.assertEqual(len({s['prompt'] for s in multi['shots']}), 5)",
+     "observes": "multi['shots']",
+     "requirement": "Думать шотами: multi-shot coverage wide→medium→close→reaction→final"
+    }
+   ]
+  },
+  {
+   "id": "SD.1",
+   "audit_id": "V2",
+   "source": "../AI generation/ai-kreativ-challenge/files/002.md:21",
+   "title_ru": "Роль каждому ассету (@Image как identity/layout/style)",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py video-prompt --model seedance_2_0 --file presets/video/lesson_prompt.json"
+    ],
+    "presets": [
+     "presets/video/lesson_prompt.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_video_adapters_carry_each_contract"
+    ],
+    "functions": [
+     "video_prompts.build"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Любой новый lesson video-plan: модельный адаптер, таймлайн, одна камера, роли, звук, preflight",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_video_adapters_carry_each_contract",
+     "function": "video_prompts.build",
+     "assertion": "self.assertIn('Image1 supplies only layout', prompt)",
+     "observes": "prompt",
+     "requirement": "Роль каждому ассету (@Image как identity/layout/style)"
+    }
+   ]
+  },
+  {
+   "id": "KL.2",
+   "audit_id": "V3",
+   "source": "../AI generation/ai-kreativ-challenge/files/001.txt:8",
+   "title_ru": "Закрепление внешности: метки/@Element, refs анфас/профиль/одежда, «first frame vs reference»",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py video-prompt --model seedance_2_0 --file presets/video/lesson_prompt.json"
+    ],
+    "presets": [
+     "presets/video/lesson_prompt.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_video_adapters_carry_each_contract"
+    ],
+    "functions": [
+     "video_prompts.build"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Любой новый lesson video-plan: модельный адаптер, таймлайн, одна камера, роли, звук, preflight",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_video_adapters_carry_each_contract",
+     "function": "video_prompts.build",
+     "assertion": "self.assertIn('exact text, object count, light', prompt)",
+     "observes": "prompt",
+     "requirement": "Закрепление внешности: метки/@Element, refs анфас/профиль/одежда, «first frame vs reference»"
+    }
+   ]
+  },
+  {
+   "id": "KL.3",
+   "audit_id": "V4",
+   "source": "../AI generation/ai-kreativ-challenge/files/001.txt:22",
+   "title_ru": "Явное движение субъекта и камеры; камера как главный рычаг",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py video-prompt --model seedance_2_0 --file presets/video/lesson_prompt.json"
+    ],
+    "presets": [
+     "presets/video/lesson_prompt.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_video_adapters_carry_each_contract"
+    ],
+    "functions": [
+     "video_prompts.build"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Любой новый lesson video-plan: модельный адаптер, таймлайн, одна камера, роли, звук, preflight",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_video_adapters_carry_each_contract",
+     "function": "video_prompts.build",
+     "assertion": "self.assertIn('Immediately start ' + s['action'], prompt)",
+     "observes": "prompt",
+     "requirement": "Явное движение субъекта и камеры; камера как главный рычаг"
+    }
+   ]
+  },
+  {
+   "id": "KL.4",
+   "audit_id": "V5",
+   "source": "../AI generation/ai-kreativ-challenge/files/001.txt:31",
+   "title_ru": "Структура промпта: Subject+Action+Camera+Style+Sound+Constraints (Kling A–H)",
+   "status": "partial",
+   "implementation": {
+    "commands": [
+     "vif.py video-prompt --model seedance_2_0 --file presets/video/lesson_prompt.json"
+    ],
+    "presets": [
+     "presets/video/lesson_prompt.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_video_adapters_carry_each_contract"
+    ],
+    "functions": [
+     "video_prompts.build"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Любой новый lesson video-plan: модельный адаптер, таймлайн, одна камера, роли, звук, preflight",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_video_adapters_carry_each_contract",
+     "function": "video_prompts.build",
+     "assertion": "self.assertIn('one slow forward dolly', prompt)",
+     "observes": "prompt",
+     "requirement": "Структура промпта: Subject+Action+Camera+Style+Sound+Constraints (Kling A–H)"
+    }
+   ],
+   "decision": "REVIEW-40-r3: ?????????????? ???????????; ????????? ??? ? ??????????? ?????????????? ????? ??????????."
+  },
+  {
+   "id": "SD.2",
+   "audit_id": "V6",
+   "source": "../AI generation/ai-kreativ-challenge/files/002.md:20",
+   "title_ru": "Таймлайн по битам [0s]→[3s]→[6s]→hold / begin→change→result",
+   "status": "partial",
+   "implementation": {
+    "commands": [
+     "vif.py video-prompt --model seedance_2_0 --file presets/video/lesson_prompt.json"
+    ],
+    "presets": [
+     "presets/video/lesson_prompt.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39.Fix39.test_single_timeline_and_real_shot_directions"
+    ],
+    "functions": [
+     "video_prompts.build"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Любой новый lesson video-plan: модельный адаптер, таймлайн, одна камера, роли, звук, preflight",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39.Fix39.test_single_timeline_and_real_shot_directions",
+     "function": "video_prompts.build",
+     "assertion": "self.assertEqual(result['timeline'][-1], dict(start=5.4, end=6, action='hold final payoff'))",
+     "observes": "result['timeline'][-1]",
+     "requirement": "Таймлайн по битам [0s]→[3s]→[6s]→hold / begin→change→result"
+    }
+   ],
+   "decision": "REVIEW-40-r3: ?????????????? ???????????; ????????? ??? ? ??????????? ?????????????? ????? ??????????."
+  },
+  {
+   "id": "SD.3",
+   "audit_id": "V7",
+   "source": "../AI generation/ai-kreativ-challenge/files/002.md:22",
+   "title_ru": "Словарь камеры: dolly/pan/tilt/rack focus/handheld/one take",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py video-prompt --model seedance_2_0 --file presets/video/lesson_prompt.json"
+    ],
+    "presets": [
+     "presets/video/lesson_prompt.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_video_adapters_carry_each_contract"
+    ],
+    "functions": [
+     "video_prompts.build"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Любой новый lesson video-plan: модельный адаптер, таймлайн, одна камера, роли, звук, preflight",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_video_adapters_carry_each_contract",
+     "function": "video_prompts.build",
+     "assertion": "self.assertIn(V.CAMERAS[camera], compiled['prompt'])",
+     "observes": "compiled['prompt']",
+     "requirement": "Словарь камеры: dolly/pan/tilt/rack focus/handheld/one take"
+    }
+   ]
+  },
+  {
+   "id": "KL.5",
+   "audit_id": "V8",
+   "source": "../AI generation/ai-kreativ-challenge/files/001.txt:71",
+   "title_ru": "Исключения: no subtitles / text / watermarks",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_legacy_video_stages_and_three_alternative_hooks"
+    ],
+    "functions": [
+     "vif_plan.stage_jobs"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Существующий производственный путь: plan/pack",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_legacy_video_stages_and_three_alternative_hooks",
+     "function": "vif_plan.stage_jobs",
+     "assertion": "self.assertIn('no text', by['lipsync_a']['prompt'])",
+     "observes": "by['lipsync_a']['prompt']",
+     "requirement": "Исключения: no subtitles / text / watermarks"
+    }
+   ]
+  },
+  {
+   "id": "KL.6",
+   "audit_id": "V9",
+   "source": "../AI generation/ai-kreativ-challenge/files/001.txt:213",
+   "title_ru": "Негативы против артефактов (morph, flicker, warp, руки)",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py video-prompt --model seedance_2_0 --file presets/video/lesson_prompt.json"
+    ],
+    "presets": [
+     "presets/video/lesson_prompt.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_video_adapters_carry_each_contract"
+    ],
+    "functions": [
+     "video_prompts.build"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Любой новый lesson video-plan: модельный адаптер, таймлайн, одна камера, роли, звук, preflight",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_video_adapters_carry_each_contract",
+     "function": "video_prompts.build",
+     "assertion": "self.assertIn('no text morphing', prompt)",
+     "observes": "prompt",
+     "requirement": "Негативы против артефактов (morph, flicker, warp, руки)"
+    }
+   ]
+  },
+  {
+   "id": "SD.4",
+   "audit_id": "V10",
+   "source": "../AI generation/ai-kreativ-challenge/files/002.md:316",
+   "title_ru": "2–5 сильных ограничений; «typography crisp, correctly spelled»",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py video-prompt --model seedance_2_0 --file presets/video/lesson_prompt.json"
+    ],
+    "presets": [
+     "presets/video/lesson_prompt.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_video_adapters_carry_each_contract"
+    ],
+    "functions": [
+     "video_prompts.build"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Любой новый lesson video-plan: модельный адаптер, таймлайн, одна камера, роли, звук, preflight",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_video_adapters_carry_each_contract",
+     "function": "video_prompts.build",
+     "assertion": "self.assertEqual(built['spec']['constraints'], ['no text morphing', 'no duplicate tools'])",
+     "observes": "built['spec']['constraints']",
+     "requirement": "2–5 сильных ограничений; «typography crisp, correctly spelled»"
+    }
+   ]
+  },
+  {
+   "id": "KL.7",
+   "audit_id": "V11",
+   "source": "../AI generation/ai-kreativ-challenge/files/001.txt:177",
+   "title_ru": "Золотое правило I2V: не пересказывать картинку, только движение",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py video-prompt --model seedance_2_0 --file presets/video/lesson_prompt.json"
+    ],
+    "presets": [
+     "presets/video/lesson_prompt.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_video_adapters_carry_each_contract"
+    ],
+    "functions": [
+     "video_prompts.build"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Любой новый lesson video-plan: модельный адаптер, таймлайн, одна камера, роли, звук, preflight",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_video_adapters_carry_each_contract",
+     "function": "video_prompts.build",
+     "assertion": "self.assertIn('describe only motion delta', prompt)",
+     "observes": "prompt",
+     "requirement": "Золотое правило I2V: не пересказывать картинку, только движение"
+    }
+   ]
+  },
+  {
+   "id": "KL.8",
+   "audit_id": "V12",
+   "source": "../AI generation/ai-kreativ-challenge/files/001.txt:313",
+   "title_ru": "Шаблон I2V «subtle motion»: push-in + лёгкий параллакс, стабильная внешность",
+   "status": "partial",
+   "implementation": {
+    "commands": [
+     "zoom subtle --from AIF_001_v1_9x16 --duration 4"
+    ],
+    "presets": [],
+    "tests": [
+     "factory.tests.test_lessons_local.Motion.test_local_concat_ending_and_subtle_hf_plan"
+    ],
+    "functions": [
+     "lesson_local.subtle"
+    ]
+   },
+   "default_in_mass": false,
+   "availability_note": "Исполняется по отдельному запросу/переключателю; в числитель default не включено.",
+   "evidence": [
+    {
+     "test": "factory.tests.test_lessons_local.Motion.test_local_concat_ending_and_subtle_hf_plan",
+     "function": "lesson_local.subtle",
+     "assertion": "self.assertIn('subtle', plan['items'][0]['prompt'])",
+     "observes": "plan['items'][0]['prompt']",
+     "requirement": "Шаблон I2V «subtle motion»: push-in + лёгкий параллакс, стабильная внешность"
+    }
+   ],
+   "decision": "REVIEW-40-r3: ?????????????? ???????????; ????????? ??? ? ??????????? ?????????????? ????? ??????????."
+  },
+  {
+   "id": "SD.5",
+   "audit_id": "V13",
+   "source": "../AI generation/ai-kreativ-challenge/files/002.md:24",
+   "title_ru": "Native audio: диалог, ambience, SFX, монтаж в бит",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py video-prompt --model seedance_2_0 --file presets/video/lesson_prompt.json"
+    ],
+    "presets": [
+     "presets/video/lesson_prompt.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_video_adapters_carry_each_contract"
+    ],
+    "functions": [
+     "video_prompts.build"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Любой новый lesson video-plan: модельный адаптер, таймлайн, одна камера, роли, звук, preflight",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_video_adapters_carry_each_contract",
+     "function": "video_prompts.build",
+     "assertion": "self.assertIn(s['sound'], prompt)",
+     "observes": "prompt",
+     "requirement": "Native audio: диалог, ambience, SFX, монтаж в бит"
+    }
+   ]
+  },
+  {
+   "id": "SD.6",
+   "audit_id": "V14",
+   "source": "../AI generation/ai-kreativ-challenge/files/002.md:69",
+   "title_ru": "Менять один рычаг за итерацию; QC-цикл на 3 варианта",
+   "status": "partial",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [],
+    "tests": [
+     "factory.tests.test_brief37.CPTests.test_real_pack_oracle_one_axis_no_write"
+    ]
+   },
+   "default_in_mass": false,
+   "availability_note": "Исполняется по отдельному запросу/переключателю; в числитель default не включено.",
+   "decision": "Однофакторная статика CP и targeted revise работают; трёхвариантный видео-QC цикл не реализован."
+  },
+  {
+   "id": "KL.9",
+   "audit_id": "V15",
+   "source": "../AI generation/ai-kreativ-challenge/files/001.txt:207",
+   "title_ru": "Перебор cfg/guidance (low/mid/high)",
+   "status": "decided_out",
+   "implementation": {
+    "commands": [
+     "capabilities --json"
+    ],
+    "presets": [],
+    "tests": []
+   },
+   "default_in_mass": false,
+   "decision": "CFG/guidance low/mid/high не подтверждены локальными схемами Higgsfield для выбранных моделей. Не выдумываем поле и не планируем платный перебор; потребуется отдельная проверка схемы."
+  },
+  {
+   "id": "SD.7",
+   "audit_id": "V16",
+   "source": "../AI generation/ai-kreativ-challenge/files/002.md:25",
+   "title_ru": "Правка/продление: сначала «что остаётся», потом «что меняется»",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py physical-hook revise --file card.json --defect contact --keep text"
+    ],
+    "presets": [],
+    "tests": [
+     "factory.tests.test_fix39_r2.Fix2.test_revision_preserves_before_changing"
+    ],
+    "functions": [
+     "physical_hook.revise"
+    ]
+   },
+   "default_in_mass": false,
+   "availability_note": "Исполняется по отдельному запросу/переключателю; в числитель default не включено.",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_r2.Fix2.test_revision_preserves_before_changing",
+     "function": "physical_hook.revise",
+     "assertion": "self.assertLess(result['prompt'].index('Preserve exact text, lighting'), result['prompt'].index('Fix only contact slips'))",
+     "observes": "result['prompt']",
+     "requirement": "Preservation instructions precede changes."
+    }
+   ]
+  },
+  {
+   "id": "SD.8",
+   "audit_id": "V17",
+   "source": "../AI generation/ai-kreativ-challenge/files/002.md:441",
+   "title_ru": "Финальный text/logo reveal",
+   "status": "partial",
+   "implementation": {
+    "commands": [
+     "vif.py physical-hook concat --video hook.mp4 --ending AIF_001_v1_9x16"
+    ],
+    "presets": [],
+    "tests": [
+     "factory.tests.test_lessons_local.Motion.test_local_concat_ending_and_subtle_hf_plan"
+    ]
+   },
+   "default_in_mass": false,
+   "decision": "Реальная ffmpeg-склейка частей и одобренного reveal реализована; ffmpeg/ffprobe отсутствуют, интеграционный рендер пропущен. Fake проверяет команду, но не подтверждает MP4."
+  },
+  {
+   "id": "SD.9",
+   "audit_id": "V18",
+   "source": "../AI generation/ai-kreativ-challenge/files/002.md:471",
+   "title_ru": "Preflight-чеклист перед запуском",
+   "status": "partial",
+   "implementation": {
+    "commands": [
+     "vif.py video-prompt --model seedance_2_0 --file presets/video/lesson_prompt.json"
+    ],
+    "presets": [
+     "presets/video/lesson_prompt.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_video_adapters_carry_each_contract"
+    ],
+    "functions": [
+     "video_prompts.build"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Любой новый lesson video-plan: модельный адаптер, таймлайн, одна камера, роли, звук, preflight",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_video_adapters_carry_each_contract",
+     "function": "video_prompts.build",
+     "assertion": "self.assertIn('explicit audio', built['preflight']['checks'])",
+     "observes": "built['preflight']['checks']",
+     "requirement": "Preflight-чеклист перед запуском"
+    }
+   ],
+   "decision": "REVIEW-40-r3: ?????????????? ???????????; ????????? ??? ? ??????????? ?????????????? ????? ??????????."
+  },
+  {
+   "id": "L4.1",
+   "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:202",
+   "title_ru": "STEP 1 — UNDERSTAND THE PRODUCT",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py physical-hook start --angle spam_calls",
+     "vif.py physical-hook lock --angle spam_calls --hook H001 --system paper_press",
+     "vif.py physical-hook keyframe --file card.json"
+    ],
+    "presets": [
+     "presets/video/recipes.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_physical_image_is_product_and_motion_first"
+    ],
+    "functions": [
+     "physical_hook.start"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Physical hook: обязательные этапы/правила v2.3 перед ключевым кадром",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_physical_image_is_product_and_motion_first",
+     "function": "physical_hook.start",
+     "assertion": "self.assertTrue(options['product_context'])",
+     "observes": "options['product_context']",
+     "requirement": "STEP 1 — UNDERSTAND THE PRODUCT"
+    }
+   ]
+  },
+  {
+   "id": "L4.2",
+   "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:219",
+   "title_ru": "STEP 2 — ANGLES OF ATTACK",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py physical-hook start --angle spam_calls",
+     "vif.py physical-hook lock --angle spam_calls --hook H001 --system paper_press",
+     "vif.py physical-hook keyframe --file card.json"
+    ],
+    "presets": [
+     "presets/video/recipes.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_physical_image_is_product_and_motion_first"
+    ],
+    "functions": [
+     "physical_hook.start"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Physical hook: обязательные этапы/правила v2.3 перед ключевым кадром",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_physical_image_is_product_and_motion_first",
+     "function": "physical_hook.start",
+     "assertion": "self.assertTrue(all((a['trigger'] and a['metaphor'] for a in options['angles'])))",
+     "observes": "options['angles']",
+     "requirement": "STEP 2 — ANGLES OF ATTACK"
+    }
+   ]
+  },
+  {
+   "id": "L4.3",
+   "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:237",
+   "title_ru": "STEP 3 — ENGLISH HOOKS",
+   "status": "partial",
+   "implementation": {
+    "commands": [
+     "vif.py physical-hook start --angle spam_calls",
+     "vif.py physical-hook lock --angle spam_calls --hook H001 --system paper_press",
+     "vif.py physical-hook keyframe --file card.json"
+    ],
+    "presets": [
+     "presets/video/recipes.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_r2.Fix2.test_hook_quantity_and_shortage_are_honest"
+    ],
+    "functions": [
+     "physical_hook.start",
+     "physical_hook.hook_scores"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Physical hook: обязательные этапы/правила v2.3 перед ключевым кадром",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_r2.Fix2.test_hook_quantity_and_shortage_are_honest",
+     "function": "physical_hook.start",
+     "assertion": "self.assertEqual(len(result['hooks']), min(10, len(P.bank(angle))))",
+     "observes": "result['hooks']",
+     "requirement": "Return up to ten eligible bank hooks across all angles, with honest shortages."
+    },
+    {
+     "test": "factory.tests.test_fix39_r2.Fix2.test_hook_quantity_and_shortage_are_honest",
+     "function": "physical_hook.hook_scores",
+     "assertion": "self.assertFalse(P.hook_scores('spam_calls', 'Your privacy matters online today')['physical'])",
+     "observes": "P.hook_scores('spam_calls', 'Your privacy matters online today')['physical']",
+     "requirement": "Abstract relevance alone does not imply a physical mechanism."
+    }
+   ],
+   "decision": "REVIEW-40-r3: ?????????????? ???????????; ????????? ??? ? ??????????? ?????????????? ????? ??????????."
+  },
+  {
+   "id": "L4.4",
+   "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:269",
+   "title_ru": "STEP 4 — OBJECT + MOTION SYSTEMS",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py physical-hook start --angle spam_calls",
+     "vif.py physical-hook lock --angle spam_calls --hook H001 --system paper_press",
+     "vif.py physical-hook keyframe --file card.json"
+    ],
+    "presets": [
+     "presets/video/recipes.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_r2.Fix2.test_each_system_carries_its_own_complete_assessment"
+    ],
+    "functions": [
+     "physical_hook.start"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Physical hook: обязательные этапы/правила v2.3 перед ключевым кадром",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_r2.Fix2.test_each_system_carries_its_own_complete_assessment",
+     "function": "physical_hook.start",
+     "assertion": "self.assertIn(system['grade'], ('GREEN','YELLOW','RED'))",
+     "observes": "system['grade']",
+     "requirement": "Each offered system has its own causal grade."
+    },
+    {
+     "test": "factory.tests.test_fix39_r2.Fix2.test_each_system_carries_its_own_complete_assessment",
+     "function": "physical_hook.start",
+     "assertion": "self.assertIn('intact', system['pre_action'])",
+     "observes": "system['pre_action']",
+     "requirement": "Each offered system has an intact pre-action state."
+    }
+   ]
+  },
+  {
+   "id": "L4.5",
+   "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:306",
+   "title_ru": "STEP 5 — LOCK ONE CONCEPT",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py physical-hook start --angle spam_calls",
+     "vif.py physical-hook lock --angle spam_calls --hook H001 --system paper_press",
+     "vif.py physical-hook keyframe --file card.json"
+    ],
+    "presets": [
+     "presets/video/recipes.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_r2.Fix2.test_each_system_carries_its_own_complete_assessment"
+    ],
+    "functions": [
+     "physical_hook.lock"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Physical hook: обязательные этапы/правила v2.3 перед ключевым кадром",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_r2.Fix2.test_each_system_carries_its_own_complete_assessment",
+     "function": "physical_hook.lock",
+     "assertion": "self.assertEqual(card['text_method'], system['text_method'])",
+     "observes": "card['text_method']",
+     "requirement": "Lock preserves the selected material-specific text method."
+    },
+    {
+     "test": "factory.tests.test_fix39_r2.Fix2.test_each_system_carries_its_own_complete_assessment",
+     "function": "physical_hook.lock",
+     "assertion": "self.assertEqual(card['protected_zone'], system['protected_zone'])",
+     "observes": "card['protected_zone']",
+     "requirement": "Lock preserves the selected protected text geometry."
+    }
+   ]
+  },
+  {
+   "id": "L4.6",
+   "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:345",
+   "title_ru": "STEP 6 — OUTPUT ONE UNIVERSAL IMAGE PROMPT",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py physical-hook start --angle spam_calls",
+     "vif.py physical-hook lock --angle spam_calls --hook H001 --system paper_press",
+     "vif.py physical-hook keyframe --file card.json"
+    ],
+    "presets": [
+     "presets/video/recipes.json"
+    ],
+    "tests": [
+     "factory.tests.test_lessons_physical.Physical.test_bank_options_contract_grade_and_eleven_sections"
+    ],
+    "functions": [
+     "physical_hook.image_prompt"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Physical hook: обязательные этапы/правила v2.3 перед ключевым кадром",
+   "evidence": [
+    {
+     "test": "factory.tests.test_lessons_physical.Physical.test_bank_options_contract_grade_and_eleven_sections",
+     "function": "physical_hook.image_prompt",
+     "assertion": "self.assertEqual([k for k in P.SECTIONS if k in prompt], P.SECTIONS)",
+     "observes": "prompt",
+     "requirement": "STEP 6 — OUTPUT ONE UNIVERSAL IMAGE PROMPT"
+    }
+   ]
+  },
+  {
+   "id": "L4.7",
+   "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:430",
+   "title_ru": "STEP 7 — ACTUAL-IMAGE QC AND IMMEDIATE VIDEO HANDOFF",
+   "status": "partial",
+   "implementation": {
+    "commands": [
+     "vif.py physical-hook qc --file card.json --image frame.png",
+     "vif.py physical-hook video --file card.json --image frame.png --qc frame-qc.json"
+    ],
+    "presets": [
+     "presets/video/recipes.json"
+    ],
+    "tests": [
+     "factory.tests.test_lessons_physical.Physical.test_keyframe_free_compiles_and_frame_qc_controls_video"
+    ],
+    "functions": [
+     "physical_hook.qc"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Physical hook: QC фактического SHA → один video prompt → targeted revision",
+   "evidence": [
+    {
+     "test": "factory.tests.test_lessons_physical.Physical.test_keyframe_free_compiles_and_frame_qc_controls_video",
+     "function": "physical_hook.qc",
+     "assertion": "self.assertIn('visible lower-left contact', qc['video_handoff']['prompt'])",
+     "observes": "qc['video_handoff']['prompt']",
+     "requirement": "STEP 7 — ACTUAL-IMAGE QC AND IMMEDIATE VIDEO HANDOFF"
+    }
+   ],
+   "decision": "REVIEW-40-r3: ?????????????? ???????????; ????????? ??? ? ??????????? ?????????????? ????? ??????????."
+  },
+  {
+   "id": "L4.8",
+   "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:470",
+   "title_ru": "STEP 8 — ONE MODEL-AWARE VIDEO PROMPT",
+   "status": "partial",
+   "implementation": {
+    "commands": [
+     "vif.py physical-hook qc --file card.json --image frame.png",
+     "vif.py physical-hook video --file card.json --image frame.png --qc frame-qc.json"
+    ],
+    "presets": [
+     "presets/video/recipes.json"
+    ],
+    "tests": [
+     "factory.tests.test_lessons_physical.Physical.test_keyframe_free_compiles_and_frame_qc_controls_video"
+    ],
+    "functions": [
+     "physical_hook.qc"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Physical hook: QC фактического SHA → один video prompt → targeted revision",
+   "evidence": [
+    {
+     "test": "factory.tests.test_lessons_physical.Physical.test_keyframe_free_compiles_and_frame_qc_controls_video",
+     "function": "physical_hook.qc",
+     "assertion": "self.assertIn('SHOOTING SCRIPT', qc['video_handoff']['prompt'])",
+     "observes": "qc['video_handoff']['prompt']",
+     "requirement": "STEP 8 — ONE MODEL-AWARE VIDEO PROMPT"
+    }
+   ],
+   "decision": "REVIEW-40-r3: ?????????????? ???????????; ????????? ??? ? ??????????? ?????????????? ????? ??????????."
+  },
+  {
+   "id": "L4.9",
+   "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:567",
+   "title_ru": "STEP 9 — OPTIONAL VIDEO QC",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py physical-hook video-qc --file card.json --video finished.mp4"
+    ],
+    "presets": [
+     "presets/video/recipes.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39.Fix39.test_completed_video_frames_reach_critic_and_revision"
+    ],
+    "functions": [
+     "physical_hook.video_qc"
+    ]
+   },
+   "default_in_mass": false,
+   "availability_note": "Исполняется по отдельному запросу/переключателю; в числитель default не включено.",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39.Fix39.test_completed_video_frames_reach_critic_and_revision",
+     "function": "physical_hook.video_qc",
+     "assertion": "self.assertIn('contact slides', result['revision']['prompt'])",
+     "observes": "result['revision']['prompt']",
+     "requirement": "STEP 9 — OPTIONAL VIDEO QC"
+    }
+   ]
+  },
+  {
+   "id": "L4.10",
+   "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:88",
+   "title_ru": "1. AD-FIRST",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py physical-hook start --angle spam_calls",
+     "vif.py physical-hook lock --angle spam_calls --hook H001 --system paper_press",
+     "vif.py physical-hook keyframe --file card.json"
+    ],
+    "presets": [
+     "presets/video/recipes.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_r2.Fix2.test_causality_and_ad_first_fail_on_counterexamples"
+    ],
+    "functions": [
+     "physical_hook.grade"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Physical hook: обязательные этапы/правила v2.3 перед ключевым кадром",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_r2.Fix2.test_causality_and_ad_first_fail_on_counterexamples",
+     "function": "physical_hook.grade",
+     "assertion": "self.assertFalse(P.grade(bad)['ad_first'], changes)",
+     "observes": "P.grade(bad)['ad_first']",
+     "requirement": "Ad-first depends on actual object, material and metaphor, not the bank hook alone."
+    }
+   ]
+  },
+  {
+   "id": "L4.11",
+   "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:92",
+   "title_ru": "2. ONE-SECOND READ",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py physical-hook start --angle spam_calls",
+     "vif.py physical-hook lock --angle spam_calls --hook H001 --system paper_press",
+     "vif.py physical-hook keyframe --file card.json"
+    ],
+    "presets": [
+     "presets/video/recipes.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_physical_image_is_product_and_motion_first"
+    ],
+    "functions": [
+     "physical_hook.image_prompt"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Physical hook: обязательные этапы/правила v2.3 перед ключевым кадром",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_physical_image_is_product_and_motion_first",
+     "function": "physical_hook.image_prompt",
+     "assertion": "self.assertIn('One-second reading', prompt)",
+     "observes": "prompt",
+     "requirement": "2. ONE-SECOND READ"
+    }
+   ]
+  },
+  {
+   "id": "L4.12",
+   "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:100",
+   "title_ru": "3. TEXT-SAFE",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py physical-hook start --angle spam_calls",
+     "vif.py physical-hook lock --angle spam_calls --hook H001 --system paper_press",
+     "vif.py physical-hook keyframe --file card.json"
+    ],
+    "presets": [
+     "presets/video/recipes.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_physical_image_is_product_and_motion_first"
+    ],
+    "functions": [
+     "physical_hook.image_prompt"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Physical hook: обязательные этапы/правила v2.3 перед ключевым кадром",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_physical_image_is_product_and_motion_first",
+     "function": "physical_hook.image_prompt",
+     "assertion": "self.assertIn(card['text_method'], prompt)",
+     "observes": "prompt",
+     "requirement": "3. TEXT-SAFE"
+    }
+   ]
+  },
+  {
+   "id": "L4.13",
+   "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:110",
+   "title_ru": "4. SHAPE-SAFE",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py physical-hook start --angle spam_calls",
+     "vif.py physical-hook lock --angle spam_calls --hook H001 --system paper_press",
+     "vif.py physical-hook keyframe --file card.json"
+    ],
+    "presets": [
+     "presets/video/recipes.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_physical_image_is_product_and_motion_first"
+    ],
+    "functions": [
+     "physical_hook.image_prompt"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Physical hook: обязательные этапы/правила v2.3 перед ключевым кадром",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_physical_image_is_product_and_motion_first",
+     "function": "physical_hook.image_prompt",
+     "assertion": "self.assertIn('Preserve topology continuity', prompt)",
+     "observes": "prompt",
+     "requirement": "4. SHAPE-SAFE"
+    }
+   ]
+  },
+  {
+   "id": "L4.14",
+   "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:116",
+   "title_ru": "5. MATERIAL-TRUE",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py physical-hook start --angle spam_calls",
+     "vif.py physical-hook lock --angle spam_calls --hook H001 --system paper_press",
+     "vif.py physical-hook keyframe --file card.json"
+    ],
+    "presets": [
+     "presets/video/recipes.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_physical_image_is_product_and_motion_first"
+    ],
+    "functions": [
+     "physical_hook.image_prompt"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Physical hook: обязательные этапы/правила v2.3 перед ключевым кадром",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_physical_image_is_product_and_motion_first",
+     "function": "physical_hook.image_prompt",
+     "assertion": "self.assertIn('contact shadows and plausible thickness', prompt)",
+     "observes": "prompt",
+     "requirement": "5. MATERIAL-TRUE"
+    }
+   ]
+  },
+  {
+   "id": "L4.15",
+   "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:128",
+   "title_ru": "6. VIDEO-READY KEYFRAME",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py physical-hook start --angle spam_calls",
+     "vif.py physical-hook lock --angle spam_calls --hook H001 --system paper_press",
+     "vif.py physical-hook keyframe --file card.json"
+    ],
+    "presets": [
+     "presets/video/recipes.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_physical_image_is_product_and_motion_first"
+    ],
+    "functions": [
+     "physical_hook.image_prompt"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Physical hook: обязательные этапы/правила v2.3 перед ключевым кадром",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_physical_image_is_product_and_motion_first",
+     "function": "physical_hook.image_prompt",
+     "assertion": "self.assertIn('undamaged', prompt)",
+     "observes": "prompt",
+     "requirement": "6. VIDEO-READY KEYFRAME"
+    }
+   ]
+  },
+  {
+   "id": "L4.16",
+   "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:140",
+   "title_ru": "7. SPECTACLE WITH CONTROL",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py physical-hook start --angle spam_calls",
+     "vif.py physical-hook lock --angle spam_calls --hook H001 --system paper_press",
+     "vif.py physical-hook keyframe --file card.json"
+    ],
+    "presets": [
+     "presets/video/recipes.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39.Fix39.test_single_timeline_and_real_shot_directions"
+    ],
+    "functions": [
+     "video_prompts.build"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Physical hook: обязательные этапы/правила v2.3 перед ключевым кадром",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39.Fix39.test_single_timeline_and_real_shot_directions",
+     "function": "video_prompts.build",
+     "assertion": "self.assertEqual(result['timeline'][-1], dict(start=5.4, end=6, action='hold final payoff'))",
+     "observes": "result['timeline'][-1]",
+     "requirement": "7. SPECTACLE WITH CONTROL"
+    }
+   ]
+  },
+  {
+   "id": "L4.17",
+   "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:151",
+   "title_ru": "8. VIDEO-FIRST COMPLEXITY BUDGET",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py physical-hook start --angle spam_calls",
+     "vif.py physical-hook lock --angle spam_calls --hook H001 --system paper_press",
+     "vif.py physical-hook keyframe --file card.json"
+    ],
+    "presets": [
+     "presets/video/recipes.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_r2.Fix2.test_causality_and_ad_first_fail_on_counterexamples"
+    ],
+    "functions": [
+     "physical_hook.grade"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Physical hook: обязательные этапы/правила v2.3 перед ключевым кадром",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_r2.Fix2.test_causality_and_ad_first_fail_on_counterexamples",
+     "function": "physical_hook.grade",
+     "assertion": "self.assertEqual(P.grade(bad)['grade'], 'RED', changes)",
+     "observes": "P.grade(bad)['grade']",
+     "requirement": "Multiple contacts, absent/opposite force and incompatible material responses fail."
+    }
+   ]
+  },
+  {
+   "id": "L4.18",
+   "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:194",
+   "title_ru": "9. EMPIRICAL OVERRIDE",
+   "status": "partial",
+   "implementation": {
+    "commands": [
+     "vif.py physical-hook keyframe --file card.json"
+    ],
+    "presets": [],
+    "tests": [
+     "factory.tests.test_lessons_safety.Integration.test_voice_lipsync_duration_and_actual_frame_evidence"
+    ],
+    "functions": [
+     "physical_hook.grade"
+    ]
+   },
+   "default_in_mass": false,
+   "availability_note": "Исполняется по отдельному запросу/переключателю; в числитель default не включено.",
+   "evidence": [
+    {
+     "test": "factory.tests.test_lessons_safety.Integration.test_voice_lipsync_duration_and_actual_frame_evidence",
+     "function": "physical_hook.grade",
+     "assertion": "self.assertTrue(P.grade(card)['proven'])",
+     "observes": "P.grade(card)['proven']",
+     "requirement": "9. EMPIRICAL OVERRIDE"
+    }
+   ],
+   "decision": "REVIEW-40-r3: ?????????????? ???????????; ????????? ??? ? ??????????? ?????????????? ????? ??????????."
+  },
+  {
+   "id": "CALL.1",
+   "source": "../AI generation/ai-kreativ-challenge/extra/vvodnyi-zvonok.transcript.md:19",
+   "title_ru": "Повторяемые шаблоны статики и видео",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [
+     "presets/visual_profiles.json",
+     "presets/video/recipes.json"
+    ],
+    "tests": [
+     "factory.tests.test_brief38.Planning.test_full_golden_rev1_rev2_and_parent"
+    ],
+    "functions": [
+     "factory.plan_items"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Повторяемые шаблоны/снимки промптов во всех производственных путях",
+   "evidence": [
+    {
+     "test": "factory.tests.test_brief38.Planning.test_full_golden_rev1_rev2_and_parent",
+     "function": "factory.plan_items",
+     "assertion": "self.assertEqual(item['prompt'].encode(), row['prompt'].encode())",
+     "observes": "item['prompt']",
+     "requirement": "Повторяемые шаблоны статики и видео"
+    }
+   ]
+  },
+  {
+   "id": "CALL.2",
+   "source": "../AI generation/ai-kreativ-challenge/extra/vvodnyi-zvonok.transcript.md:21",
+   "title_ru": "Регулярное производство и практика",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "cp context"
+    ],
+    "presets": [
+     "presets/cp.json"
+    ],
+    "tests": [
+     "factory.tests.test_brief37.CPTests.test_quota_reserve_refund_rollover_and_crash_no_resend"
+    ],
+    "functions": [
+     "cp_runtime.quota_snapshot"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "CP недельные ставки и квота, журнал без повторных расходов",
+   "evidence": [
+    {
+     "test": "factory.tests.test_brief37.CPTests.test_quota_reserve_refund_rollover_and_crash_no_resend",
+     "function": "cp_runtime.quota_snapshot",
+     "assertion": "self.assertEqual(data['weeks'][w]['used'], 1)",
+     "observes": "data['weeks'][w]['used']",
+     "requirement": "Регулярное производство и практика"
+    }
+   ]
+  },
+  {
+   "id": "CALL.3",
+   "source": "../AI generation/ai-kreativ-challenge/extra/vvodnyi-zvonok.transcript.md:23",
+   "title_ru": "Повторное использование контекста продукта",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "research context",
+     "research objections",
+     "cp context"
+    ],
+    "presets": [
+     "presets/angles.json",
+     "presets/hooks.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_static_profile_axes_are_in_generated_prompts"
+    ],
+    "functions": [
+     "explore.plan"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Новый explore и CP: досье/банк/путь покупки в контексте каждого шага",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_static_profile_axes_are_in_generated_prompts",
+     "function": "explore.plan",
+     "assertion": "self.assertTrue(all((i['research']['source_sha256'] == plan['research_context']['source_sha256'] for i in items)))",
+     "observes": "items",
+     "requirement": "Повторное использование контекста продукта"
+    }
+   ]
+  },
+  {
+   "id": "CALL.4",
+   "source": "../AI generation/ai-kreativ-challenge/extra/vvodnyi-zvonok.transcript.md:35",
+   "title_ru": "Выбор модели под задачу",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24 --model-route auto"
+    ],
+    "presets": [
+     "presets/model_routing.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_static_profile_axes_are_in_generated_prompts"
+    ],
+    "functions": [
+     "explore.plan"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Карточка Studio explore по умолчанию показывает model_advice, не тратит",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_static_profile_axes_are_in_generated_prompts",
+     "function": "explore.plan",
+     "assertion": "self.assertTrue(all(('model_advice' in i and i['model_advice']['auto_spend'] is False for i in items)))",
+     "observes": "items",
+     "requirement": "Выбор модели под задачу"
+    }
+   ]
+  },
+  {
+   "id": "CALL.5",
+   "source": "../AI generation/ai-kreativ-challenge/extra/vvodnyi-zvonok.transcript.md:45",
+   "title_ru": "Критик сверяет креатив с уроком",
+   "status": "partial",
+   "implementation": {
+    "commands": [
+     "critic --batch out/BATCH"
+    ],
+    "presets": [],
+    "tests": [
+     "factory.tests.test_fix39_workflows.Workflows.test_explore_gen_automatically_critiques_completed_images"
+    ],
+    "functions": [
+     "static_exec.cmd_gen"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Hermes проверка разведки: advisory-критик с точным файлом; финальный verdict только человек",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_workflows.Workflows.test_explore_gen_automatically_critiques_completed_images",
+     "function": "static_exec.cmd_gen",
+     "assertion": "self.assertTrue(all((r['visual_warnings']['critic']['warnings'] == ['small hook'] for r in records.values())))",
+     "observes": "records",
+     "requirement": "Критик сверяет креатив с уроком"
+    }
+   ],
+   "decision": "REVIEW-40-r3: ?????????????? ???????????; ????????? ??? ? ??????????? ?????????????? ????? ??????????."
+  },
+  {
+   "id": "CALL.6",
+   "source": "../AI generation/ai-kreativ-challenge/extra/vvodnyi-zvonok.transcript.md:49",
+   "title_ru": "Оценка бота не заменяет человека",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "critic --batch out/BATCH"
+    ],
+    "presets": [],
+    "tests": [
+     "factory.tests.test_fix39_workflows.Workflows.test_explore_gen_automatically_critiques_completed_images"
+    ],
+    "functions": [
+     "static_exec.cmd_gen"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Hermes проверка разведки: advisory-критик с точным файлом; финальный verdict только человек",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_workflows.Workflows.test_explore_gen_automatically_critiques_completed_images",
+     "function": "static_exec.cmd_gen",
+     "assertion": "self.assertTrue(all((r.get('verdict') != 'approve' for r in records.values())))",
+     "observes": "records",
+     "requirement": "Оценка бота не заменяет человека"
+    }
+   ]
+  },
+  {
+   "id": "CALL.7",
+   "source": "../AI generation/ai-kreativ-challenge/extra/vvodnyi-zvonok.transcript.md:55",
+   "title_ru": "Последовательный конвейер: кадр, видео, субтитры",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py physical-hook start --angle spam_calls",
+     "vif.py avatar draft --angle spam_calls"
+    ],
+    "presets": [
+     "presets/video/recipes.json"
+    ],
+    "tests": [
+     "factory.tests.test_lessons_physical.Physical.test_keyframe_free_compiles_and_frame_qc_controls_video"
+    ],
+    "functions": [
+     "physical_hook.qc"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Hermes пошаговая сборка: кадр/QC, видео, локальная концовка/плашки",
+   "evidence": [
+    {
+     "test": "factory.tests.test_lessons_physical.Physical.test_keyframe_free_compiles_and_frame_qc_controls_video",
+     "function": "physical_hook.qc",
+     "assertion": "self.assertIn('visible lower-left contact', qc['video_handoff']['prompt'])",
+     "observes": "qc['video_handoff']['prompt']",
+     "requirement": "Последовательный конвейер: кадр, видео, субтитры"
+    }
+   ]
+  },
+  {
+   "id": "CALL.8",
+   "source": "../AI generation/ai-kreativ-challenge/extra/vvodnyi-zvonok.transcript.md:57",
+   "title_ru": "Правка статики, видео и голоса",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "vif.py revision-set --file edits.json"
+    ],
+    "presets": [],
+    "tests": [
+     "factory.tests.test_fix39_workflows.Workflows.test_revision_set_contains_image_video_voice_and_same_source_hashes"
+    ],
+    "functions": [
+     "lesson_models.revision_set"
+    ]
+   },
+   "default_in_mass": false,
+   "availability_note": "Исполняется по отдельному запросу/переключателю; в числитель default не включено.",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_workflows.Workflows.test_revision_set_contains_image_video_voice_and_same_source_hashes",
+     "function": "lesson_models.revision_set",
+     "assertion": "self.assertEqual([p['items'][0]['model'] for p in result['plans']], ['nano_banana_2', 'kling_video_edit', 'voice_change'])",
+     "observes": "result['plans']",
+     "requirement": "Правка статики, видео и голоса"
+    }
+   ]
+  },
+  {
+   "id": "CALL.9",
+   "source": "../AI generation/ai-kreativ-challenge/extra/vvodnyi-zvonok.transcript.md:61",
+   "title_ru": "Промпты как переиспользуемые шаблоны",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "plan --explore --n 24"
+    ],
+    "presets": [
+     "presets/visual_profiles.json",
+     "presets/video/recipes.json"
+    ],
+    "tests": [
+     "factory.tests.test_lessons_statics.Statics.test_old_rev3_prompts_remain_exact"
+    ],
+    "functions": [
+     "prompt_builder.build_concept_prompt"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Повторяемые шаблоны/снимки промптов во всех производственных путях",
+   "evidence": [
+    {
+     "test": "factory.tests.test_lessons_statics.Statics.test_old_rev3_prompts_remain_exact",
+     "function": "prompt_builder.build_concept_prompt",
+     "assertion": "self.assertEqual(build_concept_prompt(load_presets(), row['snapshot']), row['prompt'])",
+     "observes": "build_concept_prompt(load_presets(), row['snapshot'])",
+     "requirement": "Промпты как переиспользуемые шаблоны"
+    }
+   ]
+  },
+  {
+   "id": "CALL.10",
+   "source": "../AI generation/ai-kreativ-challenge/extra/vvodnyi-zvonok.transcript.md:65",
+   "title_ru": "Сборка длинного видео из согласованных фрагментов",
+   "status": "partial",
+   "implementation": {
+    "commands": [
+     "vif.py physical-hook concat --video hook.mp4 --ending AIF_001_v1_9x16"
+    ],
+    "presets": [],
+    "tests": [
+     "factory.tests.test_lessons_local.Motion.test_local_concat_ending_and_subtle_hf_plan"
+    ]
+   },
+   "default_in_mass": false,
+   "decision": "Многочастный ffmpeg concat и длительность/аудиофильтры реализованы; тест реальных синтетических клипов пропущен без ffmpeg/ffprobe. Нет утверждения о проверенном рендере."
+  },
+  {
+   "id": "CALL.11",
+   "source": "../AI generation/ai-kreativ-challenge/extra/vvodnyi-zvonok.transcript.md:85",
+   "title_ru": "Контекст для каждого отдельного шага",
+   "status": "implemented",
+   "implementation": {
+    "commands": [
+     "research context",
+     "research objections",
+     "cp context"
+    ],
+    "presets": [
+     "presets/angles.json",
+     "presets/hooks.json"
+    ],
+    "tests": [
+     "factory.tests.test_fix39_acceptance.Acceptance.test_static_profile_axes_are_in_generated_prompts"
+    ],
+    "functions": [
+     "explore.plan"
+    ]
+   },
+   "default_in_mass": true,
+   "default_scenario": "Новый explore и CP: досье/банк/путь покупки в контексте каждого шага",
+   "evidence": [
+    {
+     "test": "factory.tests.test_fix39_acceptance.Acceptance.test_static_profile_axes_are_in_generated_prompts",
+     "function": "explore.plan",
+     "assertion": "self.assertTrue(all((i['research']['source_sha256'] == plan['research_context']['source_sha256'] for i in items)))",
+     "observes": "items",
+     "requirement": "Контекст для каждого отдельного шага"
+    }
+   ]
+  },
+  {
+   "id": "CALL.12",
+   "source": "../AI generation/ai-kreativ-challenge/extra/vvodnyi-zvonok.transcript.md:29",
+   "title_ru": "Штрафы, бот курса и дедлайны обучения",
+   "status": "decided_out",
+   "implementation": {
+    "commands": [],
+    "presets": [],
+    "tests": []
+   },
+   "default_in_mass": false,
+   "decision": "Администрирование учебного чата и штрафы вне производства PersProtect; сообщений и платежей нет."
+  },
+  {
+   "id": "L1.28",
+   "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:341",
+   "title_ru": "Midjourney",
+   "status": "decided_out",
+   "implementation": {
+    "commands": [],
+    "presets": [],
+    "tests": []
+   },
+   "default_in_mass": false,
+   "decision": "Нет в Higgsfield; ближайшая замена — recraft_v4_1."
+  },
+  {
+   "id": "L1.29",
+   "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:342",
+   "title_ru": "Krea",
+   "status": "decided_out",
+   "implementation": {
+    "commands": [],
+    "presets": [],
+    "tests": []
+   },
+   "default_in_mass": false,
+   "decision": "Нет в Higgsfield; ближайшая замена — soul_2."
+  },
+  {
+   "id": "L1.30",
+   "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:340",
+   "title_ru": "Reve",
+   "status": "decided_out",
+   "implementation": {
+    "commands": [],
+    "presets": [],
+    "tests": []
+   },
+   "default_in_mass": false,
+   "decision": "Нет в Higgsfield; ближайшая замена — soul_2."
+  }
+ ],
+ "baseline": "tests/fixtures/lessons39-before-reaudited.json",
+ "default_definition": "Built into the appropriate documented mass/Studio/Hermes scenario; never automatic spending or approval.",
+ "evidence_guard": "AST production call/result/assertion; tests executed separately by both offline runners"
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "persprotect.reference/v1",
+  "vision": {
+    "backend": "openrouter",
+    "model": "deepseek/deepseek-v4-flash-vision-exp",
+    "max_tokens": 9000,
+    "retry_max_tokens": 14000,
+    "reasoning_effort": "low",
+    "timeout_s": 300,
+    "max_side_px": 1600,
+    "max_cost_per_run_usd": 0.05
+  },
+  "adapt": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "max_tokens": 4000,
+    "retry_max_tokens": 8000,
+    "reasoning_effort": "low",
+    "timeout_s": 120,
+    "max_cost_per_run_usd": 0.01
+  },
+  "extra_brands": ["PersProtect", "Incogni", "Aura", "Guardio", "Cloaked", "MySudo", "Serus", "DeleteMe", "Optery", "OneRep", "Onyx", "Clario", "Boundly", "Truecaller", "Hiya", "Whoscall", "Equal AI", "NordVPN", "Surfshark", "Bitdefender", "Malwarebytes"],
+  "heroes": {
+    "spam_calls": "an ordinary smartphone with its screen lit, no readable marks on the screen",
+    "scammers": "an ordinary smartphone with its screen lit, no readable marks on the screen",
+    "data_brokers": "an open laptop with its screen lit, no readable marks on the screen",
+    "fake_sites": "an open laptop with its screen lit, no readable marks on the screen",
+    "leaks": "an open laptop with its screen lit, no readable marks on the screen",
+    "identity_theft": "a plain paper envelope and an ordinary smartphone, no readable marks",
+    "default": "an ordinary smartphone with its screen lit, no readable marks on the screen"
+  },
+  "audience_line": "for a US audience aged 45 and over",
+  "min_subject_age": 45,
+  "subject_age": "50-65",
+  "rules": [
+    "No other words, numbers, logos, watermarks, brand names, app names, agency names, country names or flags anywhere.",
+    "Blurred objects carry no readable marks.",
+    "Every line of lettering is sharp and large enough to read on a phone in a feed.",
+    "People: adults only, ordinary-looking, natural skin, no celebrity likeness, no children's faces.",
+    "If a person appears, it is a new person, not anyone from any earlier image.",
+    "No device logo."
+  ]
+}

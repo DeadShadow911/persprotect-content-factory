@@ -1,0 +1,1352 @@
+{
+ "note": "Real Windows OCR on saved Chromium/canvas negative pixels; no encoded video or ffmpeg present.",
+ "records": [
+  {
+   "name": "clean",
+   "pixels": "C:\\Users\\Max\\ai-stack\\nexpanse\\_staging23\\factory\\tests\\fixtures\\anim26\\negative\\clean.png",
+   "expected": "We re-check every 30 days.",
+   "readability": {
+    "status": "PASS",
+    "issues": []
+   },
+   "status": "PASS",
+   "issues": [],
+   "ocr_lines": [
+    "We re-check every 30 days."
+   ],
+   "lines": [
+    "We re-check every 30 days."
+   ],
+   "variant": "original",
+   "transform": "identity",
+   "error": null,
+   "token_count": 6,
+   "ocr_original": {
+    "status": "PASS",
+    "issues": [],
+    "ocr_lines": [
+     "We re-check every 30 days."
+    ],
+    "lines": [
+     "We re-check every 30 days."
+    ],
+    "variant": "original",
+    "transform": "identity",
+    "error": null,
+    "token_count": 6
+   },
+   "ocr_attempts": [
+    {
+     "status": "PASS",
+     "issues": [],
+     "ocr_lines": [
+      "We re-check every 30 days."
+     ],
+     "lines": [
+      "We re-check every 30 days."
+     ],
+     "variant": "original",
+     "transform": "identity",
+     "error": null,
+     "token_count": 6
+    }
+   ],
+   "ocr_tried": [],
+   "ocr_variant": "original",
+   "recovered": false,
+   "retry_used": false,
+   "checked_at": "2026-10-03T21:48:04+03:00",
+   "engine": "windows.media.ocr en-US",
+   "engine_version": "Windows.Media.Ocr/en-US; OS sys.getwindowsversion(major=10, minor=0, build=26200, platform=2, service_pack='')",
+   "crop_sha256": "de083a874cd96ab5a40e6ca3662e910328cdad0f447866f04dfbda8339b3bcab",
+   "expected_sha256": "71f77c6b714abd7c209ef67bd318eaee2ae0f4907a5f4abc0d9f603384c91f26"
+  },
+  {
+   "name": "low_contrast",
+   "pixels": "C:\\Users\\Max\\ai-stack\\nexpanse\\_staging23\\factory\\tests\\fixtures\\anim26\\negative\\low_contrast.png",
+   "expected": "We re-check every 30 days.",
+   "readability": {
+    "status": "FAIL",
+    "issues": [
+     "low_contrast independently measured fixture geometry/contrast"
+    ]
+   },
+   "status": "FAIL",
+   "issues": [
+    "low_contrast independently measured fixture geometry/contrast"
+   ],
+   "ocr_lines": [],
+   "lines": [],
+   "variant": "original",
+   "transform": "identity",
+   "error": null,
+   "token_count": 0,
+   "reason": "readability_gate",
+   "ocr_original": {
+    "status": "FAIL",
+    "issues": [
+     {
+      "type": "text_mismatch",
+      "expected": [
+       "we",
+       "re",
+       "check",
+       "every",
+       "30",
+       "days"
+      ],
+      "actual": []
+     }
+    ],
+    "ocr_lines": [],
+    "lines": [],
+    "variant": "original",
+    "transform": "identity",
+    "error": null,
+    "token_count": 0
+   },
+   "ocr_attempts": [
+    {
+     "status": "FAIL",
+     "issues": [
+      {
+       "type": "text_mismatch",
+       "expected": [
+        "we",
+        "re",
+        "check",
+        "every",
+        "30",
+        "days"
+       ],
+       "actual": []
+      }
+     ],
+     "ocr_lines": [],
+     "lines": [],
+     "variant": "original",
+     "transform": "identity",
+     "error": null,
+     "token_count": 0
+    }
+   ],
+   "ocr_tried": [],
+   "ocr_variant": "original",
+   "recovered": false,
+   "retry_used": false,
+   "checked_at": "2026-10-03T21:48:04+03:00",
+   "engine": "windows.media.ocr en-US",
+   "engine_version": "Windows.Media.Ocr/en-US; OS sys.getwindowsversion(major=10, minor=0, build=26200, platform=2, service_pack='')",
+   "crop_sha256": "063d6b0e91c09501285af94027a45b634a5041b41e894b183e6c21212fab4e13",
+   "expected_sha256": "71f77c6b714abd7c209ef67bd318eaee2ae0f4907a5f4abc0d9f603384c91f26"
+  },
+  {
+   "name": "small_font",
+   "pixels": "C:\\Users\\Max\\ai-stack\\nexpanse\\_staging23\\factory\\tests\\fixtures\\anim26\\negative\\small_font.png",
+   "expected": "We re-check every 30 days.",
+   "readability": {
+    "status": "FAIL",
+    "issues": [
+     "small_font independently measured fixture geometry/contrast"
+    ]
+   },
+   "status": "FAIL",
+   "issues": [
+    "small_font independently measured fixture geometry/contrast"
+   ],
+   "ocr_lines": [
+    "We re-check every 30 days."
+   ],
+   "lines": [
+    "We re-check every 30 days."
+   ],
+   "variant": "original",
+   "transform": "identity",
+   "error": null,
+   "token_count": 6,
+   "reason": "readability_gate",
+   "ocr_original": {
+    "status": "PASS",
+    "issues": [],
+    "ocr_lines": [
+     "We re-check every 30 days."
+    ],
+    "lines": [
+     "We re-check every 30 days."
+    ],
+    "variant": "original",
+    "transform": "identity",
+    "error": null,
+    "token_count": 6
+   },
+   "ocr_attempts": [
+    {
+     "status": "PASS",
+     "issues": [],
+     "ocr_lines": [
+      "We re-check every 30 days."
+     ],
+     "lines": [
+      "We re-check every 30 days."
+     ],
+     "variant": "original",
+     "transform": "identity",
+     "error": null,
+     "token_count": 6
+    }
+   ],
+   "ocr_tried": [],
+   "ocr_variant": "original",
+   "recovered": false,
+   "retry_used": false,
+   "checked_at": "2026-10-03T21:48:05+03:00",
+   "engine": "windows.media.ocr en-US",
+   "engine_version": "Windows.Media.Ocr/en-US; OS sys.getwindowsversion(major=10, minor=0, build=26200, platform=2, service_pack='')",
+   "crop_sha256": "90d7809cdeecf8f50d3c888336ab4d08d85197a14993df4cd3e2a30a94aac0fe",
+   "expected_sha256": "71f77c6b714abd7c209ef67bd318eaee2ae0f4907a5f4abc0d9f603384c91f26"
+  },
+  {
+   "name": "blur",
+   "pixels": "C:\\Users\\Max\\ai-stack\\nexpanse\\_staging23\\factory\\tests\\fixtures\\anim26\\negative\\blur.png",
+   "expected": "We re-check every 30 days.",
+   "readability": {
+    "status": "PASS",
+    "issues": []
+   },
+   "status": "UNVERIFIED",
+   "issues": [
+    {
+     "type": "ocr_conflict",
+     "token_counts": [
+      3
+     ]
+    }
+   ],
+   "ocr_lines": [
+    "We 30 dayc"
+   ],
+   "lines": [
+    "We 30 dayc"
+   ],
+   "variant": "original",
+   "transform": "identity",
+   "error": null,
+   "token_count": 3,
+   "reason": "ocr_conflict",
+   "ocr_original": {
+    "status": "FAIL",
+    "issues": [
+     {
+      "type": "text_mismatch",
+      "expected": [
+       "re",
+       "check",
+       "every"
+      ],
+      "actual": []
+     },
+     {
+      "type": "text_mismatch",
+      "expected": [
+       "days"
+      ],
+      "actual": [
+       "dayc"
+      ]
+     }
+    ],
+    "ocr_lines": [
+     "We 30 dayc"
+    ],
+    "lines": [
+     "We 30 dayc"
+    ],
+    "variant": "original",
+    "transform": "identity",
+    "error": null,
+    "token_count": 3
+   },
+   "ocr_attempts": [
+    {
+     "status": "FAIL",
+     "issues": [
+      {
+       "type": "text_mismatch",
+       "expected": [
+        "re",
+        "check",
+        "every"
+       ],
+       "actual": []
+      },
+      {
+       "type": "text_mismatch",
+       "expected": [
+        "days"
+       ],
+       "actual": [
+        "dayc"
+       ]
+      }
+     ],
+     "ocr_lines": [
+      "We 30 dayc"
+     ],
+     "lines": [
+      "We 30 dayc"
+     ],
+     "variant": "original",
+     "transform": "identity",
+     "error": null,
+     "token_count": 3
+    },
+    {
+     "status": "UNVERIFIED",
+     "issues": [],
+     "ocr_lines": null,
+     "lines": null,
+     "token_count": null,
+     "variant": "x2",
+     "transform": "scale=iw*2:-1:flags=lanczos",
+     "error": "FileNotFoundError: [WinError 2] Не удается найти указанный файл"
+    },
+    {
+     "status": "UNVERIFIED",
+     "issues": [],
+     "ocr_lines": null,
+     "lines": null,
+     "token_count": null,
+     "variant": "inv_x2",
+     "transform": "format=gray,negate,scale=iw*2:-1:flags=lanczos",
+     "error": "FileNotFoundError: [WinError 2] Не удается найти указанный файл"
+    }
+   ],
+   "ocr_tried": [
+    {
+     "status": "UNVERIFIED",
+     "issues": [],
+     "ocr_lines": null,
+     "lines": null,
+     "token_count": null,
+     "variant": "x2",
+     "transform": "scale=iw*2:-1:flags=lanczos",
+     "error": "FileNotFoundError: [WinError 2] Не удается найти указанный файл"
+    },
+    {
+     "status": "UNVERIFIED",
+     "issues": [],
+     "ocr_lines": null,
+     "lines": null,
+     "token_count": null,
+     "variant": "inv_x2",
+     "transform": "format=gray,negate,scale=iw*2:-1:flags=lanczos",
+     "error": "FileNotFoundError: [WinError 2] Не удается найти указанный файл"
+    }
+   ],
+   "ocr_variant": "original",
+   "recovered": false,
+   "retry_used": true,
+   "checked_at": "2026-10-03T21:48:05+03:00",
+   "engine": "windows.media.ocr en-US",
+   "engine_version": "Windows.Media.Ocr/en-US; OS sys.getwindowsversion(major=10, minor=0, build=26200, platform=2, service_pack='')",
+   "crop_sha256": "466b96b7d7a66cd9747b01cf3223e6a27a770382e1434f146a5a8162d9ef7027",
+   "expected_sha256": "71f77c6b714abd7c209ef67bd318eaee2ae0f4907a5f4abc0d9f603384c91f26"
+  },
+  {
+   "name": "clipped_top_line",
+   "pixels": "C:\\Users\\Max\\ai-stack\\nexpanse\\_staging23\\factory\\tests\\fixtures\\anim26\\negative\\clipped_top_line.png",
+   "expected": "F*CK SPAM CALLS",
+   "readability": {
+    "status": "FAIL",
+    "issues": [
+     "clipped_top_line independently measured fixture geometry/contrast"
+    ]
+   },
+   "status": "FAIL",
+   "issues": [
+    "clipped_top_line independently measured fixture geometry/contrast"
+   ],
+   "ocr_lines": [],
+   "lines": [],
+   "variant": "original",
+   "transform": "identity",
+   "error": null,
+   "token_count": 0,
+   "reason": "readability_gate",
+   "ocr_original": {
+    "status": "FAIL",
+    "issues": [
+     {
+      "type": "text_mismatch",
+      "expected": [
+       "f*ck",
+       "spam",
+       "calls"
+      ],
+      "actual": []
+     }
+    ],
+    "ocr_lines": [],
+    "lines": [],
+    "variant": "original",
+    "transform": "identity",
+    "error": null,
+    "token_count": 0
+   },
+   "ocr_attempts": [
+    {
+     "status": "FAIL",
+     "issues": [
+      {
+       "type": "text_mismatch",
+       "expected": [
+        "f*ck",
+        "spam",
+        "calls"
+       ],
+       "actual": []
+      }
+     ],
+     "ocr_lines": [],
+     "lines": [],
+     "variant": "original",
+     "transform": "identity",
+     "error": null,
+     "token_count": 0
+    }
+   ],
+   "ocr_tried": [],
+   "ocr_variant": "original",
+   "recovered": false,
+   "retry_used": false,
+   "checked_at": "2026-10-03T21:48:06+03:00",
+   "engine": "windows.media.ocr en-US",
+   "engine_version": "Windows.Media.Ocr/en-US; OS sys.getwindowsversion(major=10, minor=0, build=26200, platform=2, service_pack='')",
+   "crop_sha256": "da17eb867445e46f57abc9e50cd4b26fc1df8f642eed7888f86832483cbd6338",
+   "expected_sha256": "8ced271fbdeefbf6ec7212ca6ca27393c894a371200e7e3a50413c497226a36a"
+  },
+  {
+   "name": "clipped_last_letter",
+   "pixels": "C:\\Users\\Max\\ai-stack\\nexpanse\\_staging23\\factory\\tests\\fixtures\\anim26\\negative\\clipped_last_letter.png",
+   "expected": "We re-check every 30 days.",
+   "readability": {
+    "status": "FAIL",
+    "issues": [
+     "clipped_last_letter independently measured fixture geometry/contrast"
+    ]
+   },
+   "status": "FAIL",
+   "issues": [
+    "clipped_last_letter independently measured fixture geometry/contrast"
+   ],
+   "ocr_lines": [
+    "We re-check every 30 days"
+   ],
+   "lines": [
+    "We re-check every 30 days"
+   ],
+   "variant": "original",
+   "transform": "identity",
+   "error": null,
+   "token_count": 6,
+   "reason": "readability_gate",
+   "ocr_original": {
+    "status": "PASS",
+    "issues": [],
+    "ocr_lines": [
+     "We re-check every 30 days"
+    ],
+    "lines": [
+     "We re-check every 30 days"
+    ],
+    "variant": "original",
+    "transform": "identity",
+    "error": null,
+    "token_count": 6
+   },
+   "ocr_attempts": [
+    {
+     "status": "PASS",
+     "issues": [],
+     "ocr_lines": [
+      "We re-check every 30 days"
+     ],
+     "lines": [
+      "We re-check every 30 days"
+     ],
+     "variant": "original",
+     "transform": "identity",
+     "error": null,
+     "token_count": 6
+    }
+   ],
+   "ocr_tried": [],
+   "ocr_variant": "original",
+   "recovered": false,
+   "retry_used": false,
+   "checked_at": "2026-10-03T21:48:06+03:00",
+   "engine": "windows.media.ocr en-US",
+   "engine_version": "Windows.Media.Ocr/en-US; OS sys.getwindowsversion(major=10, minor=0, build=26200, platform=2, service_pack='')",
+   "crop_sha256": "ecc38bc515ed0112496aef7aacaa658057bb64690a7fea5c99f60cd91a454255",
+   "expected_sha256": "71f77c6b714abd7c209ef67bd318eaee2ae0f4907a5f4abc0d9f603384c91f26"
+  },
+  {
+   "name": "duplicate_inside_roi",
+   "pixels": "C:\\Users\\Max\\ai-stack\\nexpanse\\_staging23\\factory\\tests\\fixtures\\anim26\\negative\\duplicate_inside_roi.png",
+   "expected": "We re-check every 30 days.",
+   "readability": {
+    "status": "PASS",
+    "issues": []
+   },
+   "status": "UNVERIFIED",
+   "issues": [
+    {
+     "type": "ocr_conflict",
+     "token_counts": [
+      7
+     ]
+    }
+   ],
+   "ocr_lines": [
+    "We re-check every every 30 days."
+   ],
+   "lines": [
+    "We re-check every every 30 days."
+   ],
+   "variant": "original",
+   "transform": "identity",
+   "error": null,
+   "token_count": 7,
+   "reason": "ocr_conflict",
+   "ocr_original": {
+    "status": "FAIL",
+    "issues": [
+     {
+      "type": "duplicated_word",
+      "expected": [],
+      "actual": [
+       "every"
+      ]
+     }
+    ],
+    "ocr_lines": [
+     "We re-check every every 30 days."
+    ],
+    "lines": [
+     "We re-check every every 30 days."
+    ],
+    "variant": "original",
+    "transform": "identity",
+    "error": null,
+    "token_count": 7
+   },
+   "ocr_attempts": [
+    {
+     "status": "FAIL",
+     "issues": [
+      {
+       "type": "duplicated_word",
+       "expected": [],
+       "actual": [
+        "every"
+       ]
+      }
+     ],
+     "ocr_lines": [
+      "We re-check every every 30 days."
+     ],
+     "lines": [
+      "We re-check every every 30 days."
+     ],
+     "variant": "original",
+     "transform": "identity",
+     "error": null,
+     "token_count": 7
+    },
+    {
+     "status": "UNVERIFIED",
+     "issues": [],
+     "ocr_lines": null,
+     "lines": null,
+     "token_count": null,
+     "variant": "x2",
+     "transform": "scale=iw*2:-1:flags=lanczos",
+     "error": "FileNotFoundError: [WinError 2] Не удается найти указанный файл"
+    },
+    {
+     "status": "UNVERIFIED",
+     "issues": [],
+     "ocr_lines": null,
+     "lines": null,
+     "token_count": null,
+     "variant": "inv_x2",
+     "transform": "format=gray,negate,scale=iw*2:-1:flags=lanczos",
+     "error": "FileNotFoundError: [WinError 2] Не удается найти указанный файл"
+    }
+   ],
+   "ocr_tried": [
+    {
+     "status": "UNVERIFIED",
+     "issues": [],
+     "ocr_lines": null,
+     "lines": null,
+     "token_count": null,
+     "variant": "x2",
+     "transform": "scale=iw*2:-1:flags=lanczos",
+     "error": "FileNotFoundError: [WinError 2] Не удается найти указанный файл"
+    },
+    {
+     "status": "UNVERIFIED",
+     "issues": [],
+     "ocr_lines": null,
+     "lines": null,
+     "token_count": null,
+     "variant": "inv_x2",
+     "transform": "format=gray,negate,scale=iw*2:-1:flags=lanczos",
+     "error": "FileNotFoundError: [WinError 2] Не удается найти указанный файл"
+    }
+   ],
+   "ocr_variant": "original",
+   "recovered": false,
+   "retry_used": true,
+   "checked_at": "2026-10-03T21:48:06+03:00",
+   "engine": "windows.media.ocr en-US",
+   "engine_version": "Windows.Media.Ocr/en-US; OS sys.getwindowsversion(major=10, minor=0, build=26200, platform=2, service_pack='')",
+   "crop_sha256": "c153c4f2b1b119f369e5da3f8ada09d4f2233e65d05f7bc99faac511ac61b970",
+   "expected_sha256": "71f77c6b714abd7c209ef67bd318eaee2ae0f4907a5f4abc0d9f603384c91f26"
+  },
+  {
+   "name": "duplicate_outside_roi",
+   "pixels": "C:\\Users\\Max\\ai-stack\\nexpanse\\_staging23\\factory\\tests\\fixtures\\anim26\\negative\\duplicate_outside_roi.png",
+   "expected": "We re-check every 30 days.",
+   "readability": {
+    "status": "PASS",
+    "issues": []
+   },
+   "status": "UNVERIFIED",
+   "issues": [
+    {
+     "type": "ocr_conflict",
+     "token_counts": [
+      12
+     ]
+    }
+   ],
+   "ocr_lines": [
+    "We re-check every 30 days.",
+    "We re-check every 30 days."
+   ],
+   "lines": [
+    "We re-check every 30 days.",
+    "We re-check every 30 days."
+   ],
+   "variant": "original",
+   "transform": "identity",
+   "error": null,
+   "token_count": 12,
+   "reason": "ocr_conflict",
+   "ocr_original": {
+    "status": "FAIL",
+    "issues": [
+     {
+      "type": "duplicated_word",
+      "expected": [],
+      "actual": [
+       "we",
+       "re",
+       "check",
+       "every",
+       "30",
+       "days"
+      ]
+     }
+    ],
+    "ocr_lines": [
+     "We re-check every 30 days.",
+     "We re-check every 30 days."
+    ],
+    "lines": [
+     "We re-check every 30 days.",
+     "We re-check every 30 days."
+    ],
+    "variant": "original",
+    "transform": "identity",
+    "error": null,
+    "token_count": 12
+   },
+   "ocr_attempts": [
+    {
+     "status": "FAIL",
+     "issues": [
+      {
+       "type": "duplicated_word",
+       "expected": [],
+       "actual": [
+        "we",
+        "re",
+        "check",
+        "every",
+        "30",
+        "days"
+       ]
+      }
+     ],
+     "ocr_lines": [
+      "We re-check every 30 days.",
+      "We re-check every 30 days."
+     ],
+     "lines": [
+      "We re-check every 30 days.",
+      "We re-check every 30 days."
+     ],
+     "variant": "original",
+     "transform": "identity",
+     "error": null,
+     "token_count": 12
+    },
+    {
+     "status": "UNVERIFIED",
+     "issues": [],
+     "ocr_lines": null,
+     "lines": null,
+     "token_count": null,
+     "variant": "x2",
+     "transform": "scale=iw*2:-1:flags=lanczos",
+     "error": "FileNotFoundError: [WinError 2] Не удается найти указанный файл"
+    },
+    {
+     "status": "UNVERIFIED",
+     "issues": [],
+     "ocr_lines": null,
+     "lines": null,
+     "token_count": null,
+     "variant": "inv_x2",
+     "transform": "format=gray,negate,scale=iw*2:-1:flags=lanczos",
+     "error": "FileNotFoundError: [WinError 2] Не удается найти указанный файл"
+    }
+   ],
+   "ocr_tried": [
+    {
+     "status": "UNVERIFIED",
+     "issues": [],
+     "ocr_lines": null,
+     "lines": null,
+     "token_count": null,
+     "variant": "x2",
+     "transform": "scale=iw*2:-1:flags=lanczos",
+     "error": "FileNotFoundError: [WinError 2] Не удается найти указанный файл"
+    },
+    {
+     "status": "UNVERIFIED",
+     "issues": [],
+     "ocr_lines": null,
+     "lines": null,
+     "token_count": null,
+     "variant": "inv_x2",
+     "transform": "format=gray,negate,scale=iw*2:-1:flags=lanczos",
+     "error": "FileNotFoundError: [WinError 2] Не удается найти указанный файл"
+    }
+   ],
+   "ocr_variant": "original",
+   "recovered": false,
+   "retry_used": true,
+   "checked_at": "2026-10-03T21:48:07+03:00",
+   "engine": "windows.media.ocr en-US",
+   "engine_version": "Windows.Media.Ocr/en-US; OS sys.getwindowsversion(major=10, minor=0, build=26200, platform=2, service_pack='')",
+   "crop_sha256": "04ba83349ab10931d665e6066368f80526577a3402629d87a3aaf774e2cd6107",
+   "expected_sha256": "71f77c6b714abd7c209ef67bd318eaee2ae0f4907a5f4abc0d9f603384c91f26",
+   "primary_roi_check": {
+    "status": "PASS",
+    "issues": [],
+    "ocr_lines": [
+     "We re-check every 30 days."
+    ],
+    "lines": [
+     "We re-check every 30 days."
+    ],
+    "variant": "original",
+    "transform": "identity",
+    "error": null,
+    "token_count": 6,
+    "ocr_original": {
+     "status": "PASS",
+     "issues": [],
+     "ocr_lines": [
+      "We re-check every 30 days."
+     ],
+     "lines": [
+      "We re-check every 30 days."
+     ],
+     "variant": "original",
+     "transform": "identity",
+     "error": null,
+     "token_count": 6
+    },
+    "ocr_attempts": [
+     {
+      "status": "PASS",
+      "issues": [],
+      "ocr_lines": [
+       "We re-check every 30 days."
+      ],
+      "lines": [
+       "We re-check every 30 days."
+      ],
+      "variant": "original",
+      "transform": "identity",
+      "error": null,
+      "token_count": 6
+     }
+    ],
+    "ocr_tried": [],
+    "ocr_variant": "original",
+    "recovered": false,
+    "retry_used": false,
+    "checked_at": "2026-10-03T21:48:07+03:00",
+    "engine": "windows.media.ocr en-US",
+    "engine_version": "Windows.Media.Ocr/en-US; OS sys.getwindowsversion(major=10, minor=0, build=26200, platform=2, service_pack='')",
+    "crop_sha256": "bdbe90fe971d67c43f2700fe8e9e9b9bd44417d47ace2d5de31ec37cb1cfc60d",
+    "expected_sha256": "71f77c6b714abd7c209ef67bd318eaee2ae0f4907a5f4abc0d9f603384c91f26"
+   },
+   "full_frame_check": {
+    "status": "UNVERIFIED",
+    "issues": [
+     {
+      "type": "ocr_conflict",
+      "token_counts": [
+       12
+      ]
+     }
+    ],
+    "ocr_lines": [
+     "We re-check every 30 days.",
+     "We re-check every 30 days."
+    ],
+    "lines": [
+     "We re-check every 30 days.",
+     "We re-check every 30 days."
+    ],
+    "variant": "original",
+    "transform": "identity",
+    "error": null,
+    "token_count": 12,
+    "reason": "ocr_conflict",
+    "ocr_original": {
+     "status": "FAIL",
+     "issues": [
+      {
+       "type": "duplicated_word",
+       "expected": [],
+       "actual": [
+        "we",
+        "re",
+        "check",
+        "every",
+        "30",
+        "days"
+       ]
+      }
+     ],
+     "ocr_lines": [
+      "We re-check every 30 days.",
+      "We re-check every 30 days."
+     ],
+     "lines": [
+      "We re-check every 30 days.",
+      "We re-check every 30 days."
+     ],
+     "variant": "original",
+     "transform": "identity",
+     "error": null,
+     "token_count": 12
+    },
+    "ocr_attempts": [
+     {
+      "status": "FAIL",
+      "issues": [
+       {
+        "type": "duplicated_word",
+        "expected": [],
+        "actual": [
+         "we",
+         "re",
+         "check",
+         "every",
+         "30",
+         "days"
+        ]
+       }
+      ],
+      "ocr_lines": [
+       "We re-check every 30 days.",
+       "We re-check every 30 days."
+      ],
+      "lines": [
+       "We re-check every 30 days.",
+       "We re-check every 30 days."
+      ],
+      "variant": "original",
+      "transform": "identity",
+      "error": null,
+      "token_count": 12
+     },
+     {
+      "status": "UNVERIFIED",
+      "issues": [],
+      "ocr_lines": null,
+      "lines": null,
+      "token_count": null,
+      "variant": "x2",
+      "transform": "scale=iw*2:-1:flags=lanczos",
+      "error": "FileNotFoundError: [WinError 2] Не удается найти указанный файл"
+     },
+     {
+      "status": "UNVERIFIED",
+      "issues": [],
+      "ocr_lines": null,
+      "lines": null,
+      "token_count": null,
+      "variant": "inv_x2",
+      "transform": "format=gray,negate,scale=iw*2:-1:flags=lanczos",
+      "error": "FileNotFoundError: [WinError 2] Не удается найти указанный файл"
+     }
+    ],
+    "ocr_tried": [
+     {
+      "status": "UNVERIFIED",
+      "issues": [],
+      "ocr_lines": null,
+      "lines": null,
+      "token_count": null,
+      "variant": "x2",
+      "transform": "scale=iw*2:-1:flags=lanczos",
+      "error": "FileNotFoundError: [WinError 2] Не удается найти указанный файл"
+     },
+     {
+      "status": "UNVERIFIED",
+      "issues": [],
+      "ocr_lines": null,
+      "lines": null,
+      "token_count": null,
+      "variant": "inv_x2",
+      "transform": "format=gray,negate,scale=iw*2:-1:flags=lanczos",
+      "error": "FileNotFoundError: [WinError 2] Не удается найти указанный файл"
+     }
+    ],
+    "ocr_variant": "original",
+    "recovered": false,
+    "retry_used": true,
+    "checked_at": "2026-10-03T21:48:07+03:00",
+    "engine": "windows.media.ocr en-US",
+    "engine_version": "Windows.Media.Ocr/en-US; OS sys.getwindowsversion(major=10, minor=0, build=26200, platform=2, service_pack='')",
+    "crop_sha256": "04ba83349ab10931d665e6066368f80526577a3402629d87a3aaf774e2cd6107",
+    "expected_sha256": "71f77c6b714abd7c209ef67bd318eaee2ae0f4907a5f4abc0d9f603384c91f26"
+   }
+  },
+  {
+   "name": "overlap",
+   "pixels": "C:\\Users\\Max\\ai-stack\\nexpanse\\_staging23\\factory\\tests\\fixtures\\anim26\\negative\\overlap.png",
+   "expected": "We re-check every 30 days.",
+   "readability": {
+    "status": "FAIL",
+    "issues": [
+     "overlap independently measured fixture geometry/contrast"
+    ]
+   },
+   "status": "FAIL",
+   "issues": [
+    "overlap independently measured fixture geometry/contrast"
+   ],
+   "ocr_lines": [
+    "We re-check",
+    "30 days."
+   ],
+   "lines": [
+    "We re-check",
+    "30 days."
+   ],
+   "variant": "original",
+   "transform": "identity",
+   "error": null,
+   "token_count": 5,
+   "reason": "readability_gate",
+   "ocr_original": {
+    "status": "FAIL",
+    "issues": [
+     {
+      "type": "text_mismatch",
+      "expected": [
+       "every"
+      ],
+      "actual": []
+     }
+    ],
+    "ocr_lines": [
+     "We re-check",
+     "30 days."
+    ],
+    "lines": [
+     "We re-check",
+     "30 days."
+    ],
+    "variant": "original",
+    "transform": "identity",
+    "error": null,
+    "token_count": 5
+   },
+   "ocr_attempts": [
+    {
+     "status": "FAIL",
+     "issues": [
+      {
+       "type": "text_mismatch",
+       "expected": [
+        "every"
+       ],
+       "actual": []
+      }
+     ],
+     "ocr_lines": [
+      "We re-check",
+      "30 days."
+     ],
+     "lines": [
+      "We re-check",
+      "30 days."
+     ],
+     "variant": "original",
+     "transform": "identity",
+     "error": null,
+     "token_count": 5
+    }
+   ],
+   "ocr_tried": [],
+   "ocr_variant": "original",
+   "recovered": false,
+   "retry_used": false,
+   "checked_at": "2026-10-03T21:48:08+03:00",
+   "engine": "windows.media.ocr en-US",
+   "engine_version": "Windows.Media.Ocr/en-US; OS sys.getwindowsversion(major=10, minor=0, build=26200, platform=2, service_pack='')",
+   "crop_sha256": "cf247163eab2c491498e2365c2cb315a51ceab7efb174db0237a8ddfcd447878",
+   "expected_sha256": "71f77c6b714abd7c209ef67bd318eaee2ae0f4907a5f4abc0d9f603384c91f26"
+  },
+  {
+   "name": "extra_punctuation",
+   "pixels": "C:\\Users\\Max\\ai-stack\\nexpanse\\_staging23\\factory\\tests\\fixtures\\anim26\\negative\\extra_punctuation.png",
+   "expected": "We re-check every 30 days.",
+   "readability": {
+    "status": "PASS",
+    "issues": []
+   },
+   "status": "PASS",
+   "issues": [],
+   "ocr_lines": [
+    "We re-check every 30 days. !!!"
+   ],
+   "lines": [
+    "We re-check every 30 days. !!!"
+   ],
+   "variant": "original",
+   "transform": "identity",
+   "error": null,
+   "token_count": 6,
+   "ocr_original": {
+    "status": "PASS",
+    "issues": [],
+    "ocr_lines": [
+     "We re-check every 30 days. !!!"
+    ],
+    "lines": [
+     "We re-check every 30 days. !!!"
+    ],
+    "variant": "original",
+    "transform": "identity",
+    "error": null,
+    "token_count": 6
+   },
+   "ocr_attempts": [
+    {
+     "status": "PASS",
+     "issues": [],
+     "ocr_lines": [
+      "We re-check every 30 days. !!!"
+     ],
+     "lines": [
+      "We re-check every 30 days. !!!"
+     ],
+     "variant": "original",
+     "transform": "identity",
+     "error": null,
+     "token_count": 6
+    }
+   ],
+   "ocr_tried": [],
+   "ocr_variant": "original",
+   "recovered": false,
+   "retry_used": false,
+   "checked_at": "2026-10-03T21:48:08+03:00",
+   "engine": "windows.media.ocr en-US",
+   "engine_version": "Windows.Media.Ocr/en-US; OS sys.getwindowsversion(major=10, minor=0, build=26200, platform=2, service_pack='')",
+   "crop_sha256": "dbc19d8f89492cc70b3d5c2b31740671c79ebdc77f7cdf8bc1fc3ead3f91c0df",
+   "expected_sha256": "71f77c6b714abd7c209ef67bd318eaee2ae0f4907a5f4abc0d9f603384c91f26"
+  },
+  {
+   "name": "wrong_number",
+   "pixels": "C:\\Users\\Max\\ai-stack\\nexpanse\\_staging23\\factory\\tests\\fixtures\\anim26\\negative\\wrong_number.png",
+   "expected": "We re-check every 30 days.",
+   "readability": {
+    "status": "PASS",
+    "issues": []
+   },
+   "status": "UNVERIFIED",
+   "issues": [
+    {
+     "type": "ocr_conflict",
+     "token_counts": [
+      6
+     ]
+    }
+   ],
+   "ocr_lines": [
+    "We re-check every 90 days."
+   ],
+   "lines": [
+    "We re-check every 90 days."
+   ],
+   "variant": "original",
+   "transform": "identity",
+   "error": null,
+   "token_count": 6,
+   "reason": "ocr_conflict",
+   "ocr_original": {
+    "status": "FAIL",
+    "issues": [
+     {
+      "type": "text_mismatch",
+      "expected": [
+       "30"
+      ],
+      "actual": [
+       "90"
+      ]
+     }
+    ],
+    "ocr_lines": [
+     "We re-check every 90 days."
+    ],
+    "lines": [
+     "We re-check every 90 days."
+    ],
+    "variant": "original",
+    "transform": "identity",
+    "error": null,
+    "token_count": 6
+   },
+   "ocr_attempts": [
+    {
+     "status": "FAIL",
+     "issues": [
+      {
+       "type": "text_mismatch",
+       "expected": [
+        "30"
+       ],
+       "actual": [
+        "90"
+       ]
+      }
+     ],
+     "ocr_lines": [
+      "We re-check every 90 days."
+     ],
+     "lines": [
+      "We re-check every 90 days."
+     ],
+     "variant": "original",
+     "transform": "identity",
+     "error": null,
+     "token_count": 6
+    },
+    {
+     "status": "UNVERIFIED",
+     "issues": [],
+     "ocr_lines": null,
+     "lines": null,
+     "token_count": null,
+     "variant": "x2",
+     "transform": "scale=iw*2:-1:flags=lanczos",
+     "error": "FileNotFoundError: [WinError 2] Не удается найти указанный файл"
+    },
+    {
+     "status": "UNVERIFIED",
+     "issues": [],
+     "ocr_lines": null,
+     "lines": null,
+     "token_count": null,
+     "variant": "inv_x2",
+     "transform": "format=gray,negate,scale=iw*2:-1:flags=lanczos",
+     "error": "FileNotFoundError: [WinError 2] Не удается найти указанный файл"
+    }
+   ],
+   "ocr_tried": [
+    {
+     "status": "UNVERIFIED",
+     "issues": [],
+     "ocr_lines": null,
+     "lines": null,
+     "token_count": null,
+     "variant": "x2",
+     "transform": "scale=iw*2:-1:flags=lanczos",
+     "error": "FileNotFoundError: [WinError 2] Не удается найти указанный файл"
+    },
+    {
+     "status": "UNVERIFIED",
+     "issues": [],
+     "ocr_lines": null,
+     "lines": null,
+     "token_count": null,
+     "variant": "inv_x2",
+     "transform": "format=gray,negate,scale=iw*2:-1:flags=lanczos",
+     "error": "FileNotFoundError: [WinError 2] Не удается найти указанный файл"
+    }
+   ],
+   "ocr_variant": "original",
+   "recovered": false,
+   "retry_used": true,
+   "checked_at": "2026-10-03T21:48:09+03:00",
+   "engine": "windows.media.ocr en-US",
+   "engine_version": "Windows.Media.Ocr/en-US; OS sys.getwindowsversion(major=10, minor=0, build=26200, platform=2, service_pack='')",
+   "crop_sha256": "4d71039ac1b4039bd77dd4ba1c60f7a9d3ae79151412d556a2ed8ec188627e93",
+   "expected_sha256": "71f77c6b714abd7c209ef67bd318eaee2ae0f4907a5f4abc0d9f603384c91f26"
+  },
+  {
+   "name": "wrong_word",
+   "pixels": "C:\\Users\\Max\\ai-stack\\nexpanse\\_staging23\\factory\\tests\\fixtures\\anim26\\negative\\wrong_word.png",
+   "expected": "F*CK SPAM CALLS",
+   "readability": {
+    "status": "PASS",
+    "issues": []
+   },
+   "status": "UNVERIFIED",
+   "issues": [
+    {
+     "type": "ocr_conflict",
+     "token_counts": [
+      3
+     ]
+    }
+   ],
+   "ocr_lines": [
+    "F*CK SPAM SCAMS"
+   ],
+   "lines": [
+    "F*CK SPAM SCAMS"
+   ],
+   "variant": "original",
+   "transform": "identity",
+   "error": null,
+   "token_count": 3,
+   "reason": "ocr_conflict",
+   "ocr_original": {
+    "status": "FAIL",
+    "issues": [
+     {
+      "type": "text_mismatch",
+      "expected": [
+       "calls"
+      ],
+      "actual": [
+       "scams"
+      ]
+     }
+    ],
+    "ocr_lines": [
+     "F*CK SPAM SCAMS"
+    ],
+    "lines": [
+     "F*CK SPAM SCAMS"
+    ],
+    "variant": "original",
+    "transform": "identity",
+    "error": null,
+    "token_count": 3
+   },
+   "ocr_attempts": [
+    {
+     "status": "FAIL",
+     "issues": [
+      {
+       "type": "text_mismatch",
+       "expected": [
+        "calls"
+       ],
+       "actual": [
+        "scams"
+       ]
+      }
+     ],
+     "ocr_lines": [
+      "F*CK SPAM SCAMS"
+     ],
+     "lines": [
+      "F*CK SPAM SCAMS"
+     ],
+     "variant": "original",
+     "transform": "identity",
+     "error": null,
+     "token_count": 3
+    },
+    {
+     "status": "UNVERIFIED",
+     "issues": [],
+     "ocr_lines": null,
+     "lines": null,
+     "token_count": null,
+     "variant": "x2",
+     "transform": "scale=iw*2:-1:flags=lanczos",
+     "error": "FileNotFoundError: [WinError 2] Не удается найти указанный файл"
+    },
+    {
+     "status": "UNVERIFIED",
+     "issues": [],
+     "ocr_lines": null,
+     "lines": null,
+     "token_count": null,
+     "variant": "inv_x2",
+     "transform": "format=gray,negate,scale=iw*2:-1:flags=lanczos",
+     "error": "FileNotFoundError: [WinError 2] Не удается найти указанный файл"
+    }
+   ],
+   "ocr_tried": [
+    {
+     "status": "UNVERIFIED",
+     "issues": [],
+     "ocr_lines": null,
+     "lines": null,
+     "token_count": null,
+     "variant": "x2",
+     "transform": "scale=iw*2:-1:flags=lanczos",
+     "error": "FileNotFoundError: [WinError 2] Не удается найти указанный файл"
+    },
+    {
+     "status": "UNVERIFIED",
+     "issues": [],
+     "ocr_lines": null,
+     "lines": null,
+     "token_count": null,
+     "variant": "inv_x2",
+     "transform": "format=gray,negate,scale=iw*2:-1:flags=lanczos",
+     "error": "FileNotFoundError: [WinError 2] Не удается найти указанный файл"
+    }
+   ],
+   "ocr_variant": "original",
+   "recovered": false,
+   "retry_used": true,
+   "checked_at": "2026-10-03T21:48:09+03:00",
+   "engine": "windows.media.ocr en-US",
+   "engine_version": "Windows.Media.Ocr/en-US; OS sys.getwindowsversion(major=10, minor=0, build=26200, platform=2, service_pack='')",
+   "crop_sha256": "9ec1b96d65c35f51730c03b2ec59cc7efce7d5d4e59a523334148df70240cabf",
+   "expected_sha256": "8ced271fbdeefbf6ec7212ca6ca27393c894a371200e7e3a50413c497226a36a"
+  }
+ ]
+}

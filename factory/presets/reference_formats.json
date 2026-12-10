@@ -1,0 +1,31 @@
+{
+  "schema": "persprotect.reference-formats/v1",
+  "note": "Our judgment on the visual formats of the public library alyshadotmd/visual-formats for a data-removal web service with no physical product. The word 'format' here is the library's own token, not one of the 39 Формат of the project glossary.",
+  "not_for_service": {
+    "taste-test": "needs a product you eat or drink",
+    "unboxing": "needs a physical box",
+    "shelfie": "needs products on a shelf",
+    "flatlay": "needs physical products to arrange",
+    "swatch-picker": "needs color variants of a product",
+    "product-grid": "needs a lineup of physical products",
+    "stop-motion": "needs physical objects to animate",
+    "cart-screenshot": "needs a shopping cart with a discount",
+    "live-selling": "needs a stream selling goods",
+    "asmr": "needs tactile product sounds",
+    "behind-the-scenes": "needs a factory or a lab to show",
+    "offer-banner": "needs a price offer Max approved; the product image is a screen, not goods"
+  },
+  "needs_real_person_or_founder": {
+    "founder": "must be the real founder on camera",
+    "egc": "must be a real employee",
+    "signature-series": "needs a hired creator with their own series"
+  },
+  "risk": {
+    "news": "looks like a news broadcast: Meta and FTC risk, ask Max",
+    "press": "never credit a real outlet",
+    "testimonial": "a made-up customer story is a fake review under FTC rules",
+    "review": "a made-up review is a fake review under FTC rules",
+    "text-alert": "system notification look: Meta may reject, test a few first",
+    "web-search": "must not show a real search engine brand"
+  }
+}

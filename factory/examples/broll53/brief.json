@@ -1,0 +1,16 @@
+{
+  "purpose": "wall_text_background",
+  "topic": "спам-звонки",
+  "objective": "Спокойный фон под утверждённый абзац о спам-звонках",
+  "audience": "Взрослые пользователи PersProtect в США",
+  "product": {"name": "PersProtect", "type": "web_service"},
+  "platform": "Meta social",
+  "ratio": "9:16",
+  "model": "kling3_0",
+  "interface": "higgsfield",
+  "mode": "T2V",
+  "architecture": "HYBRID SAFE",
+  "audio": "OFF",
+  "duration": 6,
+  "tone": "mix"
+}

@@ -1,0 +1,162 @@
+{
+  "coverage": {
+    "total": 131,
+    "decided_out": 6,
+    "implemented": 117,
+    "missing": 0,
+    "partial": 8,
+    "points": 121.0,
+    "defaults": 100,
+    "coverage_pct": 92.37,
+    "default_pct": 76.34,
+    "lessons": {
+      "CALL": {
+        "total": 12,
+        "decided_out": 1,
+        "implemented": 10,
+        "missing": 0,
+        "partial": 1,
+        "points": 10.5,
+        "defaults": 9,
+        "coverage_pct": 87.5,
+        "default_pct": 75.0
+      },
+      "KL": {
+        "total": 9,
+        "decided_out": 1,
+        "implemented": 8,
+        "missing": 0,
+        "partial": 0,
+        "points": 8.0,
+        "defaults": 6,
+        "coverage_pct": 88.89,
+        "default_pct": 66.67
+      },
+      "L0": {
+        "total": 21,
+        "decided_out": 0,
+        "implemented": 18,
+        "missing": 0,
+        "partial": 3,
+        "points": 19.5,
+        "defaults": 18,
+        "coverage_pct": 92.86,
+        "default_pct": 85.71
+      },
+      "L1": {
+        "total": 30,
+        "decided_out": 3,
+        "implemented": 26,
+        "missing": 0,
+        "partial": 1,
+        "points": 26.5,
+        "defaults": 18,
+        "coverage_pct": 88.33,
+        "default_pct": 60.0
+      },
+      "L2": {
+        "total": 17,
+        "decided_out": 1,
+        "implemented": 15,
+        "missing": 0,
+        "partial": 1,
+        "points": 15.5,
+        "defaults": 13,
+        "coverage_pct": 91.18,
+        "default_pct": 76.47
+      },
+      "L3": {
+        "total": 15,
+        "decided_out": 0,
+        "implemented": 15,
+        "missing": 0,
+        "partial": 0,
+        "points": 15.0,
+        "defaults": 14,
+        "coverage_pct": 100.0,
+        "default_pct": 93.33
+      },
+      "L4": {
+        "total": 18,
+        "decided_out": 0,
+        "implemented": 18,
+        "missing": 0,
+        "partial": 0,
+        "points": 18.0,
+        "defaults": 16,
+        "coverage_pct": 100.0,
+        "default_pct": 88.89
+      },
+      "SD": {
+        "total": 9,
+        "decided_out": 0,
+        "implemented": 7,
+        "missing": 0,
+        "partial": 2,
+        "points": 8.0,
+        "defaults": 6,
+        "coverage_pct": 88.89,
+        "default_pct": 66.67
+      }
+    }
+  },
+  "guard_errors": [],
+  "implemented_evidence_entries": 122,
+  "executed_evidence_tests": 54,
+  "evidence_tests_skipped": [],
+  "full": {
+    "tests": 1131,
+    "skipped": 34,
+    "failures": 0,
+    "errors": 0,
+    "unexpected_denied": 0
+  },
+  "standard": {
+    "tests": 1131,
+    "skipped": 34,
+    "failures": 0,
+    "errors": 0,
+    "unexpected_denied": 0
+  },
+  "source_sha256": {
+    "presets/lessons.json": "5da536a78a1f70aaf7673a19b2ef5a50b9c5c7e9d81a8e95175d7bb261ee1fe1",
+    "lesson_evidence.py": "b176c111366fab29c2f77aaa08f22196a6c85f6c1052b1e9424e9cadaeb3927d",
+    "lesson_models.py": "253d05782feb2eaafc7e7396054fe8dd7592e615d0d72e988013d8b807475c9f",
+    "physical_hook.py": "980ca100e1a705f70cbf0adf02d8c165fb79c38f32fc37f300d8935b6cd17590",
+    "video_prompts.py": "45d248ca255cfa325b79509000f56131c702057ee021eef77734b7cdff78cd66",
+    "lesson_research.py": "7d748ad2902667b1583bca99bb27c8a1e7df63f43f820bf2b5ceaeeb532402ce",
+    "explore.py": "d98d3399200a02dc58e15e6a8795bb51cd9d185833d3587f5910c53d2232417d",
+    "presets/visual_profiles.json": "bc4f4a2a49c3519ce4e750d1dd3a59f159b13ac6ac530c35771c1b5277404141",
+    "lessons_grids.py": "23794673a2a2a4a4108bef94177bdc06cadbbc5b4309e3d5b0a9e860c8f4e06f",
+    "prompt_builder.py": "6dbb04edd251bf933b5e5320ae039abbae5b6a2fd588f43f95a7f16850a54e42",
+    "lesson_avatar.py": "d934d46c1fb864b215b9383f787323bfdebd4adc7e6b5841cf301d31c2475fb7",
+    "lesson_quiz.py": "7f40add1ec254a8f8aba4c899a146768f8d392e3f1119c808e06197aa5dfd7a5",
+    "lesson_local.py": "b0253e2a45c25613e1c9f5c495424b965a320bf016e5c4bd29d550abc6672e31",
+    "static_exec.py": "5165e1717f2137eae3318cd4ba0d0e3123235465a248f650bf1a07cce0040b50",
+    "studio_explore.py": "6775dd2d5e4ec7f84e275b0d192a09cf64b444a5049990b0a44bc91755eac35d",
+    "studio.py": "ebe0cdb94b51018b078829dea80dfa24b1700f97f74199c94ffb2dc57226b4a0",
+    "factory.py": "67fc6a8bf65374efe6d759ea980c76cc8317258b0c21f3d58f6650610464c90c",
+    "tests/fixtures/lessons39-prompts.json": "48216adc46f7a04b5b8aec46975249edfd029828329c962aa9a5e79f95ed0841",
+    "tests/test_brief11.py": "95e5187a1e88c42bc2658ce65b5cebfbb58506bee6e948c91164be96c8e5d709",
+    "tests/test_brief12.py": "46ed59a8190e91feaf260765e0d37008a649b05fd2faae251f7674c0723bb1e8",
+    "tests/test_brief37.py": "67171b266e847cfef6c2ae7645323f918cc4f65c9678796bf06c1f6013897fad",
+    "tests/test_brief38.py": "f59ba719537dbd482f4cdba91d5190daf5cf4fe94f0a2c663889b325110316d7",
+    "tests/test_concepts.py": "87460343649216bc20ba1e445fa16c792f8df74f19aaefc0fdf98d7c13aeb64e",
+    "tests/test_fix39.py": "fd452a7f74dce8cc02ebf997099611b3e3e2fbe410d8c7205bbf0a8fe3d75efb",
+    "tests/test_fix39_acceptance.py": "99e3632c0d5b3e610e229e57ca210cb31095b2280200b27773210731af8a9fec",
+    "tests/test_fix39_workflows.py": "14de7655ee66925a3704ca03e8f6dbb026982958d688c7ec27e719308646cfbb",
+    "tests/test_grid.py": "465165c8a9fbde64d67306c915ded81d9d87d9c80b7a9d2b5e74a001836b3f17",
+    "tests/test_lessons_local.py": "ffdf15436ea46657b8886e1b115661a3aab4e574f2e4e4fafa2f9f52b17048d0",
+    "tests/test_lessons_physical.py": "c52cdf60f97901e68fd961a890511decebd218135d8f7957391637fd307f1925",
+    "tests/test_lessons_research.py": "7bec8288339a21907a2f101a38d214cbaac3e16ef834d44e07b36f3349b8b996",
+    "tests/test_lessons_safety.py": "33a45bc25e38fdc3cfafd77e25e810dda72d3c9055d437d6d0f6668f4cb630d6",
+    "tests/test_lessons_statics.py": "931a60bf60e5f30a611bf82aabc3190361e22240560db8889cf65886fbc5d695",
+    "tests/test_lint.py": "01b9d1b997f5029aaed8fc5740530f3df03fbf3be6e1127258a98026263b1175",
+    "tests/test_static_formula.py": "7f79a86d9fa8be526c7f2dd6e63d2465ca2dc389245dbe089da8638c8ede006d",
+    "tests/test_vif_edit.py": "f1363a1dfe82bd83ea9f31213cfa1c646917b33dd511709cd69248953260b44f"
+  },
+  "results_sha256": {
+    "test38-full39-fix1-final.json": "50ff0d8319d501b88d91fc7205b96cea6764030ecfa92e2f35d6a3789a2efb5d",
+    "test39-fix1-standard.json": "819a4c2e3c9027b036848cda3165b2158d05c1402198c04c73fd0b28ba0bd024"
+  }
+}

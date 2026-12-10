@@ -1,0 +1,30 @@
+{
+  "source": "persprotect.com CSS tokens, 2026-10-03",
+  "headline_font": "Geist, with a clean geometric sans-serif such as Geist as fallback",
+  "palette": "ink #16181B, body #363B41, accent #0E93B8 with light accent #16AAD2, surfaces #FBFCFD and #F4F6F8, danger #C23B3B for warning accents only, success #0E8A5E",
+  "cta_button": "solid #0E93B8 rounded button with white text",
+  "tokens": {
+    "font": "--hp-sans / --font-display",
+    "ink": "--hp-ink",
+    "body": "--hp-body",
+    "accent": "--hp-accent",
+    "accent_light": "--hp-accent-light",
+    "surface": "--bg-light-elevated",
+    "surface_alt": "--bg-light-surface",
+    "danger": "--hp-danger",
+    "success": "--hp-success",
+    "white": "--bg-light"
+  },
+  "authored_visual_profiles": {
+    "exposure_fullframe_serif": {
+      "id": "exposure_fullframe_serif",
+      "headline_font": "A large high-contrast serif headline",
+      "layout": "Full-frame photographic poster; the photograph fills the canvas, not a left/right split panel. Large headline lower-left in a readable reserved zone; separate bottom CTA strip. Do not cover the face or phone.",
+      "format": "character_text",
+      "ratio": "9:16",
+      "text_side": "bottom",
+      "framing": "half_body",
+      "medium": "photo"
+    }
+  }
+}

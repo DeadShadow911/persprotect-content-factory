@@ -1,0 +1,2177 @@
+{
+  "version": 1,
+  "scoring": "implemented=1; partial=0.5; missing=decided_out=0; denominator=all",
+  "items": [
+    {
+      "id": "L0.1",
+      "audit_id": "0.1",
+      "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:4",
+      "title_ru": "Контекст-файл продукта (marketing dossier) как якорь всех генераций",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [
+          "presets/angles.json",
+          "presets/hooks.json"
+        ],
+        "tests": [
+          "factory.tests.test_dossier_index.RealDossier.test_counts_and_key_rows"
+        ]
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L0.2",
+      "audit_id": "0.2",
+      "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:70",
+      "title_ru": "Голос клиента (Reddit, отзывы, VoC-фразы)",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [
+          "presets/angles.json",
+          "presets/hooks.json"
+        ],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: парсится `dossier.py:165`; в копию попадает только через банк хуков (`dossier_import.py` переносит §12)"
+    },
+    {
+      "id": "L0.3",
+      "audit_id": "0.3",
+      "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:80",
+      "title_ru": "«So What?»-цепочка feature→эмоция, JTBD, «что люди покупают»",
+      "status": "missing",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [
+          "presets/angles.json",
+          "presets/hooks.json"
+        ],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L0.4",
+      "audit_id": "0.4",
+      "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:267",
+      "title_ru": "Персоны с болями и ситуационными моментами",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [
+          "presets/angles.json",
+          "presets/hooks.json"
+        ],
+        "tests": [
+          "factory.tests.test_dossier_rules.PlannerRules.test_persona_follows_hook_tags_on_every_path"
+        ]
+      },
+      "default_in_mass": true
+    },
+    {
+      "id": "L0.5",
+      "audit_id": "0.5",
+      "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:283",
+      "title_ru": "Transformation map before→after",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [
+          "presets/angles.json",
+          "presets/hooks.json"
+        ],
+        "tests": [
+          "factory.tests.test_dossier_rules.PlannerRules.test_before_after_and_story_formats_carry_safe_labels"
+        ]
+      },
+      "default_in_mass": true
+    },
+    {
+      "id": "L0.6",
+      "audit_id": "0.6",
+      "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:323",
+      "title_ru": "Путь trigger-to-purchase",
+      "status": "missing",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [
+          "presets/angles.json",
+          "presets/hooks.json"
+        ],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L0.7",
+      "audit_id": "0.7",
+      "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:177",
+      "title_ru": "Конкуренты + рекламные библиотеки",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [
+          "presets/angles.json",
+          "presets/hooks.json"
+        ],
+        "tests": [
+          "factory.tests.test_brief37.CPTests.test_import_offline_mislabel_dedup_and_metadata"
+        ]
+      },
+      "default_in_mass": true
+    },
+    {
+      "id": "L0.8",
+      "audit_id": "0.8",
+      "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:384",
+      "title_ru": "Уровни осознанности (Schwartz) → стратегия, подзаголовок, CTA",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [
+          "presets/angles.json",
+          "presets/hooks.json"
+        ],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: `prompt_builder.py:99-104` (UA/PA/SA/PrA → sub/CTA), awareness у хуков. **Most Aware в генерации нет** (досье его парсит: `dossier.py:26`)"
+    },
+    {
+      "id": "L0.9",
+      "audit_id": "0.9",
+      "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:1139",
+      "title_ru": "UVP / differentiation / возражения (acknowledge→reframe)",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [
+          "presets/angles.json",
+          "presets/hooks.json"
+        ],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: только SA-подзаголовок «Blocking hides one caller…» (`prompt_builder.py:105`) и 40 хуков типа myth_bust/reframe; карта возражений не исполняется"
+    },
+    {
+      "id": "L0.10",
+      "audit_id": "0.10",
+      "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:44",
+      "title_ru": "Messaging strings (problem/solution/benefit/mechanism/proof)",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [
+          "presets/angles.json",
+          "presets/hooks.json"
+        ],
+        "tests": [
+          "factory.tests.test_static_formula.StaticFormulaTests.test_all_formulas_explainer_map_roles_to_lines_and_bullets"
+        ]
+      },
+      "default_in_mass": true
+    },
+    {
+      "id": "L0.11",
+      "audit_id": "0.11",
+      "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:589",
+      "title_ru": "Tone & voice + стоп-слова (game-changer, very, really, just…)",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [
+          "presets/angles.json",
+          "presets/hooks.json"
+        ],
+        "tests": [
+          "factory.tests.test_lint.LintTests.test_forbidden_words_and_boundaries"
+        ]
+      },
+      "default_in_mass": true
+    },
+    {
+      "id": "L0.12",
+      "audit_id": "0.12",
+      "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:598",
+      "title_ru": "Психологические триггеры и стеки",
+      "status": "missing",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [
+          "presets/angles.json",
+          "presets/hooks.json"
+        ],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L0.13",
+      "audit_id": "0.13",
+      "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:648",
+      "title_ru": "12–25 маркетинговых углов (тип/персона/осознанность/формула)",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [
+          "presets/angles.json",
+          "presets/hooks.json"
+        ],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: A1–A24 разобраны `dossier.py`, привязка `learn_map.json → dossier_angles`; генерация знает только 6 продуктовых углов `angles.json`"
+    },
+    {
+      "id": "L0.14",
+      "audit_id": "0.14",
+      "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:693",
+      "title_ru": "Банк хуков 40–80 по типам, 3–10 слов, с тегом осознанности",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [
+          "presets/angles.json",
+          "presets/hooks.json"
+        ],
+        "tests": [
+          "factory.tests.test_hook_queue.HookQueue.test_bank_carries_ids_stats_and_recipes"
+        ]
+      },
+      "default_in_mass": true
+    },
+    {
+      "id": "L0.15",
+      "audit_id": "0.15",
+      "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:843",
+      "title_ru": "Эмоциональные сюжеты/дуги (Guilt→Pride…)",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [
+          "presets/angles.json",
+          "presets/hooks.json"
+        ],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: `dossier themes` показывает §13; в генерацию не идут (story_note берёт `story_context` персоны)"
+    },
+    {
+      "id": "L0.16",
+      "audit_id": "0.16",
+      "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:894",
+      "title_ru": "Иерархия тестов: hook > angle > format > offer",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [
+          "presets/angles.json",
+          "presets/hooks.json"
+        ],
+        "tests": [
+          "factory.tests.test_brief37.CPTests.test_real_pack_oracle_one_axis_no_write"
+        ]
+      },
+      "default_in_mass": true
+    },
+    {
+      "id": "L0.17",
+      "audit_id": "0.17",
+      "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:905",
+      "title_ru": "Форматы под угол (text-heavy, before/after, screenshot, meme, infographic, UGC)",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [
+          "presets/angles.json",
+          "presets/hooks.json"
+        ],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: 10 форматов `formats.json`; таблица формат-по-углу §14 разобрана, но привязка формат↔угол — через концепты"
+    },
+    {
+      "id": "L0.18",
+      "audit_id": "0.18",
+      "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:928",
+      "title_ru": "Формулы PAS/BAB/HSO/FAB (+contrast)",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [
+          "presets/angles.json",
+          "presets/hooks.json"
+        ],
+        "tests": [
+          "factory.tests.test_static_formula.StaticFormulaTests.test_each_formula_in_character_alert_and_meme_formats"
+        ]
+      },
+      "default_in_mass": true
+    },
+    {
+      "id": "L0.19",
+      "audit_id": "0.19",
+      "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:965",
+      "title_ru": "Визуальные метафоры",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [
+          "presets/angles.json",
+          "presets/hooks.json"
+        ],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: §14 разобран; авторские сцены `scenes.json` (23) и G06 metaphor"
+    },
+    {
+      "id": "L0.20",
+      "audit_id": "0.20",
+      "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:84",
+      "title_ru": "Правило чисел/claims (только подтверждённые числа)",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [
+          "presets/angles.json",
+          "presets/hooks.json"
+        ],
+        "tests": [
+          "factory.tests.test_static_formula.StaticFormulaTests.test_guardrails_numbers_only_from_proof_and_free_only_cta"
+        ]
+      },
+      "default_in_mass": true
+    },
+    {
+      "id": "L0.21",
+      "audit_id": "0.21",
+      "source": "../AI generation/ai-kreativ-challenge/urok-0/lesson.md:1160",
+      "title_ru": "Quality bar 4C / «So What?»-тест / Meta-спеки primary text",
+      "status": "missing",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [
+          "presets/angles.json",
+          "presets/hooks.json"
+        ],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L1.1",
+      "audit_id": "1.1",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:6",
+      "title_ru": "Шаблон «персонаж + текст»",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "plan --explore --n 8"
+        ],
+        "presets": [],
+        "tests": [
+          "factory.tests.test_concepts.ProductionConceptTests.test_rev2_omit_all_concept_formats"
+        ]
+      },
+      "default_in_mass": true
+    },
+    {
+      "id": "L1.2",
+      "audit_id": "1.2",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:12",
+      "title_ru": "6 типов персонажа: идентификация/аспирация/эксперт/странный/не человек/стилизованный",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "plan --explore --n 8"
+        ],
+        "presets": [],
+        "tests": [
+          "factory.tests.test_brief38.Planning.test_hot_memory_24_and_seed_determinism"
+        ]
+      },
+      "default_in_mass": true
+    },
+    {
+      "id": "L1.3",
+      "audit_id": "1.3",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:111",
+      "title_ru": "Способ 1: мета-промпт (8 вопросов) → один промпт с секциями HERO/ENV/LIGHT/COMPOSITION/TEXT/TYPOGRAPHY/NEGATIVES",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "plan --explore --n 8"
+        ],
+        "presets": [],
+        "tests": [
+          "factory.tests.test_brief38.Studio.test_full_card_sample_review_exact_remainder"
+        ]
+      },
+      "default_in_mass": true
+    },
+    {
+      "id": "L1.4",
+      "audit_id": "1.4",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:121",
+      "title_ru": "Q1: референс раскладки (layout ref, «не копировать текст/лого»)",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "plan --explore --n 8"
+        ],
+        "presets": [],
+        "tests": [
+          "factory.tests.test_brief38.Planning.test_refs_unique_and_layout_inactive"
+        ]
+      },
+      "default_in_mass": true
+    },
+    {
+      "id": "L1.5",
+      "audit_id": "1.5",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:173",
+      "title_ru": "Иерархия hook → sub → объяснение 2–3 строки → буллеты 2–4 → CTA",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "plan --explore --n 8"
+        ],
+        "presets": [],
+        "tests": [
+          "factory.tests.test_brief11.LessonControlsTests.test_density_slots_models_and_all_ratio_budgets"
+        ]
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L1.6",
+      "audit_id": "1.6",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:181",
+      "title_ru": "Safe zones; текст не на лицах/руках/шумных зонах; «polished paid social ad, не постер»; без мелкого текста",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "plan --explore --n 8"
+        ],
+        "presets": [],
+        "tests": [
+          "factory.tests.test_brief38.Planning.test_rev3_protection_typography_and_brand"
+        ]
+      },
+      "default_in_mass": true
+    },
+    {
+      "id": "L1.7",
+      "audit_id": "1.7",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:143",
+      "title_ru": "Дисклеймер да/нет",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "plan --explore --n 8"
+        ],
+        "presets": [],
+        "tests": [
+          "factory.tests.test_concepts.ProductionConceptTests.test_rev2_omit_all_concept_formats"
+        ]
+      },
+      "default_in_mass": true
+    },
+    {
+      "id": "L1.8",
+      "audit_id": "1.8",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:176",
+      "title_ru": "Typography notes (шрифт, иерархия, акценты)",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "plan --explore --n 8"
+        ],
+        "presets": [],
+        "tests": [
+          "factory.tests.test_brief38.Planning.test_rev3_protection_typography_and_brand"
+        ]
+      },
+      "default_in_mass": true
+    },
+    {
+      "id": "L1.9",
+      "audit_id": "1.9",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:219",
+      "title_ru": "Способ 2: персонаж отдельно с negative space + текст в редакторе",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "plan --explore --n 8"
+        ],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: anim-линия: `anim still` (`anim.py:558`), шаблоны A01/A14 hero с `negative_space_roi` (`anim_art.py:283-286`), текст верстает Chromium, 32 фона"
+    },
+    {
+      "id": "L1.10",
+      "audit_id": "1.10",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:244",
+      "title_ru": "Где negative space: left/right/top/bottom, внутри сцены, без кропа",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "plan --explore --n 8"
+        ],
+        "presets": [],
+        "tests": [
+          "factory.tests.test_brief11.LessonControlsTests.test_side_and_framing_replace_competing_layout_instructions"
+        ]
+      },
+      "default_in_mass": true
+    },
+    {
+      "id": "L1.11",
+      "audit_id": "1.11",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:235",
+      "title_ru": "Внешность: пол, возраст, лицо, телосложение",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "plan --explore --n 8"
+        ],
+        "presets": [],
+        "tests": [
+          "factory.tests.test_hook_queue.Item0.test_persona_ages_match_their_labels"
+        ]
+      },
+      "default_in_mass": true
+    },
+    {
+      "id": "L1.12",
+      "audit_id": "1.12",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:236",
+      "title_ru": "Этничность / вайб",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "plan --explore --n 8"
+        ],
+        "presets": [],
+        "tests": [
+          "factory.tests.test_brief11.LessonControlsTests.test_all_vibes_are_neutral_and_default_is_not_random"
+        ]
+      },
+      "default_in_mass": true
+    },
+    {
+      "id": "L1.13",
+      "audit_id": "1.13",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:237",
+      "title_ru": "Стиль одежды (casual/athletic/business/vintage/streetwear)",
+      "status": "missing",
+      "implementation": {
+        "commands": [
+          "plan --explore --n 8"
+        ],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L1.14",
+      "audit_id": "1.14",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:238",
+      "title_ru": "Настроение / характер",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "plan --explore --n 8"
+        ],
+        "presets": [],
+        "tests": [
+          "factory.tests.test_brief11.LessonControlsTests.test_every_new_axis_is_isolated_lint_clean_and_rendered"
+        ]
+      },
+      "default_in_mass": true
+    },
+    {
+      "id": "L1.15",
+      "audit_id": "1.15",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:260",
+      "title_ru": "8 стилей изображения (studio, natural daylight, UGC, low-lit, flash, cinematic, editorial, vintage film)",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "plan --explore --n 8"
+        ],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: `styles.json:3-59`. Точно есть: studio, flash_lit, cinematic, vintage_film, iphone_ugc. low-lit ≈ dark_dramatic. **editorial** описан как «clean studio portrait», а не журнальная эстетика. **natural daylight** склеен с UGC. Урочные стили — только `character_text`/`ugc_selfie` (`concepts.py:89`)"
+    },
+    {
+      "id": "L1.16",
+      "audit_id": "1.16",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:241",
+      "title_ru": "Свет и камера (smartphone/DSLR/film) как отдельный выбор",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "plan --explore --n 8"
+        ],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: вшиты в текст стилей (smartphone в iphone_ugc/flash_lit, DSLR в cinematic/studio, analog в vintage_film) и в «lens feel» сцен (`scenes.json:57`); отдельных осей нет"
+    },
+    {
+      "id": "L1.17",
+      "audit_id": "1.17",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:242",
+      "title_ru": "Фон / окружение",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "plan --explore --n 8"
+        ],
+        "presets": [],
+        "tests": [
+          "factory.tests.test_brief12.Brief12Tests.test_08_staging_materials_light_shot_and_legacy_average"
+        ]
+      },
+      "default_in_mass": true
+    },
+    {
+      "id": "L1.18",
+      "audit_id": "1.18",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:243",
+      "title_ru": "Кадрирование headshot/half/full",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "plan --explore --n 8"
+        ],
+        "presets": [],
+        "tests": [
+          "factory.tests.test_brief11.LessonControlsTests.test_side_and_framing_replace_competing_layout_instructions"
+        ]
+      },
+      "default_in_mass": true
+    },
+    {
+      "id": "L1.19",
+      "audit_id": "1.19",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:245",
+      "title_ru": "Совпадение с референсом персонажа (identity)",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "plan --explore --n 8"
+        ],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: роль `identity` (`prompt_builder.py:478`), `personas add --from-ref` (`cp_commands.py:67-94`); нужны own-источник и решение человека (`refs.py:51,95-100`); **в реестре 0 identity-референсов**"
+    },
+    {
+      "id": "L1.20",
+      "audit_id": "1.20",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:333",
+      "title_ru": "Выбор модели под задачу (+ GPT Image для объёмного текста)",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "plan --explore --n 8"
+        ],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: 4 профиля `models.json` (chatgpt, nano_banana_pro, gpt_image_2_5, gpt_image_2 для грида). `static_default=chatgpt` перекрывает `styles.default_model` — маршрутизация по стилю фактически мёртвая (`factory.py:146`, `concepts.py:861`). Reve/Soul/Seedream/MJ/Krea/Recraft нет"
+    },
+    {
+      "id": "L1.21",
+      "audit_id": "1.21",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:336",
+      "title_ru": "Дешёвый тест промпта (NanoBanana 2 Lite)",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "plan --explore --n 8"
+        ],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: вместо Lite — один образец до пака по подписке, 0 кр. (`docs/studio.md`)"
+    },
+    {
+      "id": "L1.22",
+      "audit_id": "1.22",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:352",
+      "title_ru": "«Vary Person» — другой персонаж в той же гамме",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "plan --explore --n 8"
+        ],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: `--vary persona` перегенерирует с той же сценой и стилем; это не правка готовой картинки"
+    },
+    {
+      "id": "L1.23",
+      "audit_id": "1.23",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:354",
+      "title_ru": "Style reference («use image 1 as style reference»)",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "plan --explore --n 8"
+        ],
+        "presets": [],
+        "tests": [
+          "factory.tests.test_brief37.CPTests.test_reject_schema_role_hook_values_numbers_and_duplicate_ids"
+        ]
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L1.24",
+      "audit_id": "1.24",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:353",
+      "title_ru": "Готовые пресеты стилизации генераторов",
+      "status": "missing",
+      "implementation": {
+        "commands": [
+          "plan --explore --n 8"
+        ],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L1.25",
+      "audit_id": "1.25",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:360",
+      "title_ru": "Доработка в image-editor (NB/Seedream/Qwen Edit/Kontext), смена формата эдитом, «в Seedream ≤1–2 правки»",
+      "status": "missing",
+      "implementation": {
+        "commands": [
+          "plan --explore --n 8"
+        ],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L1.26",
+      "audit_id": "1.26",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:346",
+      "title_ru": "Ракурсы/позы через Higgsfield Angles / Qwen edit",
+      "status": "missing",
+      "implementation": {
+        "commands": [
+          "plan --explore --n 8"
+        ],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L1.27",
+      "audit_id": "1.27",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:349",
+      "title_ru": "Экспериментировать с неожиданными персонажами",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "plan --explore --n 8"
+        ],
+        "presets": [],
+        "tests": [
+          "factory.tests.test_brief38.Planning.test_hot_memory_24_and_seed_determinism"
+        ]
+      },
+      "default_in_mass": true
+    },
+    {
+      "id": "L2.1",
+      "audit_id": "2.1",
+      "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:6",
+      "title_ru": "Говорящая UGC-голова как формат",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "vif.py recipes list"
+        ],
+        "presets": [
+          "presets/video/recipes.json"
+        ],
+        "tests": [
+          "factory.tests.test_vif_sandwich.SandwichPlanAndAssemble.test_plan_has_segment_voices_and_two_lipsyncs_on_one_character"
+        ]
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L2.2",
+      "audit_id": "2.2",
+      "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:7",
+      "title_ru": "Аватар как хук или в углу поверх видеоряда (PiP)",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "vif.py recipes list"
+        ],
+        "presets": [
+          "presets/video/recipes.json"
+        ],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: sandwich: A-roll (аватар) / B-roll / A-roll; PiP в углу нет"
+    },
+    {
+      "id": "L2.3",
+      "audit_id": "2.3",
+      "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:74",
+      "title_ru": "Бриф сценария (9 вопросов)",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "vif.py recipes list"
+        ],
+        "presets": [
+          "presets/video/recipes.json"
+        ],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: `vif plan` берёт продукт, ЦА, оффер и тон из пресетов, концепта и рецепта; отдельного брифа нет"
+    },
+    {
+      "id": "L2.4",
+      "audit_id": "2.4",
+      "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:120",
+      "title_ru": "3 варианта SPEAKER_PROFILE при «not sure»",
+      "status": "missing",
+      "implementation": {
+        "commands": [
+          "vif.py recipes list"
+        ],
+        "presets": [
+          "presets/video/recipes.json"
+        ],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L2.5",
+      "audit_id": "2.5",
+      "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:147",
+      "title_ru": "Структура HOOK → PAIN → SOLUTION → TRUST/PROOF → CTA",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "vif.py recipes list"
+        ],
+        "presets": [
+          "presets/video/recipes.json"
+        ],
+        "tests": [
+          "factory.tests.test_vif_plan.PlanTests.test_variation_axes"
+        ]
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L2.6",
+      "audit_id": "2.6",
+      "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:176",
+      "title_ru": "Разговорный стиль: короткие фразы, филлеры, 1–2 самоисправления",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "vif.py recipes list"
+        ],
+        "presets": [
+          "presets/video/recipes.json"
+        ],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: короткие строки из пресетов; филлеров и самоисправлений нет"
+    },
+    {
+      "id": "L2.7",
+      "audit_id": "2.7",
+      "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:203",
+      "title_ru": "3 альтернативных хука",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "vif.py recipes list"
+        ],
+        "presets": [
+          "presets/video/recipes.json"
+        ],
+        "tests": [
+          "factory.tests.test_vif_plan.PlanTests.test_variation_axes"
+        ]
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L2.8",
+      "audit_id": "2.8",
+      "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:207",
+      "title_ru": "3 альтернативных CTA",
+      "status": "missing",
+      "implementation": {
+        "commands": [
+          "vif.py recipes list"
+        ],
+        "presets": [
+          "presets/video/recipes.json"
+        ],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L2.9",
+      "audit_id": "2.9",
+      "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:212",
+      "title_ru": "Экранный текст 3–5 слов (боль/результат/оффер)",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "vif.py recipes list"
+        ],
+        "presets": [
+          "presets/video/recipes.json"
+        ],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: плашка хука и субтитры; набора коротких плашек нет"
+    },
+    {
+      "id": "L2.10",
+      "audit_id": "2.10",
+      "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:222",
+      "title_ru": "Промпт персонажа: внешность, одежда, сеттинг, medium close-up на уровне глаз, мягкий свет, реалистичность, лицо видно",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "vif.py recipes list"
+        ],
+        "presets": [
+          "presets/video/recipes.json"
+        ],
+        "tests": [
+          "factory.tests.test_vif_sandwich.SandwichPlanAndAssemble.test_plan_has_segment_voices_and_two_lipsyncs_on_one_character"
+        ]
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L2.11",
+      "audit_id": "2.11",
+      "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:54",
+      "title_ru": "Доверие через профессию / «медиаприсутствие»",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "vif.py recipes list"
+        ],
+        "presets": [
+          "presets/video/recipes.json"
+        ],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: archetype `expert` подставляется в персонажа видео (`recipes.json:5`); подкаста и сцены выступления нет"
+    },
+    {
+      "id": "L2.12",
+      "audit_id": "2.12",
+      "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:318",
+      "title_ru": "Войсовер TTS (ElevenLabs)",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "vif.py recipes list"
+        ],
+        "presets": [
+          "presets/video/recipes.json"
+        ],
+        "tests": [
+          "factory.tests.test_vif_sandwich.SandwichPlanAndAssemble.test_plan_has_segment_voices_and_two_lipsyncs_on_one_character"
+        ]
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L2.13",
+      "audit_id": "2.13",
+      "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:405",
+      "title_ru": "Voice Design по описанию, Enhance-эмоции, описание акустики помещения",
+      "status": "missing",
+      "implementation": {
+        "commands": [
+          "vif.py recipes list"
+        ],
+        "presets": [
+          "presets/video/recipes.json"
+        ],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L2.14",
+      "audit_id": "2.14",
+      "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:349",
+      "title_ru": "Липсинк и лимиты длины (8–15 с)",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "vif.py recipes list"
+        ],
+        "presets": [
+          "presets/video/recipes.json"
+        ],
+        "tests": [
+          "factory.tests.test_vif_sandwich.SandwichPlanAndAssemble.test_plan_has_segment_voices_and_two_lipsyncs_on_one_character"
+        ]
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L2.15",
+      "audit_id": "2.15",
+      "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:389",
+      "title_ru": "Автосубтитры (как CapCut)",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "vif.py recipes list"
+        ],
+        "presets": [
+          "presets/video/recipes.json"
+        ],
+        "tests": [
+          "factory.tests.test_vif_edit.TextChecks.test_captions_from_words"
+        ]
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L2.16",
+      "audit_id": "2.16",
+      "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:401",
+      "title_ru": "Несколько ракурсов/поз героя для разнообразия видеоряда",
+      "status": "missing",
+      "implementation": {
+        "commands": [
+          "vif.py recipes list"
+        ],
+        "presets": [
+          "presets/video/recipes.json"
+        ],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L2.17",
+      "audit_id": "2.17",
+      "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:403",
+      "title_ru": "Избегать golden hour",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "vif.py recipes list"
+        ],
+        "presets": [
+          "presets/video/recipes.json"
+        ],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: в промптах «soft natural daylight», явного запрета нет"
+    },
+    {
+      "id": "L3.1",
+      "audit_id": "3.1",
+      "source": "../AI generation/ai-kreativ-challenge/urok-3/lesson.md:1",
+      "title_ru": "Pinterest-коллаж 9:16 (info_grid)",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "plan --concept C17 --n 1"
+        ],
+        "presets": [
+          "presets/grids.json"
+        ],
+        "tests": [
+          "factory.tests.test_grid.GridTests.test_prompt_quotes_negatives_and_ratios"
+        ]
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L3.2",
+      "audit_id": "3.2",
+      "source": "../AI generation/ai-kreativ-challenge/urok-3/lesson.md:230",
+      "title_ru": "6 фреймворков: Challenge / Tricks / Test / Matrix / Myths / Wildcard",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "plan --concept C17 --n 1"
+        ],
+        "presets": [
+          "presets/grids.json"
+        ],
+        "tests": [
+          "factory.tests.test_grid.GridTests.test_library_and_default_model"
+        ]
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L3.3",
+      "audit_id": "3.3",
+      "source": "../AI generation/ai-kreativ-challenge/urok-3/lesson.md:229",
+      "title_ru": "Генерация 6 новых концептов мета-промптом урока",
+      "status": "missing",
+      "implementation": {
+        "commands": [
+          "plan --concept C17 --n 1"
+        ],
+        "presets": [
+          "presets/grids.json"
+        ],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L3.4",
+      "audit_id": "3.4",
+      "source": "../AI generation/ai-kreativ-challenge/urok-3/lesson.md:238",
+      "title_ru": "Правила разнообразия сета (≥1 cinematic, minimalist, pastel, photo-like, emotional; ≥2 anti-tips; разная логика сегментации)",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "plan --concept C17 --n 1"
+        ],
+        "presets": [
+          "presets/grids.json"
+        ],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: авторский набор им соответствует (G01/G06 cinematic, G04 minimalist, G03 pastel, G02 photo-real и myths, G06 emotional); `validate_grids` их **не проверяет** (`concepts.py:1603-1637`)"
+    },
+    {
+      "id": "L3.5",
+      "audit_id": "3.5",
+      "source": "../AI generation/ai-kreativ-challenge/urok-3/lesson.md:63",
+      "title_ru": "4–6 плиток (по умолчанию 5)",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "plan --concept C17 --n 1"
+        ],
+        "presets": [
+          "presets/grids.json"
+        ],
+        "tests": [
+          "factory.tests.test_grid.GridTests.test_validation_counts_lengths_dominant_mechanism"
+        ]
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L3.6",
+      "audit_id": "3.6",
+      "source": "../AI generation/ai-kreativ-challenge/urok-3/lesson.md:265",
+      "title_ru": "Заголовок плитки 1–3 слова",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "plan --concept C17 --n 1"
+        ],
+        "presets": [
+          "presets/grids.json"
+        ],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: код допускает до 4 слов (`concepts.py:1623`)"
+    },
+    {
+      "id": "L3.7",
+      "audit_id": "3.7",
+      "source": "../AI generation/ai-kreativ-challenge/urok-3/lesson.md:74",
+      "title_ru": "≤3 строк на плитку, 7–9 слов в строке",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "plan --concept C17 --n 1"
+        ],
+        "presets": [
+          "presets/grids.json"
+        ],
+        "tests": [
+          "factory.tests.test_grid.GridTests.test_validation_counts_lengths_dominant_mechanism"
+        ]
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L3.8",
+      "audit_id": "3.8",
+      "source": "../AI generation/ai-kreativ-challenge/urok-3/lesson.md:41",
+      "title_ru": "Иконка на каждую плитку",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "plan --concept C17 --n 1"
+        ],
+        "presets": [
+          "presets/grids.json"
+        ],
+        "tests": [
+          "factory.tests.test_grid.GridTests.test_validation_counts_lengths_dominant_mechanism"
+        ]
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L3.9",
+      "audit_id": "3.9",
+      "source": "../AI generation/ai-kreativ-challenge/urok-3/lesson.md:281",
+      "title_ru": "Финальная плитка доминирует и сводит смысл",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "plan --concept C17 --n 1"
+        ],
+        "presets": [
+          "presets/grids.json"
+        ],
+        "tests": [
+          "factory.tests.test_grid.GridTests.test_validation_counts_lengths_dominant_mechanism"
+        ]
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L3.10",
+      "audit_id": "3.10",
+      "source": "../AI generation/ai-kreativ-challenge/urok-3/lesson.md:348",
+      "title_ru": "Финальный промпт урока: заголовок сверху, блоки, zoom-worthy, CTA снизу",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "plan --concept C17 --n 1"
+        ],
+        "presets": [
+          "presets/grids.json"
+        ],
+        "tests": [
+          "factory.tests.test_grid.GridTests.test_prompt_quotes_negatives_and_ratios"
+        ]
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L3.11",
+      "audit_id": "3.11",
+      "source": "../AI generation/ai-kreativ-challenge/urok-3/lesson.md:50",
+      "title_ru": "Defaults: asymmetric collage, cartoon realism, vibrant warm, friendly sans, line icons",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "plan --concept C17 --n 1"
+        ],
+        "presets": [
+          "presets/grids.json"
+        ],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: вручную прописаны в `look` каждого грида; палитра всегда бренд, менять запрещено (`concepts.py:1683`)"
+    },
+    {
+      "id": "L3.12",
+      "audit_id": "3.12",
+      "source": "../AI generation/ai-kreativ-challenge/urok-3/lesson.md:64",
+      "title_ru": "Оси настроек (composition, style, color vibe, emotion, tone, typography, icon style, headline style)",
+      "status": "missing",
+      "implementation": {
+        "commands": [
+          "plan --concept C17 --n 1"
+        ],
+        "presets": [
+          "presets/grids.json"
+        ],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L3.13",
+      "audit_id": "3.13",
+      "source": "../AI generation/ai-kreativ-challenge/urok-3/lesson.md:299",
+      "title_ru": "Текст: без общих фраз; любопытство, контраст, узнавание",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "plan --concept C17 --n 1"
+        ],
+        "presets": [
+          "presets/grids.json"
+        ],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: тексты авторские + `forbidden_words` и линтер; правило любопытства не проверяется"
+    },
+    {
+      "id": "L3.14",
+      "audit_id": "3.14",
+      "source": "../AI generation/ai-kreativ-challenge/urok-3/lesson.md:364",
+      "title_ru": "Модель: Nano Banana 2 / GPT Image 2",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "plan --concept C17 --n 1"
+        ],
+        "presets": [
+          "presets/grids.json"
+        ],
+        "tests": [
+          "factory.tests.test_grid.GridTests.test_library_and_default_model"
+        ]
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L3.15",
+      "audit_id": "3.15",
+      "source": "../AI generation/ai-kreativ-challenge/urok-3/lesson.md:192",
+      "title_ru": "Do/don't: без мед. обещаний, преувеличений, мусора, нечитаемого",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "plan --concept C17 --n 1"
+        ],
+        "presets": [
+          "presets/grids.json"
+        ],
+        "tests": [
+          "factory.tests.test_grid.GridTests.test_forbidden_tile_text_blocks_plan"
+        ]
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "KL.1",
+      "audit_id": "V1",
+      "source": "../AI generation/ai-kreativ-challenge/files/001.txt:97",
+      "title_ru": "Думать шотами: multi-shot coverage wide→medium→close→reaction→final",
+      "status": "missing",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "SD.1",
+      "audit_id": "V2",
+      "source": "../AI generation/ai-kreativ-challenge/files/002.md:21",
+      "title_ru": "Роль каждому ассету (@Image как identity/layout/style)",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [],
+        "tests": [
+          "factory.tests.test_brief37.CPTests.test_reject_schema_role_hook_values_numbers_and_duplicate_ids"
+        ]
+      },
+      "default_in_mass": true
+    },
+    {
+      "id": "KL.2",
+      "audit_id": "V3",
+      "source": "../AI generation/ai-kreativ-challenge/files/001.txt:8",
+      "title_ru": "Закрепление внешности: метки/@Element, refs анфас/профиль/одежда, «first frame vs reference»",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: одна картинка персонажа как start_image + «Maintain the reference identity, clothing and location» (`recipes.json:6`); мульти-ракурсных референсов нет"
+    },
+    {
+      "id": "KL.3",
+      "audit_id": "V4",
+      "source": "../AI generation/ai-kreativ-challenge/files/001.txt:22",
+      "title_ru": "Явное движение субъекта и камеры; камера как главный рычаг",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: липсинк: «small natural head movement, locked tripod camera» (`recipes.json:120`); anim: пресеты камеры (`anim_compile.py:88-90`)"
+    },
+    {
+      "id": "KL.4",
+      "audit_id": "V5",
+      "source": "../AI generation/ai-kreativ-challenge/files/001.txt:31",
+      "title_ru": "Структура промпта: Subject+Action+Camera+Style+Sound+Constraints (Kling A–H)",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: промпты персонажа и липсинка содержат формат, сцену, субъекта, кадр, свет, исключения; таймлайна действия нет"
+    },
+    {
+      "id": "SD.2",
+      "audit_id": "V6",
+      "source": "../AI generation/ai-kreativ-challenge/files/002.md:20",
+      "title_ru": "Таймлайн по битам [0s]→[3s]→[6s]→hold / begin→change→result",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: только локально в anim: `timing_profile` (`presets/anim/profiles.json`: first_s/step_s/cta_at_s), `text_pop/text_slide/sequential_highlight` (`anim_compile.py:104-122`)"
+    },
+    {
+      "id": "SD.3",
+      "audit_id": "V7",
+      "source": "../AI generation/ai-kreativ-challenge/files/002.md:22",
+      "title_ru": "Словарь камеры: dolly/pan/tilt/rack focus/handheld/one take",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: push ≈ dolly in, drift ≈ pan, breathe; tilt, rack focus и handheld micro-shake нет"
+    },
+    {
+      "id": "KL.5",
+      "audit_id": "V8",
+      "source": "../AI generation/ai-kreativ-challenge/files/001.txt:71",
+      "title_ru": "Исключения: no subtitles / text / watermarks",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [],
+        "tests": [
+          "factory.tests.test_vif_sandwich.SandwichPlanAndAssemble.test_plan_has_segment_voices_and_two_lipsyncs_on_one_character"
+        ]
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "KL.6",
+      "audit_id": "V9",
+      "source": "../AI generation/ai-kreativ-challenge/files/001.txt:213",
+      "title_ru": "Негативы против артефактов (morph, flicker, warp, руки)",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: статика: `style_negatives` (distorted hands, extra fingers); в видео morph/flicker нет"
+    },
+    {
+      "id": "SD.4",
+      "audit_id": "V10",
+      "source": "../AI generation/ai-kreativ-challenge/files/002.md:316",
+      "title_ru": "2–5 сильных ограничений; «typography crisp, correctly spelled»",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [],
+        "tests": [
+          "factory.tests.test_grid.GridTests.test_hand_transcribed_ocr_numbering_case_missing_extra"
+        ]
+      },
+      "default_in_mass": true
+    },
+    {
+      "id": "KL.7",
+      "audit_id": "V11",
+      "source": "../AI generation/ai-kreativ-challenge/files/001.txt:177",
+      "title_ru": "Золотое правило I2V: не пересказывать картинку, только движение",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: липсинк-промпт так устроен (`recipes.json:120`); I2V для анимации нет"
+    },
+    {
+      "id": "KL.8",
+      "audit_id": "V12",
+      "source": "../AI generation/ai-kreativ-challenge/files/001.txt:313",
+      "title_ru": "Шаблон I2V «subtle motion»: push-in + лёгкий параллакс, стабильная внешность",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: anim: 2D-зум всего кадра (`anim_compile.py:71-90`), параллакса и глубины нет; стабильность гарантирована (картинка не перегенерируется)"
+    },
+    {
+      "id": "SD.5",
+      "audit_id": "V13",
+      "source": "../AI generation/ai-kreativ-challenge/files/002.md:24",
+      "title_ru": "Native audio: диалог, ambience, SFX, монтаж в бит",
+      "status": "missing",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "SD.6",
+      "audit_id": "V14",
+      "source": "../AI generation/ai-kreativ-challenge/files/002.md:69",
+      "title_ru": "Менять один рычаг за итерацию; QC-цикл на 3 варианта",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [],
+        "tests": [
+          "factory.tests.test_brief37.CPTests.test_real_pack_oracle_one_axis_no_write"
+        ]
+      },
+      "default_in_mass": true
+    },
+    {
+      "id": "KL.9",
+      "audit_id": "V15",
+      "source": "../AI generation/ai-kreativ-challenge/files/001.txt:207",
+      "title_ru": "Перебор cfg/guidance (low/mid/high)",
+      "status": "missing",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "SD.7",
+      "audit_id": "V16",
+      "source": "../AI generation/ai-kreativ-challenge/files/002.md:25",
+      "title_ru": "Правка/продление: сначала «что остаётся», потом «что меняется»",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: статика: `pack like` / `iterate --change`, оси закреплены (`concepts.py:759`); продления видео нет"
+    },
+    {
+      "id": "SD.8",
+      "audit_id": "V17",
+      "source": "../AI generation/ai-kreativ-challenge/files/002.md:441",
+      "title_ru": "Финальный text/logo reveal",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: anim: CTA на `cta_at_s`, финальная пауза ≥4 с (`anim_compile.py:119`); логотипа нет"
+    },
+    {
+      "id": "SD.9",
+      "audit_id": "V18",
+      "source": "../AI generation/ai-kreativ-challenge/files/002.md:471",
+      "title_ru": "Preflight-чеклист перед запуском",
+      "status": "partial",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Существующий путь частичный; пробел из аудита закрывается волной 39: `anim_render.preflight`, QA vif; это не чек-лист гайда"
+    },
+    {
+      "id": "L4.1",
+      "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:202",
+      "title_ru": "STEP 1 — UNDERSTAND THE PRODUCT",
+      "status": "missing",
+      "implementation": {
+        "commands": [],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L4.2",
+      "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:219",
+      "title_ru": "STEP 2 — ANGLES OF ATTACK",
+      "status": "missing",
+      "implementation": {
+        "commands": [],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L4.3",
+      "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:237",
+      "title_ru": "STEP 3 — ENGLISH HOOKS",
+      "status": "missing",
+      "implementation": {
+        "commands": [],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L4.4",
+      "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:269",
+      "title_ru": "STEP 4 — OBJECT + MOTION SYSTEMS",
+      "status": "missing",
+      "implementation": {
+        "commands": [],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L4.5",
+      "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:306",
+      "title_ru": "STEP 5 — LOCK ONE CONCEPT",
+      "status": "missing",
+      "implementation": {
+        "commands": [],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L4.6",
+      "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:345",
+      "title_ru": "STEP 6 — OUTPUT ONE UNIVERSAL IMAGE PROMPT",
+      "status": "missing",
+      "implementation": {
+        "commands": [],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L4.7",
+      "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:430",
+      "title_ru": "STEP 7 — ACTUAL-IMAGE QC AND IMMEDIATE VIDEO HANDOFF",
+      "status": "missing",
+      "implementation": {
+        "commands": [],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L4.8",
+      "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:470",
+      "title_ru": "STEP 8 — ONE MODEL-AWARE VIDEO PROMPT",
+      "status": "missing",
+      "implementation": {
+        "commands": [],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L4.9",
+      "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:567",
+      "title_ru": "STEP 9 — OPTIONAL VIDEO QC",
+      "status": "missing",
+      "implementation": {
+        "commands": [],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L4.10",
+      "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:88",
+      "title_ru": "1. AD-FIRST",
+      "status": "missing",
+      "implementation": {
+        "commands": [],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L4.11",
+      "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:92",
+      "title_ru": "2. ONE-SECOND READ",
+      "status": "missing",
+      "implementation": {
+        "commands": [],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L4.12",
+      "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:100",
+      "title_ru": "3. TEXT-SAFE",
+      "status": "missing",
+      "implementation": {
+        "commands": [],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L4.13",
+      "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:110",
+      "title_ru": "4. SHAPE-SAFE",
+      "status": "missing",
+      "implementation": {
+        "commands": [],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L4.14",
+      "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:116",
+      "title_ru": "5. MATERIAL-TRUE",
+      "status": "missing",
+      "implementation": {
+        "commands": [],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L4.15",
+      "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:128",
+      "title_ru": "6. VIDEO-READY KEYFRAME",
+      "status": "missing",
+      "implementation": {
+        "commands": [],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L4.16",
+      "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:140",
+      "title_ru": "7. SPECTACLE WITH CONTROL",
+      "status": "missing",
+      "implementation": {
+        "commands": [],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L4.17",
+      "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:151",
+      "title_ru": "8. VIDEO-FIRST COMPLEXITY BUDGET",
+      "status": "missing",
+      "implementation": {
+        "commands": [],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "L4.18",
+      "source": "../AI generation/ai-kreativ-challenge/urok-4/meta-prompt_ad_hook_builder_v2.md:194",
+      "title_ru": "9. EMPIRICAL OVERRIDE",
+      "status": "missing",
+      "implementation": {
+        "commands": [],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false
+    },
+    {
+      "id": "CALL.1",
+      "source": "../AI generation/ai-kreativ-challenge/extra/vvodnyi-zvonok.transcript.md:19",
+      "title_ru": "Повторяемые шаблоны статики и видео",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "plan --explore --n 24"
+        ],
+        "presets": [
+          "presets/video/recipes.json"
+        ],
+        "tests": [
+          "factory.tests.test_brief38.Planning.test_full_golden_rev1_rev2_and_parent"
+        ]
+      },
+      "default_in_mass": true,
+      "baseline_note": "Повторная проверка: путь и тест существовали до 39; не засчитывается как новый результат волны."
+    },
+    {
+      "id": "CALL.2",
+      "source": "../AI generation/ai-kreativ-challenge/extra/vvodnyi-zvonok.transcript.md:21",
+      "title_ru": "Регулярное производство и практика",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "plan --explore --n 24"
+        ],
+        "presets": [
+          "presets/video/recipes.json"
+        ],
+        "tests": [
+          "factory.tests.test_brief37.CPTests.test_quota_reserve_refund_rollover_and_crash_no_resend"
+        ]
+      },
+      "default_in_mass": true,
+      "baseline_note": "Повторная проверка: путь и тест существовали до 39; не засчитывается как новый результат волны."
+    },
+    {
+      "id": "CALL.3",
+      "source": "../AI generation/ai-kreativ-challenge/extra/vvodnyi-zvonok.transcript.md:23",
+      "title_ru": "Повторное использование контекста продукта",
+      "status": "partial",
+      "implementation": {
+        "commands": [],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "До 39 есть часть в dossier/ref/CP/VIF; нового сквозного сценария урока ещё нет."
+    },
+    {
+      "id": "CALL.4",
+      "source": "../AI generation/ai-kreativ-challenge/extra/vvodnyi-zvonok.transcript.md:35",
+      "title_ru": "Выбор модели под задачу",
+      "status": "partial",
+      "implementation": {
+        "commands": [],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "До 39 есть часть в dossier/ref/CP/VIF; нового сквозного сценария урока ещё нет."
+    },
+    {
+      "id": "CALL.5",
+      "source": "../AI generation/ai-kreativ-challenge/extra/vvodnyi-zvonok.transcript.md:45",
+      "title_ru": "Критик сверяет креатив с уроком",
+      "status": "partial",
+      "implementation": {
+        "commands": [],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "До 39 есть часть в dossier/ref/CP/VIF; нового сквозного сценария урока ещё нет."
+    },
+    {
+      "id": "CALL.6",
+      "source": "../AI generation/ai-kreativ-challenge/extra/vvodnyi-zvonok.transcript.md:49",
+      "title_ru": "Оценка бота не заменяет человека",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "plan --explore --n 24"
+        ],
+        "presets": [
+          "presets/video/recipes.json"
+        ],
+        "tests": [
+          "factory.tests.test_brief37.CPTests.test_critic_hard_gates_taste_does_not_gate"
+        ]
+      },
+      "default_in_mass": true,
+      "baseline_note": "Повторная проверка: путь и тест существовали до 39; не засчитывается как новый результат волны."
+    },
+    {
+      "id": "CALL.7",
+      "source": "../AI generation/ai-kreativ-challenge/extra/vvodnyi-zvonok.transcript.md:55",
+      "title_ru": "Последовательный конвейер: кадр, видео, субтитры",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "vif.py recipes list"
+        ],
+        "presets": [
+          "presets/video/recipes.json"
+        ],
+        "tests": [
+          "factory.tests.test_vif_sandwich.SandwichPlanAndAssemble.test_plan_has_segment_voices_and_two_lipsyncs_on_one_character"
+        ]
+      },
+      "default_in_mass": true,
+      "baseline_note": "Повторная проверка: путь и тест существовали до 39; не засчитывается как новый результат волны."
+    },
+    {
+      "id": "CALL.8",
+      "source": "../AI generation/ai-kreativ-challenge/extra/vvodnyi-zvonok.transcript.md:57",
+      "title_ru": "Правка статики, видео и голоса",
+      "status": "partial",
+      "implementation": {
+        "commands": [],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "До 39 есть часть в dossier/ref/CP/VIF; нового сквозного сценария урока ещё нет."
+    },
+    {
+      "id": "CALL.9",
+      "source": "../AI generation/ai-kreativ-challenge/extra/vvodnyi-zvonok.transcript.md:61",
+      "title_ru": "Промпты как переиспользуемые шаблоны",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "plan --explore --n 24"
+        ],
+        "presets": [
+          "presets/video/recipes.json"
+        ],
+        "tests": [
+          "factory.tests.test_brief38.Planning.test_full_golden_rev1_rev2_and_parent"
+        ]
+      },
+      "default_in_mass": true,
+      "baseline_note": "Повторная проверка: путь и тест существовали до 39; не засчитывается как новый результат волны."
+    },
+    {
+      "id": "CALL.10",
+      "source": "../AI generation/ai-kreativ-challenge/extra/vvodnyi-zvonok.transcript.md:65",
+      "title_ru": "Сборка длинного видео из согласованных фрагментов",
+      "status": "implemented",
+      "implementation": {
+        "commands": [
+          "vif.py recipes list"
+        ],
+        "presets": [
+          "presets/video/recipes.json"
+        ],
+        "tests": [
+          "factory.tests.test_vif_sandwich.SandwichPlanAndAssemble.test_montage_splits_long_lines_into_short_shots_using_all_stills"
+        ]
+      },
+      "default_in_mass": true,
+      "baseline_note": "Повторная проверка: путь и тест существовали до 39; не засчитывается как новый результат волны."
+    },
+    {
+      "id": "CALL.11",
+      "source": "../AI generation/ai-kreativ-challenge/extra/vvodnyi-zvonok.transcript.md:85",
+      "title_ru": "Контекст для каждого отдельного шага",
+      "status": "partial",
+      "implementation": {
+        "commands": [],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "До 39 есть часть в dossier/ref/CP/VIF; нового сквозного сценария урока ещё нет."
+    },
+    {
+      "id": "CALL.12",
+      "source": "../AI generation/ai-kreativ-challenge/extra/vvodnyi-zvonok.transcript.md:29",
+      "title_ru": "Штрафы, бот курса и дедлайны обучения",
+      "status": "decided_out",
+      "implementation": {
+        "commands": [],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Администрирование учебного чата и штрафы вне производства PersProtect; сообщений и платежей нет."
+    },
+    {
+      "id": "L1.28",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:341",
+      "title_ru": "Midjourney",
+      "status": "decided_out",
+      "implementation": {
+        "commands": [],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Нет в Higgsfield; ближайшая замена — recraft_v4_1."
+    },
+    {
+      "id": "L1.29",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:342",
+      "title_ru": "Krea",
+      "status": "decided_out",
+      "implementation": {
+        "commands": [],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Нет в Higgsfield; ближайшая замена — soul_2."
+    },
+    {
+      "id": "L1.30",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:340",
+      "title_ru": "Reve",
+      "status": "decided_out",
+      "implementation": {
+        "commands": [],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Нет в Higgsfield; ближайшая замена — soul_2."
+    }
+  ]
+}

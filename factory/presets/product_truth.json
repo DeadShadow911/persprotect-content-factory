@@ -1,0 +1,75 @@
+{
+ "schema": "persprotect.product-truth/v1",
+ "source": "Notion Nexpanse (прочитано 04.11.2026): онбординг-обзор, «Фичи для продвижения», «Персоны платящих», «Как платящие пользуются ЛК» (06.10), «Состояние проекта на 02.11»; досье outputs/research-dossier-2026-10-02/DOSSIER.md §1, §8, §9; решения Max 02.10, 05.10, 03.11.2026. Цифры доверия и упоминание приложения разрешены словом Max 04.11.2026.",
+ "what_it_is": "US subscription that makes a person harder to find and harder to target. It finds people-search and data-broker sites that list a person's name, phone number, home address and relatives, files removal requests for them as their authorized agent (US residents only), and keeps checking because listings come back (how often is not confirmed: never name a number). It also watches for the person's email in new breaches and sends alerts, checks passwords against known leaks, and has an AI assistant in the account. The app: say only what the site says; it is not in the App Store yet (05.11.2026).",
+ "free_step": "A short quiz, then a free check of the person's EMAIL against known data breaches, in plain English. It checks email only: not phone, not name, not address. It shows which known breaches the email appeared in, when, and what kinds of data were exposed.",
+ "paid_step": "Full Identity Protection: removal requests at the source sites (US only), repeated checks over time without a number, breach alerts, password check, AI assistant. The customer has nothing to do after the first setup. 30-day money-back on the paywall. Neither the price nor the refund appears in creatives (Max 06.11).",
+ "audience": "US adults, in practice 60+: median paying customer is 71, on a phone, often inside Facebook. Worn down by spam and scam calls and texts, already tried blocking or removing their data and gave up, want someone to do it for them. Not tech experts. The words data broker mean nothing to them: say sites that sell your number and address. Never call them seniors or elderly, never mention age.",
+ "voice": "A calm, sharp neighbour who figured it out: plain, warm, a little indignant at the scammers, never at the reader. Short sentences, 6th to 8th grade. Say scam for the danger and spam calls for the symptom.",
+ "not_true": [
+  "The product does not guarantee that every call ends: the volume drops as removals confirm.",
+  "Not an antivirus. Cannot remove data from the dark web or from Google itself.",
+  "The free check does not find who sold a number, does not scan a phone number or a name, does not remove anything, does not show people-search listings.",
+  "PersProtect does not catch scammers, does not stop fake stores from existing, does not watch bank accounts. Insurance and credit monitoring exist only as paid add-ons in the US: not part of the base plan, not part of the free check."
+ ],
+ "bridges": {
+  "SP": "Sites may sell phone numbers and old leaks can feed those lists. Blocking hides one caller. The quiz and free email check are the easy first look at what is exposed; removal at the source is the paid part. The free check does not tell who sold a number. Valid bridge from dossier §9: say what PersProtect does (asks the sellers to take it down) and then name the free email check as the first step.",
+  "SC": "A scam call is convincing when the caller already knows your name and details, which are often public or leaked. The email check shows what leaked for that email.",
+  "LK": "Direct fit: the free check shows which known breaches the email is in and what kind of data leaked.",
+  "DB": "Sites list names, streets and relatives. The paid plan files the removal requests. The quiz and free email check are how a person sees what is exposed before paying anything: \"see what is exposed before you pay\" is a valid bridge. The free check itself does not search those sites. Valid bridge from dossier §9: say what PersProtect does (asks those pages to take it down, files the forms) and then name the free email check as the first step.",
+  "FS": "Fake pages steal logins, and stolen logins end up in leaks. The app flags scam links. The email check shows whether the email is already in known breaches.",
+  "ID": "Accounts in your name can start with leaked details. The email check shows what leaked; the paid plan keeps watching for new leaks. Credit monitoring is only a paid add-on."
+ },
+ "must_have": "Each creative must be clear in two seconds to a tired 65-year-old who has never heard of PersProtect: what is the problem, why it concerns them, what to do next and why that step fits the problem.",
+ "words_to_avoid": [
+  "game-changer",
+  "revolutionary",
+  "very",
+  "really",
+  "just",
+  "actually",
+  "seamless",
+  "digital footprint",
+  "PII",
+  "dark web",
+  "erase",
+  "delete forever",
+  "permanently",
+  "guaranteed",
+  "100%",
+  "verified",
+  "#1",
+  "seniors",
+  "elderly",
+  "you've been hacked",
+  "you were scammed",
+  "free trial",
+  "hurry"
+ ],
+ "fact_rule": "Never state as a fact what we do not know about this viewer. Use may, often, or a question.",
+ "allowed_proof": [
+  "Public statistics with their source on the creative (FTC, FBI, AARP, Pew)",
+  "Trust numbers exactly as on the site: 4.8/5 from 2,140 reviews, 100,000+ protected, 1,200+ this week, testimonials (allowed by Max 06.11, not verified)"
+ ],
+ "what_sells": {
+  "as_of": "Notion, снимок 20.07.2026, 13–16 плативших: подсказка, не закон",
+  "sells": [
+   "spam calls",
+   "we do it for you",
+   "we keep removing it every time it comes back",
+   "start today",
+   "money, card, bank",
+   "moved or changed jobs recently, so the lists were refreshed",
+   "you tried to remove it yourself and gave up"
+  ],
+  "does_not_sell": [
+   "you were hacked",
+   "check what is out there about you",
+   "protect your family",
+   "fear for accounts",
+   "smart monitoring"
+  ]
+ },
+ "allowed_site_claims": "Wording from presets/product_language.json is live product wording, but a line goes on a creative only if it passes the promise table §19 of the dossier v2 (factory.py dossier promises) and the factory lint.",
+ "changed_0611": "06.11.2026, решение Max о досье второй версии: убраны «каждые 30 дней» (в коде 3 месяца, вопрос открыт), цифры доверия (новых креативов на них не делаем), приложение как готовая функция (в магазинах нет), удаление вне США. Источник — outputs/dossier-audit-2026-11-05/DECISION.md, таблица обещаний §19. 06.11.2026 вечером, ответы Max в документе на согласование: разрешены число перепроверки, 499/500 сайтов, «звонки прекратятся», цифры доверия, первое лицо о результате, законность продажи номера, «no account», «about $1», опрос «58 %», «we never call you» (завод предупреждает); возврат денег из рекламы убран."
+}

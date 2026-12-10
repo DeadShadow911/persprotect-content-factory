@@ -1,0 +1,170 @@
+{
+ "schema": "persprotect.banner-rules/v1",
+ "note": "Правила текста баннера из навыка banner-copy, который положил Max 05.11.2026 (полный текст рядом: banner_copy.md, исходник AI generation/ai-kreativ-challenge/banner-copy/SKILL.md). Правила продукта главнее навыка: product_truth.json, guardrails.json, решения Max meaning_decisions.json. Код читает лимиты и списки отсюда; проверки в meaning.py.",
+ "limits": {
+  "hook_max": 12,
+  "hook_best": 8,
+  "sub_max": 12,
+  "cta_max": 3,
+  "total_target_min": 12,
+  "total_target_max": 20,
+  "series_max": 9
+ },
+ "roles": {
+  "hook": [
+   "hook",
+   "head",
+   "big",
+   "l1",
+   "l2",
+   "struck",
+   "bubble1",
+   "bubble2"
+  ],
+  "sub": [
+   "subtext",
+   "sub",
+   "card_title",
+   "card",
+   "hit"
+  ],
+  "cta": [
+   "cta",
+   "card_btn"
+  ],
+  "body": [
+   "body",
+   "step",
+   "yes",
+   "no"
+  ],
+  "not_copy": [
+   "rows",
+   "tag",
+   "badge",
+   "source",
+   "screen",
+   "search",
+   "figures",
+   "marked"
+  ]
+ },
+ "modes": {
+  "A": "С нуля: новый текст. Образец с чужого рынка всегда идёт сюда: берём ход мысли и форму, слова свои. Копировать хук такого образца нельзя, это и есть «взял обложку».",
+  "B": "Адаптация образца 1:1: хук образца сохраняем дословно, меняем только предмет, картинку и продуктовый текст. Только для образца с нашего рынка, где сам хук уже про нашу боль. Образец с нашего рынка и новые слова: это режим A. Режим можно поставить отдельному креативу полем mode. Развод по рынку это толкование Claude, слово Max ждём.",
+  "C": "Вариации сработавшего: сначала разобрать, что сработало (структура, якорные факты, тип призыва), потом множить. Только для нашего креатива с покупками."
+ },
+ "ref_markets": [
+  "ours",
+  "other",
+  "own_winner"
+ ],
+ "hook_types": [
+  "question-provocation",
+  "statement-reversal",
+  "shocking-statement",
+  "statistic",
+  "pov",
+  "secret-insider",
+  "persona-call-out",
+  "storytelling",
+  "before-after",
+  "challenge",
+  "loss-aversion",
+  "situational",
+  "how-to"
+ ],
+ "motivations": {
+  "safety_to_action": "Опасность и что с ней можно сделать. Никогда страх без действия.",
+  "curiosity": "Хочется узнать ответ. Мягко, без сенсации.",
+  "de_risk": "Снимает страх ошибиться или переплатить: бесплатно, без карты, быстро проверить.",
+  "time_saving": "Экономит время и силы: не тратить выходные на формы.",
+  "someone_else_does_it": "Снять с себя дело: за тебя сделают. Главное, что покупают наши покупатели.",
+  "indignation": "Возмущение теми, кто продаёт и звонит, но не зрителем.",
+  "self_recognition": "Узнал себя: это про меня, и я не один."
+ },
+ "min_motivations_in_series": 3,
+ "agencies": [
+  "medicare",
+  "social security",
+  "irs",
+  "fbi",
+  "ftc",
+  "usps",
+  "post office",
+  "fedex",
+  "ups",
+  "amazon",
+  "bank of america",
+  "chase",
+  "wells fargo",
+  "microsoft",
+  "apple",
+  "google"
+ ],
+ "not_imitation_markers": [
+  "says",
+  "claims",
+  "fake",
+  "not",
+  "pretending",
+  "stranger"
+ ],
+ "plain_words": {
+  "(?<!mailing )\\blists?\\b": "«list» без пояснения: чьи списки? Скажи прямо, что это (Max 06.11)",
+  "\\bopt[\\s-]?outs?\\b": "термин: скажи «попросить сайт убрать»",
+  "\\bdata\\s+brokers?\\b": "термин: скажи «сайты, которые продают номер»",
+  "\\bpeople[\\s-]search\\b": "термин: скажи «сайты, где кто угодно может тебя найти»",
+  "\\blistings?\\b": "термин: скажи, что именно лежит и где",
+  "\\bPII\\b": "термин",
+  "\\bdigital\\s+footprint\\b": "термин",
+  "\\bexposure\\b": "абстракция: скажи, что именно утекло",
+  "\\bcredentials?\\b": "термин: скажи «пароли»"
+ },
+ "copy_rules_en": [
+  "A banner is read in two or three seconds by someone with zero motivation to read an ad. The main message goes first. One thought per banner.",
+  "HOOK: at most 12 words, better 8 or fewer. SUBTEXT: at most 12 words. CTA: at most 3 words. The whole banner: about 12 to 20 words.",
+  "Headline formulas that often work: flat statement plus reversal; result plus time frame; number plus intrigue.",
+  "Subtext removes the main objection (time, price, does it even work) or gives one concrete detail.",
+  "Never pure fear: always fear then what the person can do.",
+  "Concrete nouns instead of abstractions. Numbers beat storytelling when you have a real number with a source.",
+  "Curiosity is soft, never sensational. Direct address (you, your) and problem-first beat product-first.",
+  "No disclaimers on the banner: if a claim needs one, soften the claim instead.",
+  "Do not invent features, numbers or reviews. First-person quotes only if confirmed, otherwise the presenter's voice.",
+  "Do not imitate government agencies, other brands, logos or trademarks. If the reference stands on that, say so and offer a compliant alternative.",
+  "Variations must really differ in headline, hook type and motivation. Swapping one word is not a variation. A series needs at least three different motivations.",
+  "A concept series is one message across nine visual iterations: the text changes minimally, the visual changes radically.",
+  "A hook type is a label, not a reason to take the reference.",
+  "One segment per banner: one person with one problem.",
+  "Big promises become believable ones.",
+  "The word free goes on the button only."
+ ],
+ "overrides": [
+  {
+   "rule": "Логотипы на баннер не добавлять, если не просили.",
+   "state": "Сейчас логотип PersProtect стоит у 9 шаблонов из 10, нет только у Hawke. Навык это запрещает, если не просили: ждёт слова Max."
+  },
+  {
+   "rule": "Цифры важнее сторителлинга.",
+   "state": "У нас цифра только с источником в карточке (решение Max D3). На виннере 'Your phone number is on 500 websites right now' число сайтов сейчас под запретом проверки завода: outputs/factory-loop-2026-11-04/PROPOSED-BANS.md."
+  },
+  {
+   "rule": "Название продукта в подтексте.",
+   "state": "У нас имя продукта несёт логотип. Решается вместе с логотипом."
+  }
+ ],
+ "picture_fields": [
+  "screen",
+  "search",
+  "tag"
+ ],
+ "policy_risk_words": [
+  "scared",
+  "afraid",
+  "terrified",
+  "broke",
+  "ugly",
+  "stupid"
+ ],
+ "b_min_sameness": 0.7
+}

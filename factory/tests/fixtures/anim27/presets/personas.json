@@ -1,0 +1,150 @@
+{
+  "woman_55": {
+    "id": "woman_55",
+    "label": "Woman 60-72, retired teacher, same number for 20 years, 10+ spam calls a day (P1 Worn-Down Phone Owner)",
+    "look": "An adult woman in her mid-60s with an average build, shoulder-length silver-gray hair, reading glasses and a casual cardigan, no celebrity likeness",
+    "setting": "a lived-in kitchen by a window",
+    "emotion": "annoyed",
+    "pronoun": "she",
+    "story_context": "I kept the same number for 20 years",
+    "dossier": "P1",
+    "situations": [
+      "the first fake 'Medicare' call before breakfast, phone face-down on the kitchen table",
+      "waiting for the doctor's office to call and seeing 'Unknown' on the screen",
+      "three 'Potential Spam' calls during dinner",
+      "scrolling the phone late in the evening after another call"
+    ],
+    "look_neutral": "An adult woman in her mid-60s with an average build, shoulder-length silver-gray hair, reading glasses and a casual cardigan, no celebrity likeness",
+    "casts": [
+      "hero"
+    ]
+  },
+  "man_48": {
+    "id": "man_48",
+    "label": "Man 50-62, research-minded, compares services on a desktop, googled himself and found his address (P3 Exposure Checker)",
+    "look": "An adult man aged 50–62 with a sturdy build, short brown hair and a plain work shirt, no celebrity likeness",
+    "setting": "a tidy home office with a desktop monitor",
+    "emotion": "skeptical",
+    "pronoun": "he",
+    "story_context": "I searched my own name and found my address",
+    "dossier": "P3",
+    "situations": [
+      "Sunday admin time at the desktop with five comparison tabs open",
+      "reading a breach notification email with a coffee",
+      "a blurred people-search listing on the monitor showing name, age, street and relatives"
+    ],
+    "look_neutral": "An adult man aged 50–62 with a sturdy build, short brown hair and a plain work shirt, no celebrity likeness",
+    "casts": [
+      "hero"
+    ]
+  },
+  "mom_38": {
+    "id": "mom_38",
+    "label": "Daughter 40-50 handling a parent's paperwork, cold calls started after she listed her number as POA (P4)",
+    "look": "An adult woman aged 40–50 with an average build, dark hair tied back and a plain sweater, no celebrity likeness",
+    "setting": "a quiet family kitchen with no children visible",
+    "emotion": "worried",
+    "pronoun": "she",
+    "story_context": "the calls started the week I became my father's POA",
+    "dossier": "P4",
+    "situations": [
+      "sorting a parent's mail and bills at the dining table",
+      "the phone buzzing with 'Unknown' while she is on the line with the parent"
+    ],
+    "look_neutral": "An adult woman aged 40–50 with an average build, dark hair tied back and a plain sweater, no celebrity likeness",
+    "casts": [
+      "hero"
+    ]
+  },
+  "grandpa_68": {
+    "id": "grandpa_68",
+    "label": "Man 68-78, retired, lives with his wife, answers every call because it might be the pharmacy (P1)",
+    "look": "An adult man aged 65–75 with a stocky build, thinning silver hair and a plaid shirt, no celebrity likeness",
+    "setting": "a shaded front porch",
+    "emotion": "worried",
+    "pronoun": "he",
+    "story_context": "I never changed my number in 30 years",
+    "dossier": "P1",
+    "situations": [
+      "the landline and the cell both ringing with 'Potential Spam' at lunch",
+      "a grandchild saying 'Grandpa, you have to stop answering those'",
+      "holding the phone at arm's length while it rings again"
+    ],
+    "look_neutral": "An adult man aged 65–75 with a stocky build, thinning silver hair and a plaid shirt, no celebrity likeness",
+    "casts": [
+      "hero",
+      "hero+granddaughter"
+    ]
+  },
+  "woman_29": {
+    "id": "woman_29",
+    "label": "Woman 25-34, dating apps: NOT a buyer per the dossier (romance buyers are men 50-70 alone); kept for Guardio-copy tests only",
+    "look": "An adult woman aged 25–34 with a slim build, wavy brown hair and a casual denim jacket, no celebrity likeness",
+    "setting": "a modest apartment living room",
+    "emotion": "determined",
+    "pronoun": "she",
+    "story_context": "I was home after checking a dating message",
+    "dossier": null,
+    "look_neutral": "An adult woman aged 25–34 with a slim build, wavy brown hair and a casual denim jacket, no celebrity likeness",
+    "casts": [
+      "hero"
+    ]
+  },
+  "dad_52": {
+    "id": "dad_52",
+    "label": "Adult child 42-58 worried about a parent 70+ who answers every call (P4 Adult Child Guardian, hypothesis)",
+    "look": "An adult man aged 45–58 with an average build, salt-and-pepper hair and a plain polo shirt, no celebrity likeness",
+    "setting": "a home office beside a kitchen",
+    "emotion": "worried",
+    "pronoun": "he",
+    "story_context": "my mother still answers every call",
+    "dossier": "P4",
+    "situations": [
+      "a Sunday phone call with Mom who mentions another fake 'Medicare' call",
+      "a holiday dinner with the parent's phone ringing through the meal",
+      "sitting with a parent at the kitchen table, both looking at the parent's phone"
+    ],
+    "look_neutral": "An adult man aged 45–58 with an average build, salt-and-pepper hair and a plain polo shirt, no celebrity likeness",
+    "casts": [
+      "hero"
+    ]
+  },
+  "widower_62": {
+    "id": "widower_62",
+    "label": "Man 58-68 living alone after a divorce or loss, met someone online who knew his street (P2 Scam-Shaken, romance sub-segment)",
+    "look": "An adult man around 62 with a lean build, short gray hair, a plain sweater and a tired, thoughtful face, no celebrity likeness",
+    "setting": "a quiet living room in the evening, one lamp on, a laptop on the coffee table",
+    "emotion": "ashamed but composed",
+    "pronoun": "he",
+    "dossier": "P2",
+    "situations": [
+      "late at night, unable to sleep after the message that knew too much",
+      "reading a chat on the laptop with one lamp on",
+      "looking at an old photo on the shelf"
+    ],
+    "story_context": "she knew my street and my dog's name before I told her",
+    "look_neutral": "An adult man around 62 with a lean build, short gray hair, a plain sweater, no celebrity likeness",
+    "casts": [
+      "hero"
+    ]
+  },
+  "grandma_74": {
+    "id": "grandma_74",
+    "label": "Woman 72-80 who nearly wired money to a 'grandson in trouble', shaken, not fooled (P2 Scam-Shaken)",
+    "look": "An adult woman around 74 with soft white curls, a floral blouse and glasses, an alert, slightly shaken expression, no celebrity likeness",
+    "setting": "a sunlit living room with family photos on the sideboard",
+    "emotion": "shaken but relieved",
+    "pronoun": "she",
+    "dossier": "P2",
+    "situations": [
+      "the first hour after the near-miss call, phone still in hand",
+      "opening a 'your data was exposed' letter at the kitchen table",
+      "a call that used her grandson's name"
+    ],
+    "story_context": "the caller knew my grandson's name",
+    "look_neutral": "An adult woman around 74 with soft white curls, a floral blouse and glasses, no celebrity likeness",
+    "casts": [
+      "hero"
+    ]
+  }
+}

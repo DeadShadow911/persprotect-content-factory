@@ -1,0 +1,6 @@
+Pillow
+numpy
+playwright
+edge-tts
+faster-whisper
+# + ffmpeg в PATH, Node для Higgsfield CLI

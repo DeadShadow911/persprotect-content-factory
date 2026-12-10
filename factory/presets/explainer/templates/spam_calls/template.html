@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Explainer template: spam_calls</title>
+<style>
+/* шрифты сайта persprotect.com (переменные, все начертания), локально: рендер завода не ходит в сеть */
+@font-face{font-family:Geist;src:url(../../../../assets/fonts/Geist-Variable.woff2) format('woff2');font-weight:100 900}
+@font-face{font-family:"Geist Mono";src:url(../../../../assets/fonts/GeistMono-Variable.woff2) format('woff2');font-weight:100 900}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1280px;height:720px;overflow:hidden;background:#0B1620}
+body{font-family:Geist,system-ui,sans-serif;color:#fff;-webkit-font-smoothing:antialiased}
+#stage{position:relative;width:1280px;height:720px;overflow:hidden}
+#scenes{position:absolute;left:0;top:0;width:1280px;height:720px;transform-origin:0 0;overflow:hidden}
+/* квадрат для телефона: сцены сверху (1080×608), снизу — полоса крупных субтитров */
+html.sq,html.sq body,html.sq #stage{width:1080px;height:1080px}
+html.sq #scenes{transform:scale(.84375)}
+html.sq #cap{top:608px;bottom:0;align-items:center;padding:0 44px;background:#0B1620;border-top:4px solid #0E93B8}
+html.sq #cap span{max-width:none;padding:0;background:none;font-size:62px;line-height:1.16}
+.bg{position:absolute;inset:0}
+#bg-dark{background:radial-gradient(1100px 600px at 70% 30%,#16303F 0%,#0B1620 60%,#081118 100%)}
+#bg-light{background:radial-gradient(1000px 620px at 50% 20%,#FFFFFF 0%,#F1F7FA 55%,#E6F0F4 100%);opacity:0}
+.scene{position:absolute;inset:0;opacity:0}
+.abs{position:absolute}
+.mono{font-family:"Geist Mono",ui-monospace,monospace}
+.dark{color:#16181B}
+
+/* телефон */
+.phone{position:absolute;border-radius:46px;background:#1B2A35;padding:12px;box-shadow:0 30px 60px rgba(0,0,0,.45),inset 0 0 0 2px #2A3B47}
+.phone .scr{position:relative;width:100%;height:100%;border-radius:36px;background:#0E1B24;overflow:hidden}
+.phone .notch{position:absolute;top:10px;left:50%;width:96px;height:26px;margin-left:-48px;border-radius:14px;background:#05090C;z-index:3}
+.notif{position:absolute;left:14px;right:14px;height:74px;border-radius:18px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.10);display:flex;align-items:center;gap:12px;padding:0 14px}
+.notif .ic{flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:#E5484D}
+.notif .tx{flex:1;min-width:0}
+.notif .a{font-size:17px;font-weight:700;color:#FF8A8D;line-height:1.15}
+.notif .b{font-size:16px;color:#C9D6DE;line-height:1.2}
+.notif .tm{font-size:13px;color:#8DA0AD}
+
+/* общие тексты */
+.big{font-weight:800;letter-spacing:-.035em;line-height:.95}
+.h{font-weight:800;letter-spacing:-.03em;line-height:1.05}
+.sub{color:#A9BCC8;font-weight:500}
+
+/* карточки и чипы */
+.chip{position:absolute;display:flex;align-items:center;gap:12px;height:66px;padding:0 22px;border-radius:18px;background:#13242F;border:1px solid #23394A;font-size:25px;font-weight:600;color:#E8F1F5}
+.chip .i{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:#1E3646;color:#7FD3EA}
+.box{position:absolute;border-radius:24px;background:#10202B;border:2px solid #2C4A5E;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;font-weight:700}
+.list{position:absolute;border-radius:20px;background:#F6FAFC;color:#16181B;box-shadow:0 24px 50px rgba(0,0,0,.35);overflow:hidden}
+.list .hd{display:flex;align-items:center;justify-content:space-between;height:52px;padding:0 20px;background:#E5484D;color:#fff;font-size:19px;font-weight:700}
+.list .row{display:grid;grid-template-columns:112px 1fr 92px;align-items:center;height:50px;padding:0 18px;border-top:1px solid #E3E9ED;font-size:18px;white-space:nowrap}
+.list .row .ph{font-family:"Geist Mono",monospace;font-size:16.5px;font-weight:600}
+.list .row .ct{color:#5B6670}
+
+/* светлые сцены */
+.card{position:absolute;border-radius:26px;background:#fff;box-shadow:0 22px 50px rgba(19,52,70,.14),0 0 0 1px rgba(19,52,70,.06);color:#16181B}
+.srow{display:flex;align-items:center;justify-content:space-between;height:66px;padding:0 26px;border-top:1px solid #E7EEF2;font-size:25px;font-weight:600}
+.srow:first-child{border-top:0}
+.st{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:999px;font-size:19px;font-weight:700}
+.st.f{background:#FFF1D6;color:#9A5B00}
+.st.r{background:#E2F3F8;color:#0A7594}
+.st.d{background:#DDF5EA;color:#0B7A50}
+
+/* кнопка в концовке */
+.btn{position:absolute;display:flex;align-items:center;justify-content:center;gap:14px;height:86px;border-radius:999px;background:linear-gradient(90deg,#08708E,#0C8BAF);color:#fff;font-size:34px;font-weight:700;box-shadow:0 16px 34px rgba(10,117,148,.35)}
+
+/* субтитры */
+#cap{position:absolute;left:0;right:0;bottom:34px;display:flex;justify-content:center;pointer-events:none;z-index:50}
+#cap span{max-width:1120px;padding:12px 26px;border-radius:16px;background:rgba(6,14,19,.82);color:#fff;font-size:40px;line-height:1.22;font-weight:700;text-align:center;letter-spacing:-.01em;opacity:0;text-wrap:balance}
+</style>
+</head>
+<body>
+<div id="stage">
+ <div id="scenes">
+  <div class="bg" id="bg-dark"></div>
+  <div class="bg" id="bg-light"></div>
+
+  <!-- 1. 52 млрд звонков -->
+  <div class="scene" id="s-calls">
+    <div class="abs" style="left:96px;top:150px;width:640px">
+      <div class="big" style="font-size:150px"><span id="c-num">0</span> <span style="font-size:96px">billion</span></div>
+      <div class="sub" style="font-size:40px;margin-top:22px;line-height:1.2">robocalls hit U.S. phones<br>last year</div>
+      <div style="font-size:22px;margin-top:18px;color:#7F95A3;font-weight:500">Source: YouMail Robocall Index, 2025</div>
+    </div>
+    <div class="phone" id="c-phone" style="left:830px;top:58px;width:330px;height:640px"><div class="scr" id="c-scr"><div class="notch"></div></div></div>
+  </div>
+
+  <!-- 2. номер продаётся -->
+  <div class="scene" id="s-sale">
+    <div class="abs h" id="sa-q" style="left:0;right:0;top:150px;text-align:center;font-size:76px">Why do they keep calling?</div>
+    <div class="abs" id="sa-card" style="left:330px;top:290px;width:620px;height:150px;border-radius:28px;background:#13242F;border:2px solid #2C4A5E;display:flex;align-items:center;justify-content:center;gap:22px">
+      <svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="#7FD3EA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span class="mono" style="font-size:58px;font-weight:600;letter-spacing:-.01em">(555) 014-9273</span>
+    </div>
+    <div class="abs" id="sa-tag" style="left:800px;top:250px;padding:12px 26px;border-radius:14px;background:#E5484D;color:#fff;font-size:40px;font-weight:800;letter-spacing:.04em;box-shadow:0 12px 28px rgba(229,72,77,.45)">FOR SALE</div>
+    <div class="abs h" id="sa-a" style="left:0;right:0;top:490px;text-align:center;font-size:54px">Your number is <span style="color:#FF6B6F">for sale.</span></div>
+  </div>
+
+  <!-- 3. брокеры собирают и продают -->
+  <div class="scene" id="s-brokers">
+    <svg class="abs" width="1280" height="720" style="left:0;top:0">
+      <path id="b-l1" d="M330 170 C 400 170, 410 330, 470 330" fill="none" stroke="#3FB4D6" stroke-width="4" stroke-linecap="round"/>
+      <path id="b-l2" d="M330 330 L 470 330" fill="none" stroke="#3FB4D6" stroke-width="4" stroke-linecap="round"/>
+      <path id="b-l3" d="M330 490 C 400 490, 410 330, 470 330" fill="none" stroke="#3FB4D6" stroke-width="4" stroke-linecap="round"/>
+      <path id="b-l4" d="M760 330 L 812 330" fill="none" stroke="#FF6B6F" stroke-width="5" stroke-linecap="round"/>
+    </svg>
+    <div class="chip" id="b-c1" style="left:60px;top:137px;width:270px"><span class="i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></span>Public records</div>
+    <div class="chip" id="b-c2" style="left:60px;top:297px;width:270px"><span class="i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span>Sign-ups</div>
+    <div class="chip" id="b-c3" style="left:60px;top:457px;width:270px"><span class="i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.5-2"/></svg></span>Leaks</div>
+    <div class="box" id="b-box" style="left:470px;top:240px;width:290px;height:180px;font-size:31px;text-align:center;line-height:1.15">
+      <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#7FD3EA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
+      <span>Data broker<br>sites</span>
+    </div>
+    <div class="list" id="b-list" style="left:812px;top:150px;width:440px">
+      <div class="hd"><span>Contact list</span><span style="font-size:16px;opacity:.9">FOR SALE</span></div>
+      <div class="row" id="b-r0"><span>Linda M.</span><span class="ph">(555) 201-4418</span><span class="ct">Ohio</span></div>
+      <div class="row" id="b-r1"><span>Robert K.</span><span class="ph">(555) 388-9021</span><span class="ct">Florida</span></div>
+      <div class="row" id="b-r2"><span>Patricia S.</span><span class="ph">(555) 642-1170</span><span class="ct">Arizona</span></div>
+      <div class="row" id="b-r3"><span>James W.</span><span class="ph">(555) 907-3352</span><span class="ct">Texas</span></div>
+      <div class="row" id="b-r4"><span>Mary J.</span><span class="ph">(555) 115-6683</span><span class="ct">N. Carolina</span></div>
+      <div class="row" id="b-r5"><span>You</span><span class="ph">(555) 014-9273</span><span class="ct">—</span></div>
+    </div>
+  </div>
+
+  <!-- 4. автообзвон -->
+  <div class="scene" id="s-dialer">
+    <svg class="abs" id="d-svg" width="1280" height="720" style="left:0;top:0"></svg>
+    <div class="list" id="d-list" style="left:70px;top:190px;width:330px">
+      <div class="hd"><span>Contact list</span></div>
+      <div class="row" style="grid-template-columns:1fr"><span class="ph">(555) 201-4418</span></div>
+      <div class="row" style="grid-template-columns:1fr"><span class="ph">(555) 388-9021</span></div>
+      <div class="row" style="grid-template-columns:1fr"><span class="ph">(555) 642-1170</span></div>
+      <div class="row" style="grid-template-columns:1fr"><span class="ph">(555) 014-9273</span></div>
+    </div>
+    <div class="box" id="d-box" style="left:470px;top:225px;width:300px;height:210px;border-color:#E5484D;background:#2A1418;font-size:34px">
+      <svg id="d-dial" width="62" height="62" viewBox="0 0 24 24" fill="none" stroke="#FF8A8D" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 12l5-3"/><circle cx="12" cy="12" r="1.6" fill="#FF8A8D"/></svg>
+      <span>Auto-dialer</span>
+      <span class="mono" id="d-now" style="font-size:22px;color:#FFB3B5;font-weight:600">calling…</span>
+    </div>
+    <div id="d-phones"></div>
+  </div>
+
+  <!-- 5. блокировка не помогает -->
+  <div class="scene" id="s-block">
+    <div class="abs" style="left:110px;top:120px;width:470px">
+      <div class="h" style="font-size:44px;margin-bottom:22px">Blocked numbers</div>
+      <div id="k-list"></div>
+    </div>
+    <div class="phone" style="left:780px;top:50px;width:340px;height:650px"><div class="scr">
+      <div class="notch"></div>
+      <div class="abs" style="left:0;right:0;top:110px;text-align:center">
+        <div style="font-size:20px;color:#FF8A8D;font-weight:700">Scam Likely</div>
+        <div class="mono" id="k-num" style="font-size:31px;font-weight:600;margin-top:10px">(646) 555-0198</div>
+        <div style="font-size:18px;color:#8DA0AD;margin-top:8px">incoming call…</div>
+      </div>
+      <div class="abs" id="k-ring" style="left:120px;top:228px;width:100px;height:100px;border-radius:50%;border:3px solid rgba(229,72,77,.6)"></div>
+      <div class="abs" style="left:145px;top:253px;width:50px;height:50px;border-radius:50%;background:#E5484D;display:grid;place-items:center"><svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+      <div class="abs" id="k-btn" style="left:30px;right:30px;top:372px;height:66px;border-radius:18px;background:rgba(229,72,77,.16);border:2px solid #E5484D;display:grid;place-items:center;font-size:24px;font-weight:700;color:#FF8A8D">Block this caller</div>
+    </div></div>
+  </div>
+
+  <!-- 6. PersProtect убирает у источника -->
+  <div class="scene" id="s-remove">
+    <div class="abs" id="r-logo" style="left:0;right:0;top:210px;display:flex;flex-direction:column;align-items:center;gap:18px">
+      <div style="display:flex;align-items:center;gap:22px"><img src="icon.png" width="110" height="110" style="border-radius:26px" alt=""><span class="dark" style="font-size:86px;font-weight:600;letter-spacing:-.03em">Pers<b style="color:#0A7594;font-weight:700">Protect</b></span></div>
+      <div class="dark h" style="font-size:48px;color:#2E3338">stops it at the source</div>
+    </div>
+    <div class="card" id="r-card" style="left:300px;top:150px;width:680px">
+      <div class="srow" id="r-0"><span>Spokeo</span><span class="st f">Found</span></div>
+      <div class="srow" id="r-1"><span>TruePeopleSearch</span><span class="st f">Found</span></div>
+      <div class="srow" id="r-2"><span>FastPeopleSearch</span><span class="st f">Found</span></div>
+      <div class="srow" id="r-3"><span>Intelius</span><span class="st f">Found</span></div>
+      <div class="srow" id="r-4"><span>Instant Checkmate</span><span class="st f">Found</span></div>
+    </div>
+    <div class="abs dark" id="r-499" style="left:1000px;top:190px;width:250px;text-align:center">
+      <div class="big" style="font-size:96px;color:#0A7594">499</div>
+      <div style="font-size:26px;font-weight:600;color:#2E3338;margin-top:6px">sites covered</div>
+    </div>
+  </div>
+
+  <!-- 7. повторная проверка -->
+  <div class="scene" id="s-recheck">
+    <div class="abs dark" style="left:0;right:0;top:120px;display:flex;justify-content:center;align-items:center;gap:30px">
+      <svg id="rc-ic" width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="#0A7594" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
+      <div class="h" style="font-size:60px">Re-checked on a schedule</div>
+    </div>
+    <div class="card" id="rc-card" style="left:290px;top:330px;width:700px">
+      <div class="srow" style="height:96px;font-size:32px"><span>Spokeo</span><span class="st f" id="rc-st" style="height:52px;font-size:24px;padding:0 22px">Back again</span></div>
+    </div>
+  </div>
+
+  <!-- 8. оповещение об утечке -->
+  <div class="scene" id="s-alert">
+    <div class="phone" style="left:470px;top:40px;width:340px;height:680px;background:#DDE6EB;box-shadow:0 30px 60px rgba(19,52,70,.25),inset 0 0 0 2px #C9D5DC"><div class="scr" style="background:linear-gradient(180deg,#2B5A73,#173445)">
+      <div class="notch"></div>
+      <div class="abs" style="left:0;right:0;top:80px;text-align:center;font-size:76px;font-weight:300;color:#fff">9:41</div>
+      <div class="abs" id="a-n" style="left:14px;right:14px;top:220px;border-radius:22px;background:rgba(255,255,255,.94);padding:16px 16px 18px;color:#16181B">
+        <div style="display:flex;align-items:center;gap:10px;font-size:16px;color:#5B6670;font-weight:600"><img src="icon.png" width="28" height="28" style="border-radius:7px" alt="">PERSPROTECT<span style="margin-left:auto">now</span></div>
+        <div style="font-size:25px;font-weight:700;margin-top:10px;line-height:1.22">Your email showed up in a new data leak</div>
+        <div style="font-size:20px;color:#3A4249;margin-top:8px;line-height:1.3">Tap to see what to do next.</div>
+      </div>
+    </div></div>
+    <svg class="abs" id="a-bell" style="left:880px;top:200px" width="150" height="150" viewBox="0 0 24 24" fill="none" stroke="#0A7594" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+  </div>
+
+  <!-- 9. 3–6 недель -->
+  <div class="scene" id="s-weeks">
+    <div class="abs dark" style="left:0;right:0;top:90px;text-align:center">
+      <div class="big" id="w-big" style="font-size:150px;color:#0A7594">3–6 weeks</div>
+      <div class="h" style="font-size:42px;color:#2E3338;margin-top:14px">until most people notice a real difference</div>
+    </div>
+    <div id="w-row" class="abs" style="left:190px;top:420px;width:900px;height:110px"></div>
+  </div>
+
+  <!-- 10. концовка -->
+  <div class="scene" id="s-end">
+    <div class="abs" id="e-logo" style="left:0;right:0;top:64px;display:flex;justify-content:center;align-items:center;gap:16px"><img src="icon.png" width="66" height="66" style="border-radius:16px" alt=""><span class="dark" style="font-size:48px;font-weight:600;letter-spacing:-.03em">Pers<b style="color:#0A7594;font-weight:700">Protect</b></span></div>
+    <div class="abs h" id="e-h1" style="left:0;right:0;top:180px;text-align:center;font-size:98px;color:#0A7594">Stop spam calls.</div>
+    <div class="abs h dark" id="e-h2" style="left:0;right:0;top:300px;text-align:center;font-size:54px">Find out where your data is exposed.</div>
+    <div class="btn" id="e-btn" style="left:390px;top:410px;width:500px">Start my free scan <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+    <div class="abs dark" id="e-url" style="left:0;right:0;top:518px;text-align:center;font-size:30px;font-weight:600;color:#3A4249">persprotect.com</div>
+  </div>
+
+  <!-- обложка для страницы (в ролик не входит): центр пустой под кнопку Play -->
+  <div class="scene" id="s-poster">
+    <div class="abs" style="left:70px;top:250px;width:400px;height:120px;border-radius:26px;background:#13242F;border:2px solid #2C4A5E;display:flex;align-items:center;justify-content:center;gap:16px;transform:rotate(-4deg)">
+      <span class="mono" style="font-size:44px;font-weight:600">(555) 014-9273</span>
+    </div>
+    <div class="abs" style="left:300px;top:205px;padding:10px 22px;border-radius:12px;background:#E5484D;color:#fff;font-size:32px;font-weight:800;letter-spacing:.04em;transform:rotate(-8deg);box-shadow:0 12px 28px rgba(229,72,77,.45)">FOR SALE</div>
+    <div class="abs" id="po-n" style="left:860px;top:120px;width:360px"></div>
+  </div>
+ </div>
+  <div id="cap"><span></span></div>
+</div>
+
+<script>
+// ── время ───────────────────────────────────────────────────────────────────
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const eo = x => 1 - Math.pow(1 - clamp(x), 3);                    // ease-out
+const eio = x => { x = clamp(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const back = x => { x = clamp(x); const c = 1.6; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const P = (t, a, b) => eo((t - a) / (b - a));
+const $ = id => document.getElementById(id);
+function put(el, o = 1, x = 0, y = 0, s = 1, r = 0) {
+  el.style.opacity = o;
+  el.style.transform = `translate(${x}px,${y}px) scale(${s}) rotate(${r}deg)`;
+}
+function draw(path, p) {
+  const L = path.getTotalLength();
+  path.style.strokeDasharray = L;
+  path.style.strokeDashoffset = L * (1 - clamp(p));
+}
+
+let TL = null;
+const LIGHT = new Set(['remove', 'recheck', 'alert', 'weeks', 'end']);
+
+// ── сцена 1: звонки ─────────────────────────────────────────────────────────
+const CALLS = [['Spam Likely', '(202) 555-0149'], ['Potential Spam', '(312) 555-0187'], ['Unknown caller', '(415) 555-0123'],
+  ['Scam Likely', '(646) 555-0198'], ['Missed call', '(213) 555-0164'], ['Spam Likely', '(702) 555-0131'], ['Potential Spam', '(917) 555-0142']];
+const PHONE_SVG = '<svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>';
+// значки — SVG, не символы: в Geist нет ✓ и ⊘, а системная подмена шрифта на другой машине выглядела бы иначе
+const CHECK_SVG = '<svg style="width:.95em;height:.95em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
+const BLOCK_SVG = '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FF8A8D" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 18.4 18.4 5.6"/></svg>';
+(function () {
+  const scr = $('c-scr');
+  CALLS.forEach(([a, b], i) => {
+    const d = document.createElement('div');
+    d.className = 'notif'; d.id = 'c-n' + i;
+    d.innerHTML = `<div class="ic">${PHONE_SVG}</div><div class="tx"><div class="a">${a}</div><div class="b mono">${b}</div></div><div class="tm">now</div>`;
+    scr.appendChild(d);
+  });
+})();
+function sCalls(t) {
+  $('c-num').textContent = 52;
+  put($('c-num').parentElement.parentElement, P(t, .15, .55), 0, 0, .88 + .12 * back((t - .15) / .5));
+  put($('c-phone'), P(t, 0, .5), 40 * (1 - P(t, 0, .7)));
+  const shown = CALLS.length;
+  for (let i = 0; i < shown; i++) {
+    const t0 = 0.4 + i * 0.42, p = P(t, t0, t0 + .35);
+    const el = $('c-n' + i);
+    // новые сверху: каждая следующая сдвигает предыдущие вниз
+    let slot = 0;
+    for (let j = i + 1; j < shown; j++) slot += P(t, 0.4 + j * 0.42, 0.4 + j * 0.42 + .35);
+    el.style.top = (60 + slot * 84) + 'px';
+    put(el, p * (slot > 5.5 ? 0 : 1), 0, -30 * (1 - p), .94 + .06 * p);
+  }
+}
+
+// ── сцена 2: номер продаётся ────────────────────────────────────────────────
+function sSale(t, it) {
+  const tb = it.caps[1] ? it.caps[1].start - it.scene_start : 2;
+  put($('sa-q'), P(t, .1, .5), 0, 24 * (1 - P(t, .1, .6)) - 70 * P(t, tb - .3, tb + .3));
+  put($('sa-card'), P(t, .5, .9), 0, 30 * (1 - P(t, .5, 1)));
+  const k = back((t - tb) / .45);
+  put($('sa-tag'), clamp((t - tb) / .15), 0, 0, 1.9 - .9 * k, -8);
+  put($('sa-a'), P(t, tb + .25, tb + .7), 0, 24 * (1 - P(t, tb + .25, tb + .8)));
+}
+
+// ── сцена 3: брокеры ────────────────────────────────────────────────────────
+function sBrokers(t, it) {
+  const tb = it.caps[1] ? it.caps[1].start - it.scene_start : 4;
+  ['b-c1', 'b-c2', 'b-c3'].forEach((id, i) => put($(id), P(t, .2 + i * .35, .6 + i * .35), -30 * (1 - P(t, .2 + i * .35, .7 + i * .35))));
+  ['b-l1', 'b-l2', 'b-l3'].forEach((id, i) => draw($(id), (t - 1.3 - i * .15) / .8));
+  put($('b-box'), P(t, 1.6, 2.1), 0, 0, .9 + .1 * P(t, 1.6, 2.2));
+  draw($('b-l4'), (t - tb + .2) / .5);
+  put($('b-list'), P(t, tb, tb + .5), 30 * (1 - P(t, tb, tb + .6)));
+  for (let i = 0; i < 6; i++) {
+    const t0 = tb + .4 + i * .45;
+    const r = $('b-r' + i);
+    put(r, P(t, t0, t0 + .3), 16 * (1 - P(t, t0, t0 + .35)));
+    if (i === 5) r.style.background = P(t, t0 + .3, t0 + .7) > .5 ? '#FFE3E4' : '';
+  }
+}
+
+// ── сцена 4: автообзвон ─────────────────────────────────────────────────────
+const DPH = [[1010, 92], [1110, 172], [1010, 252], [1110, 332], [1010, 412], [1110, 492]];
+(function () {
+  const svg = $('d-svg');
+  let h = '<path id="d-l0" d="M400 330 L 470 330" fill="none" stroke="#FF6B6F" stroke-width="5" stroke-linecap="round"/>';
+  DPH.forEach(([x, y], i) => { h += `<path id="d-p${i}" d="M770 330 C 880 330, 900 ${y + 30}, ${x - 8} ${y + 30}" fill="none" stroke="#FF6B6F" stroke-width="3" stroke-linecap="round" opacity=".85"/>`; });
+  svg.innerHTML = h;
+  const box = $('d-phones');
+  DPH.forEach(([x, y], i) => {
+    const d = document.createElement('div');
+    d.className = 'abs'; d.id = 'd-ph' + i;
+    d.style.cssText = `left:${x}px;top:${y}px;width:60px;height:60px;border-radius:16px;background:#E5484D;display:grid;place-items:center;box-shadow:0 0 0 0 rgba(229,72,77,.5)`;
+    d.innerHTML = PHONE_SVG;
+    box.appendChild(d);
+  });
+})();
+const DNUM = ['(555) 201-4418', '(555) 388-9021', '(555) 642-1170', '(555) 014-9273', '(555) 907-3352', '(555) 115-6683'];
+function sDialer(t) {
+  put($('d-list'), P(t, 0, .4));
+  draw($('d-l0'), (t - .3) / .4);
+  put($('d-box'), P(t, .4, .8), 0, 0, .92 + .08 * P(t, .4, .9));
+  $('d-dial').style.transform = `rotate(${t * 360}deg)`;
+  $('d-dial').style.transformOrigin = '50% 50%';
+  $('d-now').textContent = t < 1 ? 'calling…' : DNUM[Math.floor(t * 6) % DNUM.length];
+  DPH.forEach((_, i) => {
+    const t0 = 1.0 + i * .22;
+    draw($('d-p' + i), (t - t0) / .4);
+    const el = $('d-ph' + i), p = P(t, t0 + .3, t0 + .6);
+    const shake = p > .99 ? Math.sin((t - t0) * 40) * 6 : 0;
+    put(el, p, 0, 0, .8 + .2 * p, shake);
+    const ring = ((t - t0) * 1.6) % 1;
+    el.style.boxShadow = p > .99 ? `0 0 0 ${ring * 18}px rgba(229,72,77,${.55 * (1 - ring)})` : 'none';
+  });
+}
+
+// ── сцена 5: блокировка ─────────────────────────────────────────────────────
+const KN = ['(646) 555-0198', '(917) 555-0142', '(305) 555-0176', '(818) 555-0110', '(214) 555-0193'];
+(function () {
+  const box = $('k-list');
+  KN.forEach((n, i) => {
+    const d = document.createElement('div');
+    d.id = 'k-' + i;
+    d.style.cssText = 'display:flex;align-items:center;gap:14px;height:62px;margin-bottom:12px;padding:0 20px;border-radius:16px;background:#13242F;border:1px solid #23394A;font-size:28px;opacity:0';
+    d.innerHTML = `${BLOCK_SVG}<span class="mono" style="text-decoration:line-through;color:#9FB0BC">${n}</span>`;
+    box.appendChild(d);
+  });
+})();
+function sBlock(t, it) {
+  const step = .78, idx = clamp(Math.floor((t - .55) / step), 0, KN.length - 1);
+  const local = (t - .55) - idx * step;
+  $('k-num').textContent = KN[Math.min(KN.length - 1, Math.max(0, Math.floor((t - .55) / step) + (local > .45 ? 1 : 0)))];
+  const tap = local > .25 && local < .45 && t > .55;
+  $('k-btn').style.background = tap ? 'rgba(229,72,77,.55)' : 'rgba(229,72,77,.16)';
+  $('k-btn').style.color = tap ? '#fff' : '#FF8A8D';
+  KN.forEach((_, i) => { const t0 = .55 + i * step + .4; put($('k-' + i), P(t, t0, t0 + .25), -20 * (1 - P(t, t0, t0 + .3))); });
+  const ring = (t * 1.5) % 1;
+  $('k-ring').style.transform = `scale(${1 + ring * .8})`;
+  $('k-ring').style.opacity = 1 - ring;
+}
+
+// ── сцена 6: удаление ───────────────────────────────────────────────────────
+function sRemove(t, it) {
+  const tb = it.caps[1] ? it.caps[1].start - it.scene_start : 3;
+  const up = P(t, tb - .5, tb);
+  put($('r-logo'), P(t, .1, .6) * (1 - up), 0, 20 * (1 - P(t, .1, .7)) - 60 * up, 1 - .15 * up);
+  put($('r-card'), P(t, tb - .1, tb + .4), 0, 40 * (1 - P(t, tb - .1, tb + .5)));
+  put($('r-499'), P(t, tb + .5, tb + .9), 20 * (1 - P(t, tb + .5, tb + 1)));
+  for (let i = 0; i < 5; i++) {
+    const el = $('r-' + i).querySelector('.st'), t0 = tb + .5 + i * .45;
+    if (t < t0) { el.className = 'st f'; el.textContent = 'Found'; }
+    else if (t < t0 + .7) { el.className = 'st r'; el.textContent = 'Removing'; }
+    else { el.className = 'st d'; el.innerHTML = 'Removed' + CHECK_SVG; }
+  }
+}
+
+// ── сцена 7: повторная проверка ─────────────────────────────────────────────
+function sRecheck(t, it) {
+  const tb = it.caps[1] ? it.caps[1].start - it.scene_start : 2.5;
+  $('rc-ic').style.transform = `rotate(${eio(t / 1.6) * 360 + Math.max(0, t - 1.6) * 40}deg)`;
+  put($('rc-card'), P(t, .4, .9), 0, 30 * (1 - P(t, .4, 1)));
+  const st = $('rc-st');
+  if (t < tb) { st.className = 'st f'; st.textContent = 'Back again'; }
+  else if (t < tb + .8) { st.className = 'st r'; st.textContent = 'Removing'; }
+  else { st.className = 'st d'; st.innerHTML = 'Removed again' + CHECK_SVG; }
+  st.style.height = '52px'; st.style.fontSize = '24px'; st.style.padding = '0 22px';
+}
+
+// ── сцена 8: оповещение ─────────────────────────────────────────────────────
+function sAlert(t) {
+  put($('a-n'), P(t, .35, .8), 0, -40 * (1 - P(t, .35, .85)));
+  const w = t > .8 && t < 2.2 ? Math.sin((t - .8) * 22) * 14 * (1 - (t - .8) / 1.4) : 0;
+  put($('a-bell'), P(t, .5, .9), 0, 0, 1, w);
+  $('a-bell').style.transformOrigin = '50% 10%';
+}
+
+// ── сцена 9: недели ─────────────────────────────────────────────────────────
+(function () {
+  const row = $('w-row');
+  let h = '<div style="position:absolute;left:40px;right:40px;top:40px;height:6px;border-radius:3px;background:#D5E3EA"></div>';
+  h += '<div id="w-fill" style="position:absolute;left:40px;top:40px;height:6px;border-radius:3px;background:#0A7594;width:0"></div>';
+  for (let i = 0; i < 6; i++) {
+    const x = 40 + i * 164;
+    h += `<div id="w-d${i}" style="position:absolute;left:${x - 22}px;top:21px;width:44px;height:44px;border-radius:50%;background:#fff;border:4px solid #C3D6DF;display:grid;place-items:center;font-size:20px;font-weight:700;color:#5B6670">${i + 1}</div>`;
+    h += `<div style="position:absolute;left:${x - 50}px;top:76px;width:100px;text-align:center;font-size:20px;font-weight:600;color:#5B6670">week ${i + 1}</div>`;
+  }
+  row.innerHTML = h;
+})();
+function sWeeks(t) {
+  put($('w-big'), P(t, .1, .5), 0, 20 * (1 - P(t, .1, .6)));
+  const p = eio((t - .4) / 2.6);
+  $('w-fill').style.width = (p * 820) + 'px';
+  for (let i = 0; i < 6; i++) {
+    const on = p * 5 >= i - .01, hot = i >= 2;
+    const d = $('w-d' + i);
+    d.style.borderColor = on ? (hot ? '#0B7A50' : '#0A7594') : '#C3D6DF';
+    d.style.background = on && hot ? '#DDF5EA' : '#fff';
+    d.style.color = on ? '#16181B' : '#5B6670';
+  }
+}
+
+// ── сцена 10: концовка ──────────────────────────────────────────────────────
+function sEnd(t) {
+  put($('e-logo'), P(t, .1, .5), 0, -16 * (1 - P(t, .1, .6)));
+  put($('e-h1'), P(t, .2, .6), 0, 24 * (1 - P(t, .2, .7)));
+  put($('e-h2'), P(t, .7, 1.1), 0, 20 * (1 - P(t, .7, 1.2)));
+  const pulse = t > 2 ? 1 + .025 * Math.sin((t - 2) * 4) : 1;
+  put($('e-btn'), P(t, 1.3, 1.7), 0, 20 * (1 - P(t, 1.3, 1.8)), pulse);
+  put($('e-url'), P(t, 1.8, 2.2));
+}
+
+const FN = { calls: sCalls, sale: sSale, brokers: sBrokers, dialer: sDialer, block: sBlock, remove: sRemove, recheck: sRecheck, alert: sAlert, weeks: sWeeks, end: sEnd };
+
+function render(t) {
+  let light = 0;
+  for (const it of TL.items) {
+    const el = $('s-' + it.scene);
+    const a = it.scene_start, b = it.scene_end, last = it === TL.items[TL.items.length - 1];
+    const fin = a === 0 ? 1 : clamp((t - a) / .3), fout = last ? 1 : clamp((b + .3 - t) / .3);
+    const o = (t >= a - .01 && t <= b + .3) ? Math.min(fin, fout) : 0;
+    el.style.opacity = o;
+    el.style.visibility = o > 0 ? 'visible' : 'hidden';
+    if (o > 0) FN[it.scene](t - a, it);
+    if (LIGHT.has(it.scene)) light = Math.max(light, o);
+  }
+  $('bg-light').style.opacity = light;
+  // субтитры
+  let cap = null;
+  for (const it of TL.items) for (const c of it.caps) if (t >= c.start - .05 && t < c.end) cap = c;
+  const span = document.querySelector('#cap span');
+  if (cap) {
+    if (span.dataset.text !== cap.text) setCaption(span, cap.text);
+    span.style.opacity = clamp((t - cap.start + .05) / .12) * clamp((cap.end - t) / .12);
+  } else span.style.opacity = 0;
+}
+// «auto‑dialers»: неразрывного дефиса (U+2011) нет в Geist — слово целиком в nowrap с обычным дефисом
+function setCaption(span, text) {
+  span.textContent = '';
+  span.dataset.text = text;
+  text.split(' ').forEach((w, i) => {
+    if (i) span.appendChild(document.createTextNode(' '));
+    if (!w.includes('‑')) { span.appendChild(document.createTextNode(w)); return; }
+    const s = document.createElement('span');
+    s.style.whiteSpace = 'nowrap';
+    s.textContent = w.replace(/‑/g, '-');
+    span.appendChild(s);
+  });
+}
+window.render = render;
+window.showPoster = function () {
+  document.querySelectorAll('.scene').forEach(e => { e.style.opacity = 0; e.style.visibility = 'hidden'; });
+  $('bg-light').style.opacity = 0;
+  const box = $('po-n'); box.innerHTML = '';
+  CALLS.slice(0, 5).forEach(([a, b], i) => {
+    const d = document.createElement('div');
+    d.className = 'notif'; d.style.cssText = `position:absolute;left:0;right:0;top:${i * 92}px;height:78px;opacity:${1 - i * 0.12}`;
+    d.innerHTML = `<div class="ic">${PHONE_SVG}</div><div class="tx"><div class="a" style="font-size:20px">${a}</div><div class="b mono" style="font-size:18px">${b}</div></div><div class="tm">now</div>`;
+    box.appendChild(d);
+  });
+  const el = $('s-poster'); el.style.opacity = 1; el.style.visibility = 'visible';
+  document.querySelector('#cap span').style.opacity = 0;
+};
+
+// Завод (explainer_render.py) передаёт раскладку и формат сам: load(timeline, 'wide' | 'square').
+window.load = async function (tl, fmt) {
+  TL = tl;
+  document.documentElement.classList.toggle('sq', fmt === 'square');
+  await document.fonts.ready;
+  await Promise.all([document.fonts.load('800 40px Geist'), document.fonts.load('600 20px "Geist Mono"'), document.fonts.load('300 40px Geist')]);
+  const ok = document.fonts.check('800 40px Geist') && document.fonts.check('600 20px "Geist Mono"');
+  render(0);
+  return { fonts: ok, scenes: Object.keys(FN) };
+};
+// Проверка кадра для QA: какой субтитр виден в момент t, целиком ли он в кадре и в своей полосе, какие сцены видны.
+window.probe = function (t) {
+  render(t);
+  const span = document.querySelector('#cap span');
+  const band = $('cap').getBoundingClientRect();
+  const W = document.documentElement.clientWidth, H = document.documentElement.clientHeight;
+  const top = Math.max(0, band.top) - 2, bottom = Math.min(H, band.bottom) + 2;   // 2 px: glyph boxes of a tight line-height
+  const range = document.createRange();
+  range.selectNodeContents(span);
+  const lines = [...range.getClientRects()];
+  const fits = lines.length > 0 && span.scrollWidth <= span.clientWidth + 1
+    && lines.every(q => q.left >= -1 && q.right <= W + 1 && q.top >= top && q.bottom <= bottom);
+  const scenes = {};
+  for (const it of TL.items) scenes[it.scene] = Number($('s-' + it.scene).style.opacity || 0);
+  return { cap: span.textContent, cap_opacity: Number(getComputedStyle(span).opacity), cap_fits: fits, scenes };
+};
+</script>
+</body>
+</html>

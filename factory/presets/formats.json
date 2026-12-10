@@ -1,0 +1,334 @@
+{
+ "character_text": {
+  "id": "character_text",
+  "label": "Character + text",
+  "description": "Photo of a relatable person, large headline in negative space (static персонаж+текст).",
+  "ratios": [
+   "1:1",
+   "9:16",
+   "4:5"
+  ],
+  "layout_prompt": "Place the relatable adult portrait on one side and reserve clear negative space on the other for the headline and supporting copy. Keep all text and essential details within safe margins of at least 8% on every edge.",
+  "text_slots": [
+   "hook",
+   "sub",
+   "cta"
+  ],
+  "meta_risk": null,
+  "hook_types": [
+   "question",
+   "direct_command",
+   "curiosity_gap",
+   "myth_bust",
+   "fear_warning",
+   "permission"
+  ],
+  "styles": [
+   "iphone_ugc",
+   "editorial",
+   "dark_dramatic"
+  ],
+  "concept_text_densities": [
+   "hook",
+   "hook_sub",
+   "hook_sub_cta",
+   "explainer",
+   "story"
+  ],
+  "concept_styles": [
+   "iphone_ugc",
+   "editorial",
+   "dark_dramatic",
+   "flash_lit",
+   "cinematic",
+   "vintage_film",
+   "studio"
+  ],
+  "controlled_layout": "Place the adult character and the supplied overlay in separate clear areas; use the expression and posture specified in HERO and keep safe margins of at least 8% on every edge.",
+  "density_layout": "Place the adult character beside the supplied overlay in a clear area, with text never over the portrait and safe margins of at least 8% on every edge."
+ },
+ "alert_card": {
+  "id": "alert_card",
+  "label": "Alert card",
+  "description": "Phone lock-screen style generic security alert (Was this you?), NO real OS/brand UI, no Apple/Android logos.",
+  "ratios": [
+   "1:1",
+   "9:16"
+  ],
+  "layout_prompt": "Place one generic security alert card in the foreground on a plain dark or light background, without reproducing any real operating system or branded interface and without any portrait. Reserve negative space inside the card for the headline and supporting text, keeping safe margins of at least 8% on every edge. The card is clearly an advertisement illustration, not a real personal notification or scan result.",
+  "text_slots": [
+   "hook",
+   "sub",
+   "cta"
+  ],
+  "meta_risk": null,
+  "hook_types": [
+   "fear_warning",
+   "question",
+   "direct_command"
+  ],
+  "fixed_labels": [],
+  "concept_text_densities": [
+   "hook",
+   "hook_sub",
+   "hook_sub_cta",
+   "explainer",
+   "story"
+  ],
+  "density_layout": "Place one generic illustrative advertisement card on a plain background; no portrait, real operating system or branded interface. Keep the supplied overlay inside the card with safe margins of at least 8%.",
+  "disclosure_fixed_labels": [
+   "Illustrative example"
+  ]
+ },
+ "chat_screenshot": {
+  "id": "chat_screenshot",
+  "label": "Chat screenshot",
+  "description": "Generic messenger bubbles telling a 3–5 line scam story, no brand UI.",
+  "ratios": [
+   "9:16",
+   "4:5"
+  ],
+  "layout_prompt": "Build a generic messenger composition with three plain bubbles in the given order and directions (incoming on the left, outgoing on the right), no branded interface, no timestamps, no sender names and no avatars; a long line may wrap inside its bubble. Leave negative space for the headline above the bubbles and for the button below them, and safe margins of at least 8% on every edge. A small label Dramatization sits in a corner, clearly readable.",
+  "text_slots": [
+   "hook",
+   "story",
+   "cta"
+  ],
+  "meta_risk": null,
+  "hook_types": [
+   "story",
+   "story_irony"
+  ],
+  "story_style": "bubbles",
+  "fixed_labels": [],
+  "layout_prompt_concept": "Build a generic messenger composition with three plain bubbles in the given order and directions (incoming on the left, outgoing on the right), no branded interface, no timestamps, no sender names and no avatars; a long line may wrap inside its bubble. Leave negative space for the headline above the bubbles and for the button below them, and safe margins of at least 8% on every edge. A small label Dramatization appears in a corner, clearly readable.",
+  "concept_text_densities": [],
+  "disclosure_fixed_labels": [
+   "Dramatization"
+  ]
+ },
+ "casting_card": {
+  "id": "casting_card",
+  "label": "Casting card",
+  "description": "Casting card: bold typographic card. Age call-outs are policy-blocked; use identity hooks (\"For people who've kept one number for decades\") or confirmed statistics.",
+  "ratios": [
+   "1:1",
+   "9:16"
+  ],
+  "layout_prompt": "Use an oversized typographic casting-call composition on a flat bright background, no photo and no portrait, rendering only the supplied copy. Reserve generous negative space around the headline and CTA, keeping safe margins of at least 8% on every edge.",
+  "text_slots": [
+   "hook",
+   "sub",
+   "cta"
+  ],
+  "meta_risk": "personal_attributes",
+  "hook_types": [
+   "casting",
+   "identity",
+   "proof",
+   "data"
+  ],
+  "copy_only": true,
+  "layout_prompt_concept": "Use an oversized typographic casting-call composition on a flat bright background, rendering only the supplied copy. Reserve generous negative space around the headline and CTA, keeping safe margins of at least 8% on every edge.",
+  "concept_text_densities": [
+   "hook",
+   "hook_sub",
+   "hook_sub_cta"
+  ],
+  "density_layout": "Use a flat typographic card, rendering only the supplied overlay with safe margins of at least 8%."
+ },
+ "story_note": {
+  "id": "story_note",
+  "label": "Story note",
+  "description": "Paragraph-long first-person story on paper/notes texture with a small portrait.",
+  "ratios": [
+   "4:5",
+   "9:16"
+  ],
+  "layout_prompt": "Place a small adult portrait beside a paper-textured note with the first-person story as a readable paragraph. Leave negative space for the headline above the story and safe margins of at least 8% on every edge. A small label Dramatization sits in a corner, clearly readable.",
+  "text_slots": [
+   "hook",
+   "story"
+  ],
+  "meta_risk": null,
+  "hook_types": [
+   "story",
+   "story_irony",
+   "reframe",
+   "permission"
+  ],
+  "story_style": "paragraph",
+  "styles": [
+   "editorial",
+   "iphone_ugc",
+   "dark_dramatic"
+  ],
+  "fixed_labels": [],
+  "concept_text_densities": [
+   "story"
+  ],
+  "controlled_layout": "Place the adult character and the supplied overlay in separate clear areas; use the expression and posture specified in HERO and keep safe margins of at least 8% on every edge.",
+  "density_layout": "Place the adult character beside the supplied overlay in a clear area, with text never over the portrait and safe margins of at least 8% on every edge.",
+  "disclosure_fixed_labels": [
+   "Dramatization"
+  ]
+ },
+ "before_after": {
+  "id": "before_after",
+  "label": "Before / after",
+  "description": "Split: left = your data exposed on broker listings (blurred generic), right = Removed.",
+  "ratios": [
+   "1:1",
+   "4:5"
+  ],
+  "layout_prompt": "Split the canvas: blurred generic broker listing on the left under the label BEFORE, the same listing greyed out and stamped Removal requested on the right under the label AFTER; no real names, addresses or phone numbers, no portrait. Reserve negative space for the headline and CTA above the panels and safe margins of at least 8% on every edge. The comparison is an illustrative example of the service, not a real personal result.",
+  "text_slots": [
+   "hook",
+   "sub",
+   "cta"
+  ],
+  "meta_risk": null,
+  "hook_types": [
+   "fear_warning",
+   "reframe",
+   "direct_command",
+   "question"
+  ],
+  "fixed_labels": [
+   "BEFORE",
+   "AFTER",
+   "Removal requested"
+  ],
+  "layout_prompt_concept": "Split the canvas into the two illustrative panels specified below; no portrait or real personal result.",
+  "concept_text_densities": [
+   "hook",
+   "hook_sub",
+   "hook_sub_cta"
+  ],
+  "disclosure_fixed_labels": [
+   "Illustrative example"
+  ]
+ },
+ "meme_text": {
+  "id": "meme_text",
+  "label": "Meme text",
+  "description": "Big headline on solid colour, one small emoji-free icon, joke/irony tone (I told my husband it was a joke).",
+  "ratios": [
+   "1:1",
+   "9:16"
+  ],
+  "layout_prompt": "Use a solid colour background and one small emoji-free adult silhouette icon, letting the headline carry an understated ironic tone. Give the headline ample negative space and safe margins of at least 8% on every edge.",
+  "text_slots": [
+   "hook",
+   "sub",
+   "cta"
+  ],
+  "meta_risk": null,
+  "hook_types": [
+   "already_happened",
+   "myth_bust",
+   "story_irony",
+   "reframe",
+   "challenge",
+   "curiosity_gap",
+   "direct_command",
+   "fear_warning"
+  ],
+  "layout_prompt_concept": "Use a solid colour background and a small object icon from the scene, letting the headline carry an understated ironic tone.",
+  "copy_only": true,
+  "concept_text_densities": [
+   "hook",
+   "hook_sub",
+   "hook_sub_cta"
+  ],
+  "density_layout": "Use a solid colour background and a small object icon from the scene beside the supplied overlay with safe margins of at least 8%."
+ },
+ "ugc_selfie": {
+  "id": "ugc_selfie",
+  "label": "UGC selfie",
+  "description": "Candid smartphone selfie, worried/relieved face, short caption overlay at top.",
+  "ratios": [
+   "9:16",
+   "4:5"
+  ],
+  "layout_prompt": "Frame a candid smartphone selfie with the adult's worried or relieved face below the headline area. Reserve negative space at the top for the short headline and safe margins of at least 8% on every edge.",
+  "text_slots": [
+   "hook",
+   "sub",
+   "cta"
+  ],
+  "meta_risk": null,
+  "hook_types": [
+   "myth_bust",
+   "question",
+   "story",
+   "curiosity_gap",
+   "permission"
+  ],
+  "styles": [
+   "iphone_ugc"
+  ],
+  "layout_prompt_concept": "Frame a candid smartphone selfie with the adult face below the headline area; use exactly the expression and posture specified in HERO.",
+  "concept_text_densities": [
+   "hook",
+   "hook_sub",
+   "hook_sub_cta"
+  ],
+  "concept_styles": [
+   "iphone_ugc",
+   "flash_lit",
+   "cinematic",
+   "vintage_film",
+   "studio"
+  ],
+  "controlled_layout": "Place the adult character and the supplied overlay in separate clear areas; use the expression and posture specified in HERO and keep safe margins of at least 8% on every edge.",
+  "density_layout": "Place the adult character beside the supplied overlay in a clear area, with text never over the portrait and safe margins of at least 8% on every edge."
+ },
+ "info_grid": {
+  "ratios": [
+   "9:16",
+   "4:5"
+  ],
+  "text_slots": [
+   "hook",
+   "tiles",
+   "cta"
+  ],
+  "meta_risk": null,
+  "person": "optional",
+  "default_model": "grid",
+  "opt_in": true,
+  "hook_types": [
+   "curiosity_gap",
+   "myth_bust",
+   "question",
+   "direct_command",
+   "already_happened"
+  ],
+  "layout_prompt": "Authored mobile-first infographic collage."
+ },
+ "editorial_contact_card": {
+  "id": "editorial_contact_card",
+  "opt_in": true,
+  "label": "Editorial contact card",
+  "description": "Editorial contact-card graphic, no portrait; semantic message-content variants, not a real record or scan.",
+  "ratios": [
+   "9:16"
+  ],
+  "layout_prompt": "Keep one editorial contact-card graphic in a fixed position; headline above and CTA below, generous separate readable space. No portrait or real operating-system interface.",
+  "text_slots": [
+   "hook",
+   "cta"
+  ],
+  "fixed_labels": [],
+  "hook_types": [
+   "question",
+   "direct_command",
+   "already_happened"
+  ],
+  "concept_styles": [
+   "flat_illustration"
+  ],
+  "concept_text_densities": []
+ }
+}

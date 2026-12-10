@@ -1,0 +1,1147 @@
+{
+ "schema": "persprotect.pain-matrix/v1",
+ "note": "Метод Max 03.11.2026: боль × разные форматы. Сцены проверены глазами, тексты черновые, вердиктов Max ещё нет: когда будут, плохим ставить status=rejected. Формат — из списка 39, формат — конкретный вид картинки. movable: true только у сцен без предмета, привязанного к своей боли (записка, письмо, пейзаж). Метафору на чужую боль не переносить: Max 03.11 «выглядят крайне странно».",
+ "directions": {
+  "spam_calls": {
+   "name": "Спам-звонки",
+   "code": "SP"
+  },
+  "scammers": {
+   "name": "Скам и SMS",
+   "code": "SC"
+  },
+  "leaks": {
+   "name": "Утечки",
+   "code": "LK"
+  },
+  "data_brokers": {
+   "name": "Брокеры",
+   "code": "DB"
+  },
+  "fake_sites": {
+   "name": "Фейк-сайты",
+   "code": "FS"
+  },
+  "identity_theft": {
+   "name": "Identity",
+   "code": "ID"
+  }
+ },
+ "ctas": [
+  "Free email check with PersProtect",
+  "Is your email in a known breach? Free check with PersProtect.",
+  "See if your email leaked. It's free with PersProtect.",
+  "Start with a free email check from PersProtect",
+  "Run a free email check with PersProtect.",
+  "Did your email leak? PersProtect checks it free.",
+  "Check your email for known breaches. Free with PersProtect.",
+  "Take the free email check with PersProtect.",
+  "Start with your email. Free check with PersProtect.",
+  "Find out if your email leaked. Free with PersProtect.",
+  "Get the free email check from PersProtect",
+  "Look out for your family. Run a free email check with PersProtect.",
+  "One email. One free check. PersProtect.",
+  "Not sure? Take the free email check with PersProtect."
+ ],
+ "copy_bank": {
+  "spam_calls": [
+   {
+    "hook": "Eight calls before lunch. None were real.",
+    "why": "Your number may be for sale."
+   },
+   {
+    "hook": "I blocked hundreds of numbers. Nothing changed.",
+    "why": "Sites may be selling your number."
+   },
+   {
+    "hook": "Why so many spam calls?",
+    "why": "Sites may be selling your number."
+   }
+  ],
+  "scammers": [
+   {
+    "hook": "How did that caller know my name?",
+    "why": "Scammers often get details from leaks."
+   },
+   {
+    "hook": "I nearly trusted a stranger with my savings.",
+    "why": "Smart people get fooled. Their details were public."
+   },
+   {
+    "hook": "If it can happen to me, it can happen to anyone.",
+    "why": "Scammers often start with details from leaks."
+   }
+  ],
+  "leaks": [
+   {
+    "hook": "Is my old password out there?",
+    "why": "Old passwords often turn up in leaks."
+   },
+   {
+    "hook": "Another breach notice this morning.",
+    "why": "Your email may be in a known breach."
+   },
+   {
+    "hook": "One old account. One leak.",
+    "why": "Reused passwords can open other accounts."
+   }
+  ],
+  "data_brokers": [
+   {
+    "hook": "I searched my own name and found my address.",
+    "why": "Sites may list your address for anyone to see."
+   },
+   {
+    "hook": "Those sites list my relatives next to my street.",
+    "why": "We ask those sites to take it down."
+   },
+   {
+    "hook": "I want my address off those sites.",
+    "why": "We file the removal requests for you."
+   }
+  ],
+  "fake_sites": [
+   {
+    "hook": "I nearly tapped a fake delivery text.",
+    "why": "Fake links can steal card details."
+   },
+   {
+    "hook": "A familiar name can hide a scam.",
+    "why": "Fake pages can steal logins."
+   },
+   {
+    "hook": "I could not tell that payment email was fake.",
+    "why": "Stolen logins can end up in leaks."
+   }
+  ],
+  "identity_theft": [
+   {
+    "hook": "Did I open that account? No. That wasn't me.",
+    "why": "Accounts in your name can start with leaked details."
+   },
+   {
+    "hook": "I do not recognize that login.",
+    "why": "Old passwords from leaks are often how it starts."
+   },
+   {
+    "hook": "I want to catch it before it hurts.",
+    "why": "Your details may be out there."
+   }
+  ]
+ },
+ "recipes": [
+  {
+   "id": "PW_0108",
+   "direction": "leaks",
+   "execution": "offer_banner",
+   "format_code": "F17",
+   "hook": "SOMEONE ELSE SIGNED IN?",
+   "why": "",
+   "cta": "TAKE THE FREE EMAIL CHECK",
+   "scene": "A rich, professionally designed offer banner in the style of a bold supplement brand sale ad. Saturated teal #0E93B8 background. Huge cream heavy letters across the top, partly behind the product: \"SOMEONE ELSE SIGNED IN?\". In the center a large glossy 3D smartphone at a slight angle, its screen showing a white result card titled \"Case file\" with two rows, \"Email\" with a red tag \"Found\" and \"Password\" with a red tag \"Leaked\". Around it a few glossy 3D padlocks and old brass keys floating at different depths with soft shadows. A red starburst sticker on the phone corner with the word \"FREE\". At the bottom a wide bright yellow pill with bold black letters: \"TAKE THE FREE EMAIL CHECK\" and under it small cream letters: \"PersProtect\".",
+   "reference": "Grüns (Runneth)",
+   "status": "draft"
+  },
+  {
+   "id": "PW_0109",
+   "direction": "leaks",
+   "execution": "post_it",
+   "format_code": "F27",
+   "hook": "SOMEONE SIGNED IN AS ME",
+   "why": "",
+   "cta": "FREE EMAIL CHECK",
+   "scene": "A clean, bright, well lit product photograph like a skincare brand ad: a smartphone standing upright on a white tiled bathroom shelf, its screen showing a white result card titled \"Case file\" with two rows, \"Email\" with a red tag \"Found\" and \"Password\" with a red tag \"Leaked\". Behind it on the pale wall the huge soft gray word \"PersProtect\", partly hidden by the phone. A neon yellow sticky note stuck on the phone with black marker handwriting: \"SOMEONE SIGNED IN AS ME\". A neon pink sticky note beside it, slightly higher, with black marker handwriting: \"FREE EMAIL CHECK\". Nothing else.",
+   "reference": "Flakes (Runneth)",
+   "status": "draft"
+  },
+  {
+   "id": "PW_0110",
+   "direction": "leaks",
+   "execution": "instagram_overlay",
+   "format_code": "F26",
+   "hook": "New sign-in in the middle of the night.",
+   "why": "",
+   "cta": "Free email check with PersProtect",
+   "scene": "A candid, natural phone-camera photograph, like a real Instagram story: a woman about 60 in a cardigan at her kitchen table in the morning looking at her phone, coffee beside her, soft daylight, not posed. Two small Instagram-style story labels, white boxes with black letters: near the top \"New sign-in in the middle of the night.\" and near the bottom \"Free email check with PersProtect\". A round green sticker with black letters on the table area: \"FREE\". Nothing else, most of the picture stays clean.",
+   "reference": "AG1 (Runneth)",
+   "status": "draft",
+   "movable": true
+  },
+  {
+   "id": "PW_0111",
+   "direction": "leaks",
+   "execution": "us_vs_them",
+   "format_code": "F16",
+   "hook": "Sign-in alerts are stressful enough.",
+   "why": "",
+   "cta": "Get the free email check from PersProtect",
+   "scene": "A clean designed comparison ad split into two pastel columns, pale gray on the left and pale teal on the right, with a small dark circle \"VS\" on the line between them. Across the top big dark navy letters: \"Sign-in alerts are stressful enough.\" Left column: an illustrated phone with a blurry red alert, the label \"Guessing\" and two short lines with small red cross icons: \"Which account?\" and \"Which password?\". Right column: an illustrated phone showing a white result card titled \"Case file\" with two rows, \"Email\" with a red tag \"Found\" and \"Password\" with a red tag \"Leaked\", the label \"Knowing\" and two short lines with small green check icons: \"Is my email leaked?\" and \"What to fix first\". At the bottom a wide dark navy pill with white bold letters: \"Get the free email check from PersProtect\".",
+   "reference": "Your Heights (Runneth)",
+   "status": "draft"
+  },
+  {
+   "id": "PW_0112",
+   "direction": "leaks",
+   "execution": "letter",
+   "format_code": "F17",
+   "hook": "Our official apology to any stranger using your old password.",
+   "why": "Your email may be in a known breach. Now you can find out.",
+   "cta": "FREE EMAIL CHECK",
+   "scene": "An elegant, calm brand letter ad on a flat muted sage background, like a premium haircare brand, with lots of empty space and no picture. At the top small centered serif letters: \"PersProtect\". Under it large dark elegant serif letters, left aligned: \"Our official apology to any stranger using your old password.\" Under it one medium dark line: \"Your email may be in a known breach. Now you can find out.\" Under it a dark rounded pill with small cream capital letters: \"FREE EMAIL CHECK\".",
+   "reference": "Prose (Runneth)",
+   "status": "draft",
+   "movable": true
+  },
+  {
+   "id": "PW_0113",
+   "direction": "leaks",
+   "execution": "pattern_interrupt",
+   "format_code": "F26",
+   "hook": "THIS IS NOT A SECURITY ALERT.",
+   "why": "",
+   "cta": "It's a free email check.",
+   "scene": "A striking full-bleed macro photograph of a heap of old brass keys in warm low light, rich and premium, filling the whole square like a fashion brand ad. Large stacked cream letters in the center, very bold: \"THIS IS NOT A SECURITY ALERT.\" Under them one elegant cream serif italic line, large: \"It's a free email check.\" Near the bottom small cream letters: \"PersProtect\". Darken the photo behind the words so they are easy to read.",
+   "reference": "Kitsch (Runneth)",
+   "status": "draft"
+  },
+  {
+   "id": "PY_0101",
+   "direction": "spam_calls",
+   "execution": "phone_caps",
+   "format_code": "F14",
+   "hook": "EIGHT CALLS BEFORE LUNCH. NONE WERE REAL.",
+   "why": "",
+   "cta": "Free email check with PersProtect",
+   "scene": "A dark premium ad. A realistic hand holds a smartphone against a near-black background, the screen shows an incoming call from \"Unknown Caller\" with red and green round buttons. Below it huge heavy capital letters in two colors, bright white and bright orange: \"EIGHT CALLS BEFORE LUNCH. NONE WERE REAL.\" Under them a wide bright orange rounded button with bold black letters: \"Free email check with PersProtect\".",
+   "reference": "Cloaked",
+   "status": "draft"
+  },
+  {
+   "id": "PY_0102",
+   "direction": "spam_calls",
+   "execution": "notepad",
+   "format_code": "F27",
+   "hook": "I blocked hundreds of numbers. Nothing changed.",
+   "why": "Some sites may still sell my number.",
+   "cta": "Next: free email check with PersProtect",
+   "scene": "A realistic photograph from above of a yellow legal pad on a dark wooden desk, the pad fills the frame. Large neat black ballpoint handwriting: \"I blocked hundreds of numbers. Nothing changed.\" with lots of space, then a smaller line: \"Some sites may still sell my number.\" and at the bottom, underlined twice: \"Next: free email check with PersProtect\". Nothing else.",
+   "reference": "Guardio",
+   "status": "draft",
+   "movable": true
+  },
+  {
+   "id": "PY_0103",
+   "direction": "spam_calls",
+   "execution": "card_photo",
+   "format_code": "F26",
+   "hook": "That 'bank' call was a scam.",
+   "why": "",
+   "cta": "Free email check with PersProtect",
+   "scene": "A calm premium ad: a pale warm gray background with one rounded card with a soft shadow. In the card at the top small letters \"PersProtect\". A cinematic photograph inside the card of a woman about 60 on a landline at home in the evening, worried, warm lamp light. Over the dark part of the photo large letters in cream and bright blue: \"That 'bank' call was a scam.\" Under the photo a blue rounded button with white letters: \"Free email check with PersProtect\".",
+   "reference": "Aura",
+   "status": "draft"
+  },
+  {
+   "id": "PY_0104",
+   "direction": "spam_calls",
+   "execution": "object_photo",
+   "format_code": "F28",
+   "hook": "Another one.",
+   "why": "",
+   "cta": "Is your email in a known breach? Free check with PersProtect.",
+   "scene": "A quiet realistic photograph of a phone lying on a wooden kitchen table beside a coffee mug and reading glasses, morning light, no person, the phone screen lit with an incoming call \"Scam Likely\" and red and green round buttons. Large heavy black letters on a white band across the top: \"Another one.\" A white band across the bottom with bold black letters: \"Is your email in a known breach? Free check with PersProtect.\"",
+   "reference": "Cloaked",
+   "status": "draft"
+  },
+  {
+   "id": "PY_0105",
+   "direction": "spam_calls",
+   "execution": "web_search",
+   "format_code": "F24",
+   "hook": "why do i get so many spam calls",
+   "why": "",
+   "cta": "PersProtect | Free email check",
+   "scene": "A plain web search page filling the square edge to edge, white background, no search engine name, no logo, no laptop. A big rounded search box at the top with large letters: \"why do i get so many spam calls\". Under it a large answer box: bold dark line \"Sites may be selling your number.\" and one result in big blue link letters: \"PersProtect | Free email check\" with one gray line under it \"We ask those sites to take your number down.\"",
+   "reference": "Cloaked",
+   "status": "draft"
+  },
+  {
+   "id": "PY_0106",
+   "direction": "spam_calls",
+   "execution": "poster_circle",
+   "format_code": "F17",
+   "hook": "WHO DO SCAMMERS CALL FIRST? PEOPLE WHOSE NUMBER IS FOR SALE.",
+   "why": "",
+   "cta": "Free email check with PersProtect",
+   "scene": "A rounded off-white card with a soft shadow on a pale blush background. Inside huge heavy black condensed capital letters stacked over several lines: \"WHO DO SCAMMERS CALL FIRST? PEOPLE WHOSE NUMBER IS FOR SALE.\" A hand-drawn blue marker circle goes around the words \"FOR SALE.\" with clear space around the letters. Under it medium black letters: \"Free email check with PersProtect\".",
+   "reference": "Aura",
+   "status": "draft"
+  },
+  {
+   "id": "PY_0107",
+   "direction": "spam_calls",
+   "execution": "before_after",
+   "format_code": "F16",
+   "hook": "Blocking number after number",
+   "why": "Asking sites to take my number down",
+   "cta": "Start with a free email check from PersProtect",
+   "scene": "A designed before and after split in two halves, the same ordinary man about 60 at home with a phone. Left half has a chaotic red tint, with small red call labels \"Spam\" and \"Scam Likely\" flying around him, and a white tag \"Before\" with the line \"Blocking number after number\". Right half has a calm blue tint, the man relaxed, with a white tag \"After\" and the line \"Asking sites to take my number down\". A solid dark band along the bottom with large bold yellow letters: \"Start with a free email check from PersProtect\".",
+   "reference": "Truecaller",
+   "status": "draft"
+  },
+  {
+   "id": "PY_0108",
+   "direction": "spam_calls",
+   "execution": "quiz_yes_no",
+   "format_code": "F32",
+   "hook": "SPAM CALLS ARE GETTING HARDER TO SPOT",
+   "why": "Ever had one that knew your name?",
+   "cta": "One-minute test. Free email check.",
+   "scene": "A clean quiz-style ad on a white background, no photo. At the top small letters \"PersProtect\". Big heavy black capital letters: \"SPAM CALLS ARE GETTING HARDER TO SPOT\", with a solid red highlight band behind the last three words. Under it a medium bold question: \"Ever had one that knew your name?\". Two big buttons side by side: green \"YES\" and red \"NO\". At the bottom medium black letters: \"One-minute test. Free email check.\"",
+   "reference": "Guardio",
+   "status": "draft"
+  },
+  {
+   "id": "PY_0109",
+   "direction": "spam_calls",
+   "execution": "alert_card",
+   "format_code": "F14",
+   "hook": "Why so many spam calls?",
+   "why": "Sites may be selling your number.",
+   "cta": "Free email check",
+   "scene": "A dark navy background with one big white rounded card in the center. At the top of the card a small teal bold label \"PersProtect\". Large heavy black letters: \"Why so many spam calls?\" and under them, underlined in red: \"Sites may be selling your number.\" Below the card a wide bright orange rounded button with bold white letters: \"Free email check\".",
+   "reference": "Cloaked",
+   "status": "draft",
+   "movable": true
+  },
+  {
+   "id": "PY_0110",
+   "direction": "spam_calls",
+   "execution": "checklist",
+   "format_code": "F12",
+   "hook": "PersProtect",
+   "why": "We ask the sites that sell your number to take it down.",
+   "cta": "Start with a free email check",
+   "scene": "A clean warm white brand ad, no photo. At the top the very large bold word \"PersProtect\" in dark navy. Under it three rows, each with a round orange check mark and medium dark letters: \"We ask the sites that sell your number to take it down.\", \"No opt-out forms to fill in yourself.\", \"Re-checked every 30 days\". At the bottom a wide bright orange rounded button with bold white letters: \"Start with a free email check\".",
+   "reference": "Cloaked",
+   "status": "draft"
+  },
+  {
+   "id": "PY_0111",
+   "direction": "spam_calls",
+   "execution": "text_poster",
+   "format_code": "F17",
+   "hook": "F*CK SPAM CALLS",
+   "why": "Sites may be selling your number.",
+   "cta": "Free email check with PersProtect",
+   "scene": "A bold typographic poster on a flat bright yellow background, no picture. Huge heavy black condensed capital letters filling most of the square: \"F*CK SPAM CALLS\". Under them one medium black line: \"Sites may be selling your number.\" A solid black band across the bottom with bold yellow letters: \"Free email check with PersProtect\".",
+   "reference": "своя идея: 16 покупок, $91",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0101",
+   "direction": "spam_calls",
+   "execution": "Комикс",
+   "format_code": "F21",
+   "hook": "Blocks one caller.",
+   "why": "",
+   "cta": "Takes the free email check with PersProtect.",
+   "scene": "A simple clean black ink comic strip on off-white paper with three panels in a row, the same older man with a phone in each. Above panel one: \"Blocks one caller.\" Above panel two: \"Next day, a new one.\" Above panel three, the man calm at a laptop: \"Takes the free email check with PersProtect.\"",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0102",
+   "direction": "spam_calls",
+   "execution": "Нативный пост",
+   "format_code": "F24",
+   "hook": "Is anyone else getting these calls all day?",
+   "why": "Your number may be for sale.",
+   "cta": "See if your email leaked. Free check with PersProtect.",
+   "scene": "A plain neighborhood group post on a pale gray background, no site name. A small round photo of an ordinary woman about 65, the name \"Linda R.\" and large plain black words: \"Is anyone else getting these calls all day?\". Under the post card, bold dark letters: \"Your number may be for sale.\" and a wide teal #0E93B8 rounded button with bold white letters: \"See if your email leaked. Free check with PersProtect.\"",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0103",
+   "direction": "spam_calls",
+   "execution": "Инфографика",
+   "format_code": "F20",
+   "hook": "How the calls find you",
+   "why": "",
+   "cta": "Start with a free email check from PersProtect",
+   "scene": "A clean flat infographic on a warm white background, no photo. Big dark navy letters at the top: \"How the calls find you\". Three large rounded boxes joined by thick arrows going down: a phone icon with \"Your number\", a tag icon with \"Listed for sale\", a red ringing phone with \"Scam calls\". At the bottom a wide orange rounded button with bold white letters: \"Start with a free email check from PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0104",
+   "direction": "spam_calls",
+   "execution": "Фейк-уведомление",
+   "format_code": "F14",
+   "hook": "All of them were spam.",
+   "why": "",
+   "cta": "Free email check with PersProtect",
+   "scene": "An iPhone screen filling the square, the voicemail screen blurred behind. One native iOS alert in the upper half: bold title \"Mailbox Full\" and a blue button \"OK\". The lower part is a solid off-white panel with huge heavy black letters: \"All of them were spam.\" and a wide black rounded button with bold yellow letters: \"Free email check with PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0105",
+   "direction": "spam_calls",
+   "execution": "Фото + цитата",
+   "format_code": "F26",
+   "hook": "I'm scared to miss the doctor and scared to pick up.",
+   "why": "",
+   "cta": "Free email check with PersProtect.",
+   "scene": "A warm candid photograph of a woman about 68 by a window, holding a ringing phone and hesitating, face in soft light on the right two thirds. On the left, on a soft cream panel, large dark serif letters: \"I'm scared to miss the doctor and scared to pick up.\" A wide teal #0E93B8 band along the bottom with bold white letters: \"Free email check with PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0106",
+   "direction": "spam_calls",
+   "execution": "Текст на предмете",
+   "format_code": "F27",
+   "hook": "DON'T ANSWER. Spam again.",
+   "why": "",
+   "cta": "Next: free email check with PersProtect.",
+   "scene": "A realistic close photograph of an old beige landline phone on a kitchen wall with a big yellow sticky note on it, thick black marker handwriting: \"DON'T ANSWER. Spam again.\" A second smaller white card taped under it with neat black letters: \"Next: free email check with PersProtect.\" No faces.",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0107",
+   "direction": "spam_calls",
+   "execution": "Сравнение",
+   "format_code": "F16",
+   "hook": "Blocking vs. PersProtect",
+   "why": "",
+   "cta": "Start with a free email check",
+   "scene": "A clean comparison table on a white background, no photo. Big dark letters at the top: \"Blocking vs. PersProtect\". Two columns: gray column headed \"Call blocker\" with one row with a red cross \"Hides one caller\". Teal column headed \"PersProtect\" with one row with a green check \"Asks the sites selling your number to take it down\". A wide orange rounded button at the bottom with bold white letters: \"Start with a free email check\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0108",
+   "direction": "spam_calls",
+   "execution": "Мем",
+   "format_code": "F19",
+   "hook": "Me, blocking a spam caller",
+   "why": "",
+   "cta": "Free email check with PersProtect",
+   "scene": "A funny two-panel meme with a white background and thin black lines. Top panel: an older man proudly pressing a phone, with bold black letters \"Me, blocking a spam caller\". Bottom panel: the same scammer as a cartoon in a fake mustache holding a new phone, with bold black letters \"Same guy, new number\". A solid yellow band at the bottom with bold black letters: \"Free email check with PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0201",
+   "direction": "scammers",
+   "execution": "Переписка",
+   "format_code": "F15",
+   "hook": "HOW DID THEY KNOW?",
+   "why": "",
+   "cta": "FREE EMAIL CHECK WITH PERSPROTECT",
+   "scene": "A dark-mode messaging screenshot filling the square, no phone frame. A gray contact circle and the name \"Unknown\". A gray bubble: \"Hey John, I heard you moved into a new home.\" A blue bubble: \"Who is this?\". Over the lower part two stacked white rounded labels with bold black capital letters: a big one \"HOW DID THEY KNOW?\" and a yellow one \"FREE EMAIL CHECK WITH PERSPROTECT\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0202",
+   "direction": "scammers",
+   "execution": "Фото + цитата в карточке",
+   "format_code": "F26",
+   "hook": "That 'missed delivery' text was a trap.",
+   "why": "",
+   "cta": "Free email check with PersProtect",
+   "scene": "A pale warm gray background with one rounded card with a soft shadow. A small dark word at the top \"PersProtect\". A cinematic photograph in the card of a man about 65 on a sofa reading his phone in lamp light. Large cream and bright blue letters over the dark part of the photo: \"That 'missed delivery' text was a trap.\" A blue rounded button with white letters under the photo: \"Free email check with PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0203",
+   "direction": "scammers",
+   "execution": "Лонгрид",
+   "format_code": "F25",
+   "hook": "Signs that text from your bank is fake",
+   "why": "",
+   "cta": "Take the free email check",
+   "scene": "A web article page filling the square, white background, no site logo. A big dark serif headline: \"Signs that text from your bank is fake\". A photograph under it of an older hand holding a phone with a message bubble. A small gray line \"By PersProtect\". A wide blue rounded button at the bottom with bold white letters: \"Take the free email check\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0204",
+   "direction": "scammers",
+   "execution": "Инфографика",
+   "format_code": "F20",
+   "hook": "Anatomy of a scam text",
+   "why": "They may get your details from leaks.",
+   "cta": "Free email check with PersProtect",
+   "scene": "A clean annotated ad on a pale blue background. Big navy letters at the top: \"Anatomy of a scam text\". In the center one large gray message bubble: \"Robert, your account is locked. Tap now: secure-acct•••.com\". Red arrows from three small labels point to it: \"Your real name\", \"Rush\", \"Odd link\". Under it dark letters: \"They may get your details from leaks.\" A wide navy rounded button with bold white letters: \"Free email check with PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0205",
+   "direction": "scammers",
+   "execution": "Квиз в креативе",
+   "format_code": "F32",
+   "hook": "Scam or real?",
+   "why": "",
+   "cta": "One-minute test. Free email check.",
+   "scene": "A plain quiz card on a white background, no photo. Huge heavy black letters: \"Scam or real?\". In the middle one large gray message bubble with the words: \"Your package is on hold. Pay the fee: redeliver•••.com\". Two big buttons side by side: red \"SCAM\" and green \"REAL\". At the bottom medium black letters: \"One-minute test. Free email check.\" and small letters \"PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0206",
+   "direction": "scammers",
+   "execution": "Заметка",
+   "format_code": "F27",
+   "hook": "Scams this week",
+   "why": "",
+   "cta": "Today: free email check with PersProtect",
+   "scene": "The iPhone Notes app filling the square, warm paper background, no phone frame, a yellow back link \"Notes\". Big bold title \"Scams this week\". A list with red crosses: \"Fake toll text\", \"Fake package fee\", \"Fake bank alert\". Then one row with an empty round checkbox, marked with a yellow highlighter: \"Today: free email check with PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0207",
+   "direction": "scammers",
+   "execution": "Текст (картинка)",
+   "format_code": "F17",
+   "hook": "SMART PEOPLE GET FOOLED. USUALLY THEIR DETAILS WERE PUBLIC.",
+   "why": "",
+   "cta": "Free email check with PersProtect",
+   "scene": "A rounded off-white card with a soft shadow on a pale green background. Huge heavy black condensed capital letters stacked: \"SMART PEOPLE GET FOOLED. USUALLY THEIR DETAILS WERE PUBLIC.\" A hand-drawn blue marker circle around the word \"PUBLIC.\" with clear space. Under it medium black letters: \"Free email check with PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0208",
+   "direction": "scammers",
+   "execution": "Иллюстрация",
+   "format_code": "F21",
+   "hook": "How did that caller know my name?",
+   "why": "",
+   "cta": "Free email check with PersProtect",
+   "scene": "A warm vintage travel-poster illustration: a small cabin in a pine forest at sunset, an old rotary phone on the porch. Across the top in big cream retro letters with a dark outline: \"How did that caller know my name?\". A solid dark green band at the bottom with bold cream letters: \"Free email check with PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0209",
+   "direction": "scammers",
+   "execution": "Фото-метафора",
+   "format_code": "F28",
+   "hook": "Looks like your bank. It's bait.",
+   "why": "",
+   "cta": "Free email check with PersProtect",
+   "scene": "A striking realistic photograph: a smartphone hanging on a big steel fishing hook on a line against deep blue water, the screen lit with a message bubble. Large bold cream letters at the top: \"Looks like your bank. It's bait.\" A wide bright yellow rounded button at the bottom with bold black letters: \"Free email check with PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0210",
+   "direction": "scammers",
+   "execution": "Текст на пейзаже",
+   "format_code": "F17",
+   "hook": "He called from the 'fraud department.' I nearly gave him my savings.",
+   "why": "",
+   "cta": "Free email check with PersProtect",
+   "scene": "A calm wide misty mountain landscape at dawn filling the square, pale soft colors, like a book cover. Large elegant dark serif letters in the sky: \"He called from the 'fraud department.' I nearly gave him my savings.\" At the bottom small dark serif letters: \"Free email check with PersProtect\".",
+   "reference": "",
+   "status": "draft",
+   "movable": true
+  },
+  {
+   "id": "PZ_0301",
+   "direction": "leaks",
+   "execution": "Радар",
+   "format_code": "F14",
+   "hook": "IS YOUR OLD PASSWORD OUT THERE?",
+   "why": "",
+   "cta": "Free email check",
+   "scene": "A dark navy ad with a glowing teal radar circle in the center with two small labeled dots \"Email\" and \"Password\". Big heavy cream condensed capital letters at the top: \"IS YOUR OLD PASSWORD OUT THERE?\". A wide orange rounded button at the bottom with bold white letters: \"Free email check\" and small cream letters \"PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0302",
+   "direction": "leaks",
+   "execution": "Письмо",
+   "format_code": "F14",
+   "hook": "Another breach notice this morning.",
+   "why": "",
+   "cta": "Is yours in one? Free email check with PersProtect.",
+   "scene": "A realistic photograph of an older hand holding a phone at a breakfast table, the mail inbox on screen with three unread rows titled \"Data breach notice\". A solid off-white panel on the lower half with huge heavy black letters: \"Another breach notice this morning.\" and a wide black rounded button with bold yellow letters: \"Is yours in one? Free email check with PersProtect.\"",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0303",
+   "direction": "leaks",
+   "execution": "Экран с цифрами",
+   "format_code": "F17",
+   "hook": "Your email may be in a known breach.",
+   "why": "",
+   "cta": "Get the free email check",
+   "scene": "A deep blue ad with rows of blurred unreadable lines fading behind. A small cream word at the top \"PersProtect\". Very large white letters: \"Your email may be in a known breach.\" A bright blue rounded button with bold white letters: \"Get the free email check\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0304",
+   "direction": "leaks",
+   "execution": "Фото-метафора",
+   "format_code": "F28",
+   "hook": "Old store accounts can leak saved cards.",
+   "why": "",
+   "cta": "Free email check with PersProtect",
+   "scene": "A moody close photograph of a plain unbranded bank card held in an older hand against a dark red background, thin glowing grid lines around it. Large cream serif letters at the top: \"Old store accounts can leak saved cards.\" An orange rounded button at the bottom with bold white letters: \"Free email check with PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0305",
+   "direction": "leaks",
+   "execution": "Схема",
+   "format_code": "F20",
+   "hook": "How one old password travels",
+   "why": "",
+   "cta": "Start with a free email check from PersProtect",
+   "scene": "A clean flat timeline on a warm white background, no photo. Big dark letters at the top: \"How one old password travels\". Four rounded steps from left to right joined by an arrow: \"A site you forgot\", \"A breach\", \"For sale\", \"Tried on your bank\". A wide teal #0E93B8 rounded button at the bottom with bold white letters: \"Start with a free email check from PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0306",
+   "direction": "leaks",
+   "execution": "Текст на предмете",
+   "format_code": "F27",
+   "hook": "same password everywhere",
+   "why": "",
+   "cta": "Free email check with PersProtect",
+   "scene": "A realistic photograph of a yellow sticky note stuck on the edge of an old computer monitor on a home desk, thick black marker handwriting: \"same password everywhere\", the note crossed by a red pen line. A white strip along the bottom edge with bold dark letters: \"Free email check with PersProtect\". No faces.",
+   "reference": "",
+   "status": "draft",
+   "movable": true
+  },
+  {
+   "id": "PZ_0307",
+   "direction": "leaks",
+   "execution": "Новости",
+   "format_code": "F30",
+   "hook": "BREACH ALERT",
+   "why": "Is your email in it?",
+   "cta": "FREE EMAIL CHECK WITH PERSPROTECT",
+   "scene": "A TV news style graphic filling the square, no channel logo and no presenter. A red band with huge white capital letters: \"BREACH ALERT\". A blue panel with large white letters: \"Is your email in it?\". A thick yellow band at the bottom with large bold black capital letters: \"FREE EMAIL CHECK WITH PERSPROTECT\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0308",
+   "direction": "leaks",
+   "execution": "Квиз в креативе",
+   "format_code": "F32",
+   "hook": "How many data breaches do you think your email is in?",
+   "why": "",
+   "cta": "One-minute test. Free email check.",
+   "scene": "A plain quiz card on a white background, no photo. Big heavy black question: \"How many data breaches do you think your email is in?\". Three wide stacked teal rounded buttons with white letters: \"None\", \"A few\", \"No idea\". At the bottom medium black letters: \"One-minute test. Free email check.\" and small letters \"PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0309",
+   "direction": "leaks",
+   "execution": "Мем",
+   "format_code": "F19",
+   "hook": "Me, waiting to change that old password",
+   "why": "",
+   "cta": "Free email check with PersProtect",
+   "scene": "A funny meme: a cartoon skeleton in a cardigan sitting on a park bench, cobwebs on it, phone in its hand. Bold black letters on white at the top: \"Me, waiting to change that old password\". A solid yellow band at the bottom with bold black letters: \"Free email check with PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0401",
+   "direction": "data_brokers",
+   "execution": "До и после",
+   "format_code": "F16",
+   "hook": "Your details, listed",
+   "why": "Removal requests filed",
+   "cta": "Start with a free email check from PersProtect",
+   "scene": "Two halves side by side on pale teal and pale gray backgrounds: the same ordinary man about 60 with crossed arms. Left, face clear, a dark tag with white letters \"Your details, listed\". Right, face heavily blurred, a dark tag with white letters \"Removal requests filed\". A solid dark band along the bottom with bold yellow letters: \"Start with a free email check from PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0402",
+   "direction": "data_brokers",
+   "execution": "Фото-метафора",
+   "format_code": "F28",
+   "hook": "YOUR ADDRESS. FOR SALE?",
+   "why": "",
+   "cta": "Free email check with PersProtect",
+   "scene": "A realistic photograph of an ordinary American house with a neat lawn in afternoon light. A real estate style sign stands in the front yard, large and close to the camera, with big black letters on white: \"YOUR ADDRESS. FOR SALE?\". A white strip along the bottom with bold dark letters: \"Free email check with PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0403",
+   "direction": "data_brokers",
+   "execution": "Инфографика",
+   "format_code": "F20",
+   "hook": "What a stranger can buy about you",
+   "why": "",
+   "cta": "Start with a free email check from PersProtect",
+   "scene": "A clean price list style ad on a warm white background, no digits. Big dark letters at the top: \"What a stranger can buy about you\". Four rows with orange check marks and small icons: \"Your address\", \"Your phone\", \"Your relatives\", \"Your age\". An orange rounded button at the bottom with bold white letters: \"Start with a free email check from PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0404",
+   "direction": "data_brokers",
+   "execution": "Рисунок на доске",
+   "format_code": "F23",
+   "hook": "Your name",
+   "why": "",
+   "cta": "Free email check with PersProtect",
+   "scene": "A realistic photograph of a white marker board. A hand-drawn simple chain in thick blue marker: a circle \"Your name\", an arrow to a box \"People-search sites\", an arrow to a stick figure \"Anyone\". Below in thick black marker handwriting, large: \"Free email check with PersProtect\". No person.",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0405",
+   "direction": "data_brokers",
+   "execution": "Постер",
+   "format_code": "F17",
+   "hook": "WHO'S LOOKING YOU UP?",
+   "why": "",
+   "cta": "FREE EMAIL CHECK",
+   "scene": "A dramatic dark green poster: a hooded faceless figure from behind reading a paper file under one lamp. Huge bright yellow heavy capital letters at the top: \"WHO'S LOOKING YOU UP?\". At the bottom a wide yellow rounded button with bold black letters: \"FREE EMAIL CHECK\" and small cream letters \"PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0406",
+   "direction": "data_brokers",
+   "execution": "Фото + цитата",
+   "format_code": "F26",
+   "hook": "I searched my own name and found my address.",
+   "why": "",
+   "cta": "Free email check with PersProtect",
+   "scene": "A candid photograph of a woman about 62 at a laptop at home, surprised, hand on her chin. On the upper left over a soft cream panel large dark letters: \"I searched my own name and found my address.\" A solid teal #0E93B8 band along the bottom with bold white letters: \"Free email check with PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0407",
+   "direction": "data_brokers",
+   "execution": "Фото-метафора",
+   "format_code": "F28",
+   "hook": "The phone book never had your relatives and your age.",
+   "why": "",
+   "cta": "Free email check with PersProtect",
+   "scene": "A warm nostalgic photograph of a thick old yellow phone book open on a wooden table beside reading glasses, columns of tiny unreadable lines. Large dark serif letters on a cream panel at the top: \"The phone book never had your relatives and your age.\" A wide dark rounded button at the bottom with bold cream letters: \"Free email check with PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0408",
+   "direction": "data_brokers",
+   "execution": "Нативный пост",
+   "format_code": "F24",
+   "hook": "Those sites list my relatives next to my street.",
+   "why": "",
+   "cta": "Free email check with PersProtect",
+   "scene": "A plain social post card with rounded corners on a very pale gray background, no site name. A small round photo of an ordinary man about 68, the name \"Walter P.\" and large plain black words: \"Those sites list my relatives next to my street.\" Small heart and comment icons with no numbers. Under the card a wide blue rounded button with bold white letters: \"Free email check with PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0409",
+   "direction": "data_brokers",
+   "execution": "Демо продукта",
+   "format_code": "F12",
+   "hook": "We file the removal requests for you.",
+   "why": "",
+   "cta": "Start with a free email check",
+   "scene": "A clean product demo ad on a pale teal background. Big dark navy letters at the top: \"We file the removal requests for you.\" A large smartphone in the center with a simple app screen titled \"PersProtect\", three rows \"People-search site\" each with a green tag \"Request sent\". A wide navy rounded button at the bottom with bold white letters: \"Start with a free email check\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0501",
+   "direction": "fake_sites",
+   "execution": "Фото + цитата в карточке",
+   "format_code": "F26",
+   "hook": "Those 'last-minute tickets' were a scam.",
+   "why": "",
+   "cta": "Free email check with PersProtect",
+   "scene": "A pale gray background with one rounded card with a soft shadow. A small dark word at the top \"PersProtect\". A photograph in the card of a man about 60 outside a stadium looking at his phone, confused. Large dark letters with one part in bright blue above the photo: \"Those 'last-minute tickets' were a scam.\" A blue rounded button under the photo with white letters: \"Free email check with PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0502",
+   "direction": "fake_sites",
+   "execution": "Фото-метафора",
+   "format_code": "F28",
+   "hook": "Scanned it. Paid. It wasn't the city.",
+   "why": "",
+   "cta": "Free email check with PersProtect",
+   "scene": "A realistic street photograph of a parking meter with a square sticker with a code pattern stuck over its panel, an older hand holding a phone up to it, no face. A solid off-white panel on the lower third with huge heavy black letters: \"Scanned it. Paid. It wasn't the city.\" and bold teal letters: \"Free email check with PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0503",
+   "direction": "fake_sites",
+   "execution": "Фейковый сайт",
+   "format_code": "F14",
+   "hook": "It looked real. It wasn't.",
+   "why": "",
+   "cta": "Bought from one? Free email check with PersProtect.",
+   "scene": "A mobile store page filling the square, no phone frame. An address bar \"holiday-outlet•••.shop\" circled by a red marker. A red banner \"Last one left!\", a photo of a winter jacket, a big button \"Buy Now\". A yellow sticky note at a slight angle over the lower right with marker handwriting: \"It looked real. It wasn't.\" A white band at the very bottom with bold dark letters: \"Bought from one? Free email check with PersProtect.\"",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0504",
+   "direction": "fake_sites",
+   "execution": "Список",
+   "format_code": "F20",
+   "hook": "Signs of a fake store",
+   "why": "",
+   "cta": "Bought from one? Take the free email check with PersProtect.",
+   "scene": "A clean checklist ad on a warm white background, no photo. Big dark letters at the top: \"Signs of a fake store\". Three rows with red warning marks: \"Huge discount\", \"Ends tonight\", \"Odd web address\". A wide orange rounded button at the bottom with bold white letters: \"Bought from one? Take the free email check with PersProtect.\"",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0505",
+   "direction": "fake_sites",
+   "execution": "Фото",
+   "format_code": "F28",
+   "hook": "I nearly tapped a fake delivery text.",
+   "why": "",
+   "cta": "Free email check with PersProtect",
+   "scene": "A close realistic photograph of an older finger about to touch a link in a message on a phone, shallow focus, kitchen behind. A solid bright yellow panel on the lower third with huge heavy black letters: \"I nearly tapped a fake delivery text.\" and bold black letters: \"Free email check with PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0506",
+   "direction": "fake_sites",
+   "execution": "Письмо",
+   "format_code": "F14",
+   "hook": "I could not tell that payment email was fake.",
+   "why": "",
+   "cta": "Free email check with PersProtect",
+   "scene": "The iPhone Mail app with one opened email filling the upper half of the square, no phone frame: bold sender \"Billing Team\", subject \"Your payment failed\", a blue button \"Update card\". The lower half is a solid off-white panel with huge heavy black letters: \"I could not tell that payment email was fake.\" and a wide black rounded button with bold yellow letters: \"Free email check with PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0507",
+   "direction": "fake_sites",
+   "execution": "Текст (картинка)",
+   "format_code": "F17",
+   "hook": "A FAMILIAR NAME CAN HIDE A SCAM.",
+   "why": "",
+   "cta": "Free email check with PersProtect",
+   "scene": "A bold typographic poster on a flat deep navy background, no picture. Huge heavy white condensed capital letters stacked: \"A FAMILIAR NAME CAN HIDE A SCAM.\" A hand-drawn red marker circle around the word \"SCAM.\" with clear space. A solid white bar at the bottom with bold navy letters: \"Free email check with PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0601",
+   "direction": "identity_theft",
+   "execution": "Фото-метафора",
+   "format_code": "F28",
+   "hook": "Your ID details may be for sale.",
+   "why": "",
+   "cta": "Free email check with PersProtect",
+   "scene": "A realistic dramatic photograph of a plain unbranded ID card with no writing, sealed in a clear plastic bag on a dark surface with a bright orange sale sticker \"ON SALE\". Large cream letters at the top: \"Your ID details may be for sale.\" An orange rounded button at the bottom with bold white letters: \"Free email check with PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0602",
+   "direction": "identity_theft",
+   "execution": "Текст на пейзаже",
+   "format_code": "F17",
+   "hook": "Did I open that account? No. That wasn't me.",
+   "why": "",
+   "cta": "Free email check with PersProtect",
+   "scene": "A calm misty lake at dawn filling the square, pale soft colors, like a book cover. Large elegant dark serif letters in the sky: \"Did I open that account? No. That wasn't me.\" At the bottom small dark serif letters: \"Free email check with PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0603",
+   "direction": "identity_theft",
+   "execution": "Иллюстрация",
+   "format_code": "F21",
+   "hook": "Who else is using your name?",
+   "why": "",
+   "cta": "Free email check with PersProtect",
+   "scene": "A bright blue clean ad: two identical faceless paper-cut silhouettes side by side wearing the same white name tag \"YOUR NAME\", one with a green check and one with a red question mark. Big white heavy letters at the top: \"Who else is using your name?\". A wide white rounded button at the bottom with bold blue letters: \"Free email check with PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0604",
+   "direction": "identity_theft",
+   "execution": "Мем",
+   "format_code": "F19",
+   "hook": "Most important inventions in history",
+   "why": "",
+   "cta": "Free email check with PersProtect",
+   "scene": "A funny plain timeline meme on a pale gray background: a thin black line with an arrow. Plain black letters at the top: \"Most important inventions in history\". Three simple pictures on the line with small labels: a stone wheel \"Wheel\", a campfire \"Fire\", a smiling phone with a shield \"Knowing if your email leaked\". A bold black line at the bottom: \"Free email check with PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0605",
+   "direction": "identity_theft",
+   "execution": "Документ",
+   "format_code": "F27",
+   "hook": "Who opened this?",
+   "why": "",
+   "cta": "Free email check with PersProtect",
+   "scene": "A realistic close photograph of a paper credit report on a table, the heading \"Credit report\", rows of blurred lines with no readable numbers, one sharp row \"New account\" circled by a red pen with an arrow to red handwriting, large: \"Who opened this?\". A white band along the bottom with bold teal letters: \"Free email check with PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "PZ_0606",
+   "direction": "identity_theft",
+   "execution": "Постер",
+   "format_code": "F17",
+   "hook": "I want to catch it before it hurts.",
+   "why": "",
+   "cta": "Start with a free email check",
+   "scene": "A calm warm ad on a flat sand background with one simple drawn shield and a small key in teal. Large dark serif letters: \"I want to catch it before it hurts.\" A wide teal #0E93B8 rounded button with bold white letters: \"Start with a free email check\" and small dark letters \"PersProtect\".",
+   "reference": "",
+   "status": "draft",
+   "movable": true
+  },
+  {
+   "id": "PZ_0607",
+   "direction": "identity_theft",
+   "execution": "Тёмная карточка",
+   "format_code": "F17",
+   "hook": "Your details may be out there. They can open doors to your money.",
+   "why": "",
+   "cta": "Free email check with PersProtect",
+   "scene": "A moody dark ad with a red glow at the bottom edge and a woman about 60 in shadow, seen from the side, holding a phone. Large cream letters with the last sentence in orange: \"Your details may be out there. They can open doors to your money.\" A red rounded button at the bottom with bold white letters: \"Free email check with PersProtect\".",
+   "reference": "",
+   "status": "draft"
+  },
+  {
+   "id": "RN_SP_01",
+   "direction": "spam_calls",
+   "execution": "offer-banner",
+   "format_code": "F17",
+   "hook": "Why so many spam calls?",
+   "why": "",
+   "cta": "FREE EMAIL CHECK from PersProtect",
+   "scene": "A clean premium offer banner on a warm cream background, like a beauty brand sale ad. Small dark word at the top center \"PersProtect\". Huge heavy black letters: \"FREE EMAIL CHECK from PersProtect\". Under them a smaller dark line: \"Why so many spam calls?\". In the lower half a large realistic smartphone at a slight angle on a soft shadow, its screen showing a white result card titled \"Case file\" with two rows, \"Email\" with a red tag \"Found\" and \"Password\" with a red tag \"Leaked\". A round bright red sticker overlapping the phone corner with white letters \"FREE\".",
+   "reference": "Runneth: Offer-First Banner: 8,6 % виннеров, 29,3 % расхода; Jones Road, Our Place, Prose",
+   "runneth_rank": 1,
+   "status": "draft"
+  },
+  {
+   "id": "RN_SP_02",
+   "direction": "spam_calls",
+   "execution": "instagram-text-overlay",
+   "format_code": "F26",
+   "hook": "I blocked hundreds of numbers. Nothing changed.",
+   "why": "Sites may be selling your number.",
+   "cta": "Run a free email check with PersProtect.",
+   "scene": "A candid vertical-feeling phone photo, like a real Instagram story, of an older hand holding a phone over a kitchen counter with a coffee mug, the screen showing a plain incoming call with a gray circle, no name. Slightly imperfect amateur light. Three Instagram-style text labels, each with its own rounded background, stacked in the center over the photo. First, bold black on white: \"I blocked hundreds of numbers. Nothing changed.\" Second, black on white: \"Sites may be selling your number.\" Third, white on deep purple: \"Run a free email check with PersProtect.\"",
+   "reference": "Runneth: самый частый формат вне распродаж (28 примеров, 31 бренд): обычное фото и подписи как в сторис; Lume, Everyday Dose, Meller",
+   "runneth_rank": 2,
+   "status": "draft"
+  },
+  {
+   "id": "RN_SP_03",
+   "direction": "spam_calls",
+   "execution": "us-vs-them",
+   "format_code": "F16",
+   "hook": "Blocking numbers vs. going to the source",
+   "why": "",
+   "cta": "Start with a free email check from PersProtect",
+   "scene": "A split comparison ad, like a supplement brand. A pale yellow strip at the top with dark letters \"Blocking numbers vs. going to the source\". Left half on muted gray, title \"Blocking numbers\", a simple gray phone, and two rows each with a red cross: \"New numbers call\", \"Your listing stays\". Right half on deep teal, title \"PersProtect\", a simple glowing phone, and two rows each with a green check: \"Finds sites that list you\", \"Asks them to remove it\". A dark bar across the bottom with white letters: \"Start with a free email check from PersProtect\".",
+   "reference": "Runneth: 22 примера, 18 брендов: две половины, галочки и крестики; Seed, Timeline, Nutrops",
+   "runneth_rank": 3,
+   "status": "draft"
+  },
+  {
+   "id": "RN_SP_04",
+   "direction": "spam_calls",
+   "execution": "letter",
+   "format_code": "F17",
+   "hook": "We're sorry you blocked all those numbers.",
+   "why": "It was never going to work. Sites may keep selling your number, so new callers find you. We ask those sites to take it down.",
+   "cta": "Is your email in a known breach? Free check with PersProtect.",
+   "scene": "An elegant calm brand letter on a flat muted sage background with lots of empty space and no picture. At the top small dark word \"PersProtect\". Large serif letters: \"We're sorry you blocked all those numbers.\" Below in a smaller clean serif: \"It was never going to work. Sites may keep selling your number, so new callers find you. We ask those sites to take it down.\" At the bottom one dark rounded pill with pale letters: \"Is your email in a known breach? Free check with PersProtect.\"",
+   "reference": "Runneth: письмо от бренда, расход в ~1,7 раза выше доли; Prose «Our official apology», Our Place «We're sorry»",
+   "runneth_rank": 4,
+   "status": "draft"
+  },
+  {
+   "id": "RN_SP_05",
+   "direction": "spam_calls",
+   "execution": "post-it",
+   "format_code": "F27",
+   "hook": "Wish I checked this sooner.",
+   "why": "",
+   "cta": "FREE EMAIL CHECK. PERSPROTECT.",
+   "scene": "A candid photo of a smartphone leaning on a wooden side table at home, its screen showing a white result card titled \"Case file\" with two rows, \"Email\" with a red tag \"Found\" and \"Password\" with a red tag \"Leaked\". Two real paper sticky notes stuck beside it, thick black marker handwriting. A neon yellow note: \"Wish I checked this sooner.\" A neon pink note: \"FREE EMAIL CHECK. PERSPROTECT.\"",
+   "reference": "Runneth: стикер рядом с продуктом, расход в ~1,3 раза выше доли; O Positiv, Happy Mammoth, Flakes",
+   "runneth_rank": 5,
+   "status": "draft"
+  },
+  {
+   "id": "RN_SP_06",
+   "direction": "spam_calls",
+   "execution": "comment-response",
+   "format_code": "F24",
+   "hook": "Why do I get so many spam calls?",
+   "why": "Sites may be selling your number.",
+   "cta": "Check your email for known breaches. Free with PersProtect.",
+   "scene": "A candid selfie-style photo of a woman about 60 in her sunny backyard, wearing sunglasses on her head, looking at the camera, phone style. At the top an Instagram question sticker: a black header bar with white letters \"Ask me anything\" and a white box under it with black letters \"Why do I get so many spam calls?\". In the lower part two text labels with rounded backgrounds. Black on white: \"Sites may be selling your number.\" Black on soft lilac: \"Check your email for known breaches. Free with PersProtect.\"",
+   "reference": "Runneth: 26 примеров вообще, 11 в статике: вопрос в окошке сторис и ответ подписями; Winona, Lemme, Thrive",
+   "runneth_rank": 6,
+   "status": "draft"
+  },
+  {
+   "id": "RN_SP_07",
+   "direction": "spam_calls",
+   "execution": "bento-grid",
+   "format_code": "F12",
+   "hook": "Your phone, this week.",
+   "why": "",
+   "cta": "Find out if your email leaked. Free with PersProtect.",
+   "scene": "A tidy grid of rounded tiles with thin white gaps, like a premium fashion brand. Top left tile: deep navy with large cream letters \"Your phone, this week.\" Top right tile: a photo of an old beige landline on a kitchen wall. Middle left tile: a close photo of an older hand holding a phone with a plain incoming call and no name. Middle right tile: warm cream with a simple shield drawing and the small dark word \"PersProtect\". The wide bottom tile: bright yellow with heavy black letters \"Find out if your email leaked. Free with PersProtect.\"",
+   "reference": "Runneth: 10 примеров, 8 брендов: плитки с фото и текстом; Vuori, Alo Yoga",
+   "runneth_rank": 7,
+   "status": "draft"
+  },
+  {
+   "id": "RN_SP_08",
+   "direction": "spam_calls",
+   "execution": "ad-in-the-wild",
+   "format_code": "F17",
+   "hook": "Is it another spam call?",
+   "why": "",
+   "cta": "One email. One free check. PersProtect.",
+   "scene": "A realistic street photograph of an American town on a sunny day with a bus shelter on the sidewalk and a large lit poster in it, filling most of the frame. The poster has a bright yellow background. Huge heavy black letters on the poster: \"Is it another spam call?\" At the bottom of the poster smaller black letters: \"One email. One free check. PersProtect.\" Nothing else is written anywhere, shop signs are blurred.",
+   "reference": "Runneth: 7 примеров, 7 брендов: реклама как настоящий щит на улице; Headspace, Hers, ARMRA",
+   "runneth_rank": 8,
+   "status": "draft"
+  },
+  {
+   "id": "RN_SP_09",
+   "direction": "spam_calls",
+   "execution": "before-and-after",
+   "format_code": "F16",
+   "hook": "Before: no idea why they keep calling.",
+   "why": "After: I know where to start.",
+   "cta": "Take the free email check with PersProtect.",
+   "scene": "A clear two-panel before and after cartoon in a warm friendly illustrated style on a soft rose background. Left panel: a worried woman about 60 with a ringing phone, messy hair, gray colors, a label on top: \"Before: no idea why they keep calling.\" Right panel: the same woman calm with a cup of tea, soft bright colors, a label on top: \"After: I know where to start.\" A rose bar across the bottom with dark letters: \"Take the free email check with PersProtect.\" and a small dark word \"PersProtect\" in the corner of the bar.",
+   "reference": "Runneth: топ-10 по доле виннеров; Fiverr «Where your time goes», Happy Mammoth",
+   "runneth_rank": 9,
+   "status": "draft"
+  },
+  {
+   "id": "RN_SP_10",
+   "direction": "spam_calls",
+   "execution": "whiteboard",
+   "format_code": "F23",
+   "hook": "Why your phone keeps ringing",
+   "why": "",
+   "cta": "Start with your email. Free check with PersProtect.",
+   "scene": "A realistic photograph of a small white marker board leaning on a kitchen counter with a coffee mug beside it. Drawn on it with colorful markers, hand-drawn and a little messy: a big red title \"Why your phone keeps ringing\", then three simple drawings joined by arrows: a phone labeled \"You\", a stack of papers labeled \"Sites\", a hooded figure with a phone labeled \"Callers\". At the bottom in thick blue marker: \"Start with your email. Free check with PersProtect.\"",
+   "reference": "Runneth: 6 примеров, 6 брендов: рисунок маркером на кухне; Dose, Javvy, Obvi",
+   "runneth_rank": 10,
+   "status": "draft"
+  },
+  {
+   "id": "RN_SP_11",
+   "direction": "spam_calls",
+   "execution": "feature-benefit-pointout",
+   "format_code": "F12",
+   "hook": "Have you met PersProtect?",
+   "why": "",
+   "cta": "Get the free email check from PersProtect",
+   "scene": "A bright clean ad on a pale sage background. Large dark serif letters at the top: \"Have you met PersProtect?\". In the center an older hand holds up a smartphone showing a white result card titled \"Case file\" with two rows, \"Email\" with a red tag \"Found\" and \"Password\" with a red tag \"Leaked\". Thin curved arrows point at the phone from three small dark labels: \"Checks known breaches\", \"Flags scam texts\", \"Asks sites to remove you\". A dark rounded pill at the bottom with white letters: \"Get the free email check from PersProtect\".",
+   "reference": "Runneth: продукт в центре, стрелки на свойства; Manual, Billie, Coterie. По сути и формат Demo: 8,1 % виннеров",
+   "runneth_rank": 11,
+   "status": "draft"
+  },
+  {
+   "id": "RN_SP_12",
+   "direction": "spam_calls",
+   "execution": "listicle",
+   "format_code": "F20",
+   "hook": "Five reasons your phone keeps ringing",
+   "why": "",
+   "cta": "Not sure? Take the free email check with PersProtect.",
+   "scene": "A bold simple list ad on a white background with a thick bright red band across the top. White heavy letters in the band: \"Five reasons your phone keeps ringing\". Below, five rows, each with a big red number circle from one to five and dark words: \"Your number may be for sale\", \"People-search sites may list you\", \"An old form shared it\", \"A leak exposed your details\", \"New callers buy new lists\". A yellow bar at the bottom with black letters: \"Not sure? Take the free email check with PersProtect.\" and the small word \"PersProtect\" at the end of the bar.",
+   "reference": "Runneth: Top-5 по просьбе Max; Runneth: Listicle, 20 живых примеров, Loop",
+   "runneth_rank": 12,
+   "status": "draft"
+  },
+  {
+   "id": "RN_SP_13",
+   "direction": "spam_calls",
+   "execution": "challenge",
+   "format_code": "F32",
+   "hook": "The 30 days spam call challenge",
+   "why": "Mark every spam call for 30 days.",
+   "cta": "Look out for your family. Run a free email check with PersProtect.",
+   "scene": "A realistic photo of a plain paper wall calendar page stuck to a white fridge with a magnet, no month name, thirty empty squares and many of them marked with red marker crosses, a red marker on a string. At the top of the page, large black marker handwriting: \"The 30 days spam call challenge\". Below the squares in black marker: \"Mark every spam call for 30 days.\" A white sticky strip at the bottom of the page with printed black letters: \"Look out for your family. Run a free email check with PersProtect.\"",
+   "reference": "Runneth: Challenge на 30 дней по просьбе Max; Runneth: хук Challenge, 33 приёма, Javvy",
+   "runneth_rank": 13,
+   "status": "draft"
+  },
+  {
+   "id": "RN_SP_14",
+   "direction": "spam_calls",
+   "execution": "unexpected-text-placement",
+   "format_code": "F27",
+   "hook": "STOP CALLING ME",
+   "why": "",
+   "cta": "Did your email leak? PersProtect checks it free.",
+   "scene": "A striking aerial photograph of a neat American suburban front lawn with a house roof at the edge. Huge letters mown clearly into the green grass, as if by a lawn mower: \"STOP CALLING ME\". A small mower and a tiny person seen from above beside the last letter. A clean white strip across the bottom with black letters: \"Did your email leak? PersProtect checks it free.\"",
+   "reference": "Runneth: текст там, где не ждёшь, расход в ~1,5 раза выше доли; PUMA, Byredo",
+   "runneth_rank": 14,
+   "status": "draft"
+  }
+ ],
+ "runneth": {
+  "source": "runneth.com/library/formats + runneth.com/alysha/visual-formats (300 статик); снимок 30.10.2026, живая страница сверена 03.11.2026",
+  "note": "Сначала форматы, что лучше всего льются во всех нишах, потом наша боль. Отзывы, пресса, знаменитости, распаковка не взяты: у нас нет настоящих отзывов и упаковки, выдумывать нельзя.",
+  "order": [
+   "offer-banner",
+   "instagram-text-overlay",
+   "us-vs-them",
+   "letter",
+   "post-it",
+   "comment-response",
+   "bento-grid",
+   "ad-in-the-wild",
+   "before-and-after",
+   "whiteboard",
+   "feature-benefit-pointout",
+   "listicle",
+   "challenge",
+   "unexpected-text-placement"
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "canvas_width": 1080,
+  "roles": {
+    "hook": {
+      "min_px": 88,
+      "max_px": 132,
+      "max_lines": 3,
+      "contrast": 3
+    },
+    "body": {
+      "min_px": 46,
+      "contrast": 4.5
+    },
+    "kicker": {
+      "min_px": 38,
+      "contrast": 4.5
+    },
+    "cta": {
+      "min_px": 46,
+      "contrast": 4.5
+    },
+    "label": {
+      "min_px": 30,
+      "contrast": 4.5
+    },
+    "honesty_label": {
+      "min_px": 44,
+      "contrast": 4.5
+    }
+  },
+  "marker": {
+    "color": "#FFE36E",
+    "start": 0.55,
+    "end": 0.92,
+    "z": -1
+  },
+  "contrast_sampling": "16px line-box grid over rendered textless world plus pinned cards at every camera frame",
+  "overflow": "error"
+}

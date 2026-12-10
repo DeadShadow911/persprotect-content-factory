@@ -1,0 +1,143 @@
+{
+  "id": "A16",
+  "version": 1,
+  "name": "checklist_note",
+  "tixu_ref": "T4",
+  "ratios": [
+    "9:16",
+    "4:5"
+  ],
+  "layers": [
+    {
+      "id": "hook",
+      "type": "text",
+      "group": "overlay",
+      "role": "hook",
+      "max_lines": 3,
+      "overflow": "error"
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "group": "overlay",
+      "role": "cta",
+      "max_lines": 2,
+      "overflow": "error"
+    },
+    {
+      "id": "labels",
+      "type": "label",
+      "group": "labels",
+      "role": "labels",
+      "max_lines": 1,
+      "overflow": "error"
+    },
+    {
+      "id": "body",
+      "type": "text",
+      "group": "overlay",
+      "role": "formula",
+      "max_lines": 3,
+      "overflow": "error"
+    }
+  ],
+  "role_map": {
+    "PAS": [
+      "item_0",
+      "item_1",
+      "item_2"
+    ],
+    "BAB": [
+      "item_0",
+      "item_1",
+      "item_2"
+    ],
+    "contrast": [
+      "item_0",
+      "item_1",
+      "item_2"
+    ],
+    "FAB": [
+      "item_0",
+      "item_1",
+      "item_2"
+    ],
+    "HSO": [
+      "item_0",
+      "item_1",
+      "item_2"
+    ]
+  },
+  "ui_strings": {
+    "wordmark": "PersProtect"
+  },
+  "states": {
+    "order": "formula",
+    "retain": true
+  },
+  "default_motion": "breathe",
+  "timing": {
+    "first_s": 1,
+    "step_s": 2.5,
+    "fade_s": 0.3
+  },
+  "safe_zone_profile": "unverified_meta_zones",
+  "marker_rule": null,
+  "icons": [
+    "phone",
+    "shield",
+    "list",
+    "envelope",
+    "search",
+    "refresh",
+    "form",
+    "check-request"
+  ],
+  "art_kinds": [
+    "surface"
+  ],
+  "no_art": true,
+  "layout_variants": [
+    "paper",
+    "dark",
+    "notebook",
+    "flat"
+  ],
+  "default_layout": "flat",
+  "art_requirements": {
+    "notebook": {
+      "kind": "surface",
+      "art_ids": [
+        "art_22_surface_notebook_9x16",
+        "art_23_surface_notebook_4x5"
+      ],
+      "reuse_families": [
+        "A04"
+      ],
+      "rois": [
+        "surface_norm"
+      ]
+    }
+  },
+  "layout_ratios": {
+    "paper": [
+      "9:16",
+      "4:5"
+    ],
+    "dark": [
+      "9:16",
+      "4:5"
+    ],
+    "notebook": [
+      "9:16"
+    ],
+    "flat": [
+      "9:16",
+      "4:5"
+    ]
+  },
+  "style_only_layouts": {
+    "paper": "flat"
+  },
+  "omit_kicker": true
+}

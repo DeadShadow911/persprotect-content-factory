@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "reading_wps": 3,
+  "reading_s": [
+    8,
+    15
+  ],
+  "emoji_max": 2,
+  "emoji_font": null,
+  "max_decisions": {},
+  "soft_endings": [],
+  "cta_mode": "none",
+  "cta_introducers": [
+    "and",
+    "then",
+    "please",
+    "simply",
+    "now",
+    "just",
+    "go",
+    "so",
+    "today",
+    "also",
+    "kindly"
+  ],
+  "cta_imperatives": [
+    "get",
+    "join(?:[\\s-]+(?:now|today))?",
+    "sign[\\s-]*up",
+    "start",
+    "try",
+    "download",
+    "learn[\\s-]+more",
+    "click",
+    "tap",
+    "book",
+    "subscribe",
+    "buy",
+    "shop",
+    "order",
+    "install",
+    "swipe",
+    "check[\\s-]+(?:your|my)",
+    "take[\\s-]+(?:the|a)[\\s-]+(?:quiz|check)"
+  ],
+  "selling_patterns": [
+    "\\blink\\s+in\\s+bio\\b",
+    "\\blimited\\s+(?:time|offer)\\b",
+    "\\bdiscount\\b",
+    "\\bpromo\\s*code\\b",
+    "https?://",
+    "www\\."
+  ],
+  "durations_s": [
+    25,
+    30,
+    35,
+    40,
+    41
+  ],
+  "fps": 30,
+  "audio": "none",
+  "pack_max": 5,
+  "visual_lines": [
+    6,
+    10
+  ],
+  "min_font_px": 46,
+  "font_measurement_tolerance_px": 0.01,
+  "ocr_min_exact": 2,
+  "ocr_workers": "auto",
+  "ocr_variant_families": {
+    "original": ["original"],
+    "gray": ["x2", "inv_x2"],
+    "binary": ["binary_x2", "binary_inv_x2"]
+  },
+  "ocr_line_padding_em": 0.12,
+  "ocr_edge_tolerance_px": 2,
+  "align": "center",
+  "alignments": [
+    "center",
+    "left"
+  ],
+  "mobile_width": 360,
+  "mobile_ocr_width": 720,
+  "contrast_min": 4.5,
+  "contrast_percentile": 0.1,
+  "sample_fractions": [
+    0,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.9,
+    1
+  ],
+  "placements": [
+    "center",
+    "upper_third"
+  ],
+  "motions": [
+    "push",
+    "drift",
+    "breathe"
+  ],
+  "fonts": {
+    "sans": {
+      "file": "assets/fonts/Geist-SemiBold.ttf",
+      "sha256": "612ec98df33935354f39e81e54101656961ab6e5549f64b63eb57868ba7bab8d",
+      "family": "sans"
+    },
+    "serif": {
+      "file": "assets/fonts/SourceSerif4-Regular.ttf",
+      "sha256": "97b2d4da6e3cb494b5a1e66ae176914d852ccabef49e0c02c0df25f3e39aca0b",
+      "family": "serif"
+    },
+    "hand": {
+      "file": "assets/fonts/PatrickHand-Regular.ttf",
+      "sha256": "0f173b3e6cb6d1af25babf7f0057c5ac4ee11f9992b0469bb817e967ef4ad0fc",
+      "family": "hand"
+    }
+  },
+  "styles": {
+    "shadow": {
+      "fonts": [
+        "sans"
+      ],
+      "font_px": 56,
+      "backdrop_opacity": 0.42,
+      "backdrop_blur_px": 24,
+      "color": "#ffffff",
+      "darken": 0.45
+    },
+    "outline": {
+      "fonts": [
+        "sans"
+      ],
+      "font_px": 60,
+      "color": "#ffffff",
+      "darken": 0.3
+    },
+    "box": {
+      "fonts": [
+        "sans"
+      ],
+      "font_px": 56,
+      "color": "#ffffff",
+      "darken": 0
+    },
+    "editorial": {
+      "fonts": [
+        "serif",
+        "hand"
+      ],
+      "font_px": 58,
+      "hand_enabled": false,
+      "hand_sentence_max_words": 18,
+      "color": "#fff1d6",
+      "darken": 0.65
+    }
+  },
+  "platforms": {
+    "instagram": {
+      "profile": "instagram_reels",
+      "status": "unverified_platform_zones",
+      "safe_box": [
+        96,
+        300,
+        840,
+        1180
+      ]
+    },
+    "tiktok": {
+      "profile": "tiktok",
+      "status": "unverified_platform_zones",
+      "safe_box": [
+        96,
+        280,
+        800,
+        1160
+      ]
+    }
+  }
+}

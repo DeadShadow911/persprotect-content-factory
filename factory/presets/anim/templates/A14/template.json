@@ -1,0 +1,144 @@
+{
+  "id": "A14",
+  "version": 5,
+  "name": "Editorial card",
+  "tixu_ref": "T14",
+  "ratios": [
+    "9:16",
+    "4:5",
+    "1:1"
+  ],
+  "layers": [
+    {
+      "id": "hook",
+      "type": "text",
+      "group": "overlay",
+      "role": "hook",
+      "max_lines": 3,
+      "overflow": "error"
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "group": "overlay",
+      "role": "cta",
+      "max_lines": 2,
+      "overflow": "error"
+    },
+    {
+      "id": "labels",
+      "type": "label",
+      "group": "labels",
+      "role": "labels",
+      "max_lines": 1,
+      "overflow": "error"
+    },
+    {
+      "id": "body",
+      "type": "list_item",
+      "group": "overlay",
+      "role": "formula",
+      "max_lines": 3,
+      "overflow": "error"
+    }
+  ],
+  "role_map": {
+    "PAS": [
+      "problem",
+      "mechanism",
+      "offer"
+    ]
+  },
+  "ui_strings": {
+    "wordmark": "PersProtect",
+    "number_0": "01",
+    "number_1": "02",
+    "number_2": "03",
+    "number_3": "04"
+  },
+  "states": {
+    "order": "formula",
+    "retain": true
+  },
+  "default_motion": "breathe",
+  "timing": {
+    "first_s": 1,
+    "step_s": 2.5,
+    "fade_s": 0.3
+  },
+  "safe_zone_profile": "unverified_meta_zones",
+  "marker_rule": null,
+  "icons": [],
+  "art_kinds": [
+    "background",
+    "hero"
+  ],
+  "no_art": true,
+  "layout_variants": [
+    "masthead",
+    "sidebar",
+    "paper_editorial",
+    "photo_band",
+    "photo_editorial",
+    "photo_sidebar",
+    "hero_editorial_overlay",
+    "hero_top_band"
+  ],
+  "default_layout": "masthead",
+  "body_target_px": 48,
+  "photo_layouts": [
+    "photo_band"
+  ],
+  "art_requirements": {
+    "photo_editorial": {
+      "kind": "hero",
+      "rois": [
+        "hero_bbox",
+        "face_roi",
+        "negative_space_roi",
+        "focal_point"
+      ]
+    },
+    "photo_sidebar": {
+      "kind": "hero",
+      "rois": [
+        "hero_bbox",
+        "face_roi",
+        "negative_space_roi",
+        "focal_point"
+      ]
+    },
+    "photo_band": {
+      "kind": "background",
+      "rois": [
+        "photo_band"
+      ]
+    },
+    "hero_editorial_overlay": {
+      "kind": "hero",
+      "rois": [
+        "face_roi",
+        "hero_bbox",
+        "negative_space_roi",
+        "focal_point"
+      ],
+      "crop_contract": "face-context-cover/v1"
+    },
+    "hero_top_band": {
+      "kind": "hero",
+      "rois": [
+        "face_roi",
+        "hero_bbox",
+        "negative_space_roi",
+        "focal_point"
+      ],
+      "crop_contract": "face-context-cover/v1"
+    }
+  },
+  "layout_ratios": {
+    "photo_band": [
+      "9:16",
+      "4:5"
+    ]
+  }
+}

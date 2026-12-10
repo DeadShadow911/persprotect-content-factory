@@ -1,0 +1,38 @@
+{
+  "at_s": 14.966666666666667,
+  "expected": "F*CK SPAM CALLS",
+  "original_roi": [
+    267,
+    475,
+    318,
+    352
+  ],
+  "historical_ocr": [
+    "SPAM"
+  ],
+  "original_status": "FAIL",
+  "rerun": {
+    "status": "FAIL",
+    "issues": [
+      {
+        "type": "text_mismatch",
+        "expected": [
+          "f*ck"
+        ],
+        "actual": []
+      },
+      {
+        "type": "text_mismatch",
+        "expected": [
+          "calls"
+        ],
+        "actual": []
+      }
+    ],
+    "ocr_lines": [
+      "SPAM"
+    ]
+  },
+  "source": "factory\\out-anim\\AIF-20261003-004\\qa-frames\\AIF_004_v1_9x16\\hook-14.967.png",
+  "fixture_sha256": "aa4a17e39eaa5ba3e1ab688c17bac838172875e8ede2aca73588dea66384e976"
+}

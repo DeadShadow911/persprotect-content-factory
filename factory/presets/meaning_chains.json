@@ -1,0 +1,16 @@
+{
+ "schema": "persprotect.meaning-chains/v1",
+ "note": "Подводка к предложению из брифов CP (лист «Брифы креатору» книги CP, документы по ссылкам, снято 05.11.2026). В ролике цепочка идёт целиком. В статике помещается одно-два звена, остальное делает квиз. Часть обещаний в брифах шире продукта (500+ сайтов, «phone's quiet»): берём ход мысли, а не сами обещания.",
+ "rule": "В статике заголовок берёт одно звено, вторая строка следующее за ним, кнопка ведёт в следующее. Перепрыгивать нельзя: от признака сразу к «проверь почту» человек не видит связи. Это и есть «не мэчится» (Max 05.11).",
+ "steps": [
+  {"id": "symptom", "ru": "Признак, который человек видит сам", "examples": ["Getting spam calls?", "15 spam calls a day?", "If you got a text about a package you never ordered", "If your phone keeps lighting up with unknown numbers"]},
+  {"id": "not_random", "ru": "Это не случайность", "examples": ["That's not random. That's a data leak.", "it's not just random spam"]},
+  {"id": "usual_fails", "ru": "Почему привычный способ не работает", "examples": ["They'll just keep calling you from a different number again and again and again.", "Do Not Call registry. C tier. Scammers ignore it.", "New phone number, B tier. It helps for a bit, but your new number ends up on the same lists."]},
+  {"id": "cause", "ru": "Настоящая причина", "examples": ["your number has been leaked and is being sold on data broker sites", "those fake sites work because scammers already have your real data", "Spam calls aren't about calls. They're about your data being leaked."]},
+  {"id": "real_question", "ru": "Мост от боли к проверке", "examples": ["The real question is how they even got my number", "Ever wonder how a scam website already had your name and email filled in before you typed anything?"]},
+  {"id": "see_it", "ru": "Что человек увидит сам", "examples": ["take a quick quiz on PersProtect", "See where you're exposed", "Find out where your number is listed."]},
+  {"id": "we_do_it", "ru": "Что делаем за него", "examples": ["Then PersProtect starts removing your data from all of those sites. Automatically. Every month.", "keeps monitoring so when they re-list you, it removes you again"]},
+  {"id": "next", "ru": "Шаг", "examples": ["Take the quiz — link below.", "and the check is free.", "So if you like getting these texts, don't take the free check. But if you want to know where your number leaked, take the free check."]}
+ ],
+ "big_problem": "Пример Никиты, созвон 05.11, стр. 44: сценка, большая проблема (вор знает, где ты живёшь), цепочка чувств (тебя могут найти, данные легко покупаются за $1–2), понятное предложение. Цифру $1–2 в брифах не нашёл, в брифе PP_63 стоит «anyone with 7 cents». Источник цены: пробный доступ на сайтах поиска людей около $1, сверить на самих сайтах перед запуском."
+}

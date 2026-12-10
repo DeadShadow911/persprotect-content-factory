@@ -1,0 +1,4101 @@
+[
+ {
+  "text": "Getting spam calls? Check if your info was exposed",
+  "angle": "spam_calls",
+  "type": "question",
+  "source": "Guardio copy GW8a (test В1, 30.09)",
+  "signal": "test",
+  "use": true,
+  "id": "H001"
+ },
+ {
+  "text": "HOW TO GET RID OF SPAM CALLS",
+  "angle": "spam_calls",
+  "type": "curiosity_gap",
+  "source": "PP_036/PP_38 video, $6.1k spend, 59 purchases, CPA $104",
+  "signal": "proven",
+  "use": true,
+  "id": "H002",
+  "stats": {
+   "spend": 7382.0,
+   "purchases": 75,
+   "cpa": 98.43,
+   "subs_stripe": 53,
+   "files": [
+    "PP_036_v1.mp4",
+    "PP_036_v2.mp4",
+    "PP_036_v3.mp4",
+    "PP_036_v4.mp4"
+   ],
+   "concepts": [
+    "PP_036"
+   ],
+   "period": {
+    "from": "2026-08-28",
+    "to": "2026-09-28"
+   },
+   "source": "PP_036 concept, Meta weekly rows 28.08-28.09 (DOSSIER A1)",
+   "earlier": {
+    "spend": 6123.21,
+    "purchases": 59,
+    "cpa": 103.78,
+    "period": {
+     "from": "2026-08-28",
+     "to": "2026-09-22"
+    },
+    "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+   }
+  },
+  "signal_manual": "winner",
+  "allowed_formats": [
+   "character_text",
+   "ugc_selfie"
+  ],
+  "recipe": {
+   "scene": "she has just picked up yet another unknown call in her kitchen and answers it with a tired, knowing look, the phone screen shows only 'Unknown caller'",
+   "visual": "The caller-vs-hero moment of the PP_036 skit frozen in one frame: the hero's reaction in the foreground, the phone at the ear or face-up with a generic unknown-caller screen.",
+   "sub": "Blocking hides one caller. The lists they buy from still have the number. We ask those sites to take it down.",
+   "mechanism": "the same pitch from a new number proves it is the number they have, not one caller; blocking hides callers, the listing stays",
+   "keep": [
+    "the blunt how-to headline in caps",
+    "a 65+ peer as the hero",
+    "the caller vs hero moment",
+    "the Medicare-season fake caller as the villain in copy, never a Medicare affiliation"
+   ],
+   "avoid": [
+    "anyone claiming to be from the FTC or Medicare",
+    "'try it free right now'",
+    "removal-progress UI with site counts",
+    "brand look-alike caller UI"
+   ],
+   "source_files": [
+    "PP_036_v3.mp4",
+    "PP_036_v4.mp4"
+   ]
+  }
+ },
+ {
+  "text": "YOU BLOCKED THE NUMBERS. YOU REGISTERED ON DO NOT CALL. YOU DOWNLOADED SPAM FILTERS. THE CALLS DIDN'T STOP.",
+  "angle": "spam_calls",
+  "type": "already_happened",
+  "source": "PP_5 static, CPA $108",
+  "signal": "proven",
+  "use": true,
+  "id": "H003",
+  "stats": {
+   "spend": 648.46,
+   "purchases": 6,
+   "cpa": 108.08,
+   "subs_stripe": 5,
+   "files": [
+    "PP_5-5_SCAMCALL_banner_TYPO_pzh_pzh_1x1_000118"
+   ],
+   "concepts": [
+    "PP_5"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "signal",
+  "allowed_formats": [
+   "meme_text",
+   "alert_card",
+   "character_text"
+  ],
+  "recipe": {
+   "scene": "a typographic card listing what the reader already tried, each line crossed out, and the last line explaining why it kept failing",
+   "visual": "Three short lines in caps stacked like a checklist, the first two struck through, the third left standing; one button.",
+   "sub": "Blocking and Do Not Call stop callers who follow the rules. The lists that sell your number do not.",
+   "mechanism": "vindication: you did the right things, they could not work because the number stays listed",
+   "keep": [
+    "the 'you already tried' structure",
+    "the Do Not Call angle (FTC: it will not stop scammers)"
+   ],
+   "avoid": [
+    "promising the calls stop"
+   ],
+   "source_files": [
+    "PP_5-5_SCAMCALL_banner_TYPO_pzh_pzh_1x1_000118"
+   ]
+  }
+ },
+ {
+  "text": "3 years blocking spam calls like an idiot",
+  "angle": "spam_calls",
+  "type": "myth_bust",
+  "source": "PP_31 video, CPA $106",
+  "signal": "proven",
+  "use": true,
+  "id": "H004",
+  "stats": {
+   "spend": 1401.0,
+   "purchases": 16,
+   "cpa": 87.56,
+   "subs_stripe": 6,
+   "files": [
+    "PP_31-3_DATABROKER_video_TALKINGHEAD_AI_pzh_pzh_9x16_000424"
+   ],
+   "concepts": [
+    "PP_31"
+   ],
+   "period": {
+    "from": "2026-08-28",
+    "to": "2026-09-28"
+   },
+   "source": "PP_31 concept, Meta weekly rows to 28.09 (DOSSIER A1)",
+   "earlier": {
+    "spend": 739.26,
+    "purchases": 7,
+    "cpa": 105.61,
+    "period": {
+     "from": null,
+     "to": "2026-09-22"
+    },
+    "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+   }
+  },
+  "signal_manual": "signal",
+  "allowed_formats": [
+   "ugc_selfie",
+   "character_text"
+  ],
+  "meta_risk": "self_deprecating_tone",
+  "recipe": {
+   "scene": "a woman in her 60s laughing at herself with the phone in hand, a long list of blocked numbers implied by the moment, not shown on screen",
+   "visual": "A talking-head confession frozen in one frame: the hero looks straight at the camera, self-aware smile, the headline sits above her like a caption.",
+   "sub": "Three years of blocking one number at a time. The calls never slowed, because the lists still had the number.",
+   "mechanism": "I was solving the wrong problem: the number is bought from lists, blocking one caller changes nothing",
+   "keep": [
+    "first-person confession",
+    "the 'wrong problem' reveal",
+    "one clear next step: the free check"
+   ],
+   "avoid": [
+    "the word idiot in a new execution if Meta flags demeaning tone: 'like a fool' or 'for nothing' are safer",
+    "the 500+ sites count from the original voiceover"
+   ],
+   "source_files": [
+    "PP_31-3_DATABROKER_video_TALKINGHEAD_AI_pzh_pzh_9x16_000424"
+   ]
+  }
+ },
+ {
+  "text": "Was this you?",
+  "angle": "identity_theft",
+  "type": "fear_warning",
+  "source": "PP_15 static (3 files), $2.1k, 22 purchases, CPA $97; Guardio GW18",
+  "signal": "proven",
+  "use": true,
+  "id": "H005",
+  "stats": {
+   "spend": 2130.61,
+   "purchases": 22,
+   "cpa": 96.85,
+   "subs_stripe": 17,
+   "files": [
+    "PP_15-13_SCAM_banner_TYPO_pzh_pzh_1x1_000241",
+    "PP_15-17_SCAM_banner_TYPO_pzh_pzh_1x1_000245",
+    "PP_15-19_SCAM_banner_TYPO_pzh_pzh_1x1_000247"
+   ],
+   "concepts": [
+    "PP_15"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "winner",
+  "allowed_formats": [
+   "alert_card",
+   "meme_text",
+   "character_text"
+  ],
+  "recipe": {
+   "scene": "a generic warning card about a convincing scam attempt, styled as an ad illustration, no real app or bank interface",
+   "visual": "Typographic banner: the two-word question huge, a one-line scenario under it, a button; high contrast, lots of air.",
+   "sub": "A convincing scam usually starts with details that were public. See which known breaches had your email.",
+   "mechanism": "a short question that makes the reader check themselves, then the public-details explanation",
+   "keep": [
+    "the two-word question as the whole headline",
+    "typographic execution"
+   ],
+   "avoid": [
+    "fake bank or store alerts",
+    "stating the viewer was scammed as a fact"
+   ],
+   "source_files": [
+    "PP_15-13_SCAM_banner_TYPO_pzh_pzh_1x1_000241",
+    "PP_15-17_SCAM_banner_TYPO_pzh_pzh_1x1_000245",
+    "PP_15-19_SCAM_banner_TYPO_pzh_pzh_1x1_000247"
+   ]
+  }
+ },
+ {
+  "text": "Check if your logins were exposed",
+  "angle": "leaks",
+  "type": "direct_command",
+  "source": "Guardio GW8a",
+  "signal": "test",
+  "use": true,
+  "id": "H006"
+ },
+ {
+  "text": "I told my husband it was a joke. It wasn't.",
+  "angle": "scammers",
+  "type": "story_irony",
+  "source": "Guardio GW3b (test В1)",
+  "signal": "test",
+  "use": true,
+  "id": "H007"
+ },
+ {
+  "text": "WOMEN AGED 55+ — FREE PRIVACY CHECK",
+  "angle": "data_brokers",
+  "type": "casting",
+  "source": "Guardio GW8b (test В1)",
+  "signal": "policy",
+  "use": false,
+  "meta_risk": "personal_attributes",
+  "note": "age call-out (Meta personal attributes); dossier §14: use statistics, not the viewer's age",
+  "id": "H008"
+ },
+ {
+  "text": "He thought it was love. It was a scam.",
+  "angle": "scammers",
+  "type": "story",
+  "source": "Guardio GA3 (PP_075)",
+  "signal": "test",
+  "use": true,
+  "id": "H009"
+ },
+ {
+  "text": "My daughter messaged me twice. It wasn't my daughter.",
+  "angle": "scammers",
+  "type": "story",
+  "source": "Guardio GA5 (PP_077)",
+  "signal": "test",
+  "use": true,
+  "id": "H010"
+ },
+ {
+  "text": "A single distracted second is all they need.",
+  "angle": "fake_sites",
+  "type": "story",
+  "source": "Guardio GC1",
+  "signal": "plan",
+  "use": true,
+  "id": "H011"
+ },
+ {
+  "text": "The email from Coach Martinez looked real. The $340 wasn't.",
+  "angle": "fake_sites",
+  "type": "story",
+  "source": "Guardio GC4",
+  "signal": "plan",
+  "use": true,
+  "id": "H012"
+ },
+ {
+  "text": "Is your home address listed online? Anyone could buy it.",
+  "angle": "data_brokers",
+  "type": "question",
+  "source": "factory draft",
+  "signal": "draft",
+  "use": true,
+  "id": "H013"
+ },
+ {
+  "text": "Scammers don't guess. They buy your details.",
+  "angle": "scammers",
+  "type": "reframe",
+  "source": "factory draft",
+  "signal": "draft",
+  "use": true,
+  "id": "H014"
+ },
+ {
+  "text": "If someone opened an account in your name, would you know?",
+  "angle": "identity_theft",
+  "type": "question",
+  "source": "factory draft",
+  "signal": "draft",
+  "use": true,
+  "id": "H015"
+ },
+ {
+  "text": "If you like spam calls, keep scrolling.",
+  "angle": "spam_calls",
+  "type": "challenge",
+  "source": "PP_5 static, CPA $428 (LOSER — keep as negative example)",
+  "signal": "low_data",
+  "use": false,
+  "id": "H016",
+  "stats": {
+   "spend": 427.51,
+   "purchases": 1,
+   "cpa": 427.51,
+   "subs_stripe": 2,
+   "files": [
+    "PP_5-18_SCAMCALL_banner_TYPO_pzh_pzh_1x1_000131"
+   ],
+   "concepts": [
+    "PP_5"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "loser"
+ },
+ {
+  "text": "Remove your number from spam lists",
+  "angle": "spam_calls",
+  "type": "direct_command",
+  "source": "PersProtect PP_037, PP_38 — $746, 4 purchases, CPA $187 (21.09.2026)",
+  "signal": "loser",
+  "use": false,
+  "id": "H017",
+  "stats": {
+   "spend": 746.42,
+   "purchases": 4,
+   "cpa": 186.61,
+   "subs_stripe": 4,
+   "files": [
+    "PP_037_v5.mp4",
+    "PP_38_v5.mp4"
+   ],
+   "concepts": [
+    "PP_037",
+    "PP_38"
+   ],
+   "period": {
+    "from": "2026-09-03",
+    "to": "2026-09-18"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "loser"
+ },
+ {
+  "text": "YOUR PHONE NUMBER WAS RESOLD 3 TIMES TODAY",
+  "angle": "spam_calls",
+  "type": "fear_warning",
+  "source": "PersProtect PP_21 — $382, 2 purchases, CPA $191 (21.09.2026)",
+  "signal": "loser",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H018",
+  "stats": {
+   "spend": 382.0,
+   "purchases": 2,
+   "cpa": 191.0,
+   "subs_stripe": 3,
+   "files": [
+    "PP_21-2_SCAM_banner_TYPO_pzh_pzh_1x1_000342"
+   ],
+   "concepts": [
+    "PP_21"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "That spam call knew your name because a data broker sold your profile for 7 cents.",
+  "angle": "spam_calls",
+  "type": "already_happened",
+  "source": "PersProtect PP_5 — $359, 2 purchases, CPA $180 (21.09.2026)",
+  "signal": "loser",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H019",
+  "stats": {
+   "spend": 359.28,
+   "purchases": 2,
+   "cpa": 179.64,
+   "subs_stripe": 2,
+   "files": [
+    "PP_5-8_SCAMCALL_banner_TYPO_pzh_pzh_1x1_000121"
+   ],
+   "concepts": [
+    "PP_5"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "Uncomfortable truth about why blocking spam calls is pointless",
+  "angle": "spam_calls",
+  "type": "myth_bust",
+  "source": "PersProtect PP_33 — $350, 4 purchases, CPA $88 (21.09.2026)",
+  "signal": "promising",
+  "use": true,
+  "id": "H020",
+  "stats": {
+   "spend": 350.32,
+   "purchases": 4,
+   "cpa": 87.58,
+   "subs_stripe": 4,
+   "files": [
+    "PP_33-1_DATABROKER_video_OVERLAY_pzh_pzh_9x16_000428"
+   ],
+   "concepts": [
+    "PP_33"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "signal"
+ },
+ {
+  "text": "Here’s why scammers already know your name.",
+  "angle": "spam_calls",
+  "type": "curiosity_gap",
+  "source": "PersProtect PP_30 — $339, 2 purchases, CPA $170 (21.09.2026)",
+  "signal": "loser",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H021",
+  "stats": {
+   "spend": 339.26,
+   "purchases": 2,
+   "cpa": 169.63,
+   "subs_stripe": 1,
+   "files": [
+    "PP_30-1_SCAMCALL_video_TALKINGHEAD_AI_pzh_pzh_9x16_000419"
+   ],
+   "concepts": [
+    "PP_30"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "I spent a weekend trying to delete my info from the internet. Got through 3 sites and quit",
+  "angle": "spam_calls",
+  "type": "fear_warning",
+  "source": "PersProtect PP_3 — $326, 2 purchases, CPA $163 (21.09.2026)",
+  "signal": "loser",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H022",
+  "stats": {
+   "spend": 326.24,
+   "purchases": 2,
+   "cpa": 163.12,
+   "subs_stripe": 2,
+   "files": [
+    "PP_3-2_SCAMCALL_video_TYPO_pzh_pzh_9x16_000109"
+   ],
+   "concepts": [
+    "PP_3"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "HOW TO GET RID OF SCAMERS",
+  "angle": "spam_calls",
+  "type": "curiosity_gap",
+  "source": "PersProtect PP_036, PP_039, PP_38 — $277, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "loser",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H023",
+  "stats": {
+   "spend": 276.81,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_036_v1.mp4",
+    "PP_036_v2.mp4",
+    "PP_039_v2.mp4",
+    "PP_38_v2.mp4"
+   ],
+   "concepts": [
+    "PP_036",
+    "PP_039",
+    "PP_38"
+   ],
+   "period": {
+    "from": "2026-08-28",
+    "to": "2026-09-16"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "Your phone number is for sale right now",
+  "angle": "spam_calls",
+  "type": "fear_warning",
+  "source": "PersProtect PP_30 — $265, 1 purchases, CPA $265 (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H024",
+  "stats": {
+   "spend": 265.05,
+   "purchases": 1,
+   "cpa": 265.05,
+   "subs_stripe": 0,
+   "files": [
+    "PP_30-3_SCAMCALL_video_TALKINGHEAD_AI_pzh_pzh_9x16_000421"
+   ],
+   "concepts": [
+    "PP_30"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "Stop telemarketers from calling you",
+  "angle": "spam_calls",
+  "type": "direct_command",
+  "source": "PersProtect PP_037, PP_039, PP_38 — $226, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "loser",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H025",
+  "stats": {
+   "spend": 225.91,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_037_v3.mp4",
+    "PP_039_v3.mp4",
+    "PP_38_v3.mp4"
+   ],
+   "concepts": [
+    "PP_037",
+    "PP_039",
+    "PP_38"
+   ],
+   "period": {
+    "from": "2026-09-04",
+    "to": "2026-09-20"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "This is insane — «you won $10 million» — and there is nowhere to click to stop it",
+  "angle": "spam_calls",
+  "type": "already_happened",
+  "source": "PersProtect PP_005 — $221, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "loser",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H026",
+  "stats": {
+   "spend": 220.56,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_005_v1.1.mp4"
+   ],
+   "concepts": [
+    "PP_005"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "I searched my own name. Third result showed my home address to everyone",
+  "angle": "spam_calls",
+  "type": "fear_warning",
+  "source": "PersProtect PP_9 — $205, 1 purchases, CPA $205 (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H027",
+  "stats": {
+   "spend": 204.53,
+   "purchases": 1,
+   "cpa": 204.53,
+   "subs_stripe": 1,
+   "files": [
+    "PP_9-2_SCAM_video_INTERVIEW_pzh_pzh_9x16_000212"
+   ],
+   "concepts": [
+    "PP_9"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "\"That unknown number has your name.\"",
+  "angle": "spam_calls",
+  "type": "already_happened",
+  "source": "PersProtect PP_031 — $199, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "loser",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H028",
+  "stats": {
+   "spend": 199.26,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_031_v5",
+    "PP_031_v6"
+   ],
+   "concepts": [
+    "PP_031"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "1,752 SPAM CALLS THIS YEAR.",
+  "angle": "spam_calls",
+  "type": "fear_warning",
+  "source": "PersProtect PP_15 — $197, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "loser",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H029",
+  "stats": {
+   "spend": 196.69,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_15-43_SCAM_banner_TYPO_pzh_pzh_1x1_000271"
+   ],
+   "concepts": [
+    "PP_15"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "Why do spam callers have your number?",
+  "angle": "spam_calls",
+  "type": "question",
+  "source": "PersProtect PP_037, PP_039, PP_38 — $167, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "loser",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H030",
+  "stats": {
+   "spend": 166.51,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_037_v4.mp4",
+    "PP_039_v4.mp4",
+    "PP_38_v4.mp4"
+   ],
+   "concepts": [
+    "PP_037",
+    "PP_039",
+    "PP_38"
+   ],
+   "period": {
+    "from": "2026-09-04",
+    "to": "2026-09-18"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "WE'RE LOOKING FOR PEOPLE who are tired of spam calls and want their personal data removed from the internet",
+  "angle": "spam_calls",
+  "type": "fear_warning",
+  "source": "PersProtect PP_2 — $167, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "loser",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H031",
+  "stats": {
+   "spend": 166.51,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 1,
+   "files": [
+    "PP_2-3_spam_banner_TYPO_pzh_nano_1x1_000004"
+   ],
+   "concepts": [
+    "PP_2"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "STOP blocking spam calls — here is why it does nothing",
+  "angle": "spam_calls",
+  "type": "direct_command",
+  "source": "PersProtect PP_011 — $148, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H032",
+  "stats": {
+   "spend": 148.09,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 1,
+   "files": [
+    "PP_011_v1.mp4"
+   ],
+   "concepts": [
+    "PP_011"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "Every spam call you get starts with a website selling your number",
+  "angle": "spam_calls",
+  "type": "myth_bust",
+  "source": "PersProtect PP_32 — $137, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H033",
+  "stats": {
+   "spend": 136.96,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_32-1_DATABROKER_video_DIALOGUE_AI_pzh_pzh_9x16_000425"
+   ],
+   "concepts": [
+    "PP_32"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "I Googled myself. Huge mistake.",
+  "angle": "spam_calls",
+  "type": "fear_warning",
+  "source": "PersProtect PP_29 — $134, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "brand or forbidden claim in the hook; never use",
+  "id": "H034",
+  "stats": {
+   "spend": 133.96,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_29-1_GOOGLE_video_TALKINGHEAD_AI_pzh_pzh_9x16_000416"
+   ],
+   "concepts": [
+    "PP_29"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "policy"
+ },
+ {
+  "text": "Right now your phone number is sitting on a website with a price tag on it — 7 cents",
+  "angle": "spam_calls",
+  "type": "fear_warning",
+  "source": "PersProtect PP_32 — $121, 1 purchases, CPA $121 (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H035",
+  "stats": {
+   "spend": 120.53,
+   "purchases": 1,
+   "cpa": 120.53,
+   "subs_stripe": 1,
+   "files": [
+    "PP_32-3_DATABROKER_video_DIALOGUE_AI_pzh_pzh_9x16_000427"
+   ],
+   "concepts": [
+    "PP_32"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "iPhone feature I bet you didn't know about — but it can't show you this",
+  "angle": "spam_calls",
+  "type": "myth_bust",
+  "source": "PersProtect PP_11 — $102, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "brand or forbidden claim in the hook; never use",
+  "id": "H036",
+  "stats": {
+   "spend": 102.26,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_11-1_SCAM_video_INTERVIEW_pzh_pzh_9x16_000217"
+   ],
+   "concepts": [
+    "PP_11"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "policy"
+ },
+ {
+  "text": "F*CK SPAM CALLS",
+  "angle": "spam_calls",
+  "type": "direct_command",
+  "source": "PersProtect PP_2 — $102, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "proven",
+  "use": true,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H037",
+  "stats": {
+   "spend": 1326.0,
+   "purchases": 16,
+   "cpa": 82.88,
+   "subs_stripe": 1,
+   "files": [
+    "PP_056"
+   ],
+   "concepts": [
+    "PP_056"
+   ],
+   "period": {
+    "from": "2026-08-28",
+    "to": "2026-09-28"
+   },
+   "source": "PP_056 static, Meta weekly rows to 28.09 (DOSSIER A1); the earlier PP_2 execution ($102, 0) was a different file",
+   "earlier": {
+    "spend": 101.99,
+    "purchases": 0,
+    "cpa": null,
+    "period": {
+     "from": null,
+     "to": "2026-09-22"
+    },
+    "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+   }
+  },
+  "signal_manual": "low_data",
+  "allowed_formats": [
+   "alert_card",
+   "meme_text"
+  ],
+  "meta_risk": "profanity",
+  "recipe": {
+   "scene": "a blunt typographic card that looks like a notification about yet another unwanted call, clearly an ad illustration, no OS or brand look-alike",
+   "visual": "Oversized masked headline on a plain high-contrast card, one small supporting line, one button; nothing else on the canvas.",
+   "sub": "Blocking hides one caller. We ask the sites that sell your number to take it down, and re-check every 30 days.",
+   "mechanism": "venting the reader's own frustration first, then the source: the number is listed for sale",
+   "keep": [
+    "the blunt masked headline",
+    "one idea per card",
+    "the notification feel without any real OS look-alike"
+   ],
+   "avoid": [
+    "'Month 1, spam calls drop' (outcome promise, PP_056 live copy)",
+    "'Americans 45+' overlay (age reference)",
+    "any real OS or carrier UI"
+   ],
+   "source_files": [
+    "PP_056"
+   ]
+  }
+ },
+ {
+  "text": "Blocking spam calls is a waste of time",
+  "angle": "spam_calls",
+  "type": "myth_bust",
+  "source": "PersProtect PP_30 — $101, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H038",
+  "stats": {
+   "spend": 101.01,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_30-2_SCAMCALL_video_TALKINGHEAD_AI_pzh_pzh_9x16_000420"
+   ],
+   "concepts": [
+    "PP_30"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "No more fake 'bank' or 'Medicare' calls. Starting today.",
+  "angle": "spam_calls",
+  "type": "myth_bust",
+  "source": "PersProtect PP_047 — $100, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "brand or forbidden claim in the hook; never use",
+  "id": "H039",
+  "stats": {
+   "spend": 99.56,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_047_v2"
+   ],
+   "concepts": [
+    "PP_047"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "policy"
+ },
+ {
+  "text": "Too scared to Google yourself?",
+  "angle": "spam_calls",
+  "type": "fear_warning",
+  "source": "PersProtect PP_29 — $92, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "brand or forbidden claim in the hook; never use",
+  "id": "H040",
+  "stats": {
+   "spend": 92.41,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_29-2_GOOGLE_video_TALKINGHEAD_AI_pzh_pzh_9x16_000417"
+   ],
+   "concepts": [
+    "PP_29"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "policy"
+ },
+ {
+  "text": "I love that people are searching how to stop spam calls for good — 1% search popularity",
+  "angle": "spam_calls",
+  "type": "fear_warning",
+  "source": "PersProtect PP_8 — $77, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H041",
+  "stats": {
+   "spend": 77.22,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_8-2_DATABROKER_video_TALKINGHEAD_pzh_pzh_9x16_000209"
+   ],
+   "concepts": [
+    "PP_8"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "I get 7+ spam calls a day. Here's how I stopped it.",
+  "angle": "spam_calls",
+  "type": "myth_bust",
+  "source": "PersProtect PP_047 — $75, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H042",
+  "stats": {
+   "spend": 75.2,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_047_v1"
+   ],
+   "concepts": [
+    "PP_047"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "If you’ve used the same email for 5+ years, it’s probably been leaked",
+  "angle": "spam_calls",
+  "type": "fear_warning",
+  "source": "PersProtect PP_3 — $66, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H043",
+  "stats": {
+   "spend": 65.92,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_3-4_SCAMCALL_video_TYPO_pzh_pzh_9x16_000111"
+   ],
+   "concepts": [
+    "PP_3"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "Disturbing truth about why spam follows you when you move",
+  "angle": "spam_calls",
+  "type": "myth_bust",
+  "source": "PersProtect PP_33 — $65, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H044",
+  "stats": {
+   "spend": 65.37,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_33-2_DATABROKER_video_OVERLAY_pzh_pzh_9x16_000429"
+   ],
+   "concepts": [
+    "PP_33"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "Not every spam call is random... Check what they already know.",
+  "angle": "spam_calls",
+  "type": "fear_warning",
+  "source": "PersProtect PP_2 — $65, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H045",
+  "stats": {
+   "spend": 65.31,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_2-13_spam_banner_TYPO_pzh_nano_1x1_000014"
+   ],
+   "concepts": [
+    "PP_2"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "Warning. If you’re getting 15+ spam calls a day, it’s not random",
+  "angle": "spam_calls",
+  "type": "fear_warning",
+  "source": "PersProtect PP_3 — $65, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H046",
+  "stats": {
+   "spend": 65.16,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_3-1_SCAMCALL_video_TYPO_pzh_pzh_9x16_000108"
+   ],
+   "concepts": [
+    "PP_3"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "Scam alert!",
+  "angle": "spam_calls",
+  "type": "fear_warning",
+  "source": "PersProtect PP_21 — $59, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H047",
+  "stats": {
+   "spend": 59.32,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_21-24_SCAM_banner_TYPO_pzh_pzh_1x1_000364"
+   ],
+   "concepts": [
+    "PP_21"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "5 signs your number is being sold",
+  "angle": "spam_calls",
+  "type": "fear_warning",
+  "source": "PersProtect PP_21 — $56, 1 purchases, CPA $56 (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H048",
+  "stats": {
+   "spend": 55.57,
+   "purchases": 1,
+   "cpa": 55.57,
+   "subs_stripe": 0,
+   "files": [
+    "PP_21-37_SCAM_banner_TYPO_pzh_pzh_1x1_000377"
+   ],
+   "concepts": [
+    "PP_21"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "I GET 15 SPAM CALLS A DAY. MY DATA IS ON 500+ WEBSITES. I HAD NO IDEA.",
+  "angle": "spam_calls",
+  "type": "fear_warning",
+  "source": "PersProtect PP_2 — $55, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "brand or forbidden claim in the hook; never use",
+  "id": "H049",
+  "stats": {
+   "spend": 55.46,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_2-11_spam_banner_TYPO_pzh_nano_1x1_000012"
+   ],
+   "concepts": [
+    "PP_2"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "policy"
+ },
+ {
+  "text": "I found my mom's info for sale online",
+  "angle": "spam_calls",
+  "type": "already_happened",
+  "source": "PersProtect PP_31 — $54, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H050",
+  "stats": {
+   "spend": 53.82,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_31-2_DATABROKER_video_TALKINGHEAD_AI_pzh_pzh_9x16_000423"
+   ],
+   "concepts": [
+    "PP_31"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "I love that people are searching how to remove their data from the internet — 83% search popularity, I got you",
+  "angle": "spam_calls",
+  "type": "fear_warning",
+  "source": "PersProtect PP_8 — $52, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H051",
+  "stats": {
+   "spend": 52.03,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_8-3_DATABROKER_video_TALKINGHEAD_pzh_pzh_9x16_000210"
+   ],
+   "concepts": [
+    "PP_8"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "INCOMING CALL — Unknown Spam",
+  "angle": "spam_calls",
+  "type": "already_happened",
+  "source": "PersProtect PP_008 — $51, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H052",
+  "stats": {
+   "spend": 51.25,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_008_v3.mp4"
+   ],
+   "concepts": [
+    "PP_008"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "I blocked 200 numbers. Nothing changed.",
+  "angle": "spam_calls",
+  "type": "myth_bust",
+  "source": "PersProtect PP_31 — $48, 1 purchases, CPA $48 (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H053",
+  "stats": {
+   "spend": 48.2,
+   "purchases": 1,
+   "cpa": 48.2,
+   "subs_stripe": 0,
+   "files": [
+    "PP_31-1_DATABROKER_video_TALKINGHEAD_AI_pzh_pzh_9x16_000422"
+   ],
+   "concepts": [
+    "PP_31"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "No iPhone setting can fix what I just found about myself",
+  "angle": "spam_calls",
+  "type": "myth_bust",
+  "source": "PersProtect PP_11 — $41, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "brand or forbidden claim in the hook; never use",
+  "id": "H054",
+  "stats": {
+   "spend": 41.31,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_11-3_SCAM_video_INTERVIEW_pzh_pzh_9x16_000219"
+   ],
+   "concepts": [
+    "PP_11"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "policy"
+ },
+ {
+  "text": "I checked my data last week",
+  "angle": "spam_calls",
+  "type": "fear_warning",
+  "source": "PersProtect PP_32 — $31, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H055",
+  "stats": {
+   "spend": 31.19,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_32-2_DATABROKER_video_DIALOGUE_AI_pzh_pzh_9x16_000426"
+   ],
+   "concepts": [
+    "PP_32"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "You're not getting spam calls because you're unlucky. You're getting them because your number is the product.",
+  "angle": "spam_calls",
+  "type": "fear_warning",
+  "source": "PersProtect PP_5 — $28, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H056",
+  "stats": {
+   "spend": 27.76,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 1,
+   "files": [
+    "PP_5-27_SCAMCALL_banner_TYPO_pzh_pzh_1x1_000140"
+   ],
+   "concepts": [
+    "PP_5"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "PSA if you recently moved. Within weeks, data brokers list your new address on hundreds of websites",
+  "angle": "spam_calls",
+  "type": "fear_warning",
+  "source": "PersProtect PP_3 — $23, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H057",
+  "stats": {
+   "spend": 23.29,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_3-3_SCAMCALL_video_TYPO_pzh_pzh_9x16_000110"
+   ],
+   "concepts": [
+    "PP_3"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "How to stop spam calls for good",
+  "angle": "spam_calls",
+  "type": "curiosity_gap",
+  "source": "PersProtect PP_21 — $23, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H058",
+  "stats": {
+   "spend": 22.95,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_21-11_SCAM_banner_TYPO_pzh_pzh_1x1_000351"
+   ],
+   "concepts": [
+    "PP_21"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "How to get rid of scam calls",
+  "angle": "spam_calls",
+  "type": "curiosity_gap",
+  "source": "PersProtect PP_037, PP_38 — $20, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H059",
+  "stats": {
+   "spend": 20.25,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_037_v2.mp4",
+    "PP_38_v8.mp4"
+   ],
+   "concepts": [
+    "PP_037",
+    "PP_38"
+   ],
+   "period": {
+    "from": "2026-09-03",
+    "to": "2026-09-07"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "Your parents come off the scammers' lists and stay off.",
+  "angle": "spam_calls",
+  "type": "myth_bust",
+  "source": "PersProtect PP_047 — $11, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H060",
+  "stats": {
+   "spend": 11.08,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_047_v3"
+   ],
+   "concepts": [
+    "PP_047"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "I love that people are searching how to avoid ChatGPT detection — 77% search popularity, I got you",
+  "angle": "spam_calls",
+  "type": "fear_warning",
+  "source": "PersProtect PP_8 — $10, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "brand or forbidden claim in the hook; never use",
+  "id": "H061",
+  "stats": {
+   "spend": 9.6,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_8-1_DATABROKER_video_TALKINGHEAD_pzh_pzh_9x16_000208"
+   ],
+   "concepts": [
+    "PP_8"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "policy"
+ },
+ {
+  "text": "Stop scammers from calling you",
+  "angle": "spam_calls",
+  "type": "direct_command",
+  "source": "PersProtect PP_037, PP_38 — $9, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H062",
+  "stats": {
+   "spend": 9.45,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_037_v7.mp4",
+    "PP_38_v7.mp4"
+   ],
+   "concepts": [
+    "PP_037",
+    "PP_38"
+   ],
+   "period": {
+    "from": "2026-09-04",
+    "to": "2026-09-15"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "Controversial truth about why scammers know your name",
+  "angle": "spam_calls",
+  "type": "myth_bust",
+  "source": "PersProtect PP_33 — $6, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H063",
+  "stats": {
+   "spend": 5.99,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_33-3_DATABROKER_video_OVERLAY_pzh_pzh_9x16_000430"
+   ],
+   "concepts": [
+    "PP_33"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "The number your bank texts should not be for sale.",
+  "angle": "spam_calls",
+  "type": "myth_bust",
+  "source": "PersProtect PP_047 — $5, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H064",
+  "stats": {
+   "spend": 5.45,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_047_v4"
+   ],
+   "concepts": [
+    "PP_047"
+   ],
+   "period": {
+    "from": null,
+    "to": "2026-09-22"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "Keep your phone number away from spammers",
+  "angle": "spam_calls",
+  "type": "direct_command",
+  "source": "PersProtect PP_037, PP_38 — $1, 0 purchases, CPA n/a (21.09.2026)",
+  "signal": "low_data",
+  "use": false,
+  "note": "fewer than 3 purchases in the 21.09 window; not enough to rank",
+  "id": "H065",
+  "stats": {
+   "spend": 1.43,
+   "purchases": 0,
+   "cpa": null,
+   "subs_stripe": 0,
+   "files": [
+    "PP_037_v6.mp4",
+    "PP_38_v6.mp4"
+   ],
+   "concepts": [
+    "PP_037",
+    "PP_38"
+   ],
+   "period": {
+    "from": "2026-09-05",
+    "to": "2026-09-12"
+   },
+   "source": "outputs/hooks-spamcalls-2026-09-21/data.json (Meta ads, Stripe subs; snapshot 22.09.2026)"
+  },
+  "signal_manual": "low_data"
+ },
+ {
+  "text": "Eight calls before lunch. None were real.",
+  "angle": "spam_calls",
+  "type": "already_happened",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #1 Problem agitation",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P1]",
+  "id": "H066"
+ },
+ {
+  "text": "You blocked them. They called from a new number.",
+  "angle": "spam_calls",
+  "type": "already_happened",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #2 Problem agitation",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P1]",
+  "id": "H067"
+ },
+ {
+  "text": "Your phone rings. You're scared to answer.",
+  "angle": "spam_calls",
+  "type": "already_happened",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #3 Problem agitation",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P1]",
+  "id": "H068"
+ },
+ {
+  "text": "Fake 'Medicare' calls before breakfast again?",
+  "angle": "spam_calls",
+  "type": "already_happened",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": true,
+  "source": "dossier 2026-10-02 §12 #4 Problem agitation",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P1]",
+  "id": "H069",
+  "season": {
+   "from": "10-01",
+   "to": "12-07",
+   "why": "Medicare Open Enrollment Oct 15 - Dec 7 (FTC alert): fake 'Medicare' calls pick up; priority while in season"
+  }
+ },
+ {
+  "text": "Scared to miss the doctor. Scared to pick up.",
+  "angle": "spam_calls",
+  "type": "already_happened",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #5 Problem agitation",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P1]",
+  "id": "H070"
+ },
+ {
+  "text": "Ten calls a day isn't bad luck.",
+  "angle": "spam_calls",
+  "type": "already_happened",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #6 Problem agitation",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P1]",
+  "id": "H071"
+ },
+ {
+  "text": "Every unknown number could be the real scam.",
+  "angle": "scammers",
+  "type": "already_happened",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P2"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #7 Problem agitation",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P2]",
+  "id": "H072"
+ },
+ {
+  "text": "Same pitch. New number. Every single day.",
+  "angle": "spam_calls",
+  "type": "already_happened",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #8 Problem agitation",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P1]",
+  "id": "H073"
+ },
+ {
+  "text": "Your address may be one search away.",
+  "angle": "data_brokers",
+  "type": "already_happened",
+  "awareness": [
+   "UA"
+  ],
+  "personas": [
+   "P3"
+  ],
+  "exposure_rule": true,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #9 Problem agitation",
+  "signal": "dossier",
+  "use": true,
+  "note": "[UA][P3] *(exposure rule)*",
+  "id": "H074"
+ },
+ {
+  "text": "I used to answer every call. Not anymore.",
+  "angle": "spam_calls",
+  "type": "story",
+  "awareness": [
+   "UA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #10 Confession / \"I used to…\"",
+  "signal": "dossier",
+  "use": true,
+  "note": "[UA][P1]",
+  "id": "H075"
+ },
+ {
+  "text": "I blocked hundreds of numbers. Nothing changed.",
+  "angle": "spam_calls",
+  "type": "story",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #11 Confession / \"I used to…\"",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P1] *Tested:* close to PP_31 \"3 years blocking spam calls like an idiot\" ($1,401 / 16 / $88)",
+  "id": "H076"
+ },
+ {
+  "text": "I almost paid a fake toll text.",
+  "angle": "fake_sites",
+  "type": "story",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P2"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #12 Confession / \"I used to…\"",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P2]",
+  "id": "H077"
+ },
+ {
+  "text": "I felt stupid. Then I learned how they found me.",
+  "angle": "scammers",
+  "type": "story",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P2"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #13 Confession / \"I used to…\"",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P2]",
+  "id": "H078"
+ },
+ {
+  "text": "I didn't know my address was online.",
+  "angle": "data_brokers",
+  "type": "story",
+  "awareness": [
+   "UA"
+  ],
+  "personas": [
+   "P3"
+  ],
+  "exposure_rule": true,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #14 Confession / \"I used to…\"",
+  "signal": "dossier",
+  "use": true,
+  "note": "[UA][P3] *(exposure rule)*",
+  "id": "H079"
+ },
+ {
+  "text": "I kept my number 25 years. So did the lists.",
+  "angle": "data_brokers",
+  "type": "story",
+  "awareness": [
+   "UA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #15 Confession / \"I used to…\"",
+  "signal": "dossier",
+  "use": true,
+  "note": "[UA][P1]",
+  "id": "H080"
+ },
+ {
+  "text": "Stop blocking spam calls. Do this first.",
+  "angle": "spam_calls",
+  "type": "myth_bust",
+  "awareness": [
+   "SA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #16 Contrarian / myth-busting",
+  "signal": "dossier",
+  "use": true,
+  "note": "[SA][P1] *Tested:* PP_055 \"Stop blocking spam calls. Read this first.\" ($259 / 3 / $86)",
+  "id": "H081"
+ },
+ {
+  "text": "Blocking hides one caller. Not your number.",
+  "angle": "spam_calls",
+  "type": "myth_bust",
+  "awareness": [
+   "SA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #17 Contrarian / myth-busting",
+  "signal": "dossier",
+  "use": true,
+  "note": "[SA][P1]",
+  "id": "H082"
+ },
+ {
+  "text": "Do Not Call can't stop scammers. Here's why.",
+  "angle": "scammers",
+  "type": "myth_bust",
+  "awareness": [
+   "SA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #18 Contrarian / myth-busting",
+  "signal": "dossier",
+  "use": true,
+  "note": "[SA][P1]",
+  "id": "H083"
+ },
+ {
+  "text": "Changing your number isn't the fix.",
+  "angle": "spam_calls",
+  "type": "myth_bust",
+  "awareness": [
+   "SA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #19 Contrarian / myth-busting",
+  "signal": "dossier",
+  "use": true,
+  "note": "[SA][P1]",
+  "id": "H084"
+ },
+ {
+  "text": "Ignoring unknown calls isn't protection.",
+  "angle": "spam_calls",
+  "type": "myth_bust",
+  "awareness": [
+   "SA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #20 Contrarian / myth-busting",
+  "signal": "dossier",
+  "use": true,
+  "note": "[SA][P1]",
+  "id": "H085"
+ },
+ {
+  "text": "Nobody can delete you once. Here's what works.",
+  "angle": "spam_calls",
+  "type": "myth_bust",
+  "awareness": [
+   "SA"
+  ],
+  "personas": [
+   "P3"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #21 Contrarian / myth-busting",
+  "signal": "dossier",
+  "use": true,
+  "note": "[SA][P3]",
+  "id": "H086"
+ },
+ {
+  "text": "How did that caller know your name?",
+  "angle": "spam_calls",
+  "type": "question",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P2"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #22 Question",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P2] *Tested:* PP_30 ($614 / 3 / $205) and PP_031 ($199 / 0) — retest only inside a story/advertorial (A16)",
+  "id": "H087"
+ },
+ {
+  "text": "Had the same phone number for 10+ years?",
+  "angle": "spam_calls",
+  "type": "question",
+  "awareness": [
+   "UA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #23 Question",
+  "signal": "dossier",
+  "use": true,
+  "note": "[UA][P1]",
+  "id": "H088"
+ },
+ {
+  "text": "Why are fake 'Medicare' calls back this month?",
+  "angle": "spam_calls",
+  "type": "question",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": true,
+  "source": "dossier 2026-10-02 §12 #24 Question",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P1]",
+  "id": "H089",
+  "season": {
+   "from": "10-01",
+   "to": "12-07",
+   "why": "Medicare Open Enrollment Oct 15 - Dec 7 (FTC alert): fake 'Medicare' calls pick up; priority while in season"
+  }
+ },
+ {
+  "text": "Where do scam callers get your number?",
+  "angle": "scammers",
+  "type": "question",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #25 Question",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA]",
+  "id": "H090"
+ },
+ {
+  "text": "Do you still pick up unknown numbers?",
+  "angle": "spam_calls",
+  "type": "question",
+  "awareness": [
+   "UA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #26 Question",
+  "signal": "dossier",
+  "use": true,
+  "note": "[UA][P1]",
+  "id": "H091"
+ },
+ {
+  "text": "How much can one search reveal about you?",
+  "angle": "data_brokers",
+  "type": "question",
+  "awareness": [
+   "UA"
+  ],
+  "personas": [
+   "P3"
+  ],
+  "exposure_rule": true,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #27 Question",
+  "signal": "dossier",
+  "use": true,
+  "note": "[UA][P3] *(exposure rule)*",
+  "id": "H092"
+ },
+ {
+  "text": "Spam calls are how scams find you.",
+  "angle": "spam_calls",
+  "type": "reframe",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #28 Bold statement",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA] | re-angled 02.10 (Codex review): the spam -> scam bridge belongs to spam_calls, the scam word rule would rewrite it",
+  "id": "H093"
+ },
+ {
+  "text": "Smart people get fooled. Usually their details were public.",
+  "angle": "scammers",
+  "type": "reframe",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P2"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #29 Bold statement",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P2]",
+  "id": "H094"
+ },
+ {
+  "text": "Being careful isn't enough anymore.",
+  "angle": "spam_calls",
+  "type": "reframe",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P2"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #30 Bold statement",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P2]",
+  "id": "H095"
+ },
+ {
+  "text": "Scammers shop for targets online.",
+  "angle": "scammers",
+  "type": "reframe",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #31 Bold statement",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA]",
+  "id": "H096"
+ },
+ {
+  "text": "Your address shouldn't be one search away.",
+  "angle": "data_brokers",
+  "type": "reframe",
+  "awareness": [
+   "UA"
+  ],
+  "personas": [
+   "P3"
+  ],
+  "exposure_rule": true,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #32 Bold statement",
+  "signal": "dossier",
+  "use": true,
+  "note": "[UA][P3] *(exposure rule)*",
+  "id": "H097"
+ },
+ {
+  "text": "Nearly everyone over 50 got a scam call last year.",
+  "angle": "scammers",
+  "type": "proof",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #33 Social proof / credibility",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA] | Contains a number outside the allowed list; proof required. | Source: AARP Research 2025 (95% of 50+ got a scam or illegal robocall in the past year); Pew 2025 (68% get scam calls at least weekly); FTC DNC FAQ; our rating and member count — confirmed by Max 02.10. | numbers are confirmed statistics (AARP / Max 02.10 / FTC / FBI IC3), attribute the source in the body",
+  "attribution": "AARP Research, 2025",
+  "id": "H098"
+ },
+ {
+  "text": "Two in three adults get scam calls every week.",
+  "angle": "scammers",
+  "type": "proof",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #34 Social proof / credibility",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA] | Source: AARP Research 2025 (95% of 50+ got a scam or illegal robocall in the past year); Pew 2025 (68% get scam calls at least weekly); FTC DNC FAQ; our rating and member count — confirmed by Max 02.10.",
+  "attribution": "Pew Research Center, 2025",
+  "id": "H099"
+ },
+ {
+  "text": "Even the FTC says Do Not Call won't stop them.",
+  "angle": "spam_calls",
+  "type": "proof",
+  "awareness": [
+   "SA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #35 Social proof / credibility",
+  "signal": "dossier",
+  "use": true,
+  "note": "[SA][P1] | Source: AARP Research 2025 (95% of 50+ got a scam or illegal robocall in the past year); Pew 2025 (68% get scam calls at least weekly); FTC DNC FAQ; our rating and member count — confirmed by Max 02.10.",
+  "id": "H100"
+ },
+ {
+  "text": "4.8 out of 5 from 2,140 reviews.",
+  "angle": "spam_calls",
+  "type": "proof",
+  "awareness": [
+   "PrA",
+   "MA"
+  ],
+  "personas": [],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #36 Social proof / credibility",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PrA] (Max 02.10) | Contains a number outside the allowed list; proof required. | Source: AARP Research 2025 (95% of 50+ got a scam or illegal robocall in the past year); Pew 2025 (68% get scam calls at least weekly); FTC DNC FAQ; our rating and member count — confirmed by Max 02.10. | numbers are confirmed statistics (AARP / Max 02.10 / FTC / FBI IC3), attribute the source in the body",
+  "attribution": "Reviews on persprotect.com",
+  "id": "H101"
+ },
+ {
+  "text": "100,000+ people protected. Here's why.",
+  "angle": "spam_calls",
+  "type": "proof",
+  "awareness": [
+   "SA"
+  ],
+  "personas": [],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #37 Social proof / credibility",
+  "signal": "dossier",
+  "use": true,
+  "note": "[SA] (Max 02.10) | Source: AARP Research 2025 (95% of 50+ got a scam or illegal robocall in the past year); Pew 2025 (68% get scam calls at least weekly); FTC DNC FAQ; our rating and member count — confirmed by Max 02.10.",
+  "attribution": "persprotect.com",
+  "id": "H102"
+ },
+ {
+  "text": "$2,210: the typical phone-scam loss over 60.",
+  "angle": "scammers",
+  "type": "data",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #38 Data / numbers / specificity",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA] (FTC, median) | Contains a number outside the allowed list; proof required. | Source: FTC Protecting Older Consumers (2024 data); FBI IC3 2025; YouMail 2025; Hiya 2026. Attribute the source in the body. | numbers are confirmed statistics (AARP / Max 02.10 / FTC / FBI IC3), attribute the source in the body",
+  "attribution": "FTC, 2024 data (median loss)",
+  "id": "H103"
+ },
+ {
+  "text": "Americans over 60 reported losing $7.7 billion.",
+  "angle": "spam_calls",
+  "type": "data",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #39 Data / numbers / specificity",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA] (FBI IC3 2025) ⚠️ Aura already uses this number | Contains a number outside the allowed list; proof required. | Source: FTC Protecting Older Consumers (2024 data); FBI IC3 2025; YouMail 2025; Hiya 2026. Attribute the source in the body. | numbers are confirmed statistics (AARP / Max 02.10 / FTC / FBI IC3), attribute the source in the body",
+  "attribution": "FBI IC3, 2025",
+  "id": "H104"
+ },
+ {
+  "text": "52.5 billion robocalls in one year.",
+  "angle": "spam_calls",
+  "type": "data",
+  "awareness": [
+   "UA"
+  ],
+  "personas": [],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #40 Data / numbers / specificity",
+  "signal": "dossier",
+  "use": true,
+  "note": "[UA] (YouMail 2025) | Source: FTC Protecting Older Consumers (2024 data); FBI IC3 2025; YouMail 2025; Hiya 2026. Attribute the source in the body.",
+  "attribution": "YouMail Robocall Index, 2025",
+  "id": "H105"
+ },
+ {
+  "text": "9.9 unwanted calls a week. Sound familiar?",
+  "angle": "spam_calls",
+  "type": "data",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #41 Data / numbers / specificity",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA] (Hiya 2026, vendor survey) | Source: FTC Protecting Older Consumers (2024 data); FBI IC3 2025; YouMail 2025; Hiya 2026. Attribute the source in the body.",
+  "attribution": "Hiya survey, 2026",
+  "id": "H106"
+ },
+ {
+  "text": "The costliest scams still start with a phone call.",
+  "angle": "scammers",
+  "type": "data",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P4"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #42 Data / numbers / specificity",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P4] (FTC: highest median loss for 60+; #1 contact method by losses for 80+) | Source: FTC Protecting Older Consumers (2024 data); FBI IC3 2025; YouMail 2025; Hiya 2026. Attribute the source in the body.",
+  "attribution": "FTC, 2024 data (phone fraud: highest median loss, 60+)",
+  "id": "H107"
+ },
+ {
+  "text": "Blocking: one number at a time. Removal: at the source.",
+  "angle": "spam_calls",
+  "type": "reframe",
+  "awareness": [
+   "SA"
+  ],
+  "personas": [],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #43 Before / After framing",
+  "signal": "dossier",
+  "use": true,
+  "note": "[SA]",
+  "id": "H108"
+ },
+ {
+  "text": "Before: you screened every call. After: you stopped bracing.",
+  "angle": "spam_calls",
+  "type": "reframe",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #44 Before / After framing",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P1] (a feeling, not a call-count promise)",
+  "id": "H109"
+ },
+ {
+  "text": "DIY: hours of forms. Us: we file them.",
+  "angle": "spam_calls",
+  "type": "reframe",
+  "awareness": [
+   "SA"
+  ],
+  "personas": [
+   "P3"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #45 Before / After framing",
+  "signal": "dossier",
+  "use": true,
+  "note": "[SA][P3]",
+  "id": "H110"
+ },
+ {
+  "text": "Then: listed for anyone. Now: removal requested.",
+  "angle": "data_brokers",
+  "type": "reframe",
+  "awareness": [
+   "SA"
+  ],
+  "personas": [
+   "P3"
+  ],
+  "exposure_rule": true,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #46 Before / After framing",
+  "signal": "dossier",
+  "use": true,
+  "note": "[SA][P3]",
+  "id": "H111"
+ },
+ {
+  "text": "Old way: hang up. New way: the source.",
+  "angle": "spam_calls",
+  "type": "reframe",
+  "awareness": [
+   "SA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #47 Before / After framing",
+  "signal": "dossier",
+  "use": true,
+  "note": "[SA][P1]",
+  "id": "H112"
+ },
+ {
+  "text": "Fake 'Medicare' calls pick up this season.",
+  "angle": "spam_calls",
+  "type": "fear_warning",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": true,
+  "source": "dossier 2026-10-02 §12 #48 Fear / warning",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P1]",
+  "id": "H113",
+  "season": {
+   "from": "10-01",
+   "to": "12-07",
+   "why": "Medicare Open Enrollment Oct 15 - Dec 7 (FTC alert): fake 'Medicare' calls pick up; priority while in season"
+  }
+ },
+ {
+  "text": "That 'bank fraud' call may know your address.",
+  "angle": "scammers",
+  "type": "fear_warning",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P2"
+  ],
+  "exposure_rule": true,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #49 Fear / warning",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P2]",
+  "id": "H114"
+ },
+ {
+  "text": "A real-sounding grandson. A fake emergency.",
+  "angle": "scammers",
+  "type": "fear_warning",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P4"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #50 Fear / warning",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P4]",
+  "id": "H115"
+ },
+ {
+  "text": "Your SSN may already be in an old breach.",
+  "angle": "leaks",
+  "type": "fear_warning",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P2"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #51 Fear / warning",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P2] (body: the free check shows which known breaches your *email* appears in — never promise an SSN check)",
+  "id": "H116"
+ },
+ {
+  "text": "The caller may already know your street.",
+  "angle": "spam_calls",
+  "type": "fear_warning",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P2"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #52 Fear / warning",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P2]",
+  "id": "H117"
+ },
+ {
+  "text": "For people who've kept one number for decades.",
+  "angle": "spam_calls",
+  "type": "identity",
+  "awareness": [
+   "UA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #53 Identity / status",
+  "signal": "dossier",
+  "use": true,
+  "note": "[UA][P1]",
+  "id": "H118"
+ },
+ {
+  "text": "Not tech-savvy? You don't need to be.",
+  "angle": "spam_calls",
+  "type": "identity",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #54 Identity / status",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P1]",
+  "id": "H119"
+ },
+ {
+  "text": "For anyone tired of screening their own phone.",
+  "angle": "spam_calls",
+  "type": "identity",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #55 Identity / status",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P1]",
+  "id": "H120"
+ },
+ {
+  "text": "For the one who protects everyone else.",
+  "angle": "spam_calls",
+  "type": "identity",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P4"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #56 Identity / status",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P4]",
+  "id": "H121"
+ },
+ {
+  "text": "For people who'd rather not be easy to find.",
+  "angle": "data_brokers",
+  "type": "identity",
+  "awareness": [
+   "SA"
+  ],
+  "personas": [
+   "P3"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #57 Identity / status",
+  "signal": "dossier",
+  "use": true,
+  "note": "[SA][P3]",
+  "id": "H122"
+ },
+ {
+  "text": "The real reason blocking alone never fixes it.",
+  "angle": "spam_calls",
+  "type": "curiosity_gap",
+  "awareness": [
+   "SA"
+  ],
+  "personas": [],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #58 New mechanism / \"here's why\"",
+  "signal": "dossier",
+  "use": true,
+  "note": "[SA]",
+  "id": "H123"
+ },
+ {
+  "text": "Why the calls come back after you block.",
+  "angle": "spam_calls",
+  "type": "curiosity_gap",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #59 New mechanism / \"here's why\"",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P1]",
+  "id": "H124"
+ },
+ {
+  "text": "Removal is a cycle, not a one-time fix.",
+  "angle": "spam_calls",
+  "type": "curiosity_gap",
+  "awareness": [
+   "SA"
+  ],
+  "personas": [
+   "P3"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #60 New mechanism / \"here's why\"",
+  "signal": "dossier",
+  "use": true,
+  "note": "[SA][P3]",
+  "id": "H125"
+ },
+ {
+  "text": "Why your number keeps landing on lists.",
+  "angle": "data_brokers",
+  "type": "curiosity_gap",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #61 New mechanism / \"here's why\"",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P1]",
+  "id": "H126"
+ },
+ {
+  "text": "See your results before you pay a cent.",
+  "angle": "spam_calls",
+  "type": "direct_command",
+  "awareness": [
+   "PrA",
+   "MA"
+  ],
+  "personas": [
+   "P3"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #62 Time-to-value / instant result",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PrA][P3]",
+  "id": "H127"
+ },
+ {
+  "text": "Free check today. No card needed.",
+  "angle": "spam_calls",
+  "type": "direct_command",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #63 Time-to-value / instant result",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA]",
+  "id": "H128"
+ },
+ {
+  "text": "We file the requests. You don't.",
+  "angle": "spam_calls",
+  "type": "direct_command",
+  "awareness": [
+   "PrA",
+   "MA"
+  ],
+  "personas": [],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #64 Time-to-value / instant result",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PrA]",
+  "id": "H129"
+ },
+ {
+  "text": "It's okay to let someone else handle the lists.",
+  "angle": "data_brokers",
+  "type": "permission",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #65 Permission / validation",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P1]",
+  "id": "H130"
+ },
+ {
+  "text": "If a scammer found you, it's not your fault.",
+  "angle": "scammers",
+  "type": "permission",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P2"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #66 Permission / validation",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P2]",
+  "id": "H131"
+ },
+ {
+  "text": "You're allowed to answer your phone in peace.",
+  "angle": "spam_calls",
+  "type": "permission",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #67 Permission / validation",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P1]",
+  "id": "H132"
+ },
+ {
+  "text": "It's okay to stop doing this alone.",
+  "angle": "spam_calls",
+  "type": "permission",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #68 Permission / validation",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P1]",
+  "id": "H133"
+ },
+ {
+  "text": "Don't block the next one by hand. Read this.",
+  "angle": "spam_calls",
+  "type": "direct_command",
+  "awareness": [
+   "SA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #69 Command / direct order",
+  "signal": "dossier",
+  "use": true,
+  "note": "[SA][P1]",
+  "id": "H134"
+ },
+ {
+  "text": "Don't change your number yet.",
+  "angle": "spam_calls",
+  "type": "direct_command",
+  "awareness": [
+   "SA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #70 Command / direct order",
+  "signal": "dossier",
+  "use": true,
+  "note": "[SA][P1]",
+  "id": "H135"
+ },
+ {
+  "text": "Take the free check before you block again.",
+  "angle": "spam_calls",
+  "type": "direct_command",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #71 Command / direct order",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA]",
+  "id": "H136"
+ },
+ {
+  "text": "Go to the source this time.",
+  "angle": "spam_calls",
+  "type": "direct_command",
+  "awareness": [
+   "SA"
+  ],
+  "personas": [],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #72 Command / direct order",
+  "signal": "dossier",
+  "use": true,
+  "note": "[SA]",
+  "id": "H137"
+ },
+ {
+  "text": "6:58 a.m. A fake 'Medicare' call again.",
+  "angle": "spam_calls",
+  "type": "story",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": true,
+  "source": "dossier 2026-10-02 §12 #73 Situational",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P1]",
+  "id": "H138",
+  "season": {
+   "from": "10-01",
+   "to": "12-07",
+   "why": "Medicare Open Enrollment Oct 15 - Dec 7 (FTC alert): fake 'Medicare' calls pick up; priority while in season"
+  }
+ },
+ {
+  "text": "Waiting for the doctor. Phone says 'Unknown.'",
+  "angle": "spam_calls",
+  "type": "story",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #74 Situational",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P1]",
+  "id": "H139"
+ },
+ {
+  "text": "Three calls during dinner. All 'Potential Spam.'",
+  "angle": "spam_calls",
+  "type": "story",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #75 Situational",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P1]",
+  "id": "H140"
+ },
+ {
+  "text": "Moved recently? Why do strangers know where?",
+  "angle": "spam_calls",
+  "type": "story",
+  "awareness": [
+   "UA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #76 Situational",
+  "signal": "dossier",
+  "use": true,
+  "note": "[UA][P1]",
+  "id": "H141"
+ },
+ {
+  "text": "Sunday morning. Your phone won't stop buzzing.",
+  "angle": "spam_calls",
+  "type": "story",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #77 Situational",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P1]",
+  "id": "H142"
+ },
+ {
+  "text": "The breach letter came. Now what?",
+  "angle": "leaks",
+  "type": "story",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P3"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #78 Situational",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P3]",
+  "id": "H143"
+ },
+ {
+  "text": "Family dinner. Phone rings. 'Unknown caller.'",
+  "angle": "spam_calls",
+  "type": "story",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "source": "dossier 2026-10-02 §12 #79 Situational",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P1]",
+  "id": "H144"
+ },
+ {
+  "text": "Mom mentioned another fake 'Medicare' call.",
+  "angle": "spam_calls",
+  "type": "story",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P4"
+  ],
+  "exposure_rule": false,
+  "medicare": true,
+  "source": "dossier 2026-10-02 §12 #80 Situational",
+  "signal": "dossier",
+  "use": true,
+  "note": "[PA][P4]",
+  "id": "H145",
+  "season": {
+   "from": "10-01",
+   "to": "12-07",
+   "why": "Medicare Open Enrollment Oct 15 - Dec 7 (FTC alert): fake 'Medicare' calls pick up; priority while in season"
+  }
+ },
+ {
+  "text": "An account in your name usually starts with details that were public.",
+  "angle": "identity_theft",
+  "type": "reframe",
+  "source": "DOSSIER 11/9 A8/A18",
+  "signal": "dossier",
+  "use": true,
+  "awareness": [
+   "UA"
+  ],
+  "personas": [
+   "P3"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "note": "authored 02.10.2026 from the dossier angle section for a thin angle x awareness cell; untested",
+  "id": "H146"
+ },
+ {
+  "text": "Thieves don't guess. They look you up first.",
+  "angle": "identity_theft",
+  "type": "myth_bust",
+  "source": "DOSSIER 11/9 A8",
+  "signal": "dossier",
+  "use": true,
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P2",
+   "P3"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "note": "authored 02.10.2026 from the dossier angle section for a thin angle x awareness cell; untested",
+  "id": "H147"
+ },
+ {
+  "text": "Monitoring tells you after the fact. Start earlier.",
+  "angle": "identity_theft",
+  "type": "myth_bust",
+  "source": "DOSSIER 11/9 A8/A12",
+  "signal": "dossier",
+  "use": true,
+  "awareness": [
+   "SA"
+  ],
+  "personas": [
+   "P3"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "note": "authored 02.10.2026 from the dossier angle section for a thin angle x awareness cell; untested",
+  "id": "H148"
+ },
+ {
+  "text": "Harder to find. Harder to fool.",
+  "angle": "identity_theft",
+  "type": "identity",
+  "source": "DOSSIER 11/9 9 positioning",
+  "signal": "dossier",
+  "use": true,
+  "awareness": [
+   "SA",
+   "PA"
+  ],
+  "personas": [
+   "P3",
+   "P2"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "note": "authored 02.10.2026 from the dossier angle section for a thin angle x awareness cell; untested",
+  "id": "H149"
+ },
+ {
+  "text": "See what's exposed for your email before you pay.",
+  "angle": "identity_theft",
+  "type": "direct_command",
+  "source": "DOSSIER 11/9 A13 / 9 solution 4",
+  "signal": "dossier",
+  "use": true,
+  "awareness": [
+   "PrA",
+   "MA"
+  ],
+  "personas": [
+   "P3"
+  ],
+  "exposure_rule": true,
+  "medicare": false,
+  "note": "authored 02.10.2026 from the dossier angle section for a thin angle x awareness cell; untested",
+  "id": "H150"
+ },
+ {
+  "text": "Old breaches don't expire. Old listings don't either.",
+  "angle": "leaks",
+  "type": "curiosity_gap",
+  "source": "DOSSIER 11/9 A17",
+  "signal": "dossier",
+  "use": true,
+  "awareness": [
+   "UA"
+  ],
+  "personas": [
+   "P2",
+   "P3"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "note": "authored 02.10.2026 from the dossier angle section for a thin angle x awareness cell; untested",
+  "id": "H151"
+ },
+ {
+  "text": "Which breaches had your email? One free check tells you.",
+  "angle": "leaks",
+  "type": "question",
+  "source": "DOSSIER 11/9 A13/A17",
+  "signal": "dossier",
+  "use": true,
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P3"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "note": "authored 02.10.2026 from the dossier angle section for a thin angle x awareness cell; untested",
+  "id": "H152"
+ },
+ {
+  "text": "A password change fixes one site. The listing is still up.",
+  "angle": "leaks",
+  "type": "myth_bust",
+  "source": "DOSSIER 11/9 A17",
+  "signal": "dossier",
+  "use": true,
+  "awareness": [
+   "SA"
+  ],
+  "personas": [
+   "P3"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "note": "authored 02.10.2026 from the dossier angle section for a thin angle x awareness cell; untested",
+  "id": "H153"
+ },
+ {
+  "text": "No scary fake numbers. Your real breach result, then you decide.",
+  "angle": "leaks",
+  "type": "reframe",
+  "source": "DOSSIER 11/9 A13",
+  "signal": "dossier",
+  "use": true,
+  "awareness": [
+   "PrA",
+   "MA"
+  ],
+  "personas": [
+   "P3"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "note": "authored 02.10.2026 from the dossier angle section for a thin angle x awareness cell; untested",
+  "id": "H154"
+ },
+ {
+  "text": "The text knew my name. Here's where it got it.",
+  "angle": "fake_sites",
+  "type": "story",
+  "source": "DOSSIER 11/9 A16 (story only)",
+  "signal": "dossier",
+  "use": true,
+  "awareness": [
+   "UA"
+  ],
+  "personas": [
+   "P2"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "note": "authored 02.10.2026 from the dossier angle section for a thin angle x awareness cell; untested",
+  "id": "H155"
+ },
+ {
+  "text": "A convincing text starts with details that were public.",
+  "angle": "fake_sites",
+  "type": "fear_warning",
+  "source": "DOSSIER 11/9 A16",
+  "signal": "dossier",
+  "use": true,
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P2"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "note": "authored 02.10.2026 from the dossier angle section for a thin angle x awareness cell; untested",
+  "id": "H156"
+ },
+ {
+  "text": "A blocker catches the number. Not the text, not the link.",
+  "angle": "fake_sites",
+  "type": "myth_bust",
+  "source": "DOSSIER 11/9 A20 / D3",
+  "signal": "dossier",
+  "use": true,
+  "awareness": [
+   "SA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "note": "authored 02.10.2026 from the dossier angle section for a thin angle x awareness cell; untested",
+  "id": "H157"
+ },
+ {
+  "text": "Let the app flag the scam texts. We go after the listings.",
+  "angle": "fake_sites",
+  "type": "direct_command",
+  "source": "DOSSIER 11/9 D3 (confirmed by Max 02.10)",
+  "signal": "dossier",
+  "use": true,
+  "awareness": [
+   "PrA",
+   "MA"
+  ],
+  "personas": [
+   "P2",
+   "P3"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "note": "authored 02.10.2026 from the dossier angle section for a thin angle x awareness cell; untested",
+  "id": "H158"
+ },
+ {
+  "text": "She knew his street. She'd never met him.",
+  "angle": "scammers",
+  "type": "story",
+  "source": "DOSSIER 11/9 A24",
+  "signal": "dossier",
+  "use": true,
+  "awareness": [
+   "UA"
+  ],
+  "personas": [
+   "P2"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "note": "authored 02.10.2026 from the dossier angle section for a thin angle x awareness cell; untested",
+  "id": "H159"
+ },
+ {
+  "text": "The 'grandson' knew the family. Here's what she did next.",
+  "angle": "scammers",
+  "type": "story",
+  "source": "DOSSIER 11/9 A23",
+  "signal": "dossier",
+  "use": true,
+  "awareness": [
+   "UA"
+  ],
+  "personas": [
+   "P2",
+   "P4"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "note": "authored 02.10.2026 from the dossier angle section for a thin angle x awareness cell; untested",
+  "id": "H160"
+ },
+ {
+  "text": "Scammers pick the people they can look up. Be the one they can't.",
+  "angle": "scammers",
+  "type": "direct_command",
+  "source": "DOSSIER 11/9 A8",
+  "signal": "dossier",
+  "use": true,
+  "awareness": [
+   "SA"
+  ],
+  "personas": [
+   "P2",
+   "P3"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "note": "authored 02.10.2026 from the dossier angle section for a thin angle x awareness cell; untested",
+  "id": "H161"
+ },
+ {
+  "text": "Take away what made the last call so convincing.",
+  "angle": "scammers",
+  "type": "reframe",
+  "source": "DOSSIER 11/9 A23",
+  "signal": "dossier",
+  "use": true,
+  "awareness": [
+   "SA",
+   "PrA",
+   "MA"
+  ],
+  "personas": [
+   "P2"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "note": "authored 02.10.2026 from the dossier angle section for a thin angle x awareness cell; untested",
+  "id": "H162"
+ },
+ {
+  "text": "Paid for a removal service and couldn't tell if it worked?",
+  "angle": "data_brokers",
+  "type": "question",
+  "source": "DOSSIER 11/9 A21",
+  "signal": "dossier",
+  "use": true,
+  "awareness": [
+   "PrA",
+   "MA"
+  ],
+  "personas": [
+   "P3"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "note": "authored 02.10.2026 from the dossier angle section for a thin angle x awareness cell; untested",
+  "id": "H163"
+ },
+ {
+  "text": "Opt-out forms, captchas, faxing your ID. Or a few questions, once.",
+  "angle": "data_brokers",
+  "type": "reframe",
+  "source": "DOSSIER 11/9 9 solution 2",
+  "signal": "dossier",
+  "use": true,
+  "awareness": [
+   "SA",
+   "PrA",
+   "MA"
+  ],
+  "personas": [
+   "P3"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "note": "authored 02.10.2026 from the dossier angle section for a thin angle x awareness cell; untested",
+  "id": "H164"
+ },
+ {
+  "text": "Listings come back. We look again every 30 days.",
+  "angle": "data_brokers",
+  "type": "myth_bust",
+  "source": "DOSSIER 11/9 9 solution 3 / A19",
+  "signal": "dossier",
+  "use": true,
+  "awareness": [
+   "SA",
+   "PrA",
+   "MA"
+  ],
+  "personas": [
+   "P3"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "note": "authored 02.10.2026 from the dossier angle section for a thin angle x awareness cell; untested",
+  "id": "H165"
+ },
+ {
+  "text": "Pick up the phone without bracing yourself.",
+  "angle": "spam_calls",
+  "type": "permission",
+  "source": "DOSSIER 11/9 9 benefit 1 / A6",
+  "signal": "dossier",
+  "use": true,
+  "awareness": [
+   "PA",
+   "PrA",
+   "MA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "note": "authored 02.10.2026 from the dossier angle section for a thin angle x awareness cell; untested",
+  "id": "H166"
+ },
+ {
+  "text": "Let someone else handle the paperwork for once.",
+  "angle": "spam_calls",
+  "type": "permission",
+  "source": "DOSSIER 11/9 9 benefit 3 / A7",
+  "signal": "dossier",
+  "use": true,
+  "awareness": [
+   "SA",
+   "PrA",
+   "MA"
+  ],
+  "personas": [
+   "P1",
+   "P2"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "note": "authored 02.10.2026 from the dossier angle section for a thin angle x awareness cell; untested",
+  "id": "H167"
+ },
+ {
+  "text": "30-day money-back. See your real result first.",
+  "angle": "spam_calls",
+  "type": "proof",
+  "source": "DOSSIER 11/9 9 risk reversal (live policy)",
+  "signal": "dossier",
+  "use": true,
+  "awareness": [
+   "PrA",
+   "MA"
+  ],
+  "personas": [
+   "P3"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "note": "authored 02.10.2026 from the dossier angle section for a thin angle x awareness cell; untested",
+  "attribution": "PersProtect refund policy",
+  "id": "H168"
+ },
+ {
+  "text": "Before my coffee, the first fake call.",
+  "angle": "spam_calls",
+  "type": "story",
+  "source": "DOSSIER 11/9 A22",
+  "signal": "dossier",
+  "use": true,
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "exposure_rule": false,
+  "medicare": false,
+  "note": "authored 02.10.2026 from the dossier angle section for a thin angle x awareness cell; untested",
+  "id": "H169"
+ },
+ {
+  "id": "H170",
+  "text": "5 Things Scam Callers Already Know About You",
+  "angle": "spam_calls",
+  "type": "curiosity_gap",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P1",
+   "P2"
+  ],
+  "signal": "dossier",
+  "use": true,
+  "source": "AI challenge lesson 3 · grid G01 · approved by Max 05.10.2026",
+  "allowed_formats": [
+   "info_grid"
+  ]
+ },
+ {
+  "id": "H171",
+  "text": "4 'Fixes' for Spam Calls That Don't Work",
+  "angle": "spam_calls",
+  "type": "myth_bust",
+  "awareness": [
+   "SA"
+  ],
+  "personas": [
+   "P1"
+  ],
+  "signal": "dossier",
+  "use": true,
+  "source": "AI challenge lesson 3 · grid G02 · approved by Max 05.10.2026",
+  "allowed_formats": [
+   "info_grid"
+  ]
+ },
+ {
+  "id": "H172",
+  "text": "Your information may have been exposed without you even knowing.",
+  "angle": "identity_theft",
+  "type": "fear_warning",
+  "awareness": [
+   "PA"
+  ],
+  "personas": [
+   "P3"
+  ],
+  "signal": "draft",
+  "use": true,
+  "allowed_formats": [
+   "character_text"
+  ],
+  "source": "Max exact approved EN-US copy 2026-10-06; DOSSIER §11 A17 possible exposure",
+  "note": "Modal possibility, not a known viewer breach. No claimed exposure result or testimonial.",
+  "casting_hook": true
+ },
+ {
+  "id": "H173",
+  "text": "Nobody tells you that a stranger knowing your name, your street and your family isn't normal. Most people call it spam and keep blocking numbers. But those details are sitting on sites that sell them, and the calls start there.",
+  "angle": "spam_calls",
+  "type": "curiosity_gap",
+  "source": "agent",
+  "status": "approved",
+  "signal": "draft",
+  "use": true,
+  "by": "agent",
+  "created_at": "2026-11-02T18:13:32+03:00",
+  "route": "wall_text",
+  "pattern": "D",
+  "soft_ending": null,
+  "answers": {
+   "product": {
+    "name": "PersProtect",
+    "type": "web_service",
+    "funnel": "spam-b",
+    "promise": "Ever ignored a call because you didn’t know the number?"
+   },
+   "persona": {
+    "id": "man_48",
+    "age": 55,
+    "gender": "man",
+    "situation": "at home with a phone"
+   },
+   "quiet_problem": "unfamiliar phone calls",
+   "realization": "a pause at the kitchen table",
+   "new_belief": "phone listings can be another way to reach someone",
+   "platform": "instagram",
+   "tone": "calm_reflective"
+  },
+  "product": {
+   "name": "PersProtect",
+   "type": "web_service",
+   "funnel": "spam-b",
+   "first_screen": {
+    "id": "q1",
+    "text": "Ever ignored a call because you didn’t know the number?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ]
+   },
+   "first_screen_sha256": "edf33f741aeae64db81848456cdf0c59021cc1bfc1adcc62373e49f1921dec3e",
+   "snapshot_sha256": "ff87a367063c5a4878b011067aacd11c2970b88295241af907d009d5c74984e7",
+   "captured_at": "2026-10-19T15:20:00+03:00",
+   "persona": {
+    "id": "man_48",
+    "age": 55,
+    "gender": "man",
+    "situation": "at home with a phone"
+   },
+   "quiet_problem": "unfamiliar phone calls",
+   "realization": "a pause at the kitchen table",
+   "new_belief": "phone listings can be another way to reach someone",
+   "angle": "spam_calls",
+   "dossier_persona_sha256": "76a2cfa35f448873bbd7eaa34c5cc8012e39be1de29754168860de37c0258df1"
+  },
+  "checks": {
+   "text_sha256": "e1a6810079a816ce8538e896c7b1d58a75ffbac9fc2afbdc6bef24dce0dd0d92",
+   "words": 40,
+   "reading_s": 13.333333333333334,
+   "emoji": [],
+   "pattern": "D",
+   "semantic_status": "requires_named_review",
+   "cta_mode": "none"
+  },
+  "binding_sha256": "9551bb3dcc6c7ac23acd535465294456f04b3f0c92994f907915a91d809170de",
+  "review": {
+   "saved": true,
+   "read_on": true,
+   "honest": true,
+   "by": "claude-reviewer",
+   "note": "Схема выдержана; нет выдуманного опыта и обещания результата; естественно читается как личная мысль; размер проверен рендером на телефоне.",
+   "at": "2026-11-02T18:13:32+03:00",
+   "binding_sha256": "9551bb3dcc6c7ac23acd535465294456f04b3f0c92994f907915a91d809170de",
+   "text_sha256": "e1a6810079a816ce8538e896c7b1d58a75ffbac9fc2afbdc6bef24dce0dd0d92"
+  },
+  "approval": {
+   "by": "max",
+   "evidence": "Max 02.11.2026 в опросе «Какие абзацы утвердить» выбрал вариант A",
+   "at": "2026-11-02T18:13:32+03:00",
+   "text_sha256": "e1a6810079a816ce8538e896c7b1d58a75ffbac9fc2afbdc6bef24dce0dd0d92",
+   "binding_sha256": "9551bb3dcc6c7ac23acd535465294456f04b3f0c92994f907915a91d809170de",
+   "review_sha256": "9e1108b0e3d3f2c2b0e29a10220463f88ab296bda256e5e66ba630a73571ba22"
+  }
+ },
+ {
+  "id": "H174",
+  "text": "If your phone rings all day and blocking numbers never helped, read this. The number that calls changes every time. The list it comes from doesn't. Your name and number are on sites that sell them, and those sites can be asked to remove them.",
+  "angle": "spam_calls",
+  "type": "curiosity_gap",
+  "source": "agent",
+  "status": "approved",
+  "signal": "draft",
+  "use": true,
+  "by": "agent",
+  "created_at": "2026-11-02T18:13:33+03:00",
+  "route": "wall_text",
+  "pattern": "C",
+  "soft_ending": null,
+  "answers": {
+   "product": {
+    "name": "PersProtect",
+    "type": "web_service",
+    "funnel": "spam-b",
+    "promise": "Ever ignored a call because you didn’t know the number?"
+   },
+   "persona": {
+    "id": "man_48",
+    "age": 55,
+    "gender": "man",
+    "situation": "at home with a phone"
+   },
+   "quiet_problem": "unfamiliar phone calls",
+   "realization": "a pause at the kitchen table",
+   "new_belief": "phone listings can be another way to reach someone",
+   "platform": "instagram",
+   "tone": "calm_reflective"
+  },
+  "product": {
+   "name": "PersProtect",
+   "type": "web_service",
+   "funnel": "spam-b",
+   "first_screen": {
+    "id": "q1",
+    "text": "Ever ignored a call because you didn’t know the number?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ]
+   },
+   "first_screen_sha256": "edf33f741aeae64db81848456cdf0c59021cc1bfc1adcc62373e49f1921dec3e",
+   "snapshot_sha256": "ff87a367063c5a4878b011067aacd11c2970b88295241af907d009d5c74984e7",
+   "captured_at": "2026-10-19T15:20:00+03:00",
+   "persona": {
+    "id": "man_48",
+    "age": 55,
+    "gender": "man",
+    "situation": "at home with a phone"
+   },
+   "quiet_problem": "unfamiliar phone calls",
+   "realization": "a pause at the kitchen table",
+   "new_belief": "phone listings can be another way to reach someone",
+   "angle": "spam_calls",
+   "dossier_persona_sha256": "76a2cfa35f448873bbd7eaa34c5cc8012e39be1de29754168860de37c0258df1"
+  },
+  "checks": {
+   "text_sha256": "cc506a852af53f72e213531f2e2e223d05503a45b4807118b8cfd9fd36b40a61",
+   "words": 45,
+   "reading_s": 15.0,
+   "emoji": [],
+   "pattern": "C",
+   "semantic_status": "requires_named_review",
+   "cta_mode": "none"
+  },
+  "binding_sha256": "373133bfbfc5496e82914be53a31fc7f1c06823c4f5fb362d71d35a954689148",
+  "review": {
+   "saved": true,
+   "read_on": true,
+   "honest": true,
+   "by": "claude-reviewer",
+   "note": "Схема выдержана; нет выдуманного опыта и обещания результата; естественно читается как личная мысль; размер проверен рендером на телефоне.",
+   "at": "2026-11-02T18:13:33+03:00",
+   "binding_sha256": "373133bfbfc5496e82914be53a31fc7f1c06823c4f5fb362d71d35a954689148",
+   "text_sha256": "cc506a852af53f72e213531f2e2e223d05503a45b4807118b8cfd9fd36b40a61"
+  },
+  "approval": {
+   "by": "max",
+   "evidence": "Max 02.11.2026 в опросе «Какие абзацы утвердить» выбрал вариант B",
+   "at": "2026-11-02T18:13:33+03:00",
+   "text_sha256": "cc506a852af53f72e213531f2e2e223d05503a45b4807118b8cfd9fd36b40a61",
+   "binding_sha256": "373133bfbfc5496e82914be53a31fc7f1c06823c4f5fb362d71d35a954689148",
+   "review_sha256": "09193f9f9a5354dee294ff6ed10f0e75a59e931b6a5b99e0f6c209e37937e4c2"
+  }
+ },
+ {
+  "id": "H175",
+  "text": "Nobody tells you your old address is still for sale. Your name, your phone, the street you left years ago, your relatives, all on one page anyone can open. Those sites usually accept removal requests. Most people never hear that.",
+  "angle": "data_brokers",
+  "type": "curiosity_gap",
+  "source": "agent",
+  "status": "approved",
+  "signal": "draft",
+  "use": true,
+  "by": "agent",
+  "created_at": "2026-11-02T18:14:34+03:00",
+  "route": "wall_text",
+  "pattern": "D",
+  "soft_ending": null,
+  "answers": {
+   "product": {
+    "name": "PersProtect",
+    "type": "web_service",
+    "funnel": "data-a",
+    "promise": "What brings you here today?"
+   },
+   "persona": {
+    "id": "man_48",
+    "age": 50,
+    "gender": "man",
+    "situation": "at home with a phone"
+   },
+   "quiet_problem": "an old address on people search listing sites",
+   "realization": "finding an old address on a search page",
+   "new_belief": "those sites usually accept removal requests",
+   "platform": "instagram",
+   "tone": "calm_reflective"
+  },
+  "product": {
+   "name": "PersProtect",
+   "type": "web_service",
+   "funnel": "data-a",
+   "first_screen": {
+    "id": "q1",
+    "text": "What brings you here today?",
+    "options": [
+     "I found myself on a people-search site",
+     "I want my address & phone off the internet",
+     "Someone looked me up",
+     "Just checking how exposed I am"
+    ]
+   },
+   "first_screen_sha256": "4d0aa79e12a2d327c469c1423595cbb3f5b2521af72d316eabee02eb6974c390",
+   "snapshot_sha256": "ff87a367063c5a4878b011067aacd11c2970b88295241af907d009d5c74984e7",
+   "captured_at": "2026-10-19T15:20:00+03:00",
+   "persona": {
+    "id": "man_48",
+    "age": 50,
+    "gender": "man",
+    "situation": "at home with a phone"
+   },
+   "quiet_problem": "an old address on people search listing sites",
+   "realization": "finding an old address on a search page",
+   "new_belief": "those sites usually accept removal requests",
+   "angle": "data_brokers",
+   "dossier_persona_sha256": "76a2cfa35f448873bbd7eaa34c5cc8012e39be1de29754168860de37c0258df1"
+  },
+  "checks": {
+   "text_sha256": "4c8398923ba1d169de87558c047bc61dbf5b1e27de0e89b56b3697930718f220",
+   "words": 40,
+   "reading_s": 13.333333333333334,
+   "emoji": [],
+   "pattern": "D",
+   "semantic_status": "requires_named_review",
+   "cta_mode": "none"
+  },
+  "binding_sha256": "ffc6a077476e5cfb7da1cbe51cdaecd7da19c9bf62ed66b4a282bdedeae6b4a4",
+  "review": {
+   "saved": true,
+   "read_on": true,
+   "honest": true,
+   "by": "claude-reviewer",
+   "note": "Схема выдержана; нет выдуманного опыта и обещания результата; естественно читается как личная мысль; размер проверен рендером на телефоне.",
+   "at": "2026-11-02T18:14:34+03:00",
+   "binding_sha256": "ffc6a077476e5cfb7da1cbe51cdaecd7da19c9bf62ed66b4a282bdedeae6b4a4",
+   "text_sha256": "4c8398923ba1d169de87558c047bc61dbf5b1e27de0e89b56b3697930718f220"
+  },
+  "approval": {
+   "by": "max",
+   "evidence": "Max 02.11.2026 в опросе «Какие абзацы утвердить» выбрал вариант C",
+   "at": "2026-11-02T18:14:34+03:00",
+   "text_sha256": "4c8398923ba1d169de87558c047bc61dbf5b1e27de0e89b56b3697930718f220",
+   "binding_sha256": "ffc6a077476e5cfb7da1cbe51cdaecd7da19c9bf62ed66b4a282bdedeae6b4a4",
+   "review_sha256": "1832572fec1b32c0bfb530f2a7a9d92a80401dcdca7d9e8f4c3cc923e117da17"
+  }
+ },
+ {
+  "id": "H176",
+  "text": "If a scam call ever knew your name and your street, this is for you. It wasn't luck and you didn't slip up. Those details are sold by sites that list them, which is why a stranger can sound so sure of you.",
+  "angle": "scammers",
+  "type": "curiosity_gap",
+  "source": "agent",
+  "status": "approved",
+  "signal": "draft",
+  "use": true,
+  "by": "agent",
+  "created_at": "2026-11-02T18:14:35+03:00",
+  "route": "wall_text",
+  "pattern": "C",
+  "soft_ending": null,
+  "answers": {
+   "product": {
+    "name": "PersProtect",
+    "type": "web_service",
+    "funnel": "scam-a",
+    "promise": "What brings you here today?"
+   },
+   "persona": {
+    "id": "grandma_74",
+    "age": 72,
+    "gender": "woman",
+    "situation": "at home with a phone"
+   },
+   "quiet_problem": "scam calls that already know personal details",
+   "realization": "a caller who knew the street name",
+   "new_belief": "those details are sold by sites that list them",
+   "platform": "instagram",
+   "tone": "calm_reflective"
+  },
+  "product": {
+   "name": "PersProtect",
+   "type": "web_service",
+   "funnel": "scam-a",
+   "first_screen": {
+    "id": "q1",
+    "text": "What brings you here today?",
+    "options": [
+     "I lost money to a scam",
+     "Someone close to me was scammed",
+     "I almost fell for one",
+     "I want protection before it happens"
+    ]
+   },
+   "first_screen_sha256": "c9843269abe5ca5c06c014ddb4d884f14305a80007b09c6e111d90543bd629a0",
+   "snapshot_sha256": "ff87a367063c5a4878b011067aacd11c2970b88295241af907d009d5c74984e7",
+   "captured_at": "2026-10-19T15:20:00+03:00",
+   "persona": {
+    "id": "grandma_74",
+    "age": 72,
+    "gender": "woman",
+    "situation": "at home with a phone"
+   },
+   "quiet_problem": "scam calls that already know personal details",
+   "realization": "a caller who knew the street name",
+   "new_belief": "those details are sold by sites that list them",
+   "angle": "scammers",
+   "dossier_persona_sha256": "58a39f2ef34d021ea24a1a040576a1f64ce39ba91f61e3772ac33263cc8cc08f"
+  },
+  "checks": {
+   "text_sha256": "bfd378608c023991e8bcfc8a4f1e8d4c454cd307ca6f21ce2a9e2e731362b5f4",
+   "words": 43,
+   "reading_s": 14.333333333333334,
+   "emoji": [],
+   "pattern": "C",
+   "semantic_status": "requires_named_review",
+   "cta_mode": "none"
+  },
+  "binding_sha256": "37bf1ccce3bface1aca154e5d7eb64b505153ff5dc50e075e7292b74e68c0cc5",
+  "review": {
+   "saved": true,
+   "read_on": true,
+   "honest": true,
+   "by": "claude-reviewer",
+   "note": "Схема выдержана; нет выдуманного опыта и обещания результата; естественно читается как личная мысль; размер проверен рендером на телефоне.",
+   "at": "2026-11-02T18:14:35+03:00",
+   "binding_sha256": "37bf1ccce3bface1aca154e5d7eb64b505153ff5dc50e075e7292b74e68c0cc5",
+   "text_sha256": "bfd378608c023991e8bcfc8a4f1e8d4c454cd307ca6f21ce2a9e2e731362b5f4"
+  },
+  "approval": {
+   "by": "max",
+   "evidence": "Max 02.11.2026 в опросе «Какие абзацы утвердить» выбрал вариант D",
+   "at": "2026-11-02T18:14:35+03:00",
+   "text_sha256": "bfd378608c023991e8bcfc8a4f1e8d4c454cd307ca6f21ce2a9e2e731362b5f4",
+   "binding_sha256": "37bf1ccce3bface1aca154e5d7eb64b505153ff5dc50e075e7292b74e68c0cc5",
+   "review_sha256": "cf05f1297b4489d1387990b4241a97cb52a1218959732c1c256e9f7dfd900bcd"
+  }
+ }
+]

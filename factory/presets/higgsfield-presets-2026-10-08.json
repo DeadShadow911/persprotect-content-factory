@@ -1,0 +1,218 @@
+{
+  "captured_at": "2026-10-08",
+  "source": "Higgsfield get_presets",
+  "source_file": "HIGGSFIELD-FACTS-2026-10-08.json",
+  "items": [
+    {
+      "id": "51ce6a8b-3921-466b-b6d5-25816720af11",
+      "name": "Canvas",
+      "description": "Hand-drawn canvas-style artwork",
+      "type": "mixed_media",
+      "route": "execute_preset"
+    },
+    {
+      "id": "ea4f53a8-a265-44ed-8f25-b7ce86da16b9",
+      "name": "Marble",
+      "description": "Sculpted marble visual style",
+      "type": "mixed_media",
+      "route": "execute_preset"
+    },
+    {
+      "id": "35b52620-f7b6-400a-9664-3f93838fe01f",
+      "name": "Origami",
+      "description": "Crisp origami-style geometry",
+      "type": "mixed_media",
+      "route": "execute_preset"
+    },
+    {
+      "id": "928dd98a-20e4-42f8-8772-0cb5c9a758f9",
+      "name": "Two color",
+      "description": "High-contrast two-tone style",
+      "type": "mixed_media",
+      "route": "execute_preset"
+    },
+    {
+      "id": "f9f7c94c-beca-4799-8276-238e54390a9d",
+      "name": "Vintage",
+      "description": "Hand-inked illustrated style",
+      "type": "mixed_media",
+      "route": "execute_preset"
+    },
+    {
+      "id": "f6566fe4-418b-46bc-9d13-bd4b19de0ff6",
+      "name": "Comic",
+      "description": "Graphic illustrated comic look",
+      "type": "mixed_media",
+      "route": "execute_preset"
+    },
+    {
+      "id": "d5702ff7-e146-4369-bc84-8816929446ff",
+      "name": "Cold vision",
+      "description": "Cold neon shadow lighting",
+      "type": "mixed_media",
+      "route": "execute_preset"
+    },
+    {
+      "id": "f1f09357-8db4-4932-b598-4b62e962a716",
+      "name": "Particles",
+      "description": "Luminous particles in motion",
+      "type": "mixed_media",
+      "route": "execute_preset"
+    },
+    {
+      "id": "3a4261c7-da21-4879-b4c1-f2516c5cd9be",
+      "name": "Palette",
+      "description": "Hand-painted color composition",
+      "type": "mixed_media",
+      "route": "execute_preset"
+    },
+    {
+      "id": "f41020a7-8f3d-46fa-9ef7-cd966037121d",
+      "name": "Fragments",
+      "description": "Layered abstract visual fragments",
+      "type": "mixed_media",
+      "route": "execute_preset"
+    },
+    {
+      "id": "16ac0b13-2e62-4764-9469-56ff287b6a08",
+      "name": "LSD",
+      "description": "Hallucinogenic color waves",
+      "type": "mixed_media",
+      "route": "execute_preset"
+    },
+    {
+      "id": "aa5d78cc-00bf-466d-bb91-aff6ea79495c",
+      "name": "Ink Riot",
+      "description": "Stacked mixed-media composition",
+      "type": "mixed_media",
+      "route": "execute_preset"
+    },
+    {
+      "id": "91506e72-9b2f-474d-ada5-e1b144699b86",
+      "name": "Tracking",
+      "description": "Dynamic object tracking lines",
+      "type": "mixed_media",
+      "route": "execute_preset"
+    },
+    {
+      "id": "507b31bc-1eed-4651-880a-3fbafbb1e21e",
+      "name": "Windows",
+      "description": "Overlapping digital interface windows",
+      "type": "mixed_media",
+      "route": "execute_preset"
+    },
+    {
+      "id": "46406130-acc3-43f0-b6fe-554a22cad279",
+      "name": "Monospace Callouts",
+      "description": null,
+      "type": "hypermotion",
+      "route": "execute_preset"
+    },
+    {
+      "id": "000b690e-7f6d-4a7c-9196-a90f15494bb6",
+      "name": "Pixel Block Yard",
+      "description": null,
+      "type": "mixed_media",
+      "route": "execute_preset"
+    },
+    {
+      "id": "3a97fb7e-b95b-45f7-b19b-73cdabeaf0b9",
+      "name": "Pastel Shape Choreography",
+      "description": null,
+      "type": "2d_motion",
+      "route": "execute_preset"
+    },
+    {
+      "id": "0b6c3265-7a2f-45e1-9441-9f34cd4fde7a",
+      "name": "Echo Wave",
+      "description": null,
+      "type": "saas_motion",
+      "route": "execute_preset"
+    },
+    {
+      "id": "5e72e301-8f7a-4cc8-b0ae-2b8e888746ca",
+      "name": "Wheatpaste Wall",
+      "description": null,
+      "type": "hypermotion",
+      "route": "execute_preset"
+    },
+    {
+      "id": "08bde556-61d1-4199-8414-3f11b5555c7d",
+      "name": "90s Bedroom CRT",
+      "description": null,
+      "type": "mixed_media",
+      "route": "execute_preset"
+    },
+    {
+      "id": "0dfc3c62-6d64-4a1e-ae81-2030aaebbe2e",
+      "name": "Ink & Ribbon",
+      "description": null,
+      "type": "saas_motion",
+      "route": "execute_preset"
+    },
+    {
+      "id": "08ffd50b-71c9-48a9-b337-0c7a0b1e9c27",
+      "name": "Halftone Street Collage",
+      "description": null,
+      "type": "mixed_media",
+      "route": "execute_preset"
+    },
+    {
+      "id": "578ec3f7-5615-4031-8a55-ecec100df726",
+      "name": "Storybook Page Turns",
+      "description": null,
+      "type": "2d_motion",
+      "route": "execute_preset"
+    },
+    {
+      "id": "18b44914-90bc-4aba-9889-d81a05e7f127",
+      "name": "Acid Graphic",
+      "description": null,
+      "type": "saas_motion",
+      "route": "execute_preset"
+    },
+    {
+      "id": "b40ec057-0629-4a1c-b70f-e9ced68bc77e",
+      "name": "Slow ambient",
+      "description": null,
+      "type": "hypermotion",
+      "route": "execute_preset"
+    },
+    {
+      "id": "4ae14b54-413f-46ad-8035-bbac487d666e",
+      "name": "DVD Collage",
+      "description": null,
+      "type": "mixed_media",
+      "route": "execute_preset"
+    },
+    {
+      "id": "964905dd-99a5-4293-94df-686fcce991ff",
+      "name": "Sticker Bomb To Minimal",
+      "description": null,
+      "type": "2d_motion",
+      "route": "execute_preset"
+    },
+    {
+      "id": "252691a1-5da0-4503-a4c4-d8abd4da9e09",
+      "name": "Simple",
+      "description": null,
+      "type": "saas_motion",
+      "route": "execute_preset"
+    },
+    {
+      "id": "7ec41a14-fed8-4ac5-863b-e141be0225ea",
+      "name": "Falling Type Mosaic",
+      "description": null,
+      "type": "2d_motion",
+      "route": "execute_preset"
+    },
+    {
+      "id": "27a92d7c-6e5f-4164-8988-03c8d4760488",
+      "name": "Shutter Bands",
+      "description": null,
+      "type": "saas_motion",
+      "route": "execute_preset"
+    }
+  ],
+  "execution_schema": "not captured; cannot infer CLI flags or compatible generation model"
+}

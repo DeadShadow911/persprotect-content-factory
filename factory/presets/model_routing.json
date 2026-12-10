@@ -1,0 +1,75 @@
+{
+  "default": "chatgpt_imagegen",
+  "default_credits": 0,
+  "routes": {
+    "text_heavy": {
+      "model": "gpt_image_2",
+      "reason_ru": "Много текста: GPT Image 2 по уроку 1",
+      "est_credits": 6.5,
+      "price_source": "presets/models.json dated planning hint",
+      "provider": "higgsfield"
+    },
+    "prompt_adherence": {
+      "model": "nano_banana_pro",
+      "reason_ru": "Следование деталям промпта",
+      "est_credits": 2,
+      "price_source": "presets/models.json dated planning hint",
+      "provider": "higgsfield"
+    },
+    "prompt_test": {
+      "model": "nano_banana_2_lite",
+      "reason_ru": "Недорогой тест промпта; сначала котировка",
+      "est_credits": null,
+      "price_source": "quote required before consent",
+      "provider": "higgsfield"
+    },
+    "alternative_render": {
+      "model": "seedream_v5_pro",
+      "reason_ru": "Альтернативный рендер: урок предлагает Seedream при ограничениях другого движка; правила сервиса сохраняются",
+      "est_credits": null,
+      "price_source": "quote required before consent",
+      "provider": "higgsfield"
+    },
+    "native": {
+      "model": "soul_2",
+      "reason_ru": "Нативность и цифровые дефекты",
+      "est_credits": null,
+      "price_source": "quote required before consent",
+      "provider": "higgsfield"
+    },
+    "illustration": {
+      "model": "recraft_v4_1",
+      "reason_ru": "Иллюстрация между Midjourney и Seedream",
+      "est_credits": null,
+      "price_source": "quote required before consent",
+      "provider": "higgsfield"
+    },
+    "angles": {
+      "model": "3d_jutsu_angles",
+      "reason_ru": "Ракурс и поза",
+      "est_credits": null,
+      "price_source": "quote required before consent",
+      "provider": "higgsfield"
+    },
+    "edit": {
+      "model": "flux_kontext",
+      "reason_ru": "Локальная правка готовой картинки",
+      "est_credits": null,
+      "price_source": "quote required before consent",
+      "provider": "higgsfield"
+    },
+    "text_on_surface": {
+      "model": "nano_banana_pro",
+      "alternative": "gpt_image_2",
+      "reason_ru": "Урок 5: текст на поверхности — Nanobanana 2 или GPT-Image-2; по умолчанию завода — ChatGPT по подписке (решение Max 05.10)",
+      "est_credits": 2,
+      "price_source": "presets/models.json dated planning hint",
+      "provider": "higgsfield"
+    }
+  },
+  "unavailable": {
+    "Midjourney": "recraft_v4_1",
+    "Krea": "soul_2",
+    "Reve": "soul_2"
+  }
+}

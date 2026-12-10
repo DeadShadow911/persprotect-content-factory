@@ -1,0 +1,199 @@
+{
+ "schema": "persprotect.product-language/v1",
+ "note": "Выражения дословно с сайта (код продукта, ветка persprotect-mr, 03.11.2026) и из Notion (04.11.2026). Завод берёт отсюда, а не сочиняет. Что спорно, решает Max: список в outputs/factory-loop-2026-11-04/PROPOSED-BANS.md.",
+ "functions": {
+  "site": [
+   "Bad link blocked before it opens",
+   "Phishing email flagged in your inbox",
+   "Scam text caught, not delivered",
+   "Spam call labeled before you pick up",
+   "Your details pulled from 499 sites that sell them",
+   "Alert the moment your data leaks"
+  ],
+  "notion": [
+   "Removal at people-search sites, re-check every month",
+   "Breach monitoring with alerts",
+   "Password check: your password is never sent anywhere",
+   "Action plan for each leak",
+   "Family protection under one plan",
+   "AI assistant explains what to do in your situation",
+   "Inbox Guard for Gmail and Outlook",
+   "SSN monitoring (US)",
+   "$1M identity theft insurance and recovery help (US add-on)",
+   "Credit monitoring by Experian (US add-on)",
+   "Neighborhood Watch (US add-on)"
+  ]
+ },
+ "hero": {
+  "eyebrow": "Scam protection · Data removal",
+  "headline": "Protect everything you do and own online",
+  "body": "Scammers buy your name, address and phone, then call, text and email. We cut off both ends.",
+  "cta": "Start now",
+  "cta_note": "Free to start. No card, no account."
+ },
+ "by_direction": {
+  "SP": [
+   "Why the spam calls never stop",
+   "Spam calls won't stop? Your number is being sold.",
+   "The calls come from lists your number is on",
+   "Blocking didn't stop them. Taking your number off the lists will.",
+   "Ever blocked a number, then got the same call from a new one?",
+   "Blockers filter the ring. We remove your number from the 499 broker sites that sell it",
+   "Calls and texts start the same way: someone bought your number.",
+   "The longer you keep a number, the more sites sell it.",
+   "Every list is a separate copy of your number.",
+   "We do not block calls. We remove the reason for them.",
+   "Quiet now? Your number is still for sale. Let's take it off first.",
+   "True or false: your phone number can be bought online."
+  ],
+  "SC": [
+   "Scammers keep calling? Your info is being sold online.",
+   "Your details sit on the same lists these callers buy.",
+   "Spam calls won't stop? One wrong pickup costs money.",
+   "Who do the callers usually say they are?",
+   "Has a scam call ever cost you money?",
+   "Texts come from the same sellers as the calls.",
+   "The number your bank texts should not be for sale"
+  ],
+  "LK": [
+   "Check if your accounts have been exposed",
+   "Your email and passwords may already be circulating in criminal databases. Run a real check against every known breach, in about a minute.",
+   "Alert the moment your data leaks",
+   "DATA LEAK ALERT: email found in 8 known breaches"
+  ],
+  "DB": [
+   "See what data brokers are selling about you",
+   "Your number is sold with your name and address. We take it off the sites that sell it.",
+   "Your home address comes off the sites that publish it",
+   "Your family's names come off the people-search sites",
+   "Have you checked what is listed under your name?",
+   "We find the listings, file the removals, keep them down.",
+   "It usually does: these sites re-buy records. We re-scan every site on a schedule and file again automatically."
+  ],
+  "FS": [
+   "Two pages. Same logo. One takes your money.",
+   "Bad link blocked before it opens",
+   "We check the destination before the page loads",
+   "Look-alike spelling of a payment brand",
+   "Domain registered 4 days ago and imitates a shipping carrier."
+  ],
+  "ID": [
+   "Protect everything you do and own online",
+   "Scammers buy your name, address and phone",
+   "If your identity is stolen, costs and recovery are covered (US add-on)",
+   "See if someone opened credit in your name (US add-on)"
+  ]
+ },
+ "cta": [
+  "Start now",
+  "Free to start. No card, no account.",
+  "Run a free check",
+  "Start with a free email check",
+  "Ready to see who hands out your number?"
+ ],
+ "proof": {
+  "site": [
+   "4.8 / 5 average member rating",
+   "100K+ people protected",
+   "1,200+ people started protection this week",
+   "30-day money-back",
+   "Cancel anytime",
+   "US-based support"
+  ],
+  "stats_with_source": [
+   [
+    "$12.5B reported lost to fraud in the US in one year",
+    "сайт, главная"
+   ],
+   [
+    "$1,500 typical loss when a phone or text scam works",
+    "сайт, главная"
+   ],
+   [
+    "499 sites that sell your name, address and phone",
+    "сайт, главная"
+   ],
+   [
+    "Impostor calls: bank, Medicare, Amazon",
+    "сайт, квиз: FTC, 2026"
+   ],
+   [
+    "Americans get scam calls every week",
+    "сайт, квиз: Pew, 2025"
+   ],
+   [
+    "Robocalls hit U.S. phones every day",
+    "сайт, квиз: YouMail, 2026"
+   ]
+  ]
+ },
+ "timing": "Labeling starts right away. The volume drops as removals confirm: most people notice a real difference in three to six weeks.",
+ "customer_words": {
+  "note": "Живые слова клиентов из Notion: как они говорят о боли. Не отзывы, на креатив как отзыв не ставить.",
+  "pain": [
+   "I'm still getting 6-8 spam messages on my phone per day",
+   "Block all spam calls and unknown numbers",
+   "Only my contact list allows to call me",
+   "Will the calls and email quit",
+   "tried, gave up"
+  ],
+  "triggers": [
+   "moved or changed jobs recently",
+   "saw several leak alerts",
+   "unknown charge on a statement: call the bank right away"
+  ]
+ },
+ "sources": [
+  "components/secure/homepage2026/content.ts",
+  "lib/secure/quizzes.ts",
+  "lib/secure/quiz-spam-*.ts",
+  "lib/secure/quiz-g-spam-*.ts",
+  "Notion: Фичи для продвижения; Персоны платящих; Как платящие пользуются ЛК; Посадочные страницы, квизы и тарифы"
+ ],
+ "first_screen": {
+  "SP": {
+   "route": "/ab/quiz-i-spam",
+   "quiz": "spam-a",
+   "question": "What brings you here today?",
+   "answer": "The calls just won't stop"
+  },
+  "SC": {
+   "route": "/ab/quiz-i-scam",
+   "quiz": "scam-a",
+   "question": "What brings you here today?",
+   "answer": "I almost fell for one"
+  },
+  "LK": {
+   "route": "/ab/quiz-i-breach",
+   "quiz": "breach-a",
+   "question": "What brings you here today?",
+   "answer": "Got a \"your data leaked\" notice"
+  },
+  "DB": {
+   "route": "/ab/quiz-i-data",
+   "quiz": "data-a",
+   "question": "What brings you here today?",
+   "answer": "I want my address & phone off the internet"
+  },
+  "FS": {
+   "route": "/q/g-links-g",
+   "quiz": "g-links-g",
+   "question": "What has landed in your messages lately?",
+   "answer": "A delivery notice",
+   "banner": "Free check — about 2 minutes, results at the end"
+  },
+  "ID": {
+   "route": "/ab/quiz-i",
+   "quiz": "identity",
+   "question": "What brings you here today?",
+   "answer": ""
+  }
+ },
+ "first_screen_ww": {
+  "quiz": "/q/spam-wwa",
+  "answers": {"SP": "The calls just won't stop", "SC": "Scam texts are getting worse", "LK": "My number leaked somewhere"},
+  "none": ["DB", "FS", "ID"],
+  "note": "Outside the US the only quiz is /q/spam-wwa. DB, FS and ID have no worldwide first screen yet: take them only when the story honestly fits one of the three answers, and write the partial match in first_screen."
+ },
+ "next_step_note": "После рекламы человек попадает в короткий квиз, а не сразу в проверку почты. Почта вводится внутри квиза, в конце настоящая проверка утечек. Источник: lib/secure/quiz-*.ts, ветка persprotect-mr, 03.11.2026."
+}

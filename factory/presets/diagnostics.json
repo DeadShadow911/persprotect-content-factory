@@ -1,0 +1,690 @@
+{
+ "version": 1,
+ "lesson": "L7",
+ "sources": {
+  "lesson": "../AI generation/ai-kreativ-challenge/urok-7/lesson.md",
+  "meta_prompt": "../AI generation/ai-kreativ-challenge/urok-7/meta-prompt_diagnostic_ad_builder.md"
+ },
+ "note": "Lesson 7 diagnostic-preview catalogue. Every visible string comes from the hook bank, the bank CTAs or presets/quiz_snapshot.json (the live quiz copy); this file holds only selectors, staging prose and policy. Edit only in a development task with tests.",
+ "niche": {
+  "id": "personal_data_privacy",
+  "label_en": "personal data privacy and identity protection (PersProtect)",
+  "label_ru": "приватность персональных данных и защита личности (PersProtect)",
+  "aliases": [
+   "privacy",
+   "personal data",
+   "data privacy",
+   "data removal",
+   "identity",
+   "identity theft",
+   "spam",
+   "spam calls",
+   "scam",
+   "scams",
+   "security",
+   "cyber",
+   "cybersecurity",
+   "data broker",
+   "data brokers",
+   "breach",
+   "leak",
+   "phishing",
+   "приватн",
+   "персональн",
+   "данн",
+   "спам",
+   "мошенн",
+   "утечк",
+   "брокер",
+   "безопасн"
+  ],
+  "out_of_scope_ru": "Завод делает креативы только для PersProtect: ниши урока вроде похудения, сна, фитнеса или финансов вне продукта — их диагностику завод не строит."
+ },
+ "subniches": {
+  "spam_calls": {
+   "label_en": "spam call exposure check",
+   "label_ru": "проверка: откуда спам-звонки на мой номер",
+   "angle": "spam_calls",
+   "funnels": [
+    "spam-b",
+    "spam-b-wwa",
+    "spam-a",
+    "spam-aa",
+    "spam-wwa"
+   ],
+   "aliases": [
+    "spam",
+    "calls",
+    "robocall",
+    "phone",
+    "number",
+    "звонк",
+    "спам",
+    "номер"
+   ]
+  },
+  "data_brokers": {
+   "label_en": "people-search exposure check",
+   "label_ru": "проверка: какие сайты продают мои данные",
+   "angle": "data_brokers",
+   "funnels": [
+    "data-a"
+   ],
+   "aliases": [
+    "broker",
+    "people search",
+    "address",
+    "listing",
+    "брокер",
+    "адрес",
+    "сайты"
+   ]
+  },
+  "identity_theft": {
+   "label_en": "identity exposure check",
+   "label_ru": "проверка риска кражи личности",
+   "angle": "identity_theft",
+   "funnels": [
+    "identity-d",
+    "identity-b",
+    "identity-c",
+    "identity-e",
+    "identity-a"
+   ],
+   "aliases": [
+    "identity",
+    "theft",
+    "ssn",
+    "личност",
+    "кража"
+   ]
+  },
+  "scammers": {
+   "label_en": "scam-call vulnerability check",
+   "label_ru": "проверка: насколько я на виду у мошенников",
+   "angle": "scammers",
+   "funnels": [
+    "scam-a"
+   ],
+   "aliases": [
+    "scam",
+    "scammer",
+    "fraud",
+    "grandparent",
+    "мошен",
+    "развод"
+   ]
+  },
+  "fake_sites": {
+   "label_en": "scam text and fake link check",
+   "label_ru": "проверка: фейковые сайты и ссылки в СМС",
+   "angle": "fake_sites",
+   "funnels": [
+    "links-a",
+    "links-b"
+   ],
+   "aliases": [
+    "phishing",
+    "link",
+    "text",
+    "sms",
+    "fake site",
+    "фишинг",
+    "ссылк",
+    "смс",
+    "фейк"
+   ]
+  },
+  "leaks": {
+   "label_en": "data breach exposure check",
+   "label_ru": "проверка: в каких утечках мой email",
+   "angle": "leaks",
+   "funnels": [
+    "breach-a"
+   ],
+   "aliases": [
+    "breach",
+    "leak",
+    "email",
+    "password",
+    "утечк",
+    "почт",
+    "пароль"
+   ]
+  }
+ },
+ "audiences": {
+  "spam_calls": [
+   "woman_55",
+   "grandpa_68",
+   "mom_38",
+   "dad_52",
+   "man_48",
+   "widower_62",
+   "grandma_74"
+  ],
+  "data_brokers": [
+   "man_48",
+   "widower_62",
+   "mom_38",
+   "dad_52",
+   "woman_55",
+   "grandma_74",
+   "grandpa_68"
+  ],
+  "identity_theft": [
+   "man_48",
+   "dad_52",
+   "mom_38",
+   "widower_62",
+   "grandma_74",
+   "woman_55",
+   "grandpa_68"
+  ],
+  "scammers": [
+   "grandma_74",
+   "grandpa_68",
+   "dad_52",
+   "widower_62",
+   "woman_55",
+   "mom_38",
+   "man_48"
+  ],
+  "fake_sites": [
+   "grandma_74",
+   "woman_55",
+   "dad_52",
+   "mom_38",
+   "grandpa_68",
+   "man_48",
+   "widower_62"
+  ],
+  "leaks": [
+   "man_48",
+   "mom_38",
+   "dad_52",
+   "woman_55",
+   "widower_62",
+   "grandma_74",
+   "grandpa_68"
+  ]
+ },
+ "persona_words": {
+  "woman_55": [
+   "call",
+   "calls",
+   "number",
+   "phone",
+   "week",
+   "years",
+   "spam"
+  ],
+  "grandpa_68": [
+   "answer",
+   "answered",
+   "call",
+   "family",
+   "phone",
+   "number"
+  ],
+  "mom_38": [
+   "parent",
+   "family",
+   "kids",
+   "someone",
+   "account",
+   "accounts"
+  ],
+  "dad_52": [
+   "parent",
+   "family",
+   "someone",
+   "scam",
+   "money"
+  ],
+  "man_48": [
+   "address",
+   "online",
+   "sites",
+   "search",
+   "google",
+   "listed",
+   "email"
+  ],
+  "widower_62": [
+   "online",
+   "met",
+   "someone",
+   "address",
+   "alone"
+  ],
+  "grandma_74": [
+   "scam",
+   "money",
+   "grandson",
+   "caller",
+   "text",
+   "link"
+  ]
+ },
+ "headline_words": [
+  4,
+  14
+ ],
+ "parameters": {
+  "min": 3,
+  "max": 7,
+  "max_options": 4,
+  "sets": 5
+ },
+ "cta": {
+  "bank_exclude": [
+   "Try it, 30-day money-back"
+  ],
+  "button_pattern": "^(?:run|show|reveal|check|see|start)\\b",
+  "note_ru": "CTA — строки банка завода и собственные кнопки выбранной воронки квиза, ведущие к проверке; кнопки карточек («continue», «next») и платёжные исключены."
+ },
+ "styles": {
+  "plan_grid": {
+   "label_ru": "Таблица-план (как пример 1 урока: Excel-сетка + поля + полоса CTA)",
+   "example": "L7.19",
+   "typography": "condensed bold sans headline in caps, regular sans cells",
+   "palette": "white sheet, thin grey gridlines, pale green header band, saturated yellow highlight cells and CTA band",
+   "grid": "spreadsheet grid with a header row and equal columns, tight 4 px cell padding",
+   "cards": "no cards: one flat sheet edge to edge",
+   "iconography": "none",
+   "dataviz": "the answer options sit in grid cells like a form to fill in; nothing is pre-filled",
+   "imagery": "no photo, no illustration",
+   "mood": "practical, homework-like, credible",
+   "element": "grid_cells",
+   "local": true
+  },
+  "selector_matrix": {
+   "label_ru": "Селекторы + матрица + кнопка (как пример 2: тёмный фон, ряды выбора, CALCULATE)",
+   "example": "L7.20",
+   "typography": "heavy rounded sans headline, medium sans pills",
+   "palette": "deep navy to magenta gradient background, white pills with one coral-pink accent button",
+   "grid": "centered single column of labelled selector rows with generous 16 px gaps",
+   "cards": "rounded pill selectors on a translucent panel",
+   "iconography": "none",
+   "dataviz": "each parameter is a row of option pills with none selected; under them an empty selection matrix of the second parameter's answers against the third's, no values filled in",
+   "imagery": "abstract staircase gradient, no photo",
+   "mood": "bold, game-like, calculator energy",
+   "element": "pill_row",
+   "local": true
+  },
+  "handwritten_table": {
+   "label_ru": "Рукописная таблица (как пример 3: от руки на белом, варианты в строках)",
+   "example": "L7.21",
+   "typography": "marker handwriting for every line, slightly uneven baseline",
+   "palette": "white paper, black ink, one grey pencil shade",
+   "grid": "hand-drawn table with wobbly ruled lines; label column left, four option columns right",
+   "cards": "none, a single sheet",
+   "iconography": "none: the hand-drawn cell borders are the answer boxes",
+   "dataviz": "each option in its own empty hand-drawn cell; nothing ticked or circled",
+   "imagery": "no photo",
+   "mood": "personal, honest, notebook-like",
+   "element": "tick_cells",
+   "local": true
+  },
+  "photo_selectors": {
+   "label_ru": "Фото + селекторы (как пример 4: фото героя слева, ряды выбора справа)",
+   "example": "L7.22",
+   "typography": "bold sans headline, medium sans selector labels",
+   "palette": "warm beige panel over the photo, dark charcoal text, terracotta accent on the button only",
+   "grid": "two-part composition: photo keeps its subject, the selector panel sits in the photo's measured empty area",
+   "cards": "soft rounded panel with selector rows",
+   "iconography": "none",
+   "dataviz": "selector rows with neutral option boxes, none highlighted as the viewer's answer",
+   "imagery": "approved text-free hero photo from the art registry",
+   "mood": "warm, human, relatable",
+   "element": "box_row",
+   "local": true,
+   "plate": "hero",
+   "plate_ids": [
+    "hero_P1",
+    "hero_P3"
+   ]
+  },
+  "printed_sheet": {
+   "label_ru": "Лист в среде (как пример 5: распечатанная таблица на поверхности в реальной сцене)",
+   "example": "L7.23",
+   "typography": "serif headline like a printed handout, plain sans table",
+   "palette": "off-white paper, black type, grey table rules; the scene keeps its own colors",
+   "grid": "a printed one-page table mapped onto the blank sheet of a photographed surface",
+   "cards": "the sheet itself",
+   "iconography": "none",
+   "dataviz": "a printed checklist table with empty answer cells and the call to action printed at the foot of the same sheet",
+   "imagery": "approved text-free surface photo (clipboard, poster or booklet) from the art registry",
+   "mood": "found in the real world, documentary",
+   "element": "table_rows",
+   "local": true,
+   "plate": "surface",
+   "plate_ids": [
+    "clipboard",
+    "booklet_table",
+    "booklet_hands",
+    "poster",
+    "letter",
+    "notebook"
+   ]
+  }
+ },
+ "style_order": {
+  "woman_55": [
+   "handwritten_table",
+   "photo_selectors",
+   "printed_sheet",
+   "plan_grid",
+   "selector_matrix"
+  ],
+  "grandpa_68": [
+   "printed_sheet",
+   "handwritten_table",
+   "photo_selectors",
+   "plan_grid",
+   "selector_matrix"
+  ],
+  "grandma_74": [
+   "printed_sheet",
+   "handwritten_table",
+   "photo_selectors",
+   "plan_grid",
+   "selector_matrix"
+  ],
+  "man_48": [
+   "selector_matrix",
+   "plan_grid",
+   "photo_selectors",
+   "printed_sheet",
+   "handwritten_table"
+  ],
+  "mom_38": [
+   "photo_selectors",
+   "plan_grid",
+   "selector_matrix",
+   "handwritten_table",
+   "printed_sheet"
+  ],
+  "dad_52": [
+   "plan_grid",
+   "photo_selectors",
+   "selector_matrix",
+   "printed_sheet",
+   "handwritten_table"
+  ],
+  "widower_62": [
+   "photo_selectors",
+   "printed_sheet",
+   "handwritten_table",
+   "plan_grid",
+   "selector_matrix"
+  ]
+ },
+ "constraints": {
+  "max_four_rows": {
+   "label_ru": "не больше 4 строк-параметров (плотность текста)",
+   "prompt": "keep the diagnostic to at most four parameter rows with generous spacing",
+   "max_rows": 4
+  },
+  "high_contrast": {
+   "label_ru": "высокий контраст текста (возраст 60+)",
+   "prompt": "every text element has very high contrast against its background and a large minimum size",
+   "min_contrast": 7
+  },
+  "no_logo": {
+   "label_ru": "без логотипа и названия бренда",
+   "prompt": "no logo and no brand name anywhere",
+   "negative": "no logos, no brand names"
+  },
+  "brand_colors": {
+   "label_ru": "цвета PersProtect на кнопке",
+   "prompt": "the CTA button uses the PersProtect teal #0E93B8",
+   "accent": "#0E93B8"
+  },
+  "no_result_values": {
+   "label_ru": "никаких готовых результатов, баллов и процентов",
+   "prompt": "the result area stays visibly empty: no scores, numbers, percentages or verdicts",
+   "negative": "no scores, no percentages, no result numbers"
+  },
+  "no_face_in_text": {
+   "label_ru": "лицо не перекрывается текстом",
+   "prompt": "no text or panel covers any face",
+   "forbids_plate_without_face_roi": true
+  },
+  "no_badges": {
+   "label_ru": "без бейджей, печатей и «экспертных» значков",
+   "prompt": "no badges, seals, ratings, certificates or expert marks",
+   "negative": "no badges, no seals, no ratings"
+  }
+ },
+ "constraint_order": {
+  "plan_grid": [
+   "no_result_values",
+   "max_four_rows",
+   "no_logo",
+   "brand_colors",
+   "no_badges"
+  ],
+  "selector_matrix": [
+   "no_result_values",
+   "brand_colors",
+   "max_four_rows",
+   "no_badges",
+   "no_logo"
+  ],
+  "handwritten_table": [
+   "max_four_rows",
+   "high_contrast",
+   "no_result_values",
+   "no_logo",
+   "no_badges"
+  ],
+  "photo_selectors": [
+   "no_face_in_text",
+   "no_result_values",
+   "max_four_rows",
+   "high_contrast",
+   "no_logo"
+  ],
+  "printed_sheet": [
+   "max_four_rows",
+   "no_result_values",
+   "high_contrast",
+   "no_badges",
+   "no_logo"
+  ]
+ },
+ "languages": {
+  "en-US": {
+   "label_ru": "американский английский — язык квиза и банка",
+   "available": true
+  },
+  "es-US": {
+   "label_ru": "испанский для США",
+   "available": false,
+   "reason_ru": "нет согласованного испанского банка хуков и испанской версии квиза: превью обещало бы экран, которого нет"
+  }
+ },
+ "placements": [
+  {
+   "id": "meta_feed_4x5",
+   "label_ru": "лента Meta, 4:5 (рекомендуется)",
+   "ratio": "4:5",
+   "fits": [
+    "plan_grid",
+    "selector_matrix",
+    "handwritten_table",
+    "photo_selectors",
+    "printed_sheet"
+   ]
+  },
+  {
+   "id": "meta_feed_1x1",
+   "label_ru": "лента Meta, квадрат 1:1",
+   "ratio": "1:1",
+   "fits": [
+    "plan_grid",
+    "selector_matrix",
+    "handwritten_table"
+   ]
+  },
+  {
+   "id": "reels_stories_9x16",
+   "label_ru": "Reels / Stories, 9:16",
+   "ratio": "9:16",
+   "fits": [
+    "selector_matrix",
+    "photo_selectors",
+    "printed_sheet",
+    "handwritten_table"
+   ]
+  },
+  {
+   "id": "editorial_2x3",
+   "label_ru": "инфографика 2:3",
+   "ratio": "2:3",
+   "fits": [
+    "plan_grid",
+    "selector_matrix",
+    "handwritten_table"
+   ]
+  },
+  {
+   "id": "landing_16x9",
+   "label_ru": "баннер 16:9 (таблица-план; локальный рендер или Nano Banana 2; ChatGPT — нет)",
+   "ratio": "16:9",
+   "fits": [
+    "plan_grid"
+   ]
+  }
+ ],
+ "ratio_preference": {
+  "woman_55": "4:5",
+  "grandpa_68": "4:5",
+  "grandma_74": "4:5",
+  "widower_62": "4:5",
+  "man_48": "4:5",
+  "mom_38": "9:16",
+  "dad_52": "4:5"
+ },
+ "excluded_funnels": {
+  "data-2-70": "креативная воронка 1:1 — только свой креатив (инвариант проекта №6)",
+  "breach-2-15": "креативная воронка 1:1 — только свой креатив (инвариант проекта №6)",
+  "identity-001": "креативная воронка 1:1 — только свой креатив (инвариант проекта №6)",
+  "g-*": "G-воронки: назначение в Meta не подтверждено — в каталог не включены без решения Max"
+ },
+ "quiz_lint_exempt_words": [
+  "just"
+ ],
+ "max_decisions": [
+  {
+   "id": "quiz_verbatim_filler_words",
+   "date": "2026-10-19",
+   "by": "max",
+   "evidence": "Max в чате 19.10.2026: «разрешаю»",
+   "decision_ru": "Слово «just» разрешено только в дословных строках квиза на превью урока 7; в рекламных строках банка оно по-прежнему запрещено линтером."
+  },
+  {
+   "id": "ratios_2x3_16x9",
+   "date": "2026-10-19",
+   "by": "max",
+   "evidence": "Max в чате 19.10.2026: «разрешаю»",
+   "decision_ru": "2:3 и 16:9 добавлены для маршрутов уроков 5 и 7; 3:4/4:3/21:9 — нет."
+  }
+ ],
+ "max_decisions_pending": [],
+ "style_capacity": {
+  "plan_grid": 4,
+  "handwritten_table": 4,
+  "printed_sheet": 4,
+  "selector_matrix": 5,
+  "photo_selectors": 4
+ },
+ "constraint_conflicts": [
+  {
+   "pair": [
+    "high_contrast",
+    "brand_colors"
+   ],
+   "reason_ru": "бирюзовая кнопка бренда даёт контраст 4,9:1 с тёмным текстом — меньше 7:1 высокого контраста; выберите одно"
+  }
+ ],
+ "brand_words": [
+  "PersProtect"
+ ],
+ "lesson_examples": [
+  {
+   "n": 1,
+   "file": "../AI generation/ai-kreativ-challenge/urok-7/examples/ex-01.png",
+   "sha256": "0ec79502047e4ee3ca8872febf6822df178092ff88447927a335a440a2500954",
+   "style": "plan_grid",
+   "exact": true,
+   "description_ru": "Excel-таблица: CHAIR YOGA CHALLENGE FOR MEN OVER 200 LBS — поля (вес, цель, сон), календарь 28 дней с упражнениями и днями REST, полоса TAKE THE TEST"
+  },
+  {
+   "n": 2,
+   "file": "../AI generation/ai-kreativ-challenge/urok-7/examples/ex-02.png",
+   "sha256": "7bfbc43d42e26f05815e79470edb1b797034131578ba07f0990ac10c9c186f21",
+   "style": "selector_matrix",
+   "exact": true,
+   "description_ru": "Ступенчатый градиент: HOW MUCH YOU SHOULD WALK TO LOSE 30 LBS — ряды селекторов (рост, вес, цель, уровень) + матрица рост × вес + кнопка CALCULATE"
+  },
+  {
+   "n": 3,
+   "file": "../AI generation/ai-kreativ-challenge/urok-7/examples/ex-03.png",
+   "sha256": "ed34d86d66774ea2c307089cdff1329be87a5ae96b04e22e500dfe8b81b8d008",
+   "style": "handwritten_table",
+   "exact": true,
+   "description_ru": "Рукописная таблица (польский): DLACZEGO NIE CHUDNIESZ — строки параметров с вариантами + ROZWIĄŻ TEST"
+  },
+  {
+   "n": 4,
+   "file": "../AI generation/ai-kreativ-challenge/urok-7/examples/ex-04.png",
+   "sha256": "a51026d5d5ad716e53c654efcc5dd582ebea090b111c247b54c3e51bf8949e0e",
+   "style": "photo_selectors",
+   "exact": true,
+   "description_ru": "Фото человека на карте: HOW MUCH YOU SHOULD WALK TO LOSE 20 LBS — селекторы возраст/рост/вес/цель/уровень + CALCULATE NOW"
+  },
+  {
+   "n": 5,
+   "file": "../AI generation/ai-kreativ-challenge/urok-7/examples/ex-05.png",
+   "sha256": "e668128d6347d4cff9277c1e1bf8b06e19d5c617aea16ad9c808d7f39731dc1d",
+   "style": "printed_sheet",
+   "exact": true,
+   "description_ru": "Распечатка на стеклянной двери: HOW TO SET A CALORIE DEFICIT — рост/вес/цель + таблица режимов + Take test->"
+  },
+  {
+   "n": 6,
+   "file": "../AI generation/ai-kreativ-challenge/urok-7/examples/ex-06.png",
+   "sha256": "64e7754274abd849cf7ad68fb22576e42e49f4fc55a7122cb42a3bd985d78e46",
+   "style": "plan_grid",
+   "exact": false,
+   "description_ru": "Таблица-калькулятор с формулами (A–D, вес → оценка влияния, цветовые статусы): Determine the depth of your childhood trauma … + Calculate my healing path (стиль «формульная таблица» — нет в каталоге; ближе всего plan_grid)"
+  },
+  {
+   "n": 7,
+   "file": "../AI generation/ai-kreativ-challenge/urok-7/examples/ex-07.png",
+   "sha256": "7fc1342b7c7b30d13c63ca4f127bed0e69a8517b4e0d5fc4fc9bd68bc311c1a6",
+   "style": "selector_matrix",
+   "exact": false,
+   "description_ru": "Пастельные слайдеры от руки: «I’m not enough» weight … + Calculate my healing path (стиль «слайдеры» — нет в каталоге; ближе всего selector_matrix)"
+  },
+  {
+   "n": 8,
+   "file": "../AI generation/ai-kreativ-challenge/urok-7/examples/ex-08.png",
+   "sha256": "2456f7891a412bb4ae55a33b54e47e2cec95c9f9bee357fe8f9278ec4470e806",
+   "style": "selector_matrix",
+   "exact": false,
+   "description_ru": "Скетч-иконки + ряды кружков/квадратов, слайдер, график частоты: “What Kind of Mom Does Your Child Think You Are?” + Find out your score (ближе всего selector_matrix/handwritten_table)"
+  },
+  {
+   "n": 9,
+   "file": "../AI generation/ai-kreativ-challenge/urok-7/examples/ex-09.png",
+   "sha256": "56c90041258e39c228d933bdafea25f054e0cc179b9e68dd996af491583db833",
+   "style": "plan_grid",
+   "exact": false,
+   "description_ru": "Чек-лист с иконками и пустыми полями: Why you procrastinate — identify the hidden habit or pattern + Identify the source … (ближе всего plan_grid)"
+  }
+ ]
+}

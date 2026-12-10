@@ -1,0 +1,70 @@
+{
+ "version": "2026-10-05 (Claude, BRIEF-35): hand-kept bridge between ad-world tags and the factory/dossier vocabulary",
+ "note": "Edit by hand with a source note. learn.py and studio.py only read this file. Registry tags come from the admin AI tagger (/admin/creatives-p); quiz = the product direction the admin sorted the file into (CP decision 24.09: direction = quiz, not the angle tag).",
+ "quiz_to_angle": {
+  "spam": "spam_calls",
+  "data": "data_brokers",
+  "scam": "scammers",
+  "breach": "leaks",
+  "links": "fake_sites",
+  "identity": "identity_theft"
+ },
+ "pain_to_angle": {
+  "spam_calls": "spam_calls",
+  "data_sold": "data_brokers",
+  "home_address_exposed": "data_brokers",
+  "stalking_safety": "data_brokers",
+  "financial_fraud": "scammers",
+  "scam": "scammers",
+  "scam_web_sites": "fake_sites",
+  "leaked_passwords": "leaks"
+ },
+ "angle_ru": {
+  "spam_calls": "спам-звонки",
+  "data_brokers": "брокеры данных",
+  "scammers": "мошенники",
+  "fake_sites": "фейковые сайты",
+  "leaks": "утечки",
+  "identity_theft": "кража личности"
+ },
+ "dossier_angles": {
+  "note": "DOSSIER.md §11 A1–A24 → factory angle(s). Taken from the angle's persona/core message and the factory concepts that already cite it (C01–C12).",
+  "A1": ["spam_calls"], "A2": ["spam_calls"], "A3": ["spam_calls"], "A4": ["spam_calls"], "A5": ["spam_calls"],
+  "A6": ["spam_calls"], "A7": ["data_brokers"], "A8": ["data_brokers"], "A9": ["spam_calls"],
+  "A10": ["spam_calls"], "A11": ["scammers"], "A12": ["data_brokers"], "A13": ["leaks"], "A14": ["spam_calls"],
+  "A15": ["data_brokers"], "A16": ["scammers"], "A17": ["leaks", "identity_theft"], "A18": ["scammers"],
+  "A19": ["data_brokers"], "A20": ["spam_calls", "data_brokers"], "A21": ["data_brokers"], "A22": ["spam_calls"],
+  "A23": ["scammers"], "A24": ["scammers"]
+ },
+ "seasons": {
+  "note": "MM-DD windows from the dossier text; a season makes an untested angle a priority for exploration while it is on.",
+  "A3": {"from": "10-15", "to": "12-07", "why": "Medicare Open Enrollment (DOSSIER A3, §3 P1 situational moments)"}
+ },
+ "hook_type": {
+  "note": "registry hook_type → hooks.json type; null = no bank type (unmapped, Codex REVIEW-35 #11)",
+  "curiosity_gap": "curiosity_gap", "already_happened": "already_happened", "question": "question", "myth_bust": "myth_bust",
+  "fear_warning": "fear_warning", "direct_command": "direct_command", "pov_story": "story", "shock_fact": null,
+  "search_demo": "curiosity_gap", "challenge": "direct_command", "casting_call": "identity"
+ },
+ "style_to_format": {
+  "note": "registry style → factory static format (character_text, alert_card, chat_screenshot, casting_card, story_note, before_after, meme_text, ugc_selfie) or a video recipe family",
+  "fake_alert_ui": "alert_card", "screenshot_proof": "chat_screenshot", "text_plate": "meme_text", "native_post": "story_note",
+  "metaphor_photo": "character_text", "ugc_testimonial_photo": "character_text", "object_mockup": "character_text", "ooh_mockup": "meme_text",
+  "ai_spokesperson": "video:talking_presenter", "ugc_selfie_video": "ugc_selfie", "repurposed_interview": "video:talking_presenter"
+ },
+ "persona_age": {
+  "note": "registry persona → factory personas that fit (by age band)",
+  "senior": ["grandpa_68", "grandma_74", "widower_62"],
+  "gen": ["woman_55", "man_48", "dad_52"],
+  "family": ["mom_38", "dad_52"],
+  "burned_before": ["woman_55", "widower_62"]
+ },
+ "competitor_directions": {
+  "note": "competitor creative_tags.json direction values that count as our scam / scam-calls 30 % share (Max 05.10)",
+  "include": ["Спам-звонки", "Мошенники: звонки и SMS", "Фейковые сайты и ссылки", "Брокеры данных"]
+ },
+ "smoothing_k": 5,
+ "concentration_share": 0.6,
+ "fatigue": {"weeks": 2, "cpa_ratio": 1.5, "min_spend": 150},
+ "quota": {"own": 0.7, "competitor": 0.3, "source": "Max 05.10.2026: 70 % production effort on variations of own concepts with Result 2–4 (4 then 3), 30 % on competitor scam / scam-calls winners"}
+}

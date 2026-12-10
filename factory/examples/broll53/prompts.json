@@ -1,0 +1,227 @@
+{
+ "images": {
+  "shots": [
+   {
+    "id": "S01",
+    "purpose": "start frame",
+    "prompt": "A photoreal cinematic-practical photograph. one unbranded matte dark phone with an unreadable screen; a quiet desk below a plain warm neutral wall. one face-down phone rests flat on the desk. desk below a plain wall, window on the left, overcast daytime. close view of a face-down phone along the bottom edge; upper two thirds are a plain empty wall; natural perspective, restrained depth of field. soft window light from the left, muted warm neutrals with natural contrast. believable weight and contact, natural cloth folds and small asymmetries; subtle sensor texture, small surface wear. Keep the right screen direction. Unmarked surfaces, unreadable phone screen, empty upper wall; lips closed. Controlled soft light and precise matte surface detail.",
+    "end_prompt": "A photoreal cinematic-practical photograph. one unbranded matte dark phone with an unreadable screen; a quiet desk below a plain warm neutral wall. the face-down phone rests motionless below the empty wall. desk below a plain wall, window on the left, overcast daytime. close view of a face-down phone along the bottom edge; upper two thirds are a plain empty wall; natural perspective, restrained depth of field. soft window light from the left, muted warm neutrals with natural contrast. believable weight and contact, natural cloth folds and small asymmetries; subtle sensor texture, small surface wear. Keep the right screen direction. Unmarked surfaces, unreadable phone screen, empty upper wall; lips closed. Controlled soft light and precise matte surface detail.",
+    "negative_additions": "N/A"
+   },
+   {
+    "id": "S02",
+    "purpose": "start frame",
+    "prompt": "A photoreal cinematic-practical photograph. a quiet desk below a plain warm neutral wall. a curtain edge hangs beside the desk. desk below a plain wall, window on the left, overcast daytime. wide view of a quiet desk and a large plain wall; curtain edge at the far left; natural perspective, restrained depth of field. soft window light from the left, muted warm neutrals with natural contrast. believable weight and contact, natural cloth folds and small asymmetries; subtle sensor texture, small surface wear. Keep the right screen direction. Unmarked surfaces, unreadable phone screen, empty upper wall; lips closed.",
+    "end_prompt": "A photoreal cinematic-practical photograph. a quiet desk below a plain warm neutral wall. the curtain hangs still beside the unchanged empty wall. desk below a plain wall, window on the left, overcast daytime. wide view of a quiet desk and a large plain wall; curtain edge at the far left; natural perspective, restrained depth of field. soft window light from the left, muted warm neutrals with natural contrast. believable weight and contact, natural cloth folds and small asymmetries; subtle sensor texture, small surface wear. Keep the right screen direction. Unmarked surfaces, unreadable phone screen, empty upper wall; lips closed.",
+    "negative_additions": "N/A"
+   },
+   {
+    "id": "S03",
+    "purpose": "start frame",
+    "prompt": "A photoreal cinematic-practical photograph. one synthetic demonstrator, face outside frame unless specified; a quiet desk below a plain warm neutral wall; a plain soft grey long sleeve with natural folds. one hand holds a plain pencil above a closed unmarked notebook. desk below a plain wall, window on the left, overcast daytime. medium view of a sleeve and desk below the empty wall; face outside frame; natural perspective, restrained depth of field. soft window light from the left, muted warm neutrals with natural contrast. believable weight and contact, natural cloth folds and small asymmetries; subtle sensor texture, small surface wear. Keep the right hand and right screen direction. Unmarked surfaces, unreadable phone screen, empty upper wall; lips closed. Available-light phone capture with subtle sensor grain.",
+    "end_prompt": "A photoreal cinematic-practical photograph. one synthetic demonstrator, face outside frame unless specified; a quiet desk below a plain warm neutral wall; a plain soft grey long sleeve with natural folds. the pencil rests beside the notebook and the hand is still. desk below a plain wall, window on the left, overcast daytime. medium view of a sleeve and desk below the empty wall; face outside frame; natural perspective, restrained depth of field. soft window light from the left, muted warm neutrals with natural contrast. believable weight and contact, natural cloth folds and small asymmetries; subtle sensor texture, small surface wear. Keep the right hand and right screen direction. Unmarked surfaces, unreadable phone screen, empty upper wall; lips closed. Available-light phone capture with subtle sensor grain.",
+    "negative_additions": "N/A"
+   },
+   {
+    "id": "S04",
+    "purpose": "start frame",
+    "prompt": "A photoreal cinematic-practical photograph. one synthetic demonstrator, face outside frame unless specified; a quiet desk below a plain warm neutral wall; a plain soft grey long sleeve with natural folds. one blank envelope lies half outside an opaque folder. desk below a plain wall, window on the left, overcast daytime. close view of one blank envelope at the edge of an opaque folder; natural perspective, restrained depth of field. soft window light from the left, muted warm neutrals with natural contrast. believable weight and contact, natural cloth folds and small asymmetries; subtle sensor texture, small surface wear. Keep the right hand and right screen direction. Unmarked surfaces, unreadable phone screen, empty upper wall; lips closed.",
+    "end_prompt": "A photoreal cinematic-practical photograph. one synthetic demonstrator, face outside frame unless specified; a quiet desk below a plain warm neutral wall; a plain soft grey long sleeve with natural folds. the envelope rests hidden under the folder. desk below a plain wall, window on the left, overcast daytime. close view of one blank envelope at the edge of an opaque folder; natural perspective, restrained depth of field. soft window light from the left, muted warm neutrals with natural contrast. believable weight and contact, natural cloth folds and small asymmetries; subtle sensor texture, small surface wear. Keep the right hand and right screen direction. Unmarked surfaces, unreadable phone screen, empty upper wall; lips closed.",
+    "negative_additions": "N/A"
+   },
+   {
+    "id": "S05",
+    "purpose": "start frame",
+    "prompt": "A photoreal cinematic-practical photograph. one synthetic demonstrator, face outside frame unless specified; a quiet desk below a plain warm neutral wall; a plain soft grey long sleeve with natural folds. one blank card occupies the center of a small desk area. desk below a plain wall, window on the left, overcast daytime. macro view of one blank card on a matte desk, rightward movement; natural perspective, restrained depth of field. soft window light from the left, muted warm neutrals with natural contrast. believable weight and contact, natural cloth folds and small asymmetries; subtle sensor texture, small surface wear. Keep the right hand and right screen direction. Unmarked surfaces, unreadable phone screen, empty upper wall; lips closed.",
+    "end_prompt": "A photoreal cinematic-practical photograph. one synthetic demonstrator, face outside frame unless specified; a quiet desk below a plain warm neutral wall; a plain soft grey long sleeve with natural folds. the desk center is empty and the card remains at the right edge. desk below a plain wall, window on the left, overcast daytime. macro view of one blank card on a matte desk, rightward movement; natural perspective, restrained depth of field. soft window light from the left, muted warm neutrals with natural contrast. believable weight and contact, natural cloth folds and small asymmetries; subtle sensor texture, small surface wear. Keep the right hand and right screen direction. Unmarked surfaces, unreadable phone screen, empty upper wall; lips closed.",
+    "negative_additions": "N/A"
+   },
+   {
+    "id": "S06",
+    "purpose": "start frame",
+    "prompt": "A photoreal cinematic-practical photograph. one synthetic demonstrator, face outside frame unless specified; a quiet desk below a plain warm neutral wall; a plain soft grey long sleeve with natural folds. a seated synthetic demonstrator holds relaxed shoulders slightly raised. desk below a plain wall, window on the left, overcast daytime. medium rear shoulder view, face and lips outside frame, plain wall above; natural perspective, restrained depth of field. soft window light from the left, muted warm neutrals with natural contrast. believable weight and contact, natural cloth folds and small asymmetries; subtle sensor texture, small surface wear. Keep the right screen direction. Unmarked surfaces, unreadable phone screen, empty upper wall; lips closed.",
+    "end_prompt": "A photoreal cinematic-practical photograph. one synthetic demonstrator, face outside frame unless specified; a quiet desk below a plain warm neutral wall; a plain soft grey long sleeve with natural folds. the shoulders remain relaxed and still. desk below a plain wall, window on the left, overcast daytime. medium rear shoulder view, face and lips outside frame, plain wall above; natural perspective, restrained depth of field. soft window light from the left, muted warm neutrals with natural contrast. believable weight and contact, natural cloth folds and small asymmetries; subtle sensor texture, small surface wear. Keep the right screen direction. Unmarked surfaces, unreadable phone screen, empty upper wall; lips closed.",
+    "negative_additions": "N/A"
+   },
+   {
+    "id": "S07",
+    "purpose": "start frame",
+    "prompt": "A photoreal cinematic-practical photograph. one synthetic demonstrator, face outside frame unless specified; one unbranded matte dark phone with an unreadable screen; a quiet desk below a plain warm neutral wall; a plain soft grey long sleeve with natural folds. a synthetic demonstrator looks down toward the face-down phone. desk below a plain wall, window on the left, overcast daytime. medium partial-profile view with a face-down phone low in frame; natural perspective, restrained depth of field. soft window light from the left, muted warm neutrals with natural contrast. believable weight and contact, natural cloth folds and small asymmetries; subtle sensor texture, small surface wear. Keep the right screen direction. Unmarked surfaces, unreadable phone screen, empty upper wall; lips closed.",
+    "end_prompt": "A photoreal cinematic-practical photograph. one synthetic demonstrator, face outside frame unless specified; one unbranded matte dark phone with an unreadable screen; a quiet desk below a plain warm neutral wall; a plain soft grey long sleeve with natural folds. the demonstrator looks at the notebook with lips closed. desk below a plain wall, window on the left, overcast daytime. medium partial-profile view with a face-down phone low in frame; natural perspective, restrained depth of field. soft window light from the left, muted warm neutrals with natural contrast. believable weight and contact, natural cloth folds and small asymmetries; subtle sensor texture, small surface wear. Keep the right screen direction. Unmarked surfaces, unreadable phone screen, empty upper wall; lips closed.",
+    "negative_additions": "N/A"
+   },
+   {
+    "id": "S08",
+    "purpose": "start frame",
+    "prompt": "A photoreal cinematic-practical photograph. one synthetic demonstrator, face outside frame unless specified; a quiet desk below a plain warm neutral wall; a plain soft grey long sleeve with natural folds. one plain box stands with its lid open. desk below a plain wall, window on the left, overcast daytime. close view of a small plain box lid with rightward closing motion; natural perspective, restrained depth of field. soft window light from the left, muted warm neutrals with natural contrast. believable weight and contact, natural cloth folds and small asymmetries; subtle sensor texture, small surface wear. Keep the right hand and right screen direction. Unmarked surfaces, unreadable phone screen, empty upper wall; lips closed.",
+    "end_prompt": "A photoreal cinematic-practical photograph. one synthetic demonstrator, face outside frame unless specified; a quiet desk below a plain warm neutral wall; a plain soft grey long sleeve with natural folds. the lid rests closed, its rectangular edge matches the card in S05. desk below a plain wall, window on the left, overcast daytime. close view of a small plain box lid with rightward closing motion; natural perspective, restrained depth of field. soft window light from the left, muted warm neutrals with natural contrast. believable weight and contact, natural cloth folds and small asymmetries; subtle sensor texture, small surface wear. Keep the right hand and right screen direction. Unmarked surfaces, unreadable phone screen, empty upper wall; lips closed.",
+    "negative_additions": "N/A"
+   }
+  ],
+  "global_negatives": "no watermark, no accidental lettering, no unintended logos, no duplicated objects, no extra fingers or limbs, no fused hands, no broken anatomy, no warped product geometry, no plastic skin, no excessive beauty retouching, no CGI gloss unless requested",
+  "negative_field": true,
+  "positive_constraints": "Unmarked surfaces, natural hands, physically correct geometry."
+ },
+ "videos": [
+  {
+   "model": "kling3_0",
+   "mode": "T2V",
+   "duration": 6,
+   "ratio": "9:16",
+   "native_audio": "OFF",
+   "references": [],
+   "prompt": "9:16 photoreal video, 6 seconds, one continuous shot with no cuts.  Preserve one unbranded matte dark phone with an unreadable screen; a quiet desk below a plain warm neutral wall. Opening: one face-down phone rests flat on the desk; close view of a face-down phone along the bottom edge; upper two thirds are a plain empty wall. the phone makes one small vibration against the desk and settles in the same position. locked-off static camera. End with the face-down phone rests motionless below the empty wall. Start with 0.6s of stable material and end with 0.6s of stable material. soft window light from the left, muted warm neutrals with natural contrast; natural perspective, restrained depth of field; believable weight and contact, natural cloth folds and small asymmetries. Silent picture only. No generated audio, speech or music. No lettering, logos, watermarks, extra people or extra objects. Keep the screen unreadable.",
+   "fields": {},
+   "params": {
+    "duration": 6,
+    "aspect_ratio": "9:16",
+    "mode": "std",
+    "sound": "off"
+   },
+   "media": {},
+   "preview_only": false,
+   "hard_constraints": "No lettering, logos, watermarks, extra people or extra objects. Keep the screen unreadable.",
+   "edit_note_ru": "Сохранить устойчивые границы; цикл требует отдельной проверки."
+  },
+  {
+   "model": "kling3_0",
+   "mode": "T2V",
+   "duration": 6,
+   "ratio": "9:16",
+   "native_audio": "OFF",
+   "references": [],
+   "prompt": "9:16 photoreal video, 6 seconds, one continuous shot with no cuts.  Preserve a quiet desk below a plain warm neutral wall. Opening: a curtain edge hangs beside the desk; wide view of a quiet desk and a large plain wall; curtain edge at the far left. the curtain edge shifts gently once in a small draft. locked-off static camera. End with the curtain hangs still beside the unchanged empty wall. Start with 0.6s of stable material and end with 0.6s of stable material. soft window light from the left, muted warm neutrals with natural contrast; natural perspective, restrained depth of field; believable weight and contact, natural cloth folds and small asymmetries. Silent picture only. No generated audio, speech or music. No lettering, logos, watermarks, extra people or extra objects. Keep the screen unreadable.",
+   "fields": {},
+   "params": {
+    "duration": 6,
+    "aspect_ratio": "9:16",
+    "mode": "std",
+    "sound": "off"
+   },
+   "media": {},
+   "preview_only": false,
+   "hard_constraints": "No lettering, logos, watermarks, extra people or extra objects. Keep the screen unreadable.",
+   "edit_note_ru": "Сохранить устойчивые границы; цикл требует отдельной проверки."
+  },
+  {
+   "model": "kling3_0",
+   "mode": "T2V",
+   "duration": 6,
+   "ratio": "9:16",
+   "native_audio": "OFF",
+   "references": [],
+   "prompt": "9:16 photoreal video, 6 seconds, one continuous shot with no cuts.  Preserve one synthetic demonstrator, face outside frame unless specified; a quiet desk below a plain warm neutral wall; a plain soft grey long sleeve with natural folds. Opening: one hand holds a plain pencil above a closed unmarked notebook; medium view of a sleeve and desk below the empty wall; face outside frame. the hand lowers the pencil onto the desk next to the notebook. locked-off static camera. End with the pencil rests beside the notebook and the hand is still. Start with 0.6s of stable material and end with 0.6s of stable material. soft window light from the left, muted warm neutrals with natural contrast; natural perspective, restrained depth of field; believable weight and contact, natural cloth folds and small asymmetries. Silent picture only. No generated audio, speech or music. No lettering, logos, watermarks, extra people or extra objects. Keep the screen unreadable.",
+   "fields": {},
+   "params": {
+    "duration": 6,
+    "aspect_ratio": "9:16",
+    "mode": "std",
+    "sound": "off"
+   },
+   "media": {},
+   "preview_only": false,
+   "hard_constraints": "No lettering, logos, watermarks, extra people or extra objects. Keep the screen unreadable.",
+   "edit_note_ru": "Сохранить устойчивые границы; цикл требует отдельной проверки."
+  },
+  {
+   "model": "kling3_0",
+   "mode": "T2V",
+   "duration": 6,
+   "ratio": "9:16",
+   "native_audio": "OFF",
+   "references": [],
+   "prompt": "9:16 photoreal video, 6 seconds, one continuous shot with no cuts.  Preserve one synthetic demonstrator, face outside frame unless specified; a quiet desk below a plain warm neutral wall; a plain soft grey long sleeve with natural folds. Opening: one blank envelope lies half outside an opaque folder; close view of one blank envelope at the edge of an opaque folder. one hand slides the envelope straight under the folder. locked-off static camera. End with the envelope rests hidden under the folder. Start with 0.6s of stable material and end with 0.6s of stable material. soft window light from the left, muted warm neutrals with natural contrast; natural perspective, restrained depth of field; believable weight and contact, natural cloth folds and small asymmetries. Silent picture only. No generated audio, speech or music. No lettering, logos, watermarks, extra people or extra objects. Keep the screen unreadable.",
+   "fields": {},
+   "params": {
+    "duration": 6,
+    "aspect_ratio": "9:16",
+    "mode": "std",
+    "sound": "off"
+   },
+   "media": {},
+   "preview_only": false,
+   "hard_constraints": "No lettering, logos, watermarks, extra people or extra objects. Keep the screen unreadable.",
+   "edit_note_ru": "Сохранить устойчивые границы; цикл требует отдельной проверки."
+  },
+  {
+   "model": "kling3_0",
+   "mode": "T2V",
+   "duration": 6,
+   "ratio": "9:16",
+   "native_audio": "OFF",
+   "references": [],
+   "prompt": "9:16 photoreal video, 6 seconds, one continuous shot with no cuts.  Preserve one synthetic demonstrator, face outside frame unless specified; a quiet desk below a plain warm neutral wall; a plain soft grey long sleeve with natural folds. Opening: one blank card occupies the center of a small desk area; macro view of one blank card on a matte desk, rightward movement. one hand slides the card to the right edge. locked-off static camera. End with the desk center is empty and the card remains at the right edge. Start with 0.6s of stable material and end with 0.6s of stable material. soft window light from the left, muted warm neutrals with natural contrast; natural perspective, restrained depth of field; believable weight and contact, natural cloth folds and small asymmetries. Silent picture only. No generated audio, speech or music. No lettering, logos, watermarks, extra people or extra objects. Keep the screen unreadable.",
+   "fields": {},
+   "params": {
+    "duration": 6,
+    "aspect_ratio": "9:16",
+    "mode": "std",
+    "sound": "off"
+   },
+   "media": {},
+   "preview_only": false,
+   "hard_constraints": "No lettering, logos, watermarks, extra people or extra objects. Keep the screen unreadable.",
+   "edit_note_ru": "Сохранить устойчивые границы; цикл требует отдельной проверки."
+  },
+  {
+   "model": "kling3_0",
+   "mode": "T2V",
+   "duration": 6,
+   "ratio": "9:16",
+   "native_audio": "OFF",
+   "references": [],
+   "prompt": "9:16 photoreal video, 6 seconds, one continuous shot with no cuts.  Preserve one synthetic demonstrator, face outside frame unless specified; a quiet desk below a plain warm neutral wall; a plain soft grey long sleeve with natural folds. Opening: a seated synthetic demonstrator holds relaxed shoulders slightly raised; medium rear shoulder view, face and lips outside frame, plain wall above. the shoulders lower gently with one quiet breath. locked-off static camera. End with the shoulders remain relaxed and still. Start with 0.6s of stable material and end with 0.6s of stable material. soft window light from the left, muted warm neutrals with natural contrast; natural perspective, restrained depth of field; believable weight and contact, natural cloth folds and small asymmetries. Silent picture only. No generated audio, speech or music. No lettering, logos, watermarks, extra people or extra objects. Keep the screen unreadable.",
+   "fields": {},
+   "params": {
+    "duration": 6,
+    "aspect_ratio": "9:16",
+    "mode": "std",
+    "sound": "off"
+   },
+   "media": {},
+   "preview_only": false,
+   "hard_constraints": "No lettering, logos, watermarks, extra people or extra objects. Keep the screen unreadable.",
+   "edit_note_ru": "Сохранить устойчивые границы; цикл требует отдельной проверки."
+  },
+  {
+   "model": "kling3_0",
+   "mode": "T2V",
+   "duration": 6,
+   "ratio": "9:16",
+   "native_audio": "OFF",
+   "references": [],
+   "prompt": "9:16 photoreal video, 6 seconds, one continuous shot with no cuts.  Preserve one synthetic demonstrator, face outside frame unless specified; one unbranded matte dark phone with an unreadable screen; a quiet desk below a plain warm neutral wall; a plain soft grey long sleeve with natural folds. Opening: a synthetic demonstrator looks down toward the face-down phone; medium partial-profile view with a face-down phone low in frame. the demonstrator turns their gaze toward a closed notebook. one slow push forward. End with the demonstrator looks at the notebook with lips closed. Start with 0.6s of stable material and end with 0.6s of stable material. soft window light from the left, muted warm neutrals with natural contrast; natural perspective, restrained depth of field; believable weight and contact, natural cloth folds and small asymmetries. Silent picture only. No generated audio, speech or music; visible lips remain completely closed. No lettering, logos, watermarks, extra people or extra objects. Keep the screen unreadable.",
+   "fields": {},
+   "params": {
+    "duration": 6,
+    "aspect_ratio": "9:16",
+    "mode": "std",
+    "sound": "off"
+   },
+   "media": {},
+   "preview_only": false,
+   "hard_constraints": "No lettering, logos, watermarks, extra people or extra objects. Keep the screen unreadable.",
+   "edit_note_ru": "Сохранить устойчивые границы; цикл требует отдельной проверки."
+  },
+  {
+   "model": "kling3_0",
+   "mode": "T2V",
+   "duration": 6,
+   "ratio": "9:16",
+   "native_audio": "OFF",
+   "references": [],
+   "prompt": "9:16 photoreal video, 6 seconds, one continuous shot with no cuts.  Preserve one synthetic demonstrator, face outside frame unless specified; a quiet desk below a plain warm neutral wall; a plain soft grey long sleeve with natural folds. Opening: one plain box stands with its lid open; close view of a small plain box lid with rightward closing motion. one hand closes the lid slowly toward the right. one slow push forward. End with the lid rests closed, its rectangular edge matches the card in S05. Start with 0.6s of stable material and end with 0.6s of stable material. soft window light from the left, muted warm neutrals with natural contrast; natural perspective, restrained depth of field; believable weight and contact, natural cloth folds and small asymmetries. Silent picture only. No generated audio, speech or music. No lettering, logos, watermarks, extra people or extra objects. Keep the screen unreadable.",
+   "fields": {},
+   "params": {
+    "duration": 6,
+    "aspect_ratio": "9:16",
+    "mode": "std",
+    "sound": "off"
+   },
+   "media": {},
+   "preview_only": false,
+   "hard_constraints": "No lettering, logos, watermarks, extra people or extra objects. Keep the screen unreadable.",
+   "edit_note_ru": "Сохранить устойчивые границы; цикл требует отдельной проверки."
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lesson": "../AI generation/ai-kreativ-challenge/urok-17/lesson.md",
+  "note_ru": "Урок 17: пост с длинным текстом от первого лица. Текст — черновик агента до слов Max; пост от страницы PersProtect (не «обычного пользователя»); первое лицо — про боль, продукт — фактами из описания; картинка — одобренное фото без текста.",
+  "beats": ["hook", "scene", "thought", "tried", "turn", "proof", "how", "cta"],
+  "beat_titles_ru": {"hook": "хук", "scene": "живая сцена", "thought": "тайная мысль", "tried": "что пробовал", "turn": "поворот одной фразой",
+                     "proof": "перемена (до/после, по дням, список)", "how": "как это работает", "cta": "один мягкий призыв"},
+  "words": [180, 450],
+  "paragraph_max_sentences": 4,
+  "paragraph_max_chars": 360,
+  "hook_max_sentences": 2,
+  "turn_max_sentences": 2,
+  "hook_styles": ["specific_moment", "contrarian_reframe", "confession", "pattern_callout"],
+  "proof_formats": ["before_after", "timeline", "bullets"],
+  "visual_modes": ["ultra_native", "attention_native"],
+  "banned": ["guarantee", "guaranteed", "miracle", "100%", "overnight", "instantly", "forever", "never again", "diagnos", "verified buyer",
+             "real customer", "5 stars", "five stars", "act now", "limited time"],
+  "cta_markers": ["take the quiz", "take the short quiz", "start with the free"],
+  "how_facts": ["free check of your email", "known data breaches", "removal requests", "authorized agent"],
+  "page": {"name": "PersProtect", "label": "Sponsored", "why_ru": "пост идёт от страницы бренда: завод не делает страниц под видом людей"},
+  "plates": {"A": "art_08_S01_4x5", "B": "art_29_surface_laptop_4x5", "C": "art_27_surface_letter_4x5"},
+  "ratio": "4:5"
+}

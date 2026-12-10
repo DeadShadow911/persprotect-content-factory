@@ -1,0 +1,114 @@
+{
+  "id": "A06",
+  "version": 3,
+  "name": "Booklet in hands",
+  "tixu_ref": "T6",
+  "ratios": [
+    "9:16",
+    "4:5",
+    "1:1"
+  ],
+  "layers": [
+    {
+      "id": "hook",
+      "type": "text",
+      "group": "overlay",
+      "role": "hook",
+      "max_lines": 3,
+      "overflow": "error"
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "group": "overlay",
+      "role": "cta",
+      "max_lines": 2,
+      "overflow": "error"
+    },
+    {
+      "id": "labels",
+      "type": "label",
+      "group": "labels",
+      "role": "labels",
+      "max_lines": 1,
+      "overflow": "error"
+    },
+    {
+      "id": "body",
+      "type": "card",
+      "group": "overlay",
+      "role": "formula",
+      "max_lines": 3,
+      "overflow": "error"
+    }
+  ],
+  "role_map": {
+    "PAS": [
+      "problem",
+      "offer"
+    ],
+    "BAB": [
+      "before",
+      "after",
+      "offer"
+    ],
+    "contrast": [
+      "before",
+      "after",
+      "offer"
+    ],
+    "FAB": [
+      "feature",
+      "advantage",
+      "benefit"
+    ],
+    "HSO": [
+      "story",
+      "offer",
+      "proof"
+    ]
+  },
+  "ui_strings": {
+    "wordmark": "PersProtect"
+  },
+  "states": {
+    "order": "formula",
+    "retain": true
+  },
+  "default_motion": "breathe",
+  "timing": {
+    "first_s": 1,
+    "step_s": 2.5,
+    "fade_s": 0.3
+  },
+  "safe_zone_profile": "unverified_meta_zones",
+  "marker_rule": null,
+  "icons": [
+    "phone",
+    "shield",
+    "list",
+    "envelope",
+    "search",
+    "refresh",
+    "form",
+    "check-request"
+  ],
+  "art_kinds": [
+    "surface"
+  ],
+  "no_art": false,
+  "layout_variants": [
+    "booklet",
+    "text_only"
+  ],
+  "default_layout": "booklet",
+  "art_requirements": {
+    "booklet": {
+      "kind": "surface",
+      "rois": [
+        "surface_norm"
+      ],
+      "geometry": "frontal affine rectangle, legacy surface_norm accepted; new ingest requires corners"
+    }
+  }
+}

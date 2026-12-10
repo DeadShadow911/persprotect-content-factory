@@ -1,0 +1,31 @@
+@font-face{font-family:Geist;src:url(../../assets/fonts/Geist-Regular.ttf);font-weight:400}
+@font-face{font-family:Geist;src:url(../../assets/fonts/Geist-SemiBold.ttf);font-weight:600}
+@font-face{font-family:Geist;src:url(../../assets/fonts/Geist-Bold.ttf);font-weight:700}
+*{box-sizing:border-box}html,body{margin:0;overflow:hidden;background:transparent;font-family:Geist}
+.layer{position:absolute;overflow:visible;line-height:1.12;display:flex;align-items:center}
+.image{overflow:hidden}
+[data-text]{position:relative;min-width:0;z-index:1;white-space:normal;overflow-wrap:normal}
+.card,.list_item{border-radius:24px;padding:16px 26px;gap:24px;box-shadow:0 10px 30px #16181b18}
+.cta{justify-content:center;text-align:center;border-radius:40px;padding:8px 16px;font-weight:700}
+.label{font-weight:400;padding:0 12px;border-radius:10px}
+.list_item{padding-left:110px}
+.badge{border-radius:50%;justify-content:center;padding:0;font-weight:700}
+.surface{padding:0;border-radius:0;box-shadow:none;background:transparent}
+.surface.cta{background:#0E93B8;padding:8px}
+.decoration{pointer-events:none}
+.hook{align-items:flex-start;letter-spacing:-.02em;line-height:1.04}
+.hook.surface{padding-top:18px}
+.marker{position:relative;isolation:isolate;white-space:nowrap}
+.marker::before{content:'';position:absolute;left:0;right:0;top:55%;height:37%;z-index:-1;background:#FFE36E}
+svg{width:112px;height:112px;flex:0 0 112px;stroke:#0E93B8;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.list_item.current,.card.current{outline:4px solid #0E93B8}
+.card.current{box-shadow:inset 0 0 0 1000px #0E93B822,0 10px 30px #16181b18}
+.card.past{box-shadow:inset 3px 0 #0E93B8,0 10px 30px #16181b18}
+.safe-span{white-space:nowrap}
+.icon-above{flex-direction:column;align-items:flex-start;justify-content:center;gap:16px}
+.icon-above svg{flex-shrink:0}
+.margin-number{align-items:center;font-variant-numeric:tabular-nums;letter-spacing:-.04em}
+.ink-band{border-radius:0;box-shadow:none}
+.paper-grain{background-image:repeating-radial-gradient(circle at 13px 17px,#16181b05 0 1px,transparent 1px 4px)!important;background-size:19px 23px}
+.no-text [data-text],.no-text [data-text] *{color:transparent!important}
+.no-text svg{visibility:hidden!important}

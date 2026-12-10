@@ -1,0 +1,23 @@
+{
+ "model": "minimax_h3",
+ "mode": "I2V",
+ "duration": 6,
+ "ratio": "9:16",
+ "native_audio": "OFF",
+ "references": [],
+ "task": "I2VA",
+ "prompt": "integrated_multimodal_description: For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced. Preserve one unbranded matte dark phone with an unreadable screen; a quiet desk below a plain warm neutral wall. [Shot 1] one face-down phone rests flat on the desk. the phone makes one small vibration against the desk and settles in the same position. locked-off static camera. End with the face-down phone rests motionless below the empty wall. soft window light from the left, muted warm neutrals with natural contrast; natural perspective, restrained depth of field; believable weight and contact, natural cloth folds and small asymmetries. Silent picture only. No generated audio, speech or music.\n\noverall_soundscape: Silent picture only. No generated audio, speech or music.\n\nnon_diegetic_music: N/A",
+ "fields": {
+  "integrated_multimodal_description": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced. Preserve one unbranded matte dark phone with an unreadable screen; a quiet desk below a plain warm neutral wall. [Shot 1] one face-down phone rests flat on the desk. the phone makes one small vibration against the desk and settles in the same position. locked-off static camera. End with the face-down phone rests motionless below the empty wall. soft window light from the left, muted warm neutrals with natural contrast; natural perspective, restrained depth of field; believable weight and contact, natural cloth folds and small asymmetries. Silent picture only. No generated audio, speech or music.",
+  "overall_soundscape": "Silent picture only. No generated audio, speech or music.",
+  "non_diegetic_music": "N/A"
+ },
+ "params": {
+  "duration": 6,
+  "aspect_ratio": "9:16"
+ },
+ "media": {},
+ "preview_only": true,
+ "hard_constraints": "No lettering, logos, watermarks, extra people or extra objects. Keep the screen unreadable.",
+ "edit_note_ru": "Сохранить устойчивые границы; цикл требует отдельной проверки."
+}

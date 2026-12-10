@@ -1,0 +1,961 @@
+{
+ "schema": "persprotect.format-concepts/v1",
+ "note": "Метод Никиты и Max, 03.11.2026: берём формат, который льётся, и множим на наши направления, углы и хуки. Оффер образца сохраняется, предмет меняется. Метка формата из списка 39, направление из 7, угол из 36.",
+ "concepts": [
+  {
+   "id": "FC01",
+   "runneth_format": "statistic",
+   "label_format": "F17",
+   "reference": {
+    "brand": "Manual",
+    "text": "1 in 5 men don't realise they're losing hair",
+    "media_url": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1887848118565410/69c5dc7e3ea143932034fae3/6464cf97-5c38-41e8-b9e6-9f59b1c52aca.jpg",
+    "page": "https://runneth.com/library/formats/statistic"
+   },
+   "kept": "Большая доля людей, одна фраза, ряд человечков, одна кнопка. Без фото.",
+   "changed": "Вместо потери волос: звонки, скам, пароль. Цифры нет: долю можно ставить только с подтверждением Max, поэтому пока «Many people».",
+   "scene": "A very simple flat ad with a smooth deep teal to soft green gradient background and no photo. A small white word centered at the top: \"PersProtect\". Huge bold white letters in the center: \"{hook}\". Under them medium white letters: [[WHY: \"{why}\".]] A row of plain white person icons with some highlighted in mint green, matching the share. A mint rounded button with dark letters: \"{cta}\". [[SOURCE: Very small white letters under the button: \"Source: {source}\".]]",
+   "variants": [
+    {
+     "id": "FC01_1",
+     "direction": "SC",
+     "angle": "SC.a7",
+     "hook": "Many people",
+     "why": "got a scam or illegal robocall last year",
+     "cta": "Free email check with PersProtect",
+     "source": ""
+    },
+    {
+     "id": "FC01_2",
+     "direction": "SP",
+     "angle": "SP.a7",
+     "hook": "Many people",
+     "why": "already tried blocking calls. The calls kept coming.",
+     "cta": "Start with a free email check from PersProtect",
+     "source": ""
+    },
+    {
+     "id": "FC01_3",
+     "direction": "SP",
+     "angle": "SP.a1",
+     "hook": "Many people",
+     "why": "don't realize their number may be for sale",
+     "cta": "Run a free email check with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC01_4",
+     "direction": "LK",
+     "angle": "LK.a1",
+     "hook": "Many people",
+     "why": "don't realize their password leaked",
+     "cta": "Check your email for known breaches. Free with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC01_5",
+     "direction": "ID",
+     "angle": "ID.a4",
+     "hook": "Many people",
+     "why": "don't realize their details may be for sale",
+     "cta": "Take the free email check with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC01_6",
+     "direction": "DB",
+     "angle": "DB.a1",
+     "hook": "Many people",
+     "why": "don't realize their address may be for sale",
+     "cta": "Is your email in a known breach? Free check with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC01_7",
+     "direction": "FS",
+     "angle": "FS.a2",
+     "hook": "Many people",
+     "why": "can't tell a fake link from a real one",
+     "cta": "Start with your email. Free check with PersProtect.",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "id": "FC02",
+   "runneth_format": "meme",
+   "label_format": "F19",
+   "reference": {
+    "brand": "Fiverr",
+    "text": "Me, looking at my competitors launching way ahead of me because they outsourced while I insisted on doing it myself",
+    "media_url": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/4311426069131097/69a3f606627a9fffb7139c60/8dd3a509-e119-4faf-94c2-b94cfc75c246.jpg",
+    "page": "https://runneth.com/library/formats/meme"
+   },
+   "kept": "Строка «Me, ...» на белом и большое фото кота с косым взглядом. Шутка узнаётся сразу.",
+   "changed": "Вместо конкурентов: ситуация с нашей болью.",
+   "scene": "A plain real internet meme. White background. At the top plain black sans letters aligned left: \"{hook}\". Below it a big casual phone photo fills the rest of the frame: a fluffy white cat staring sideways with a deeply suspicious look. A thin pale gray strip at the very bottom with dark letters: \"{cta}\".",
+   "variants": [
+    {
+     "id": "FC02_1",
+     "direction": "SC",
+     "angle": "SC.a1",
+     "hook": "Me, when a stranger on the phone already knows my full name",
+     "why": "",
+     "cta": "Is your email in a known breach? Free check with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC02_2",
+     "direction": "SC",
+     "angle": "SC.a2",
+     "hook": "Me, getting a text about a package I never ordered",
+     "why": "",
+     "cta": "Start with your email. Free check with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC02_3",
+     "direction": "LK",
+     "angle": "LK.a1",
+     "hook": "Me, realizing I still use the same password everywhere",
+     "why": "",
+     "cta": "Find out if your email leaked. Free with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC02_4",
+     "direction": "DB",
+     "angle": "DB.a2",
+     "hook": "Me, after searching my own name and finding my home address",
+     "why": "",
+     "cta": "Get the free email check from PersProtect",
+     "source": ""
+    },
+    {
+     "id": "FC02_5",
+     "direction": "ID",
+     "angle": "ID.a1",
+     "hook": "Me, looking at a credit card I never opened",
+     "why": "",
+     "cta": "Did your email leak? PersProtect checks it free.",
+     "source": ""
+    },
+    {
+     "id": "FC02_6",
+     "direction": "SP",
+     "angle": "SP.a2",
+     "hook": "Me, when the same unknown caller rings again during dinner",
+     "why": "",
+     "cta": "Free email check with PersProtect",
+     "source": ""
+    },
+    {
+     "id": "FC02_7",
+     "direction": "FS",
+     "angle": "FS.a1",
+     "hook": "Me, looking at a store with great prices and no real address",
+     "why": "",
+     "cta": "Start with a free email check from PersProtect",
+     "source": ""
+    },
+    {
+     "id": "FC02_8",
+     "direction": "DB",
+     "angle": "DB.a3",
+     "hook": "Me, finding out a stranger can look up my street",
+     "why": "",
+     "cta": "Run a free email check with PersProtect.",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "id": "FC03",
+   "runneth_format": "meme",
+   "label_format": "F19",
+   "reference": {
+    "brand": "Billo",
+    "text": "Let's hire a creator our audience won't relate to. - said no one ever.",
+    "media_url": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1863728714241537/6933654ce400180cbdb43f30/83e457ec-e714-476a-bb21-bbc5e4a4dbe7.jpeg",
+    "page": "https://runneth.com/library/formats/meme"
+   },
+   "kept": "Абсурдная фраза, «said no one ever» и одна наклейка с предложением. Без лишних картинок.",
+   "changed": "Абсурд про данные вместо найма авторов.",
+   "scene": "A clean typographic ad on a warm cream background with no photo. Very large dark navy serif letters: \"{hook}\". Under them smaller dark letters: \"- said no one ever.\" Below, a slightly tilted bright purple rounded sticker with bold white letters: \"{cta}\".",
+   "variants": [
+    {
+     "id": "FC03_1",
+     "direction": "DB",
+     "angle": "DB.a1",
+     "hook": "I'm so glad those sites sell my home address.",
+     "why": "",
+     "cta": "Take the free email check with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC03_2",
+     "direction": "SC",
+     "angle": "SC.a2",
+     "hook": "I love getting fake texts about my package.",
+     "why": "",
+     "cta": "One email. One free check. PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC03_3",
+     "direction": "LK",
+     "angle": "LK.a2",
+     "hook": "One password for every account feels so safe.",
+     "why": "",
+     "cta": "See if your email leaked. It's free with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC03_4",
+     "direction": "SP",
+     "angle": "SP.a2",
+     "hook": "I can't wait for my next spam call.",
+     "why": "",
+     "cta": "Not sure? Take the free email check with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC03_5",
+     "direction": "ID",
+     "angle": "ID.a1",
+     "hook": "A stranger opened a card in my name. How nice.",
+     "why": "",
+     "cta": "Start with a free email check from PersProtect",
+     "source": ""
+    },
+    {
+     "id": "FC03_6",
+     "direction": "FS",
+     "angle": "FS.a1",
+     "hook": "A store I found in a random ad feels so legit.",
+     "why": "",
+     "cta": "Free email check with PersProtect",
+     "source": ""
+    },
+    {
+     "id": "FC03_7",
+     "direction": "DB",
+     "angle": "DB.a2",
+     "hook": "I hope everyone can look up my relatives.",
+     "why": "",
+     "cta": "Run a free email check with PersProtect.",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "id": "FC04",
+   "runneth_format": "letter",
+   "label_format": "F17",
+   "reference": {
+    "brand": "Ollie",
+    "text": "OFFICIAL APOLOGY STATEMENT",
+    "media_url": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1432365218281969/69789df43bac25b1db410bad/fd2f2344-50b2-4a09-8c15-6e1f90f43ffa.jpeg",
+    "page": "https://runneth.com/library/formats/letter"
+   },
+   "kept": "Заголовок «официальное извинение» и белый лист как документ. Извинение на самом деле шутка.",
+   "changed": "Извиняемся перед теми, кто торгует данными. Текст короче, чем в образце.",
+   "scene": "A plain official statement on a white page with no picture. Centered black capital letters at the top: \"{hook}\". A thin gray line. Below, in calm black letters: \"{why}\". At the bottom right in bold black: \"PersProtect\". A bold black line at the very bottom: \"{cta}\".",
+   "variants": [
+    {
+     "id": "FC04_1",
+     "direction": "DB",
+     "angle": "DB.a4",
+     "hook": "OFFICIAL APOLOGY STATEMENT",
+     "why": "To the sites that list your address: we are sorry. We keep asking them to take it down.",
+     "cta": "Start with a free email check.",
+     "source": ""
+    },
+    {
+     "id": "FC04_2",
+     "direction": "LK",
+     "angle": "LK.a6",
+     "hook": "OFFICIAL APOLOGY STATEMENT",
+     "why": "To the scammers using old leaks: we are sorry. People can now see where their email turned up.",
+     "cta": "Run a free email check.",
+     "source": ""
+    },
+    {
+     "id": "FC04_3",
+     "direction": "SC",
+     "angle": "SC.a1",
+     "hook": "OFFICIAL APOLOGY STATEMENT",
+     "why": "To the callers who already know your name: we are sorry. We ask the sites that sell your details to remove them.",
+     "cta": "Take the free email check.",
+     "source": ""
+    },
+    {
+     "id": "FC04_4",
+     "direction": "SP",
+     "angle": "SP.a1",
+     "hook": "OFFICIAL APOLOGY STATEMENT",
+     "why": "To everyone selling phone numbers: we are sorry. We ask those sites to remove them.",
+     "cta": "Free email check with PersProtect",
+     "source": ""
+    },
+    {
+     "id": "FC04_5",
+     "direction": "ID",
+     "angle": "ID.a2",
+     "hook": "OFFICIAL APOLOGY STATEMENT",
+     "why": "To anyone using a stolen name: we are sorry. We keep watching for new leaks.",
+     "cta": "Start with a free email check from PersProtect",
+     "source": ""
+    },
+    {
+     "id": "FC04_6",
+     "direction": "FS",
+     "angle": "FS.a2",
+     "hook": "OFFICIAL APOLOGY STATEMENT",
+     "why": "To the people behind fake links: we are sorry. Our app flags scam texts and links.",
+     "cta": "Run a free email check with PersProtect.",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "id": "FC05",
+   "runneth_format": "meme",
+   "label_format": "F19",
+   "reference": {
+    "brand": "Spot and Tango",
+    "text": "Me if having the cutest dog in the world was an Oscar category",
+    "media_url": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1641486966877247/69bce1703ea1439320040bd0/ff27ceb6-9aef-4763-8b2e-4188b8199709.jpg",
+    "page": "https://runneth.com/library/formats/meme"
+   },
+   "kept": "Гордый человек с золотой статуэткой и строка «Me if ... was a ... category».",
+   "changed": "Награда за то, что бесит каждый день. Статуэтка без названия премии, чужого бренда нет.",
+   "scene": "A glossy cinematic photo of an ordinary elegant woman about 55 in a red dress, seen from the side, smiling proudly at a plain unmarked gold statuette she holds up, warm soft light. A dark strip near the bottom with large white letters: \"{hook}\". A white strip under it with dark letters: \"{cta}\".",
+   "variants": [
+    {
+     "id": "FC05_1",
+     "direction": "SC",
+     "angle": "SC.a8",
+     "hook": "Me if hanging up on scammers was an award category",
+     "why": "",
+     "cta": "Free email check with PersProtect",
+     "source": ""
+    },
+    {
+     "id": "FC05_2",
+     "direction": "SC",
+     "angle": "SC.a2",
+     "hook": "Me if spotting fake texts was an award category",
+     "why": "",
+     "cta": "Check your email for known breaches. Free with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC05_3",
+     "direction": "SP",
+     "angle": "SP.a2",
+     "hook": "Me if ignoring spam calls was an award category",
+     "why": "",
+     "cta": "Find out if your email leaked. Free with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC05_4",
+     "direction": "LK",
+     "angle": "LK.a1",
+     "hook": "Me if reusing one password was an award category",
+     "why": "",
+     "cta": "Start with a free email check from PersProtect",
+     "source": ""
+    },
+    {
+     "id": "FC05_5",
+     "direction": "DB",
+     "angle": "DB.a2",
+     "hook": "Me if finding my own address online was an award category",
+     "why": "",
+     "cta": "Run a free email check with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC05_6",
+     "direction": "ID",
+     "angle": "ID.a4",
+     "hook": "Me if saying 'it won't happen to me' was an award category",
+     "why": "",
+     "cta": "Take the free email check with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC05_7",
+     "direction": "FS",
+     "angle": "FS.a1",
+     "hook": "Me if almost buying from fake stores was an award category",
+     "why": "",
+     "cta": "Is your email in a known breach? Free check with PersProtect.",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "id": "FC06",
+   "runneth_format": "notes-app",
+   "label_format": "F13",
+   "reference": {
+    "brand": "Fyxer",
+    "text": "Things Fyxer saved me from:",
+    "media_url": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2657874407916958/69c5883b3ea143932041be2c/2330fd2d-04f4-4c76-8bdb-5061f2eede4b.jpg",
+    "page": "https://runneth.com/library/formats/notes-app"
+   },
+   "kept": "Обычная заметка на телефоне: заголовок и короткий список. Ни картинок, ни дизайна.",
+   "changed": "Список про нашу боль вместо писем.",
+   "scene": "A plain iPhone Notes app screen filling the square, white background, a small yellow back arrow at the top with no words. Bold black letters: \"{hook}\". Below in regular black letters: \"{why}\". After a gap, bold black letters: \"{cta}\".",
+   "variants": [
+    {
+     "id": "FC06_1",
+     "direction": "SP",
+     "angle": "SP.a1",
+     "hook": "Why my phone will not stop ringing:",
+     "why": "Old form. Sold number. New callers.",
+     "cta": "Free email check with PersProtect",
+     "source": ""
+    },
+    {
+     "id": "FC06_2",
+     "direction": "SC",
+     "angle": "SC.a1",
+     "hook": "How that caller knew my name:",
+     "why": "Old leak. Public listing. Good script.",
+     "cta": "Start with a free email check from PersProtect",
+     "source": ""
+    },
+    {
+     "id": "FC06_3",
+     "direction": "LK",
+     "angle": "LK.a1",
+     "hook": "Things I should have checked years ago:",
+     "why": "My email. My old passwords. That one shop account.",
+     "cta": "Run a free email check with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC06_4",
+     "direction": "DB",
+     "angle": "DB.a2",
+     "hook": "What came up when I searched my name:",
+     "why": "My street. My age. My relatives.",
+     "cta": "Check your email for known breaches. Free with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC06_5",
+     "direction": "FS",
+     "angle": "FS.a2",
+     "hook": "Signs that text was fake:",
+     "why": "Odd link. Rushed tone. Wrong sender.",
+     "cta": "Take the free email check with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC06_6",
+     "direction": "ID",
+     "angle": "ID.a1",
+     "hook": "Things I do not recognize this month:",
+     "why": "A new card. A new login. A strange letter.",
+     "cta": "Is your email in a known breach? Free check with PersProtect.",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "id": "FC07",
+   "runneth_format": "sign",
+   "label_format": "F27",
+   "reference": {
+    "brand": "Neil Patel",
+    "text": "LAST CHANCE BEFORE PRICES GO UP FOR 2026!",
+    "media_url": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1201432518782528/6962de4f06f16fea233fa894/3b4df4dd-ce20-4a93-9c08-b3a19d3fabcf.jpeg",
+    "page": "https://runneth.com/library/formats/sign"
+   },
+   "kept": "Обычный человек держит лист с фразой маркером. Смотрит в камеру, больше ничего.",
+   "changed": "Человек у нас обычный, на листе наша боль.",
+   "scene": "A casual bright photo of an ordinary friendly man about 60 in his home office, smiling at the camera and holding a big white paper sign with both hands. Thick black marker letters on the sign: \"{hook}\". Smaller black marker letters at the bottom of the sign: \"{cta}\".",
+   "variants": [
+    {
+     "id": "FC07_1",
+     "direction": "SP",
+     "angle": "SP.a2",
+     "hook": "I am done with spam calls",
+     "why": "",
+     "cta": "Free email check with PersProtect",
+     "source": ""
+    },
+    {
+     "id": "FC07_2",
+     "direction": "SC",
+     "angle": "SC.a1",
+     "hook": "Scammers keep calling me",
+     "why": "",
+     "cta": "Start with a free email check from PersProtect",
+     "source": ""
+    },
+    {
+     "id": "FC07_3",
+     "direction": "LK",
+     "angle": "LK.a1",
+     "hook": "I used one password for years",
+     "why": "",
+     "cta": "Run a free email check with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC07_4",
+     "direction": "DB",
+     "angle": "DB.a4",
+     "hook": "I want my address off those sites",
+     "why": "",
+     "cta": "Check your email for known breaches. Free with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC07_5",
+     "direction": "FS",
+     "angle": "FS.a2",
+     "hook": "I nearly tapped that fake link",
+     "why": "",
+     "cta": "Take the free email check with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC07_6",
+     "direction": "ID",
+     "angle": "ID.a4",
+     "hook": "I said it would never happen to me",
+     "why": "",
+     "cta": "Is your email in a known breach? Free check with PersProtect.",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "id": "FC08",
+   "runneth_format": "billboard",
+   "label_format": "F27",
+   "reference": {
+    "brand": "ARMRA",
+    "text": "HAVE YOU POOPED YET?",
+    "media_url": "https://cdn.jsdelivr.net/gh/alyshadotmd/visual-formats@main/files/b%3Darmra_s%3Devergreen_vf%3Dad-in-the-wild_ot%3Dnone.jpg",
+    "page": "https://runneth.com/alysha/visual-formats"
+   },
+   "kept": "Огромный щит на фоне неба и один неудобный вопрос. Никакого продукта.",
+   "changed": "Вопрос про данные вместо здоровья.",
+   "scene": "A realistic low-angle photograph of a big roadside billboard against a clear blue sky. The billboard is black with huge bright yellow condensed capital letters: \"{hook}\". A slim white strip along the bottom of the billboard with black letters: \"{cta}\".",
+   "variants": [
+    {
+     "id": "FC08_1",
+     "direction": "SP",
+     "angle": "SP.a1",
+     "hook": "WHO SOLD YOUR NUMBER?",
+     "why": "",
+     "cta": "Free email check with PersProtect",
+     "source": ""
+    },
+    {
+     "id": "FC08_2",
+     "direction": "SC",
+     "angle": "SC.a1",
+     "hook": "HOW DID THEY KNOW YOUR NAME?",
+     "why": "",
+     "cta": "Start with a free email check from PersProtect",
+     "source": ""
+    },
+    {
+     "id": "FC08_3",
+     "direction": "LK",
+     "angle": "LK.a1",
+     "hook": "HAS YOUR PASSWORD LEAKED YET?",
+     "why": "",
+     "cta": "Run a free email check with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC08_4",
+     "direction": "DB",
+     "angle": "DB.a2",
+     "hook": "HAVE YOU SEARCHED YOUR NAME YET?",
+     "why": "",
+     "cta": "Check your email for known breaches. Free with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC08_5",
+     "direction": "FS",
+     "angle": "FS.a2",
+     "hook": "WAS THAT LINK REAL?",
+     "why": "",
+     "cta": "Take the free email check with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC08_6",
+     "direction": "ID",
+     "angle": "ID.a1",
+     "hook": "DID YOU OPEN THAT ACCOUNT?",
+     "why": "",
+     "cta": "Is your email in a known breach? Free check with PersProtect.",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "id": "FC09",
+   "runneth_format": "meme",
+   "label_format": "F19",
+   "reference": {
+    "brand": "Gary Vaynerchuk",
+    "text": "SOCIAL MEDIA 2005 - 2026 (надгробие)",
+    "media_url": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2358655254640012/69bd264e3ea14393208a1832/b16fcced-10f3-4788-bf30-d7e6e42241d6.jpg",
+    "page": "https://runneth.com/library/formats/meme"
+   },
+   "kept": "Надгробие на кладбище с тем, что умерло. Шутка без единого лишнего слова.",
+   "changed": "Хороним то, что потеряли из-за утечек и скама. Дат нет.",
+   "scene": "A realistic daylight photograph of an old gray stone grave marker on green grass in a quiet cemetery, a few small flowers at its base. Large letters carved into the stone: \"{hook}\". A clean white strip across the bottom of the image with black letters: \"{cta}\".",
+   "variants": [
+    {
+     "id": "FC09_1",
+     "direction": "SP",
+     "angle": "SP.a2",
+     "hook": "ANSWERING MY PHONE",
+     "why": "",
+     "cta": "Free email check with PersProtect",
+     "source": ""
+    },
+    {
+     "id": "FC09_2",
+     "direction": "SC",
+     "angle": "SC.a2",
+     "hook": "TRUSTING MY TEXTS",
+     "why": "",
+     "cta": "Start with a free email check from PersProtect",
+     "source": ""
+    },
+    {
+     "id": "FC09_3",
+     "direction": "LK",
+     "angle": "LK.a1",
+     "hook": "MY OLD PASSWORD",
+     "why": "",
+     "cta": "Run a free email check with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC09_4",
+     "direction": "DB",
+     "angle": "DB.a1",
+     "hook": "MY PRIVATE ADDRESS",
+     "why": "",
+     "cta": "Check your email for known breaches. Free with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC09_5",
+     "direction": "FS",
+     "angle": "FS.a2",
+     "hook": "TAPPING ANY LINK",
+     "why": "",
+     "cta": "Take the free email check with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC09_6",
+     "direction": "ID",
+     "angle": "ID.a1",
+     "hook": "MY GOOD NAME",
+     "why": "",
+     "cta": "Is your email in a known breach? Free check with PersProtect.",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "id": "FC10",
+   "runneth_format": "pattern-interrupt",
+   "label_format": "F28",
+   "reference": {
+    "brand": "Hootsuite",
+    "text": "The risk is what you don't see",
+    "media_url": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1290083083014479/69c2e5223ea1439320770c74/2c61bc93-94b1-40cf-981a-e528054317e4.jpg",
+    "page": "https://runneth.com/library/formats/pattern-interrupt"
+   },
+   "kept": "Спокойный серый фон, один красный предмет-предупреждение и короткая фраза.",
+   "changed": "Вместо панели продукта только предупреждение. Фраза про нашу боль.",
+   "scene": "A calm minimal ad on a smooth light gray background. On the right one big glossy red warning triangle with a white exclamation mark, soft shadow. On the left dark navy letters: \"{hook}\". A small dark word above them: \"PersProtect\". A dark outlined rounded button under them with dark letters: \"{cta}\".",
+   "variants": [
+    {
+     "id": "FC10_1",
+     "direction": "SP",
+     "angle": "SP.a1",
+     "hook": "The risk is the list your number may be on",
+     "why": "",
+     "cta": "Free email check with PersProtect",
+     "source": ""
+    },
+    {
+     "id": "FC10_2",
+     "direction": "SC",
+     "angle": "SC.a1",
+     "hook": "The risk is what that caller already knows",
+     "why": "",
+     "cta": "Start with a free email check from PersProtect",
+     "source": ""
+    },
+    {
+     "id": "FC10_3",
+     "direction": "LK",
+     "angle": "LK.a2",
+     "hook": "The risk is the leak you never heard about",
+     "why": "",
+     "cta": "Run a free email check with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC10_4",
+     "direction": "DB",
+     "angle": "DB.a1",
+     "hook": "The risk is the site that may list your address",
+     "why": "",
+     "cta": "Check your email for known breaches. Free with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC10_5",
+     "direction": "FS",
+     "angle": "FS.a1",
+     "hook": "The risk is the store that looks real",
+     "why": "",
+     "cta": "Take the free email check with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC10_6",
+     "direction": "ID",
+     "angle": "ID.a1",
+     "hook": "The risk is the account you never opened",
+     "why": "",
+     "cta": "Is your email in a known breach? Free check with PersProtect.",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "id": "FC11",
+   "runneth_format": "pattern-interrupt",
+   "label_format": "F17",
+   "reference": {
+    "brand": "Hollow Alpaca Socks",
+    "text": "STOP BUYING NYLON COMPRESSION SOCKS FOR SWOLLEN LEGS.",
+    "media_url": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1569437094137030/69c423673ea1439320acc471/d7538cc8-bbde-45fa-ac7e-2fa731186d19.jpg",
+    "page": "https://runneth.com/library/formats/pattern-interrupt"
+   },
+   "kept": "«STOP» и привычка, которую пора бросить, крупно слева. Справа один предмет.",
+   "changed": "Привычки про данные вместо носков.",
+   "scene": "A simple ad on a warm sand background. On the left very large dark green heavy capital letters: \"{hook}\". On the right one realistic old smartphone standing upright with a soft shadow, its screen dark. A dark green rounded label at the bottom with white letters: \"{cta}\".",
+   "variants": [
+    {
+     "id": "FC11_1",
+     "direction": "SP",
+     "angle": "SP.a7",
+     "hook": "STOP BLOCKING NUMBERS ONE BY ONE.",
+     "why": "",
+     "cta": "Free email check with PersProtect",
+     "source": ""
+    },
+    {
+     "id": "FC11_2",
+     "direction": "SC",
+     "angle": "SC.a8",
+     "hook": "STOP TRUSTING THE NAME ON THE SCREEN.",
+     "why": "",
+     "cta": "Start with a free email check from PersProtect",
+     "source": ""
+    },
+    {
+     "id": "FC11_3",
+     "direction": "LK",
+     "angle": "LK.a1",
+     "hook": "STOP USING ONE PASSWORD FOR EVERYTHING.",
+     "why": "",
+     "cta": "Run a free email check with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC11_4",
+     "direction": "DB",
+     "angle": "DB.a4",
+     "hook": "STOP FILLING OPT-OUT FORMS BY HAND.",
+     "why": "",
+     "cta": "Check your email for known breaches. Free with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC11_5",
+     "direction": "FS",
+     "angle": "FS.a2",
+     "hook": "STOP TAPPING LINKS IN TEXTS.",
+     "why": "",
+     "cta": "Take the free email check with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC11_6",
+     "direction": "ID",
+     "angle": "ID.a4",
+     "hook": "STOP SAYING IT WON'T HAPPEN TO YOU.",
+     "why": "",
+     "cta": "Is your email in a known breach? Free check with PersProtect.",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "id": "FC12",
+   "runneth_format": "meme",
+   "label_format": "F19",
+   "reference": {
+    "brand": "Rocket Money",
+    "text": "Look mom! My bills organized themselves",
+    "media_url": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/826959120417378/69bacfe1c32a3e3756c79a22/989707a4-4bae-4a11-92c3-61db9fbaa3ea.jpg",
+    "page": "https://runneth.com/library/formats/meme"
+   },
+   "kept": "Безумная картинка с котом в космосе и фраза «Look mom!». Выбивается из ленты.",
+   "changed": "Вместо счетов то, что случилось с данными. Кота не копируем, он свой.",
+   "scene": "A wild colorful internet meme picture: an orange tabby cat floating in a swirling rainbow galaxy, staring at the viewer. Big bold white letters with a thick black outline across the lower half: \"{hook}\". A black strip at the very bottom with white letters: \"{cta}\".",
+   "variants": [
+    {
+     "id": "FC12_1",
+     "direction": "SP",
+     "angle": "SP.a2",
+     "hook": "Look mom! My phone rang again",
+     "why": "",
+     "cta": "Free email check with PersProtect",
+     "source": ""
+    },
+    {
+     "id": "FC12_2",
+     "direction": "SC",
+     "angle": "SC.a2",
+     "hook": "Look mom! Another fake text",
+     "why": "",
+     "cta": "Start with a free email check from PersProtect",
+     "source": ""
+    },
+    {
+     "id": "FC12_3",
+     "direction": "LK",
+     "angle": "LK.a2",
+     "hook": "Look mom! My password is famous",
+     "why": "",
+     "cta": "Run a free email check with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC12_4",
+     "direction": "DB",
+     "angle": "DB.a1",
+     "hook": "Look mom! My address is for sale",
+     "why": "",
+     "cta": "Check your email for known breaches. Free with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC12_5",
+     "direction": "FS",
+     "angle": "FS.a1",
+     "hook": "Look mom! I found a fake store",
+     "why": "",
+     "cta": "Take the free email check with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC12_6",
+     "direction": "ID",
+     "angle": "ID.a1",
+     "hook": "Look mom! I have a new credit card",
+     "why": "",
+     "cta": "Is your email in a known breach? Free check with PersProtect.",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "id": "FC13",
+   "runneth_format": "text-message",
+   "label_format": "F15",
+   "reference": {
+    "brand": "Superside",
+    "text": "competitor is crushing their new campaign, how tf do they know what works",
+    "media_url": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1286136960299872/69c4c5703ea143932063aa25/b8c06a6e-0ba8-40ac-b520-b36e966d2389.jpg",
+    "page": "https://runneth.com/library/formats/text-message"
+   },
+   "kept": "Тёмная переписка на весь экран: вопрос, ответ, совет. Рекламы как будто нет.",
+   "changed": "Разговор про нашу боль, совет ведёт на бесплатную проверку.",
+   "scene": "A dark-mode messaging screen filling the square, no phone frame, no names, no times. A gray bubble on the left: \"{hook}\". A green bubble on the right: \"{why}\". A second green bubble on the right: \"{cta}\".",
+   "variants": [
+    {
+     "id": "FC13_1",
+     "direction": "SP",
+     "angle": "SP.a4",
+     "hook": "mom got another call from the bank again",
+     "why": "that was not the bank",
+     "cta": "Free email check with PersProtect",
+     "source": ""
+    },
+    {
+     "id": "FC13_2",
+     "direction": "SC",
+     "angle": "SC.a1",
+     "hook": "how did that guy know my full name",
+     "why": "probably an old leak",
+     "cta": "Start with a free email check from PersProtect",
+     "source": ""
+    },
+    {
+     "id": "FC13_3",
+     "direction": "LK",
+     "angle": "LK.a6",
+     "hook": "i keep getting weird login emails",
+     "why": "your email may be in a breach",
+     "cta": "Run a free email check with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC13_4",
+     "direction": "DB",
+     "angle": "DB.a2",
+     "hook": "i searched my name. my street came up",
+     "why": "sites sell that stuff",
+     "cta": "Check your email for known breaches. Free with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC13_5",
+     "direction": "FS",
+     "angle": "FS.a2",
+     "hook": "is this delivery link real",
+     "why": "do not tap it",
+     "cta": "Take the free email check with PersProtect.",
+     "source": ""
+    },
+    {
+     "id": "FC13_6",
+     "direction": "ID",
+     "angle": "ID.a5",
+     "hook": "someone opened a card in my dads name",
+     "why": "his details may be out there",
+     "cta": "Is your email in a known breach? Free check with PersProtect.",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

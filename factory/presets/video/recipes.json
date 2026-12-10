@@ -1,0 +1,584 @@
+{
+  "version": "2026-10-03.2",
+  "note": "Built-in video recipes of the VIF layer (vif.py). status is the honest capability level: production_tested = a final video from THIS pipeline was generated through the factory executor and passed QA; implemented_offline_tested = planner, stage specs, editor template and QA run in offline tests (synthetic fixtures and/or a local editing rehearsal of existing assets); blocked = cannot be produced yet (reason in status_note). Research evidence (Guardio winners) is merged in from research/recipes.json by `vif.py recipes import`; built-ins carry only structure.",
+  "concept_prompt_templates": {
+    "character": "Full-frame vertical {ratio} photo shot on a smartphone camera; no phone, device or screen frame visible in the picture. {look}. {archetype} {vibe} At {location}. Table props: {props}. Direct address to the lens after the illustrative phone moment, eye-level half-body, mouth unobstructed. Performance: {performance}. Lips closed, about to speak. Natural light; no readable text, no logos, no captions.",
+    "lipsync": "The same person speaks exactly the supplied voice audio to the camera. Performance: {performance}. Maintain the reference identity, clothing and location; natural lip movement, subtle head movement, no broad outcome smile. Locked camera, no cuts, no text, no music."
+  },
+  "voices": {
+    "male": {
+      "voice_id": "dc382508-c8bd-443c-8cb2-46e57b8d2e6f",
+      "name": "Sterling",
+      "verified": "gender=male age=middle_aged in params of job c8545c09 (lesson2, 2026-10-02); output listened to only via ASR"
+    },
+    "female": {
+      "voice_id": "3c2b83c0-2e0a-5ae8-998a-a5fe71b7eccd",
+      "name": "Helena",
+      "verified": null,
+      "risk": "voice:unverified (CLI `voices get` returns no gender; listen before production)"
+    }
+  },
+  "persona_gender": {
+    "woman_55": "female",
+    "man_48": "male",
+    "mom_38": "female",
+    "grandpa_68": "male",
+    "woman_29": "female",
+    "dad_52": "male",
+    "widower_62": "male",
+    "grandma_74": "female"
+  },
+  "cost_hints": {
+    "note": "credits; source = `higgsfield generate cost --json` quotes on 2026-10-03 (build/cli-help/cost-quotes-2026-10-03.txt). Dry plans use hints; the executor re-quotes the exact params before every submit and reserves max(quote, hint).",
+    "nano_banana_pro|2k": 2,
+    "nano_banana_pro|1k": 2,
+    "gpt_image_2_5|1k|high": 1.5,
+    "elevenlabs_v4|per_char": 0.006,
+    "wan2_7|720p|per_s": 1.5,
+    "wan2_7|1080p|per_s": 2.5,
+    "kling3_0_turbo|720p|per_s": 1.5,
+    "seedance_2_5|720p|per_s": 7,
+    "seedance_2_5|480p|per_s": 3
+  },
+  "recipes": [
+    {
+      "id": "ugc_talking_presenter",
+      "label": "UGC / talking presenter (AI actor, lipsync to a TTS voice)",
+      "status": "implemented_offline_tested",
+      "status_note": "Stages and editor implemented; the edit template was rehearsed offline on the existing lesson2 clips (wan2_7 lipsync + elevenlabs voice made manually on 2026-10-02, outside this executor). No final video of this recipe has been generated through vif.py yet. One lipsync clip per video (wan2_7 duration = voice length, max 15 s); longer presenter videos need per-segment lipsync, not implemented.",
+      "template": "talking_presenter",
+      "durations": [
+        10,
+        15
+      ],
+      "ratios": [
+        "9:16"
+      ],
+      "needs_person": true,
+      "labels": [],
+      "structure": [
+        {
+          "section": "hook",
+          "max_s": 3
+        },
+        {
+          "section": "body"
+        },
+        {
+          "section": "cta",
+          "max_s": 4
+        }
+      ],
+      "beats": [
+        "hook",
+        "level_line",
+        "proof_1",
+        "proof_2",
+        "cta"
+      ],
+      "stages": [
+        {
+          "id": "character",
+          "kind": "image",
+          "model": "nano_banana_pro",
+          "params": {
+            "resolution": "2k",
+            "aspect_ratio": "9:16"
+          },
+          "prompt": "Vertical 9:16 realistic smartphone video frame. {look}. Ordinary, non-celebrity face. Sitting at {setting}, medium close-up from mid-chest up, eye-level, framed as a front-camera selfie video seen from the viewer's side, looking straight into the lens, calm and slightly worried, lips closed, about to speak. Soft natural daylight. Phone and laptop screens dim or out of focus, no readable text, no logos, no captions. No camera, phone, tripod or microphone visible in the foreground; nothing between the person and the viewer."
+        },
+        {
+          "id": "voice",
+          "kind": "audio",
+          "model": "elevenlabs_v4",
+          "params": {
+            "stability": 0.45,
+            "similarity_boost": 0.8
+          },
+          "dialogue": [
+            {
+              "text": "{script}",
+              "voice": "{voice}"
+            }
+          ]
+        },
+        {
+          "id": "lipsync",
+          "kind": "video",
+          "model": "wan2_7",
+          "params": {
+            "resolution": "720p",
+            "aspect_ratio": "9:16",
+            "duration": "{duration}"
+          },
+          "media": {
+            "start_image": "@character",
+            "audio_references": [
+              "@voice"
+            ]
+          },
+          "prompt": "The person in the image talks straight to the camera, speaking exactly the words of the provided voice audio with natural lip movement, small natural head movement, blinking. Locked tripod camera, no cuts, no text, no music."
+        }
+      ],
+      "disclosure_labels": [
+        "Actor portrayal · AI-generated"
+      ]
+    },
+    {
+      "id": "ugc_presenter_sandwich",
+      "label": "UGC presenter sandwich: A-roll (lipsync) / B-roll inserts over voice / A-roll (lipsync) — the Guardio #1 winner structure",
+      "status": "production_tested",
+      "status_note": "production_tested 03.10 night (see production_evidence). Integration 03.10: one consistent AI actor (one character image) speaks the hook+problem and the proof+CTA (two wan2_7 lipsync clips, each <=15 s, each driven by its own voice segment); the middle segment (mechanism+offer) is voice-over on honest B-roll inserts. Covers 18-30 s like the Guardio refs without one >15 s lipsync clip. No product UI recording exists, so the 'demo' beat is voice-over on labelled B-roll, not a UI demo.",
+      "template": "sandwich",
+      "durations": [
+        20,
+        25,
+        30
+      ],
+      "ratios": [
+        "9:16"
+      ],
+      "needs_person": true,
+      "labels": [],
+      "structure": [
+        {
+          "section": "hook",
+          "max_s": 4
+        },
+        {
+          "section": "body"
+        },
+        {
+          "section": "cta",
+          "max_s": 5
+        }
+      ],
+      "beats": [
+        "hook",
+        "problem",
+        "mechanism",
+        "offer",
+        "proof_1",
+        "cta"
+      ],
+      "segments": {
+        "a": [
+          "hook",
+          "problem"
+        ],
+        "b": [
+          "mechanism",
+          "offer"
+        ],
+        "c": [
+          "proof_1",
+          "cta"
+        ]
+      },
+      "segment_roles": {
+        "a": "aroll",
+        "b": "inserts",
+        "c": "aroll"
+      },
+      "spoken_cta": "Tap the link below and {cta_lc}",
+      "stages": [
+        {
+          "id": "character",
+          "kind": "image",
+          "model": "nano_banana_pro",
+          "params": {
+            "resolution": "2k",
+            "aspect_ratio": "9:16"
+          },
+          "prompt": "Vertical 9:16 realistic smartphone video frame. {look}. Ordinary, non-celebrity face. Sitting at {setting}, medium close-up from mid-chest up, eye-level, framed as a front-camera selfie video seen from the viewer's side, looking straight into the lens, calm and slightly worried, lips closed, about to speak. Soft natural daylight. Phone and laptop screens dim or out of focus, no readable text, no logos, no captions. No camera, phone, tripod or microphone visible in the foreground; nothing between the person and the viewer."
+        },
+        {
+          "id": "voice_a",
+          "kind": "audio",
+          "model": "elevenlabs_v4",
+          "segment": "a",
+          "params": {
+            "stability": 0.45,
+            "similarity_boost": 0.8
+          },
+          "dialogue": [
+            {
+              "text": "{script_a}",
+              "voice": "{voice}"
+            }
+          ]
+        },
+        {
+          "id": "voice_b",
+          "kind": "audio",
+          "model": "elevenlabs_v4",
+          "segment": "b",
+          "params": {
+            "stability": 0.45,
+            "similarity_boost": 0.8
+          },
+          "dialogue": [
+            {
+              "text": "{script_b}",
+              "voice": "{voice}"
+            }
+          ]
+        },
+        {
+          "id": "voice_c",
+          "kind": "audio",
+          "model": "elevenlabs_v4",
+          "segment": "c",
+          "params": {
+            "stability": 0.45,
+            "similarity_boost": 0.8
+          },
+          "dialogue": [
+            {
+              "text": "{script_c}",
+              "voice": "{voice}"
+            }
+          ]
+        },
+        {
+          "id": "lipsync_a",
+          "kind": "video",
+          "model": "wan2_7",
+          "params": {
+            "resolution": "720p",
+            "aspect_ratio": "9:16",
+            "duration": "{duration_a}"
+          },
+          "media": {
+            "start_image": "@character",
+            "audio_references": [
+              "@voice_a"
+            ]
+          },
+          "prompt": "The person in the image talks straight to the camera, speaking exactly the words of the provided voice audio with natural lip movement, small natural head movement, blinking. Locked tripod camera, no cuts, no text, no music."
+        },
+        {
+          "id": "lipsync_c",
+          "kind": "video",
+          "model": "wan2_7",
+          "params": {
+            "resolution": "720p",
+            "aspect_ratio": "9:16",
+            "duration": "{duration_c}"
+          },
+          "media": {
+            "start_image": "@character",
+            "audio_references": [
+              "@voice_c"
+            ]
+          },
+          "prompt": "The person in the image talks straight to the camera, speaking exactly the words of the provided voice audio with natural lip movement, small natural head movement, blinking. Locked tripod camera, no cuts, no text, no music."
+        },
+        {
+          "id": "insert",
+          "kind": "image",
+          "model": "nano_banana_pro",
+          "params": {
+            "resolution": "2k",
+            "aspect_ratio": "9:16"
+          },
+          "count": 3,
+          "prompt": "Vertical 9:16 candid documentary photo, no people's faces in focus: {broll_scene}. Natural light, shallow depth of field, phone screens dim or out of focus with no readable text, no logos, no captions."
+        }
+      ],
+      "broll_scenes": [
+        "a smartphone face-up on a kitchen counter lighting up with an incoming call, the screen too blurred to read",
+        "a hand holding a phone and hesitating over an incoming call, screen blurred, a coffee mug nearby",
+        "a laptop on a home desk at night showing a blurred list of search results, nothing readable",
+        "a person's hands writing a to-do list next to a phone face-down on a wooden table"
+      ],
+      "broll_scenes_by_angle": {
+        "data_brokers": [
+          "a laptop on a kitchen table showing a blurred web page with a list of names and small map thumbnails, nothing readable",
+          "the front door and porch of an ordinary suburban house at dusk, house number area out of focus",
+          "a hand holding a smartphone showing a blurred page of search results, nothing readable",
+          "a closed old paper phone book on a hallway shelf next to a modern smartphone",
+          "a small pile of junk-mail envelopes on a doormat, all addresses blurred and unreadable",
+          "hands resting on a closed laptop at a home desk in warm evening light, no face visible"
+        ]
+      },
+      "production_evidence": {
+        "request": "REQ-NIGHT-VIDEO-02",
+        "batch": "factory/out-vif/video/VIV-20261003-003",
+        "render": "factory/out-vif/video/VIV-20261003-003/renders/VIV_003/VIV_003.mp4",
+        "qa": "factory/out-vif/video/VIV-20261003-003/renders/VIV_003/qa.json",
+        "date": "2026-10-03",
+        "note": "9 paid stage jobs through vif.py (nano_banana_pro character + 3 inserts, 3 elevenlabs_v4 voice segments, 2 wan2_7 lipsync clips 7 s); character cropped locally to remove a model-drawn status bar; QA PASS after one timeline edit (hook position)."
+      },
+      "disclosure_labels": [
+        "Actor portrayal · AI-generated"
+      ]
+    },
+    {
+      "id": "faceless_voiced_montage",
+      "label": "Faceless voiced montage (voice-over + honest B-roll stills/clips + captions)",
+      "status": "production_tested",
+      "status_note": "production_tested 03.10 night (see production_evidence). Voice and B-roll stages implemented; edit template first rehearsed offline on the existing lesson2 voice-over and existing factory statics (AIF batches) as B-roll; then generated once through vif.py on 03.10 (VIV_002: 1 elevenlabs_v4 voice + 6 nano_banana_pro stills; one paid run, no human approval yet).",
+      "template": "montage",
+      "durations": [
+        10,
+        15,
+        20,
+        30
+      ],
+      "ratios": [
+        "9:16"
+      ],
+      "needs_person": false,
+      "labels": [],
+      "structure": [
+        {
+          "section": "hook",
+          "max_s": 3
+        },
+        {
+          "section": "body"
+        },
+        {
+          "section": "cta",
+          "max_s": 4
+        }
+      ],
+      "beats": [
+        "hook",
+        "level_line",
+        "proof_1",
+        "cta"
+      ],
+      "stages": [
+        {
+          "id": "voice",
+          "kind": "audio",
+          "model": "elevenlabs_v4",
+          "params": {
+            "stability": 0.45,
+            "similarity_boost": 0.8
+          },
+          "dialogue": [
+            {
+              "text": "{script}",
+              "voice": "{voice}"
+            }
+          ]
+        },
+        {
+          "id": "broll",
+          "kind": "image",
+          "model": "nano_banana_pro",
+          "params": {
+            "resolution": "2k",
+            "aspect_ratio": "9:16"
+          },
+          "count": 3,
+          "prompt": "Vertical 9:16 candid documentary photo, no people's faces in focus: {broll_scene}. Natural light, shallow depth of field, phone screens dim or out of focus with no readable text, no logos, no captions."
+        }
+      ],
+      "broll_scenes": [
+        "a smartphone on a kitchen table lighting up with an incoming call from an unknown number, screen blurred",
+        "a hand turning a ringing phone face-down next to a coffee mug",
+        "a laptop on a desk at night beside a notepad, screen softly out of focus",
+        "an old landline phone on a hallway table, ringing"
+      ],
+      "broll_scenes_by_angle": {
+        "data_brokers": [
+          "a laptop on a kitchen table showing a blurred web page with a list of names and small map thumbnails, nothing readable",
+          "the front door and porch of an ordinary suburban house at dusk, house number area out of focus",
+          "a hand holding a smartphone showing a blurred page of search results, nothing readable",
+          "a closed old paper phone book on a hallway shelf next to a modern smartphone",
+          "a small pile of junk-mail envelopes on a doormat, all addresses blurred and unreadable",
+          "hands resting on a closed laptop at a home desk in warm evening light, no face visible"
+        ]
+      },
+      "production_evidence": {
+        "request": "REQ-NIGHT-VIDEO-01",
+        "batch": "factory/out-vif/video/VIV-20261003-002",
+        "render": "factory/out-vif/video/VIV-20261003-002/renders/VIV_002/VIV_002.mp4",
+        "qa": "factory/out-vif/video/VIV-20261003-002/renders/VIV_002/qa.json",
+        "date": "2026-10-03",
+        "note": "produced as research variant faceless_voiced_ui_montage (data_brokers angle): 1 elevenlabs_v4 voice + 6 nano_banana_pro stills, QA PASS; stills with Ken Burns motion, no product UI (none exists)."
+      }
+    },
+    {
+      "id": "chat_sms_reenactment",
+      "label": "Chat / SMS reenactment (bubbles typed on screen, exact typography, optional voice)",
+      "status": "implemented_offline_tested",
+      "status_note": "Rendered fully locally: bubbles are typeset by the editor (ASS/libass), never generated as pixels by a model. Offline rehearsal uses the angle's preset chat lines over an existing factory static as a blurred backdrop. Dramatization label is mandatory.",
+      "template": "chat",
+      "durations": [
+        10,
+        15
+      ],
+      "ratios": [
+        "9:16"
+      ],
+      "needs_person": false,
+      "labels": [],
+      "structure": [
+        {
+          "section": "hook",
+          "max_s": 3
+        },
+        {
+          "section": "body"
+        },
+        {
+          "section": "cta",
+          "max_s": 3
+        }
+      ],
+      "beats": [
+        "hook",
+        "chat",
+        "level_line",
+        "cta"
+      ],
+      "stages": [
+        {
+          "id": "backdrop",
+          "kind": "image",
+          "model": "nano_banana_pro",
+          "params": {
+            "resolution": "2k",
+            "aspect_ratio": "9:16"
+          },
+          "optional": true,
+          "prompt": "Vertical 9:16 softly blurred photo of {setting}, warm evening light, no people in focus, no text, no logos, no screens with readable content."
+        }
+      ],
+      "disclosure_labels": [
+        "Dramatization"
+      ]
+    },
+    {
+      "id": "text_motion_graphic",
+      "label": "Text-led motion graphic (kinetic typography cards, no generated pixels required)",
+      "status": "implemented_offline_tested",
+      "status_note": "Fully local: cards and typography rendered by ffmpeg/libass. Zero generation cost unless a voice stage is requested.",
+      "template": "text_motion",
+      "durations": [
+        8,
+        10,
+        15
+      ],
+      "ratios": [
+        "9:16"
+      ],
+      "needs_person": false,
+      "labels": [],
+      "structure": [
+        {
+          "section": "hook",
+          "max_s": 3
+        },
+        {
+          "section": "body"
+        },
+        {
+          "section": "cta",
+          "max_s": 3
+        }
+      ],
+      "beats": [
+        "hook",
+        "level_line",
+        "proof_1",
+        "proof_2",
+        "cta"
+      ],
+      "stages": []
+    },
+    {
+      "id": "living_static",
+      "label": "Living static (an existing approved static with restrained local 2D motion)",
+      "status": "implemented_offline_tested",
+      "status_note": "Local 2D motion (slow push-in/drift) on the exact static pixels; text stays frozen. This is NOT generative AI video; a generative image-to-video variant is not wired because model motion re-draws on-image text.",
+      "template": "living_static",
+      "durations": [
+        6,
+        8,
+        10
+      ],
+      "ratios": [
+        "9:16"
+      ],
+      "needs_person": false,
+      "labels": [],
+      "structure": [
+        {
+          "section": "hook"
+        }
+      ],
+      "beats": [
+        "hook"
+      ],
+      "stages": []
+    },
+    {
+      "id": "staged_dialogue_story",
+      "label": "Staged dialogue / story (two AI actors, shot-reverse-shot, two voices)",
+      "status": "blocked",
+      "status_note": "Planner and editor can express it (two characters, per-line voice and lipsync, alternating shots), but no consistent two-character asset set exists and per-line lipsync for two people was never produced or verified; two lipsync jobs per line make it the most expensive recipe. Needs one paid proof run at integration before it can be offered.",
+      "template": "talking_presenter",
+      "durations": [
+        20,
+        30
+      ],
+      "ratios": [
+        "9:16"
+      ],
+      "needs_person": true,
+      "labels": [],
+      "structure": [
+        {
+          "section": "hook",
+          "max_s": 3
+        },
+        {
+          "section": "body"
+        },
+        {
+          "section": "cta",
+          "max_s": 4
+        }
+      ],
+      "beats": [
+        "hook",
+        "chat",
+        "level_line",
+        "cta"
+      ],
+      "stages": [],
+      "disclosure_labels": [
+        "Dramatization",
+        "Actor portrayal · AI-generated"
+      ]
+    },
+    {
+      "id": "physical_hook",
+      "label": "Physical hook: bank -> motion contract -> frame -> actual-frame QC -> HF video -> approved ending",
+      "status": "implemented_offline_tested",
+      "status_note": "Dedicated physical-hook CLI enforces frame QC; local concat uses approved static ending. Fake tests only; no production generation.",
+      "template": "sandwich",
+      "requires_workflow": true,
+      "workflow_command": "vif.py physical-hook",
+      "durations": [
+        6
+      ],
+      "ratios": [
+        "9:16"
+      ],
+      "labels": [],
+      "beats": [
+        "hook",
+        "cta"
+      ],
+      "stages": [],
+      "needs_person": false
+    }
+  ]
+}

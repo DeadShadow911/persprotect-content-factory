@@ -1,0 +1,399 @@
+{
+  "initial": {
+    "total": 131,
+    "decided_out": 4,
+    "implemented": 46,
+    "missing": 46,
+    "partial": 35,
+    "points": 63.5,
+    "defaults": 26,
+    "coverage_pct": 48.47,
+    "default_pct": 19.85,
+    "lessons": {
+      "CALL": {
+        "total": 12,
+        "decided_out": 1,
+        "implemented": 0,
+        "missing": 11,
+        "partial": 0,
+        "points": 0.0,
+        "defaults": 0,
+        "coverage_pct": 0.0,
+        "default_pct": 0.0
+      },
+      "KL": {
+        "total": 9,
+        "decided_out": 0,
+        "implemented": 1,
+        "missing": 2,
+        "partial": 6,
+        "points": 4.0,
+        "defaults": 0,
+        "coverage_pct": 44.44,
+        "default_pct": 0.0
+      },
+      "L0": {
+        "total": 21,
+        "decided_out": 0,
+        "implemented": 10,
+        "missing": 4,
+        "partial": 7,
+        "points": 13.5,
+        "defaults": 9,
+        "coverage_pct": 64.29,
+        "default_pct": 42.86
+      },
+      "L1": {
+        "total": 30,
+        "decided_out": 3,
+        "implemented": 16,
+        "missing": 4,
+        "partial": 7,
+        "points": 19.5,
+        "defaults": 14,
+        "coverage_pct": 65.0,
+        "default_pct": 46.67
+      },
+      "L2": {
+        "total": 17,
+        "decided_out": 0,
+        "implemented": 7,
+        "missing": 4,
+        "partial": 6,
+        "points": 10.0,
+        "defaults": 0,
+        "coverage_pct": 58.82,
+        "default_pct": 0.0
+      },
+      "L3": {
+        "total": 15,
+        "decided_out": 0,
+        "implemented": 9,
+        "missing": 2,
+        "partial": 4,
+        "points": 11.0,
+        "defaults": 0,
+        "coverage_pct": 73.33,
+        "default_pct": 0.0
+      },
+      "L4": {
+        "total": 18,
+        "decided_out": 0,
+        "implemented": 0,
+        "missing": 18,
+        "partial": 0,
+        "points": 0.0,
+        "defaults": 0,
+        "coverage_pct": 0.0,
+        "default_pct": 0.0
+      },
+      "SD": {
+        "total": 9,
+        "decided_out": 0,
+        "implemented": 3,
+        "missing": 1,
+        "partial": 5,
+        "points": 5.5,
+        "defaults": 3,
+        "coverage_pct": 61.11,
+        "default_pct": 33.33
+      }
+    }
+  },
+  "before": {
+    "total": 131,
+    "decided_out": 4,
+    "implemented": 52,
+    "missing": 35,
+    "partial": 40,
+    "points": 72.0,
+    "defaults": 32,
+    "coverage_pct": 54.96,
+    "default_pct": 24.43,
+    "lessons": {
+      "CALL": {
+        "total": 12,
+        "decided_out": 1,
+        "implemented": 6,
+        "missing": 0,
+        "partial": 5,
+        "points": 8.5,
+        "defaults": 6,
+        "coverage_pct": 70.83,
+        "default_pct": 50.0
+      },
+      "KL": {
+        "total": 9,
+        "decided_out": 0,
+        "implemented": 1,
+        "missing": 2,
+        "partial": 6,
+        "points": 4.0,
+        "defaults": 0,
+        "coverage_pct": 44.44,
+        "default_pct": 0.0
+      },
+      "L0": {
+        "total": 21,
+        "decided_out": 0,
+        "implemented": 10,
+        "missing": 4,
+        "partial": 7,
+        "points": 13.5,
+        "defaults": 9,
+        "coverage_pct": 64.29,
+        "default_pct": 42.86
+      },
+      "L1": {
+        "total": 30,
+        "decided_out": 3,
+        "implemented": 16,
+        "missing": 4,
+        "partial": 7,
+        "points": 19.5,
+        "defaults": 14,
+        "coverage_pct": 65.0,
+        "default_pct": 46.67
+      },
+      "L2": {
+        "total": 17,
+        "decided_out": 0,
+        "implemented": 7,
+        "missing": 4,
+        "partial": 6,
+        "points": 10.0,
+        "defaults": 0,
+        "coverage_pct": 58.82,
+        "default_pct": 0.0
+      },
+      "L3": {
+        "total": 15,
+        "decided_out": 0,
+        "implemented": 9,
+        "missing": 2,
+        "partial": 4,
+        "points": 11.0,
+        "defaults": 0,
+        "coverage_pct": 73.33,
+        "default_pct": 0.0
+      },
+      "L4": {
+        "total": 18,
+        "decided_out": 0,
+        "implemented": 0,
+        "missing": 18,
+        "partial": 0,
+        "points": 0.0,
+        "defaults": 0,
+        "coverage_pct": 0.0,
+        "default_pct": 0.0
+      },
+      "SD": {
+        "total": 9,
+        "decided_out": 0,
+        "implemented": 3,
+        "missing": 1,
+        "partial": 5,
+        "points": 5.5,
+        "defaults": 3,
+        "coverage_pct": 61.11,
+        "default_pct": 33.33
+      }
+    }
+  },
+  "after": {
+    "total": 131,
+    "decided_out": 6,
+    "implemented": 117,
+    "missing": 0,
+    "partial": 8,
+    "points": 121.0,
+    "defaults": 100,
+    "coverage_pct": 92.37,
+    "default_pct": 76.34,
+    "lessons": {
+      "CALL": {
+        "total": 12,
+        "decided_out": 1,
+        "implemented": 10,
+        "missing": 0,
+        "partial": 1,
+        "points": 10.5,
+        "defaults": 9,
+        "coverage_pct": 87.5,
+        "default_pct": 75.0
+      },
+      "KL": {
+        "total": 9,
+        "decided_out": 1,
+        "implemented": 8,
+        "missing": 0,
+        "partial": 0,
+        "points": 8.0,
+        "defaults": 6,
+        "coverage_pct": 88.89,
+        "default_pct": 66.67
+      },
+      "L0": {
+        "total": 21,
+        "decided_out": 0,
+        "implemented": 18,
+        "missing": 0,
+        "partial": 3,
+        "points": 19.5,
+        "defaults": 18,
+        "coverage_pct": 92.86,
+        "default_pct": 85.71
+      },
+      "L1": {
+        "total": 30,
+        "decided_out": 3,
+        "implemented": 26,
+        "missing": 0,
+        "partial": 1,
+        "points": 26.5,
+        "defaults": 18,
+        "coverage_pct": 88.33,
+        "default_pct": 60.0
+      },
+      "L2": {
+        "total": 17,
+        "decided_out": 1,
+        "implemented": 15,
+        "missing": 0,
+        "partial": 1,
+        "points": 15.5,
+        "defaults": 13,
+        "coverage_pct": 91.18,
+        "default_pct": 76.47
+      },
+      "L3": {
+        "total": 15,
+        "decided_out": 0,
+        "implemented": 15,
+        "missing": 0,
+        "partial": 0,
+        "points": 15.0,
+        "defaults": 14,
+        "coverage_pct": 100.0,
+        "default_pct": 93.33
+      },
+      "L4": {
+        "total": 18,
+        "decided_out": 0,
+        "implemented": 18,
+        "missing": 0,
+        "partial": 0,
+        "points": 18.0,
+        "defaults": 16,
+        "coverage_pct": 100.0,
+        "default_pct": 88.89
+      },
+      "SD": {
+        "total": 9,
+        "decided_out": 0,
+        "implemented": 7,
+        "missing": 0,
+        "partial": 2,
+        "points": 8.0,
+        "defaults": 6,
+        "coverage_pct": 88.89,
+        "default_pct": 66.67
+      }
+    }
+  },
+  "exclusions": [
+    {
+      "id": "L2.11",
+      "audit_id": "2.11",
+      "source": "../AI generation/ai-kreativ-challenge/urok-2/lesson.md:54",
+      "title_ru": "Доверие через профессию / «медиаприсутствие»",
+      "status": "decided_out",
+      "implementation": {
+        "commands": [
+          "vif.py recipes list"
+        ],
+        "presets": [
+          "presets/video/recipes.json"
+        ],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Не переносим выдуманные квалификации и медиаприсутствие в PersProtect. Синтетические нейтральные профили доступны; утверждения о профессии/доверии требуют подтверждённых материалов."
+    },
+    {
+      "id": "KL.9",
+      "audit_id": "V15",
+      "source": "../AI generation/ai-kreativ-challenge/files/001.txt:207",
+      "title_ru": "Перебор cfg/guidance (low/mid/high)",
+      "status": "decided_out",
+      "implementation": {
+        "commands": [
+          "capabilities --json"
+        ],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "CFG/guidance low/mid/high не подтверждены локальными схемами Higgsfield для выбранных моделей. Не выдумываем поле и не планируем платный перебор; потребуется отдельная проверка схемы."
+    },
+    {
+      "id": "CALL.12",
+      "source": "../AI generation/ai-kreativ-challenge/extra/vvodnyi-zvonok.transcript.md:29",
+      "title_ru": "Штрафы, бот курса и дедлайны обучения",
+      "status": "decided_out",
+      "implementation": {
+        "commands": [],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Администрирование учебного чата и штрафы вне производства PersProtect; сообщений и платежей нет."
+    },
+    {
+      "id": "L1.28",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:341",
+      "title_ru": "Midjourney",
+      "status": "decided_out",
+      "implementation": {
+        "commands": [],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Нет в Higgsfield; ближайшая замена — recraft_v4_1."
+    },
+    {
+      "id": "L1.29",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:342",
+      "title_ru": "Krea",
+      "status": "decided_out",
+      "implementation": {
+        "commands": [],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Нет в Higgsfield; ближайшая замена — soul_2."
+    },
+    {
+      "id": "L1.30",
+      "source": "../AI generation/ai-kreativ-challenge/urok-1/lesson.md:340",
+      "title_ru": "Reve",
+      "status": "decided_out",
+      "implementation": {
+        "commands": [],
+        "presets": [],
+        "tests": []
+      },
+      "default_in_mass": false,
+      "decision": "Нет в Higgsfield; ближайшая замена — soul_2."
+    }
+  ],
+  "baseline_files": 0,
+  "changed_baseline": [],
+  "missing_baseline": [],
+  "unchanged_baseline": [],
+  "baseline_note": "Optional installed baseline absent; no file identity claim",
+  "validation_errors": []
+}

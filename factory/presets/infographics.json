@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "lesson": "../AI generation/ai-kreativ-challenge/urok-13/lesson.md",
+  "note_ru": "Урок 13: инфографика, график, диаграмма по референсам. Каждая строка на картинке берётся из квиза (дословно), банка хуков, словаря продукта или банка цифр ниже; у каждой цифры строка досье, по которой машина её сверяет. Свой рекламный текст не сочиняется. Фигуры диаграммы с числами строятся по числам (доли круга, высота столбцов); фигуры без чисел — украшение, значений не изображают.",
+  "dossier": "../outputs/dossier-v2-2026-11-06/DOSSIER.md",
+  "ratios": ["4:5", "1:1", "9:16"],
+  "default_ratio": "4:5",
+  "skeletons": {
+    "level_ladder": {
+      "title_ru": "Лестница уровней",
+      "like_ref": "How rare is your intelligence level?",
+      "structure_en": "a ladder of horizontal level bands stacked from the lowest level at the bottom to the highest at the top, each band a step longer than the one below, level names on the left",
+      "rows": [3, 8],
+      "data_shapes": false,
+      "figures": "row_icons",
+      "family": "self_locate"
+    },
+    "ridgeline": {
+      "title_ru": "Наложенные пики по типам",
+      "like_ref": "Finally, an ADHD type quiz that actually felt accurate / 8 Tipi di sopravvissuti",
+      "structure_en": "a ridgeline chart: one horizontal row per type, a soft mountain-shaped ridge in each row slightly overlapping the row above, type names on the left",
+      "rows": [3, 8],
+      "data_shapes": false,
+      "figures": "none",
+      "family": "self_locate"
+    },
+    "quadrant_map": {
+      "title_ru": "Крест осей с четырьмя зонами",
+      "like_ref": "Détox Cortisol / Your metabolism map",
+      "structure_en": "a quadrant map: a central cross of two dotted axes divides the chart into four zones, each axis labelled at both ends, a soft irregular colour shape in every zone",
+      "rows": [4, 4],
+      "data_shapes": false,
+      "figures": "quadrant_figures",
+      "family": "self_locate"
+    },
+    "pyramid": {
+      "title_ru": "Пирамида-лестница слоёв",
+      "like_ref": "12 ADHD types / Why weight doesn't go down",
+      "structure_en": "a tall layered pyramid: stacked horizontal layers from the widest at the bottom to the narrowest at the top, one label centred in each layer",
+      "rows": [3, 8],
+      "data_shapes": false,
+      "figures": "none",
+      "family": "self_locate"
+    },
+    "venn": {
+      "title_ru": "Диаграмма Венна",
+      "like_ref": "How big is your vocabulary?",
+      "structure_en": "a Venn diagram of overlapping translucent circles, a label in the outer part of each circle and one label where all circles meet",
+      "rows": [3, 4],
+      "data_shapes": false,
+      "figures": "none",
+      "family": "concept"
+    },
+    "donut_stat": {
+      "title_ru": "Кольца с долей",
+      "like_ref": "слайд лекции, скрин исследования",
+      "structure_en": "one or two large donut rings, each ring filled exactly to its percentage, the percentage large in the centre and a short label under the ring",
+      "rows": [1, 2],
+      "data_shapes": true,
+      "figures": "none",
+      "family": "data"
+    },
+    "bar_compare": {
+      "title_ru": "Сравнение столбцами",
+      "like_ref": "скрин исследования",
+      "structure_en": "a clean bar chart from a research report: vertical bars whose heights are proportional to their values, the value above each bar and its label under it, light dotted gridlines",
+      "rows": [2, 4],
+      "data_shapes": true,
+      "figures": "none",
+      "family": "data"
+    },
+    "big_numbers": {
+      "title_ru": "Слайд крупных цифр",
+      "like_ref": "слайд лекции",
+      "structure_en": "a lecture slide of three or four tiles, each tile one large number with a short label under it",
+      "rows": [2, 4],
+      "data_shapes": false,
+      "figures": "none",
+      "family": "data"
+    }
+  },
+  "lesson_refs": [
+    {"ref": "How rare is your intelligence level?", "skeleton": "level_ladder"},
+    {"ref": "Détox Cortisol", "skeleton": "quadrant_map"},
+    {"ref": "8 Types of Childhood Trauma Survivors", "skeleton": "pyramid", "note_ru": "волнистые слои собраны как пирамида ровных слоёв: отдельного волнистого скелета нет"},
+    {"ref": "Narcissistic Spectrum / Survivors They Create", "skeleton": "ridgeline", "note_ru": "шкала столбиков сверху не строится: нет набора типов с данными"},
+    {"ref": "8 Tipi di sopravvissuti", "skeleton": "ridgeline"},
+    {"ref": "Finally, an ADHD type quiz that actually felt accurate", "skeleton": "ridgeline", "note_ru": "абзац-история сверху не ставится: урок 13 — только метки без абзацев"},
+    {"ref": "Anti-ADHD burnout", "skeleton": null, "note_ru": "горы с распорядком дня не строятся: у продукта нет распорядка, сочинять его нельзя"},
+    {"ref": "12 ADHD types", "skeleton": "pyramid"},
+    {"ref": "How big is your vocabulary?", "skeleton": "venn"}
+  ],
+  "palettes": {
+    "cream_academic": {"title_ru": "Кремовый учебный", "paper": "#f6f0e4", "ink": "#2b2a28", "muted": "#6b655c", "line": "#b9ae9a", "cta": "#2b2a28", "cta_ink": "#ffffff",
+      "series": ["#9dbf9e", "#e3b97f", "#e0907e", "#8fb3cf", "#b8a5cf", "#d6c26d", "#7fb7a9", "#d99bb5"], "head_font": "Slab", "frame": true, "look_en": "educational psychology-map, soft muted pastel colours (sage, sand, muted coral, soft blue) on a cream background"},
+    "rainbow_bands": {"title_ru": "Радуга полос", "paper": "#ffffff", "ink": "#151515", "muted": "#555555", "line": "#d0d0d0", "cta": "#151515", "cta_ink": "#ffffff",
+      "series": ["#c62828", "#e8590c", "#f2b705", "#7cb342", "#2e7d32", "#1e88e5", "#5e35b1", "#8e24aa"], "head_font": "Cond", "look_en": "bold rainbow bands on a clean white background, heavy condensed headline"},
+    "clinical_blue": {"title_ru": "Клиническая шкала", "paper": "#eef3f8", "ink": "#1f2d3d", "muted": "#5b6b7c", "line": "#a9b8c8", "cta": "#5d7fa6", "cta_ink": "#ffffff",
+      "series": ["#7ea7d8", "#9cc5a1", "#e2b4a6", "#c3b1e1", "#e6cf8b", "#8fc9c4", "#d7a1c3", "#a7b5c9"], "head_font": "SansB", "look_en": "clinical spectrum chart, muted colour bands, white card on a pale blue-grey background, minimal bold headings"},
+    "warm_poster": {"title_ru": "Тёплый плакат", "paper": "#f3e3c3", "ink": "#3a2412", "muted": "#6e5238", "line": "#c9a77c", "cta": "#2a1a0c", "cta_ink": "#ffffff",
+      "series": ["#7a2e12", "#9a3412", "#b4441a", "#c75a22", "#d9772f", "#e8954a", "#f0b06b", "#f6c98e"], "head_font": "Cond", "frame": true, "look_en": "slightly retro scientific poster, warm orange-to-brown layers on a sand background, high-contrast typography"},
+    "lime_venn": {"title_ru": "Лайм и бирюза", "paper": "#d8f04a", "ink": "#111111", "muted": "#2c3a00", "line": "#111111", "cta": "#1d2b3a", "cta_ink": "#ffffff",
+      "series": ["#2ec4b6", "#2f80ed", "#8ad04a", "#f2994a"], "head_font": "SansB", "look_en": "bright lime background with translucent teal, blue and green circles, black outlines, bold sans headline"}
+  },
+  "facts": {
+    "aarp_scam_50": {"value": "95%", "percent": 95, "label": "got a scam or illegal robocall in the past year", "source": "AARP Research, 2025",
+      "dossier_line": 139, "quotes": ["95% of adults 50+", "got a scam or illegal robocall in the past year", "AARP Research 2025"]},
+    "aarp_daily_50": {"value": "39%", "percent": 39, "label": "daily or almost daily", "source": "AARP Research, 2025",
+      "dossier_line": 139, "quotes": ["39% daily or almost daily", "AARP Research 2025"]},
+    "youmail_robocalls": {"value": "52.5 billion", "label": "US robocalls in 2025", "source": "YouMail Robocall Index, 2025",
+      "dossier_line": 139, "quotes": ["52.5B US robocalls in 2025 (YouMail)"]},
+    "hiya_week": {"value": "9.9", "label": "unwanted calls a week", "source": "Hiya survey, 2026",
+      "dossier_line": 139, "quotes": ["9.9 unwanted calls a week", "Hiya 2026"]},
+    "ftc_phone_median": {"value": "$3,000", "amount": 3000, "label": "started with a phone call", "source": "FTC, 2025 data (median loss, over 60)",
+      "dossier_line": 138, "quotes": ["when fraud started with a phone call: **$3,000**", "Median loss for 60+", "2025 data"]},
+    "ftc_social_median": {"value": "$599", "amount": 599, "label": "started on social media", "source": "FTC, 2025 data (median loss, over 60)",
+      "dossier_line": 138, "quotes": ["$599 when it started on social media", "2025 data"]},
+    "fbi_60_complaints": {"value": "201,266", "label": "complaints", "source": "FBI IC3, 2025",
+      "dossier_line": 137, "quotes": ["complainants 60+ filed 201,266 complaints", "FBI IC3 2025"]},
+    "fbi_60_avg": {"value": "$38,500", "label": "average loss", "source": "FBI IC3, 2025",
+      "dossier_line": 137, "quotes": ["average loss $38,500", "FBI IC3 2025"]},
+    "fbi_60_growth": {"value": "+59%", "label": "in losses", "source": "FBI IC3, 2025",
+      "dossier_line": 137, "quotes": ["in losses (+59%)", "FBI IC3 2025"]}
+  },
+  "truth_words": {
+    "source": "presets/product_truth.json → what_it_is",
+    "phrase": "name, phone number, home address and relatives"
+  },
+  "ideas": [
+    {"id": "IG01", "name_ru": "Сколько звонков в неделю: лестница", "skeleton": "level_ladder", "angle": "scammers", "funnel": "scam-a", "palette": "rainbow_bands",
+      "title": {"text": "How many scam calls or texts do you get a week?", "source": "quiz:scam-a:q4"},
+      "rows": [
+        {"text": "None", "source": "quiz:scam-a:q4"},
+        {"text": "A few", "source": "quiz:scam-a:q4"},
+        {"text": "10+", "source": "quiz:scam-a:q4"},
+        {"text": "Nonstop", "source": "quiz:scam-a:q4"}],
+      "facts": ["hiya_week"]},
+    {"id": "IG02", "name_ru": "Что звонит на телефон: пики", "skeleton": "ridgeline", "angle": "spam_calls", "funnel": "spam-b", "palette": "clinical_blue",
+      "title": {"text": "52.5 billion robocalls in one year.", "source": "hook:H105"},
+      "subtitle": {"text": "What usually reaches your phone?", "source": "quiz:spam-b:q2"},
+      "rows": [
+        {"text": "Robocalls", "source": "quiz:spam-b:q2"},
+        {"text": "Car warranty offers", "source": "quiz:spam-b:q2"},
+        {"text": "Texts with links", "source": "quiz:spam-b:q2"},
+        {"text": "Voicemails from unknown numbers", "source": "quiz:spam-b:q2"}],
+      "facts": []},
+    {"id": "IG03", "name_ru": "Карта номера: давно ли номер × как часто звонят", "skeleton": "quadrant_map", "angle": "spam_calls", "funnel": "spam-b", "palette": "cream_academic",
+      "title": {"text": "Had the same phone number for 10+ years?", "source": "hook:H088"},
+      "axes": {
+        "x": {"caption": {"text": "How long have you had this number?", "source": "quiz:spam-b:q5"},
+              "low": {"text": "Under a year", "source": "quiz:spam-b:q5"}, "high": {"text": "10 years or more", "source": "quiz:spam-b:q5"}},
+        "y": {"caption": {"text": "How often do unknown numbers call you?", "source": "quiz:spam-b:q3"},
+              "low": {"text": "Never", "source": "quiz:spam-b:q3"}, "high": {"text": "Daily or almost daily", "source": "quiz:spam-b:q3"}}},
+      "facts": [], "figures": true},
+    {"id": "IG04", "name_ru": "Что вы оставляли в сети: пирамида", "skeleton": "pyramid", "angle": "spam_calls", "funnel": "spam-b", "palette": "warm_poster",
+      "title": {"text": "Which of these details have you ever shared online?", "source": "quiz:spam-b:q6"},
+      "rows": [
+        {"text": "Email address", "source": "quiz:spam-b:q6"},
+        {"text": "Phone number", "source": "quiz:spam-b:q6"},
+        {"text": "Home address", "source": "quiz:spam-b:q6"},
+        {"text": "Date of birth", "source": "quiz:spam-b:q6"},
+        {"text": "Social Security number", "source": "quiz:spam-b:q6"}],
+      "facts": []},
+    {"id": "IG05", "name_ru": "Почти все после 50: кольца AARP", "skeleton": "donut_stat", "angle": "scammers", "funnel": "scam-a", "palette": "cream_academic",
+      "title": {"text": "Nearly everyone over 50 got a scam call last year.", "source": "hook:H098"},
+      "facts": ["aarp_scam_50", "aarp_daily_50"]},
+    {"id": "IG06", "name_ru": "Дороже всего — звонок: столбцы FTC", "skeleton": "bar_compare", "angle": "scammers", "funnel": "scam-a", "palette": "clinical_blue",
+      "title": {"text": "The costliest scams still start with a phone call.", "source": "hook:H107"},
+      "facts": ["ftc_phone_median", "ftc_social_median"]},
+    {"id": "IG07", "name_ru": "Что видно в одной записи: Венн", "skeleton": "venn", "angle": "data_brokers", "funnel": "spam-b", "palette": "lime_venn",
+      "title": {"text": "Is your home address listed online? Anyone could buy it.", "source": "hook:H013"},
+      "rows": [
+        {"text": "Name", "source": "truth:what_it_is"},
+        {"text": "Phone number", "source": "truth:what_it_is"},
+        {"text": "Home address", "source": "truth:what_it_is"},
+        {"text": "Relatives", "source": "truth:what_it_is"}],
+      "center": {"text": "One search away", "source": "hook:H074"},
+      "facts": []},
+    {"id": "IG08", "name_ru": "Потери после 60: слайд FBI", "skeleton": "big_numbers", "angle": "scammers", "funnel": "scam-a", "palette": "warm_poster",
+      "title": {"text": "Americans over 60 reported losing $7.7 billion.", "source": "hook:H104"},
+      "facts": ["fbi_60_complaints", "fbi_60_avg", "fbi_60_growth"]}
+  ],
+  "refine": {
+    "less": {"title_ru": "Меньше нагрузки (урок: «чтобы проще читалось»)", "max_rows": 4, "drop_facts_beyond": 2},
+    "figures": {"title_ru": "Схема-фигурка в каждой части (урок: «добавим схематичное изображение»)"}
+  },
+  "prompt_order": ["title", "skeleton", "sections", "style", "composition", "cta", "source", "format"],
+  "composition_en": ["clear visual hierarchy: headline, then the chart skeleton, then the labels", "easy to scan in 2-3 seconds", "no paragraphs, no explanations", "labels and numbers only", "generous whitespace, fewer data points, light dotted axes only"],
+  "format_en": "Instagram feed ad, {ratio}, high clarity, high trust, diagnostic feel",
+  "diversity": {"pick": 5, "weights": {"skeleton": 4, "family": 2, "palette": 2, "angle": 1, "funnel": 1}}
+}

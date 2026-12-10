@@ -1,0 +1,251 @@
+{
+ "schema": "persprotect.hot-questions/v1",
+ "note": "Живые вопросы по нашей матрице: о чём люди спорят и что гуглят. Основа образцов вроде GoodRx: вопрос, краткий ответ, кнопка в квиз (Max 05.11.2026). Формулировки черновые, в производство только через hooks draft и слово Max. Собрано 05.11.2026, перед использованием факты сверять заново. 06.11.2026: факты и вопросы сверены с таблицей обещаний §19 досье v2; снятое — в not_used с причиной.",
+ "questions": [
+  {
+   "id": "medicare_real",
+   "d": "SC",
+   "situation": "SP.bait.gov",
+   "dispute": "Открытая запись идёт до 7 декабря. Людям звонят от имени Medicare, власти штатов и FTC предупреждают каждый сезон.",
+   "tag": "Open enrollment",
+   "rows": [
+    "IS THAT",
+    "\"MEDICARE\"",
+    "CALL",
+    "FAKE?"
+   ],
+   "answer": "Probably. Real reps won't call out of the blue for your numbers.",
+   "cta": "Why me?",
+   "evidence": [
+    {
+     "claim": "true Medicare representatives won't call, text, or email you out of the blue to ask for your numbers or a payment",
+     "source": "FTC, 30.09.2025",
+     "url": "https://consumer.ftc.gov/consumer-alerts/2025/09/medicare-open-enrollment-season-learn-how-protect-yourself-scams"
+    }
+   ]
+  },
+  {
+   "id": "dnc_work",
+   "d": "SP",
+   "situation": "SP.block",
+   "dispute": "Люди записались в список и всё равно получают звонки. В досье дословно: DNC is total BS. В брифе CP: Do Not Call registry, C tier.",
+   "tag": "Now Trending",
+   "rows": [
+    "DOES THE",
+    "DO NOT CALL",
+    "LIST WORK?"
+   ],
+   "answer": "On real companies, yes. On scammers, no.",
+   "cta": "See what does",
+   "evidence": [
+    {
+     "claim": "being on the Registry won't stop calls from scammers making illegal calls",
+     "source": "FTC, вопросы о реестре",
+     "url": "https://consumer.ftc.gov/articles/national-do-not-call-registry-faqs"
+    }
+   ]
+  },
+  {
+   "id": "silence_unknown",
+   "d": "SP",
+   "situation": "SP.lifehack",
+   "dispute": "Настройка на телефоне прячет неизвестные номера, а заодно врача и аптеку. Клиники и военные госпитали просят проверять голосовую почту и сохранять их номера.",
+   "tag": "Now Trending",
+   "rows": [
+    "SHOULD YOU",
+    "SILENCE",
+    "UNKNOWN",
+    "CALLERS?"
+   ],
+   "answer": "Only if you don't mind missing the doctor.",
+   "cta": "What else works?",
+   "evidence": [
+    {
+     "claim": "if you're waiting to receive an important call from an unknown number, like a hospital, it may be wise to disable the feature",
+     "source": "Memorial Sloan Kettering, памятка пациентам",
+     "url": "https://www.mskcc.org/pdf/cancer-care/patient-education/how-to-prevent-missed-calls-smartphone"
+    },
+    {
+     "claim": "Scared to miss the doctor. Scared to pick up.",
+     "source": "досье, банк хуков",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "toll_text",
+   "d": "SC",
+   "situation": "SC.toll",
+   "dispute": "СМС про неоплаченный проезд приходят даже там, где платных дорог нет: в феврале 2026 предупреждал транспортный департамент Нью-Мексико.",
+   "tag": "Now Trending",
+   "rows": [
+    "IS THAT",
+    "TOLL TEXT",
+    "REAL?"
+   ],
+   "answer": "Probably not. People get them even where there are no toll roads.",
+   "cta": "Find out why",
+   "evidence": [
+    {
+     "claim": "toll scam targeting drivers in a state that operates no toll roads",
+     "source": "New Mexico DOT, февраль 2026, через Land Line",
+     "url": "https://landline.media/toll-scam-targets-travelers-in-a-state-with-zero-toll-roads/"
+    }
+   ]
+  },
+  {
+   "id": "package_text",
+   "d": "SC",
+   "situation": "SC.delivery",
+   "dispute": "Перед праздниками люди ждут посылки. Почта США прямо пишет, что сама такие СМС со ссылкой не шлёт.",
+   "tag": "Now Trending",
+   "rows": [
+    "IS THAT",
+    "PACKAGE",
+    "TEXT REAL?"
+   ],
+   "answer": "Maybe not. The post office says its tracking texts have no links.",
+   "cta": "Am I exposed?",
+   "evidence": [
+    {
+     "claim": "USPS will not send customers text messages or e-mails without a customer first requesting the service with a tracking number, and it will NOT contain a link",
+     "source": "USPIS, 19.05.2025",
+     "url": "https://www.uspis.gov/news/scam-article/smishing"
+    }
+   ]
+  },
+  {
+   "id": "breach_letter",
+   "d": "LK",
+   "situation": "LK.news",
+   "dispute": "В 2026 письма об утечках приходят постоянно: Navia 2,7 млн, Cognizant, данные AT&T снова всплыли. Люди не понимают, что с этим делать.",
+   "tag": "Now Trending",
+   "rows": [
+    "GOT A DATA",
+    "BREACH",
+    "LETTER?"
+   ],
+   "answer": "It may not be the only one.",
+   "cta": "Free email check",
+   "evidence": [
+    {
+     "claim": "An exposed API allowed attackers to steal names, Social Security numbers, dates of birth, phone numbers, email addresses over a three-week window",
+     "source": "Navia Benefit Solutions, 2,7 млн человек, 2026",
+     "url": "https://www.claimdepot.com/data-breach/navia-benefit-solutions-2026"
+    }
+   ]
+  },
+  {
+   "id": "find_address",
+   "d": "DB",
+   "situation": "DB.google",
+   "dispute": "Конкуренты крутят это дольше всех: OfficerPrivacy «Has a criminal found your home address online?» 247 дней, Privacy Bee «Who lives at this address?» 232 дня.",
+   "tag": "Now Trending",
+   "rows": [
+    "CAN STRANGERS",
+    "SEE WHERE",
+    "YOU LIVE?"
+   ],
+   "answer": "Yes. Many sites list it and never ask why.",
+   "cta": "Request removal",
+   "evidence": [
+    {
+     "claim": "It finds people-search and data-broker sites that list a person's name, phone number, home address and relatives",
+     "source": "presets/product_truth.json",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "credit_freeze",
+   "d": "ID",
+   "situation": "ID.ssn",
+   "dispute": "После утечек всем советуют заморозить кредит. Люди спрашивают, хватит ли этого.",
+   "tag": "Now Trending",
+   "rows": [
+    "IS A CREDIT",
+    "FREEZE",
+    "ENOUGH?"
+   ],
+   "answer": "It stops new credit. It won't show you what already leaked.",
+   "cta": "See what leaked",
+   "evidence": [
+    {
+     "claim": "When a credit freeze is in place, nobody can open a new credit account in your name",
+     "source": "FTC, август 2025",
+     "url": "https://consumer.ftc.gov/articles/what-know-about-credit-freezes-fraud-alerts"
+    }
+   ]
+  }
+ ],
+ "not_used": [
+  {
+   "id": "removal_work",
+   "question": "DO REMOVAL SERVICES ACTUALLY WORK?",
+   "why": "Настоящий спор: Consumer Reports в 2024 назвал такие сервисы во многом неэффективными. Для нас опасно, нужен честный ответ, решает Max.",
+   "url": "https://advocacy.consumerreports.org/press_release/consumer-reports-evaluation-of-people-search-site-removal-services-finds-that-they-are-largely-ineffective/"
+  },
+  {
+   "id": "california_delete",
+   "question": "WHY DOES ONLY CALIFORNIA GET A DELETE BUTTON?",
+   "why": "С 1 августа 2026 брокеры обязаны удалять данные калифорнийцев по одному запросу. Max в первом круге живой темой выбрал только Medicare: подсказывает бесплатный путь.",
+   "url": "https://cppa.ca.gov/announcements/2025/20251113.html"
+  },
+  {
+   "id": "fake_site",
+   "question": "IS THIS SITE REAL?",
+   "why": "Бесплатная проверка почты на этот вопрос не отвечает.",
+   "url": ""
+  },
+  {
+   "id": "fact_cloaked_58",
+   "question": "58% of Americans did not know it is legal for a company to buy and sell their data",
+   "why": "Опрос Cloaked, конкурента: не наше доказательство (таблица обещаний PR22, решение по аудиту 05.11, 06.11.2026).",
+   "url": "https://www.cloaked.com/research-hub/exposure-by-design"
+  },
+  {
+   "id": "fact_about_1",
+   "question": "People-search sites offer about $1 trials for reports with address and phone",
+   "why": "Цена «около $1» не проверена (PR21, 06.11.2026).",
+   "url": ""
+  },
+  {
+   "id": "legal_sell",
+   "question": "IS IT LEGAL TO SELL YOUR PHONE NUMBER?",
+   "why": "«No federal law stops it» без проверки юристом в новые партии не идёт (PR12, ответ по умолчанию на вопрос 10 DECISION, 06.11.2026). Опрос Cloaked тоже снят (PR22).",
+   "url": ""
+  }
+ ],
+ "facts": [
+  {
+   "claim": "31% of U.S. adults get scam phone calls at least daily",
+   "source": "Pew, 31.07.2025, 9 397 взрослых",
+   "url": "https://www.pewresearch.org/internet/2025/07/31/online-scams-and-attacks-in-america-today/"
+  },
+  {
+   "claim": "20% of U.S. adults get scam text messages daily",
+   "source": "Pew, 31.07.2025",
+   "url": "https://www.pewresearch.org/internet/2025/07/31/online-scams-and-attacks-in-america-today/"
+  },
+  {
+   "claim": "68% of U.S. adults get scam phone calls at least weekly",
+   "source": "Pew, 31.07.2025",
+   "url": "https://www.pewresearch.org/internet/2025/07/31/online-scams-and-attacks-in-america-today/"
+  },
+  {
+   "claim": "Adults 60 and older reported about $3 billion lost to fraud in 2025",
+   "source": "FTC, отчёт Конгрессу",
+   "url": "https://ftc.gov/news-events/data-visualizations/data-spotlight/2025/08/false-alarm-real-scam-how-scammers-are-stealing-older-adults-life-savings"
+  },
+  {
+   "claim": "Caller ID can be faked and may show Medicare's name",
+   "source": "FTC, 30.09.2025",
+   "url": "https://consumer.ftc.gov/consumer-alerts/2025/09/medicare-open-enrollment-season-learn-how-protect-yourself-scams"
+  },
+  {
+   "claim": "Being on the Do Not Call Registry won't stop calls from scammers",
+   "source": "FTC",
+   "url": "https://consumer.ftc.gov/articles/national-do-not-call-registry-faqs"
+  }
+ ]
+}

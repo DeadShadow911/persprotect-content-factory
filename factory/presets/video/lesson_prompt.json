@@ -1,0 +1,17 @@
+{
+  "duration": 6,
+  "ratio": "9:16",
+  "mode": "i2v",
+  "camera": "locked",
+  "subject": "the single hero object and exact headline in the supplied frame",
+  "scene": "preserve the supplied frame's clear tabletop and background",
+  "style": "photorealistic material texture, preserving the actual frame",
+  "framing": "medium shot with the entire hero and headline visible",
+  "lighting": "preserve the supplied soft directional light and color",
+  "action": "subtle ambient motion begins while the supplied exact headline stays stable",
+  "beats": ["micro-movement starts immediately", "movement settles with natural inertia", "hold the original framing"],
+  "invariants": ["exact supplied text", "object identity", "lighting"],
+  "references": [{"id": "Image1", "role": "layout"}],
+  "sound": "synchronized room ambience; no voice, no music",
+  "constraints": ["no text morphing", "no flicker", "no identity drift"]
+}

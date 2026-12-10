@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "source": "../AI generation/ai-kreativ-challenge/urok-8/KLING3_SEEDANCE2_UGC_STORY_BUILDER_v6.4.md",
+  "questions": {
+    "product": "Q1: Какой продукт, выбранная воронка и допустимое обещание? Укажите основание демонстрации.",
+    "audience": "Q2: В какой наблюдаемой ситуации находится аудитория? Выберите угол и персону досье.",
+    "concept": "Q3: Какую из предложенных постановок выбираете?",
+    "models": "Q4: Какая модель и поверхность, пропорция и длительность нужны?",
+    "speech": "Q5: Каков точный текст, язык и режим речи: short, split, voiceover или mixed?",
+    "scale": "Q6: Сколько локаций, ракурсов и действий; будет ли герой повторяться?",
+    "references": "Q7: Какие изображения уже есть и что каждое должно сохранять? Укажите манифест либо missing.",
+    "recording": "Q8: Один дубль, монтаж, hook→вставки или развитие действия? Нужен ли отдельный B-roll?"
+  },
+  "situations": {
+    "desk_check": {"angles": ["leaks", "scammers", "spam_calls"], "persona": "man_48", "action": "The demonstrator sets a phone beside the keyboard and points to the approved interface.", "context": "at a desk checking a website"},
+    "message_pause": {"angles": ["fake_sites", "scammers"], "persona": "mom_38", "action": "The demonstrator pauses over a phone, places it on the table and opens the approved interface.", "context": "pausing before opening a message at a kitchen table"},
+    "evening_check": {"angles": ["leaks", "spam_calls", "scammers"], "persona": "woman_29", "action": "The demonstrator sits beside a lamp and brings the approved screen into view.", "context": "checking a website at home in the evening"}
+  },
+  "concepts": [
+    {"id": "desk_demo", "title": "Проверка за столом", "scene": "tabletop medium shot", "action": "The demonstrator places the phone upright with the right hand, points beside the screen with the left index finger, then rests both hands.", "framing": "medium near-frontal shot", "camera": "static phone", "information": "introduce the approved first screen"},
+    {"id": "over_shoulder", "title": "Экран через плечо", "scene": "over-shoulder interface insert", "action": "The right hand steadies the phone on the table while the left index finger points beside the approved interface, then withdraws.", "framing": "over-shoulder medium shot", "camera": "subtle handheld sway", "information": "show the exact UI state", "voiceover_only": true},
+    {"id": "phone_to_desk", "title": "От телефона к столу", "scene": "friend-filmed seated action", "action": "The demonstrator turns the phone toward the camera with both hands, sets it on the table and keeps the screen facing forward.", "framing": "medium near-frontal shot", "camera": "static phone", "information": "show how the web service is accessed"}
+  ],
+  "structures": ["continuous", "montage", "hook_inserts", "action_progression"],
+  "beats": [
+    {"id": "establish", "information": "where the web service is opened", "action": "The demonstrator holds the phone upright with both hands and brings the approved screen into view.", "end_state": "Both hands hold the phone upright with the screen facing forward."},
+    {"id": "place", "information": "the interface stays accessible on the table", "action": "Continuing from the held phone, the right hand lowers it onto its stand while the left palm supports the base.", "end_state": "The phone stands upright on the table; the right hand rests beside it."},
+    {"id": "point", "information": "where the first-screen choices are located", "action": "The left index finger points beside the approved first-screen choices without touching or changing the screen.", "end_state": "The left index finger rests beside the unchanged interface."},
+    {"id": "detail", "information": "the exact first-screen interface detail", "action": "The demonstrator withdraws the left index finger so every approved screen element remains unobstructed.", "end_state": "The approved screen is unobstructed; both hands rest on the table."},
+    {"id": "finish", "information": "the next action remains the viewer's choice", "action": "The demonstrator gives one small nod while both hands rest beside the phone.", "end_state": "The demonstrator holds still beside the unchanged screen."}
+  ],
+  "delivery": {"reflective": {"wps": 1.8, "range": [1.8, 2.1]}, "natural": {"wps": 2.1, "range": [2.1, 2.4]}, "energetic": {"wps": 2.4, "range": [2.4, 2.7]}},
+  "role_priority": {"CHARACTER": 2, "CHARACTER BOARD": 2, "CHARACTER FACE": 2, "CHARACTER BODY": 2, "UI": 2, "START FRAME": 3, "WARDROBE": 4, "LOCATION": 4, "STYLE": 5, "INSPIRATION": 6},
+  "role_preserve": {"CHARACTER": "face, hair and canonical outfit", "CHARACTER BOARD": "face, hair, body and canonical outfit", "CHARACTER FACE": "face and hair", "CHARACTER BODY": "body proportions and canonical outfit", "UI": "exact interface text, numbers, hierarchy and state", "START FRAME": "opening pose, composition, light and interface", "WARDROBE": "approved outfit only", "LOCATION": "room layout and available light only", "STYLE": "capture finish only", "INSPIRATION": "mood only"},
+  "camera": ["static phone", "subtle handheld sway", "slow push-in"],
+  "language_names": {"en": "English", "es": "Spanish", "ja": "Japanese", "ko": "Korean", "zh": "Chinese", "ru": "Russian", "fr": "French", "de": "German"}
+}

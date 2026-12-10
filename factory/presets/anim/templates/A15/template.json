@@ -1,0 +1,149 @@
+{
+  "id": "A15",
+  "version": 1,
+  "name": "dossier_card",
+  "tixu_ref": "T4",
+  "ratios": [
+    "9:16",
+    "4:5"
+  ],
+  "layers": [
+    {
+      "id": "hook",
+      "type": "text",
+      "group": "overlay",
+      "role": "hook",
+      "max_lines": 3,
+      "overflow": "error"
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "group": "overlay",
+      "role": "cta",
+      "max_lines": 2,
+      "overflow": "error"
+    },
+    {
+      "id": "labels",
+      "type": "label",
+      "group": "labels",
+      "role": "labels",
+      "max_lines": 1,
+      "overflow": "error"
+    },
+    {
+      "id": "body",
+      "type": "text",
+      "group": "overlay",
+      "role": "formula",
+      "max_lines": 3,
+      "overflow": "error"
+    }
+  ],
+  "role_map": {
+    "PAS": [
+      "sub"
+    ],
+    "BAB": [
+      "sub"
+    ],
+    "contrast": [
+      "sub"
+    ],
+    "FAB": [
+      "sub"
+    ],
+    "HSO": [
+      "sub"
+    ]
+  },
+  "ui_strings": {
+    "wordmark": "PersProtect",
+    "title": "Contact record",
+    "field_name": "Name",
+    "field_phone": "Phone",
+    "field_address": "Address"
+  },
+  "states": {
+    "order": "formula",
+    "retain": true
+  },
+  "default_motion": "breathe",
+  "timing": {
+    "first_s": 1,
+    "step_s": 2.5,
+    "fade_s": 0.3
+  },
+  "safe_zone_profile": "unverified_meta_zones",
+  "marker_rule": null,
+  "icons": [
+    "phone",
+    "shield",
+    "list",
+    "envelope",
+    "search",
+    "refresh",
+    "form",
+    "check-request"
+  ],
+  "art_kinds": [
+    "surface"
+  ],
+  "no_art": true,
+  "layout_variants": [
+    "paper",
+    "laptop",
+    "flat",
+    "flat_record_first"
+  ],
+  "default_layout": "flat",
+  "art_requirements": {
+    "paper": {
+      "kind": "surface",
+      "art_ids": [
+        "art_22_surface_notebook_9x16"
+      ],
+      "reuse_families": [
+        "A04"
+      ],
+      "rois": [
+        "surface_norm"
+      ]
+    },
+    "laptop": {
+      "kind": "surface",
+      "art_ids": [
+        "art_28_surface_laptop_9x16",
+        "art_29_surface_laptop_4x5"
+      ],
+      "reuse_families": [
+        "A04"
+      ],
+      "rois": [
+        "surface_norm"
+      ]
+    }
+  },
+  "layout_ratios": {
+    "paper": [
+      "9:16"
+    ],
+    "laptop": [
+      "4:5"
+    ],
+    "flat": [
+      "9:16",
+      "4:5"
+    ],
+    "flat_record_first": [
+      "9:16",
+      "4:5"
+    ]
+  },
+  "omit_kicker": true,
+  "field_highlight": {
+    "order": ["field_0", "field_1", "field_2"],
+    "fade_s": 0.3
+  }
+}

@@ -1,0 +1,458 @@
+{
+  "spam_calls": {
+    "id": "spam_calls",
+    "label": "Spam calls",
+    "promise": "Find the sites that sell your number and ask them to take it down, then re-check every 30 days",
+    "short_promise": "We ask the sites that sell your number to take it down, and re-check every 30 days",
+    "pains": [
+      "Eight calls before lunch. None were real.",
+      "I blocked hundreds of numbers. Nothing changed.",
+      "I'm scared to miss the doctor and scared to pick up"
+    ],
+    "proof_points": [
+      "Removal requests filed for you, no opt-out forms",
+      "Re-checked every 30 days",
+      "Free check of your email against known breaches",
+      "30-day money-back"
+    ],
+    "word_rule": null,
+    "chat": [
+      [
+        "in",
+        "Did you get another one of those calls today?"
+      ],
+      [
+        "out",
+        "Three before lunch. Blocking does nothing."
+      ],
+      [
+        "in",
+        "Someone is selling our numbers. Check who has yours."
+      ]
+    ],
+    "reveal": "Ten calls a day isn't bad luck. Numbers like yours are often listed for sale next to names and addresses.",
+    "sa_sub": "Blocking hides one caller. We ask the sites that sell your number to take it down, and re-check every 30 days.",
+    "pra_sub": "See your real result before you pay. Removal requests filed for you, re-checked every 30 days. 30-day money-back.",
+    "before_context": "a morning of repeated unwanted calls",
+    "after_context": "a period of repeated unwanted calls",
+    "explain": [
+      "We send removal requests to sites that list you.",
+      "We re-check every 30 days."
+    ],
+    "bullets": [
+      "Forms handled for you.",
+      "Alerts when listings return."
+    ],
+    "explainer_sub": "Go beyond blocking calls.",
+    "density_story": "I wanted help beyond blocking calls. The service sends removal requests to people-search sites that list me. It checks again every 30 days and sends alerts when listings return. I can leave the forms to the service.",
+    "density_source": "DOSSIER ?9 RTBs: real email result, done-for-you; ?7 pillars 2?4",
+    "static_formula_roles": {
+      "problem": "Blocking hides one caller.",
+      "pain": "Unwanted calls can still arrive.",
+      "before": "Unfamiliar calls leave you unsure.",
+      "after": "Take control of the next step.",
+      "mechanism": "People-search sites may list personal details.",
+      "feature": "Removal requests with regular re-checks.",
+      "advantage": "No opt-out forms to fill yourself.",
+      "benefit": "A practical way to manage requests.",
+      "offer": "We file removal requests for you.",
+      "proof": "We re-check every 30 days.",
+      "story": "I wanted help beyond blocking calls.",
+      "cta": "Check your email free."
+    },
+    "static_formula_source": "DOSSIER section 9: removal requests, no opt-out forms, re-checks; section 7: control and next step; BRIEF-20 static adaptation",
+    "static_formula_story_roles": {
+      "problem": "I kept blocking unfamiliar callers.",
+      "pain": "I was still unsure about unwanted calls.",
+      "before": "I was unsure about unfamiliar calls.",
+      "after": "I found a next step I could control.",
+      "mechanism": "I learned people-search sites may list personal details.",
+      "feature": "I found a service that files removal requests.",
+      "advantage": "I would not fill opt-out forms myself.",
+      "benefit": "I had a practical way to manage requests.",
+      "offer": "I could have removal requests filed for me."
+    },
+    "ma_sub": "See your real result before you pay. Removal requests filed for you, re-checked every 30 days. 30-day money-back.",
+    "ma_cta": "Try it, 30-day money-back"
+  },
+  "data_brokers": {
+    "id": "data_brokers",
+    "label": "Data brokers",
+    "promise": "Sites that sell your name, address and relatives usually accept removal requests: we file them for you and re-check every 30 days",
+    "short_promise": "We file removal requests at the sites that list your name and address, and re-check every 30 days",
+    "pains": [
+      "I searched my own name and found my address",
+      "Those sites list my relatives next to my street",
+      "I want my address off those sites"
+    ],
+    "proof_points": [
+      "Removal requests filed for you, no opt-out forms",
+      "Re-checked every 30 days",
+      "Free check of your email against known breaches",
+      "30-day money-back"
+    ],
+    "word_rule": null,
+    "chat": [
+      [
+        "in",
+        "Mom, your address shows up on a people-search site."
+      ],
+      [
+        "out",
+        "With the kids' names? How is that legal?"
+      ],
+      [
+        "in",
+        "It isn't private anymore. Let's get it taken down."
+      ]
+    ],
+    "reveal": "Your address may be one search away. The phone book never had your relatives and your age.",
+    "sa_sub": "Opt-out forms take hours per site, and listings come back. We file the requests for you and look again every 30 days.",
+    "pra_sub": "You see the real check result before you pay. Then we file the removal requests and look again every 30 days. 30-day money-back.",
+    "before_context": "the discovery of personal information on people-search listings",
+    "after_context": "the discovery of personal information on people-search listings",
+    "explain": [
+      "We send removal requests to sites that list you.",
+      "We re-check every 30 days."
+    ],
+    "bullets": [
+      "Forms handled for you.",
+      "Alerts when listings return."
+    ],
+    "explainer_sub": "Keep less on people-search sites.",
+    "density_story": "I wanted fewer sites listing my details. The service sends removal requests to people-search sites that list me. It checks again every 30 days and sends alerts when listings return. I can leave the forms to the service.",
+    "density_source": "DOSSIER ?9 RTBs: real email result, done-for-you; ?7 pillars 2?4",
+    "static_formula_roles": {
+      "problem": "Public listings can include your number.",
+      "pain": "That can leave you worried.",
+      "before": "Public listings can leave you worried.",
+      "after": "Take control of the next step.",
+      "mechanism": "People-search sites may list personal details.",
+      "feature": "Removal requests with regular re-checks.",
+      "advantage": "No opt-out forms to fill yourself.",
+      "benefit": "A practical way to manage requests.",
+      "offer": "We file removal requests for you.",
+      "proof": "We re-check every 30 days.",
+      "story": "I was worried about public listings.",
+      "cta": "Check your email free."
+    },
+    "static_formula_source": "DOSSIER section 9: removal requests, no opt-out forms, re-checks; section 7: control and next step; BRIEF-20 static adaptation",
+    "static_formula_story_roles": {
+      "problem": "I found my number in public listings.",
+      "pain": "I was worried about public listings.",
+      "before": "Public listings left me worried.",
+      "after": "I found a next step I could control.",
+      "mechanism": "I learned people-search sites may list personal details.",
+      "feature": "I found a service that files removal requests.",
+      "advantage": "I would not fill opt-out forms myself.",
+      "benefit": "I had a practical way to manage requests.",
+      "offer": "I could have removal requests filed for me."
+    },
+    "ma_sub": "You see the real check result before you pay. Then we file the removal requests and look again every 30 days. 30-day money-back.",
+    "ma_cta": "Try it, 30-day money-back"
+  },
+  "identity_theft": {
+    "id": "identity_theft",
+    "label": "Identity theft",
+    "promise": "We ask the sites that list your name, address and relatives to take them down, and alert you on new breaches of your email",
+    "short_promise": "We ask the sites that list your name, address and relatives to take them down, and re-check every 30 days",
+    "pains": [
+      "Did I open that account? No. That wasn't me.",
+      "I do not recognize that login",
+      "I want to catch it before it hurts"
+    ],
+    "proof_points": [
+      "Removal requests filed for you, no opt-out forms",
+      "Re-checked every 30 days",
+      "Free check of your email against known breaches",
+      "30-day money-back"
+    ],
+    "word_rule": "Use scam or scammers, never spam",
+    "chat": [
+      [
+        "in",
+        "Did you open a new account on Tuesday?"
+      ],
+      [
+        "out",
+        "No. That wasn't me."
+      ],
+      [
+        "in",
+        "Then someone has your details. Let's check where they got them."
+      ]
+    ],
+    "reveal": "Someone who opens an account in your name usually started with details that were public.",
+    "sa_sub": "Monitoring tells you after the fact. We go after the public details a thief starts with: your name, address, phone and relatives.",
+    "pra_sub": "One plan, two layers: removal requests at the source, plus call, text and link protection on your phone. 30-day money-back.",
+    "before_context": "concern about exposed identity details",
+    "after_context": "a period of concern about exposed identity details",
+    "explain": [
+      "We send removal requests to sites that list you.",
+      "We re-check every 30 days."
+    ],
+    "bullets": [
+      "Forms handled for you.",
+      "Alerts when listings return."
+    ],
+    "explainer_sub": "Make your details harder to find.",
+    "density_story": "I wanted my details harder to find. The service sends removal requests to people-search sites that list me. It checks again every 30 days and sends alerts when listings return. I can leave the forms to the service.",
+    "density_source": "DOSSIER ?9 RTBs: real email result, done-for-you; ?7 pillars 2?4",
+    "static_formula_roles": {
+      "problem": "Unfamiliar callers may know your details.",
+      "pain": "That can leave you worried.",
+      "before": "An unfamiliar caller left me worried.",
+      "after": "Take control of the next step.",
+      "mechanism": "People-search sites may list personal details.",
+      "feature": "Removal requests with regular re-checks.",
+      "advantage": "No opt-out forms to fill yourself.",
+      "benefit": "A practical way to manage requests.",
+      "offer": "We file removal requests for you.",
+      "proof": "We re-check every 30 days.",
+      "story": "I was unsure about an unfamiliar caller.",
+      "cta": "Check your email free."
+    },
+    "static_formula_source": "DOSSIER section 9: removal requests, no opt-out forms, re-checks; section 7: control and next step; BRIEF-20 static adaptation",
+    "static_formula_story_roles": {
+      "problem": "An unfamiliar caller knew my number.",
+      "pain": "That call left me worried.",
+      "before": "That call left me unsure.",
+      "after": "I found a next step I could control.",
+      "mechanism": "I learned people-search sites may list personal details.",
+      "feature": "I found a service that files removal requests.",
+      "advantage": "I would not fill opt-out forms myself.",
+      "benefit": "I had a practical way to manage requests.",
+      "offer": "I could have removal requests filed for me."
+    },
+    "ma_sub": "One plan, two layers: removal requests at the source, plus call, text and link protection on your phone. 30-day money-back.",
+    "ma_cta": "Try it, 30-day money-back"
+  },
+  "scammers": {
+    "id": "scammers",
+    "label": "Scammers",
+    "promise": "Scam calls sound real when the caller already knows your name, street and family: we ask the sites that sell those details to take them down",
+    "short_promise": "We ask the sites that sell your name, street and family details to take them down",
+    "pains": [
+      "How did that caller know my name?",
+      "I nearly trusted a stranger with my savings",
+      "If it can happen to me, it can happen to anyone"
+    ],
+    "proof_points": [
+      "Removal requests filed for you, no opt-out forms",
+      "Re-checked every 30 days",
+      "Free check of your email against known breaches",
+      "30-day money-back"
+    ],
+    "word_rule": "Use scam or scammers, never spam",
+    "chat": [
+      [
+        "in",
+        "He knew my job, my street, even my dog's name."
+      ],
+      [
+        "out",
+        "That is not a coincidence, that is a profile."
+      ],
+      [
+        "in",
+        "I'm checking which sites were selling it."
+      ]
+    ],
+    "reveal": "Smart people get fooled. Usually their details were public.",
+    "sa_sub": "Blocking one caller doesn't change what they know. We ask the sites that sell your name, street and family details to take them down.",
+    "pra_sub": "If they found you, it's not your fault. We file the removal requests and re-check every 30 days. 30-day money-back.",
+    "before_context": "a personal approach from an unfamiliar caller",
+    "after_context": "an unsettling encounter with a caller",
+    "explain": [
+      "We send removal requests to sites that list you.",
+      "We re-check every 30 days."
+    ],
+    "bullets": [
+      "Forms handled for you.",
+      "Alerts when listings return."
+    ],
+    "explainer_sub": "Limit where scammers find details.",
+    "density_story": "I wanted fewer places sharing my details. The service sends removal requests to people-search sites that list me. It checks again every 30 days and sends alerts when listings return. I can leave the forms to the service.",
+    "density_source": "DOSSIER ?9 RTBs: real email result, done-for-you; ?7 pillars 2?4",
+    "static_formula_roles": {
+      "problem": "Unfamiliar callers may know your details.",
+      "pain": "That can leave you worried.",
+      "before": "An unfamiliar caller left me worried.",
+      "after": "Take control of the next step.",
+      "mechanism": "People-search sites may list personal details.",
+      "feature": "Removal requests with regular re-checks.",
+      "advantage": "No opt-out forms to fill yourself.",
+      "benefit": "A practical way to manage requests.",
+      "offer": "We file removal requests for you.",
+      "proof": "We re-check every 30 days.",
+      "story": "I was unsure about an unfamiliar caller.",
+      "cta": "Check your email free."
+    },
+    "static_formula_source": "DOSSIER section 9: removal requests, no opt-out forms, re-checks; section 7: control and next step; BRIEF-20 static adaptation",
+    "static_formula_story_roles": {
+      "problem": "An unfamiliar caller knew my number.",
+      "pain": "That call left me worried.",
+      "before": "That call left me unsure.",
+      "after": "I found a next step I could control.",
+      "mechanism": "I learned people-search sites may list personal details.",
+      "feature": "I found a service that files removal requests.",
+      "advantage": "I would not fill opt-out forms myself.",
+      "benefit": "I had a practical way to manage requests.",
+      "offer": "I could have removal requests filed for me."
+    },
+    "ma_sub": "If they found you, it's not your fault. We file the removal requests and re-check every 30 days. 30-day money-back.",
+    "ma_cta": "Try it, 30-day money-back"
+  },
+  "fake_sites": {
+    "id": "fake_sites",
+    "label": "Phishing / fake sites",
+    "promise": "Fake delivery texts and 'bank' calls work because they already have your name and address: we ask the sites that sell them to take them down",
+    "short_promise": "We ask the sites that sell your name and address to take them down; the app flags scam texts and links",
+    "pains": [
+      "I nearly tapped a fake delivery text",
+      "I could not tell that payment email was fake",
+      "A familiar name can hide a scam"
+    ],
+    "proof_points": [
+      "Removal requests filed for you, no opt-out forms",
+      "Re-checked every 30 days",
+      "Free check of your email against known breaches",
+      "30-day money-back"
+    ],
+    "word_rule": "Use scam or scammers, never spam",
+    "chat": [
+      [
+        "in",
+        "Your package could not be delivered, confirm your address here."
+      ],
+      [
+        "out",
+        "I almost tapped it. The name looked real."
+      ],
+      [
+        "in",
+        "They already had your name and address. Find out from where."
+      ]
+    ],
+    "reveal": "A convincing text usually starts with details that were public.",
+    "sa_sub": "A blocker only catches the number. We ask the sites that sell your details to take them down, and the app flags scam texts and links.",
+    "pra_sub": "The app flags scam texts and links; we send removal requests to the sites that sell your details. 30-day money-back.",
+    "before_context": "an encounter with a suspicious website",
+    "after_context": "an encounter with a suspicious website",
+    "explain": [
+      "We send removal requests to sites that list you.",
+      "We re-check every 30 days."
+    ],
+    "bullets": [
+      "Forms handled for you.",
+      "Alerts when listings return."
+    ],
+    "explainer_sub": "Keep personal details less exposed.",
+    "density_story": "I wanted help with exposed details. The service sends removal requests to people-search sites that list me. It checks again every 30 days and sends alerts when listings return. I can leave the forms to the service.",
+    "density_source": "DOSSIER ?9 RTBs: real email result, done-for-you; ?7 pillars 2?4",
+    "static_formula_roles": {
+      "problem": "Blocking hides one caller.",
+      "pain": "Unwanted calls can still arrive.",
+      "before": "Unfamiliar calls leave you unsure.",
+      "after": "Take control of the next step.",
+      "mechanism": "People-search sites may list personal details.",
+      "feature": "Removal requests with regular re-checks.",
+      "advantage": "No opt-out forms to fill yourself.",
+      "benefit": "A practical way to manage requests.",
+      "offer": "We file removal requests for you.",
+      "proof": "We re-check every 30 days.",
+      "story": "I wanted help beyond blocking calls.",
+      "cta": "Check your email free."
+    },
+    "static_formula_source": "DOSSIER section 9: removal requests, no opt-out forms, re-checks; section 7: control and next step; BRIEF-20 static adaptation",
+    "static_formula_story_roles": {
+      "problem": "I kept blocking unfamiliar callers.",
+      "pain": "I was still unsure about unwanted calls.",
+      "before": "I was unsure about unfamiliar calls.",
+      "after": "I found a next step I could control.",
+      "mechanism": "I learned people-search sites may list personal details.",
+      "feature": "I found a service that files removal requests.",
+      "advantage": "I would not fill opt-out forms myself.",
+      "benefit": "I had a practical way to manage requests.",
+      "offer": "I could have removal requests filed for me."
+    },
+    "ma_sub": "The app flags scam texts and links; we send removal requests to the sites that sell your details. 30-day money-back.",
+    "ma_cta": "Try it, 30-day money-back"
+  },
+  "leaks": {
+    "id": "leaks",
+    "label": "Data leaks",
+    "promise": "We show which known breaches your email appeared in, alert you on new ones, and ask the sites that list your details to take them down",
+    "short_promise": "We show which known breaches your email appeared in and ask the sites that list your details to take them down",
+    "pains": [
+      "Is my old password out there?",
+      "Another breach notice this morning",
+      "I want to know when my details leak"
+    ],
+    "proof_points": [
+      "Removal requests filed for you, no opt-out forms",
+      "Re-checked every 30 days",
+      "Free check of your email against known breaches",
+      "30-day money-back"
+    ],
+    "word_rule": null,
+    "chat": [
+      [
+        "in",
+        "Another breach notice this morning."
+      ],
+      [
+        "out",
+        "Is my old password out there too?"
+      ],
+      [
+        "in",
+        "Let's check which logins were exposed."
+      ]
+    ],
+    "reveal": "Old breaches may have exposed passwords; public listings add an address and a phone. Together they make a convincing scam.",
+    "sa_sub": "A password change fixes one site. We show which breaches had your email and ask the sites that list you to take them down.",
+    "pra_sub": "The real breach result comes first; then removal requests and breach alerts. 30-day money-back.",
+    "before_context": "concern about exposed personal data",
+    "after_context": "a period of concern about exposed personal data",
+    "explain": [
+      "We send removal requests to sites that list you.",
+      "We re-check every 30 days."
+    ],
+    "bullets": [
+      "Forms handled for you.",
+      "Alerts when listings return."
+    ],
+    "explainer_sub": "Act on exposed details.",
+    "density_story": "I wanted to act on exposed details. The service sends removal requests to people-search sites that list me. It checks again every 30 days and sends alerts when listings return. I can leave the forms to the service.",
+    "density_source": "DOSSIER ?9 RTBs: real email result, done-for-you; ?7 pillars 2?4",
+    "static_formula_roles": {
+      "problem": "Blocking hides one caller.",
+      "pain": "Unwanted calls can still arrive.",
+      "before": "Unfamiliar calls leave you unsure.",
+      "after": "Take control of the next step.",
+      "mechanism": "People-search sites may list personal details.",
+      "feature": "Removal requests with regular re-checks.",
+      "advantage": "No opt-out forms to fill yourself.",
+      "benefit": "A practical way to manage requests.",
+      "offer": "We file removal requests for you.",
+      "proof": "We re-check every 30 days.",
+      "story": "I wanted help beyond blocking calls.",
+      "cta": "Check your email free."
+    },
+    "static_formula_source": "DOSSIER section 9: removal requests, no opt-out forms, re-checks; section 7: control and next step; BRIEF-20 static adaptation",
+    "static_formula_story_roles": {
+      "problem": "I kept blocking unfamiliar callers.",
+      "pain": "I was still unsure about unwanted calls.",
+      "before": "I was unsure about unfamiliar calls.",
+      "after": "I found a next step I could control.",
+      "mechanism": "I learned people-search sites may list personal details.",
+      "feature": "I found a service that files removal requests.",
+      "advantage": "I would not fill opt-out forms myself.",
+      "benefit": "I had a practical way to manage requests.",
+      "offer": "I could have removal requests filed for me."
+    },
+    "ma_sub": "The real breach result comes first; then removal requests and breach alerts. 30-day money-back.",
+    "ma_cta": "Try it, 30-day money-back"
+  }
+}

@@ -1,0 +1,1629 @@
+{
+ "schema": "persprotect.anim-art/v1",
+ "note": "Text-free art layers (world group). Generated 03.10.2026 on Max's go («платные картинки го»); provenance per item. Text-free verified by Windows OCR (empty) + Claude visual check.",
+ "items": [
+  {
+   "art_id": "art_00_S01_9x16",
+   "file": "assets/anim_art/art_00_S01_9x16.png",
+   "sha256": "1f36cf078eda668968722f5dffa5508fce011a523ba65ea5fdd665aae8116ce9",
+   "ratio": "9:16",
+   "size": [
+    1520,
+    2688
+   ],
+   "scene": "S01",
+   "kind": "background",
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "a5ec3505-528d-44bd-ab90-6eb20dd26b78",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr": "windows.media.ocr en-US: empty",
+    "visual": "Claude 03.10: no text/logos"
+   },
+   "negative_space": "upper ~40% calm",
+   "surface_norm": null
+  },
+  {
+   "art_id": "art_01_S02_9x16",
+   "file": "assets/anim_art/art_01_S02_9x16.png",
+   "sha256": "c556bcf770540c53ab4048223051e7073f62c3a51d9d4626f54404a449c78f25",
+   "ratio": "9:16",
+   "size": [
+    1520,
+    2688
+   ],
+   "scene": "S02",
+   "kind": "background",
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "76c3c53c-dc3b-4248-859f-86e1d0558d91",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr": "windows.media.ocr en-US: empty",
+    "visual": "Claude 03.10: no text/logos"
+   },
+   "negative_space": "upper ~40% calm",
+   "surface_norm": null
+  },
+  {
+   "art_id": "art_02_S05_9x16",
+   "file": "assets/anim_art/art_02_S05_9x16.png",
+   "sha256": "fcca33e18880edecc83304f0ff5e933e36b8ed3ba02a7c530827c8ee41fc8f35",
+   "ratio": "9:16",
+   "size": [
+    1520,
+    2688
+   ],
+   "scene": "S05",
+   "kind": "background",
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "0f7b5ab7-1da0-4b0b-9b58-0abb4f87686f",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr": "windows.media.ocr en-US: empty",
+    "visual": "Claude 03.10: no text/logos"
+   },
+   "negative_space": "upper ~40% calm",
+   "surface_norm": null
+  },
+  {
+   "art_id": "art_03_S08_9x16",
+   "file": "assets/anim_art/art_03_S08_9x16.png",
+   "sha256": "16c6e9b6271dbbf3adb39e068c6e687f3e86819da7031d47c423fe56a04c8ff1",
+   "ratio": "9:16",
+   "size": [
+    1520,
+    2688
+   ],
+   "scene": "S08",
+   "kind": "background",
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "28a3f010-67a7-49d4-a037-4d8071fea0c7",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr": "windows.media.ocr en-US: empty",
+    "visual": "Claude 03.10: no text/logos"
+   },
+   "negative_space": "upper ~40% calm",
+   "surface_norm": null
+  },
+  {
+   "art_id": "art_04_S15_9x16",
+   "file": "assets/anim_art/art_04_S15_9x16.png",
+   "sha256": "56c2ebb11e5bef1d0cfa1253fa6699760644aa993d2e94aef37494cb7d79e834",
+   "ratio": "9:16",
+   "size": [
+    1520,
+    2688
+   ],
+   "scene": "S15",
+   "kind": "background",
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "2fe1dfd8-2007-4224-b71a-5b27bea96989",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr": "windows.media.ocr en-US: empty",
+    "visual": "Claude 03.10: no text/logos"
+   },
+   "negative_space": "upper ~40% calm",
+   "surface_norm": null
+  },
+  {
+   "art_id": "art_05_S04_9x16",
+   "file": "assets/anim_art/art_05_S04_9x16.png",
+   "sha256": "77a04d93c1d08b722baa44d26d9e7622cb015af5b37536d5fa36324656ead103",
+   "ratio": "9:16",
+   "size": [
+    1520,
+    2688
+   ],
+   "scene": "S04",
+   "kind": "background",
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "05ec1f8a-37aa-4596-97db-4392107c5cb6",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr": "windows.media.ocr en-US: empty",
+    "visual": "Claude 03.10: no text/logos"
+   },
+   "negative_space": "upper ~40% calm",
+   "surface_norm": null
+  },
+  {
+   "art_id": "art_06_A04_poster_9x16",
+   "file": "assets/anim_art/art_06_A04_poster_9x16.png",
+   "sha256": "98ebfeb4bcd92bdf1a4047fa2b52d94f38b2ba1356d418d157a9de4c98076f6f",
+   "ratio": "9:16",
+   "size": [
+    1520,
+    2688
+   ],
+   "scene": null,
+   "kind": "surface",
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "5955b27e-6c84-4f97-8490-8597d27db314",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr": "windows.media.ocr en-US: empty",
+    "visual": "Claude 03.10: no text/logos"
+   },
+   "negative_space": null,
+   "surface_norm": [
+    0.2145,
+    0.2109,
+    0.5697,
+    0.494
+   ]
+  },
+  {
+   "art_id": "art_07_A06_booklet_9x16",
+   "file": "assets/anim_art/art_07_A06_booklet_9x16.png",
+   "sha256": "175cc7fadcf296390e029c9f815a1a9a798574725b2dff1ac42dc92520f69614",
+   "ratio": "9:16",
+   "size": [
+    1520,
+    2688
+   ],
+   "scene": null,
+   "kind": "surface",
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "5853f4cb-d37a-4447-8a67-cbbf1f68352d",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr": "windows.media.ocr en-US: empty",
+    "visual": "Claude 03.10: no text/logos"
+   },
+   "negative_space": null,
+   "surface_norm": [
+    0.2276,
+    0.2269,
+    0.5283,
+    0.49
+   ]
+  },
+  {
+   "art_id": "art_08_S01_4x5",
+   "file": "assets/anim_art/art_08_S01_4x5.png",
+   "sha256": "db0522e80ec744328298442ef176dfe4d76a31ed65ff6b11f278a6477187ff01",
+   "ratio": "4:5",
+   "size": [
+    1792,
+    2240
+   ],
+   "scene": "S01",
+   "kind": "background",
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "7bd3ce78-6128-4e76-ac51-9892d6e99dc0",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr": "windows.media.ocr en-US: empty",
+    "visual": "Claude 03.10: no text/logos"
+   },
+   "negative_space": "upper ~40% calm",
+   "surface_norm": null
+  },
+  {
+   "art_id": "art_09_S05_4x5",
+   "file": "assets/anim_art/art_09_S05_4x5.png",
+   "sha256": "8686e98e1910ec02177a34c8bb144dac846303d3c19a6cf5d1e5239cbf21aa91",
+   "ratio": "4:5",
+   "size": [
+    1792,
+    2240
+   ],
+   "scene": "S05",
+   "kind": "background",
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "da19f161-922d-4d84-a2b4-8ade9ad8cd0d",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr": "windows.media.ocr en-US: empty",
+    "visual": "Claude 03.10: no text/logos"
+   },
+   "negative_space": "upper ~40% calm",
+   "surface_norm": null
+  },
+  {
+   "art_id": "art_10_S15_4x5",
+   "file": "assets/anim_art/art_10_S15_4x5.png",
+   "sha256": "7a353f0870b9bbd419b9f8199a951262c86ebc83cb1e69714d03501b4f8f8d71",
+   "ratio": "4:5",
+   "size": [
+    1792,
+    2240
+   ],
+   "scene": "S15",
+   "kind": "background",
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "fac7001f-f107-4e96-ac1a-3dd6c5bbe950",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr": "windows.media.ocr en-US: empty",
+    "visual": "Claude 03.10: no text/logos"
+   },
+   "negative_space": "upper ~40% calm",
+   "surface_norm": null
+  },
+  {
+   "art_id": "art_11_A04_poster_4x5",
+   "file": "assets/anim_art/art_11_A04_poster_4x5.png",
+   "sha256": "70eaf66e94b0b442531293a5dba530aea0a64df55afd9da553c1711fb7d71b4c",
+   "ratio": "4:5",
+   "size": [
+    1792,
+    2240
+   ],
+   "scene": null,
+   "kind": "surface",
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "ed70ce2f-a8a0-4fbb-b2d4-b55cdaf91976",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr": "windows.media.ocr en-US: empty",
+    "visual": "Claude 03.10: no text/logos"
+   },
+   "negative_space": null,
+   "surface_norm": [
+    0.2533,
+    0.1692,
+    0.4911,
+    0.5853
+   ]
+  },
+  {
+   "art_id": "art_12_hero_P1_woman_55_kitchen_9x16",
+   "file": "assets/anim_art/art_12_hero_P1_woman_55_kitchen_9x16.png",
+   "sha256": "afa225aed700d9ac2a9a75b31159e470cc1ef7e4ad7b0aaa015bd520e6e6a0dd",
+   "size": [
+    1520,
+    2688
+   ],
+   "ratio": "9:16",
+   "kind": "hero",
+   "scene": "S01",
+   "allowed_families": [
+    "A01",
+    "A14"
+   ],
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "2e0503dc-0c7f-41d3-892e-8629e492f8b3",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art for new templates, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr_lines": [],
+    "engine": "windows.media.ocr en-US",
+    "checked_at": "2026-10-03T22:19:52+03:00",
+    "visual_checked": true,
+    "visual_by": "Claude",
+    "visual_note": "Claude 03.10: no text, letters, logos or UI; screens/paper blank"
+   },
+   "hero_bbox": [
+    0.44,
+    0.35,
+    0.56,
+    0.47
+   ],
+   "face_roi": [
+    0.62,
+    0.41,
+    0.24,
+    0.17
+   ],
+   "focal_point": [
+    0.72,
+    0.47
+   ],
+   "negative_space_roi": [
+    0.08,
+    0.02,
+    0.84,
+    0.32
+   ],
+   "persona_id": "woman_55",
+   "casting_label": "P1 · woman 60-72 (casting metadata, not drawn)",
+   "roi_history": [
+    {
+     "face_roi": [
+      0.62,
+      0.41,
+      0.21,
+      0.12
+     ],
+     "replaced": "2026-10-04",
+     "reason": "REVIEW-28 P0.1: previous face ROI excluded mouth/chin; re-measured forehead→chin on native art by Claude"
+    }
+   ]
+  },
+  {
+   "art_id": "art_13_hero_P1_woman_55_kitchen_4x5",
+   "file": "assets/anim_art/art_13_hero_P1_woman_55_kitchen_4x5.png",
+   "sha256": "5c3481f621ba0974e140dfae60a91258ad2152700610c39bcb34d4e10a03f13d",
+   "size": [
+    1792,
+    2240
+   ],
+   "ratio": "4:5",
+   "kind": "hero",
+   "scene": "S01",
+   "allowed_families": [
+    "A01",
+    "A14"
+   ],
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "5db0d402-79b8-4f12-bef3-7ada5bddbbc4",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art for new templates, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr_lines": [],
+    "engine": "windows.media.ocr en-US",
+    "checked_at": "2026-10-03T22:19:53+03:00",
+    "visual_checked": true,
+    "visual_by": "Claude",
+    "visual_note": "Claude 03.10: no text, letters, logos or UI; screens/paper blank"
+   },
+   "hero_bbox": [
+    0.42,
+    0.34,
+    0.58,
+    0.56
+   ],
+   "face_roi": [
+    0.6,
+    0.4,
+    0.2,
+    0.18
+   ],
+   "focal_point": [
+    0.68,
+    0.48
+   ],
+   "negative_space_roi": [
+    0.1,
+    0.02,
+    0.75,
+    0.3
+   ],
+   "persona_id": "woman_55",
+   "casting_label": "P1 · woman 60-72 (casting metadata, not drawn)",
+   "roi_history": [
+    {
+     "face_roi": [
+      0.6,
+      0.41,
+      0.16,
+      0.15
+     ],
+     "replaced": "2026-10-04",
+     "reason": "REVIEW-28 P0.1: previous face ROI excluded mouth/chin; re-measured forehead→chin on native art by Claude"
+    }
+   ]
+  },
+  {
+   "art_id": "art_16_hero_P3_man_48_desk_9x16",
+   "file": "assets/anim_art/art_16_hero_P3_man_48_desk_9x16.png",
+   "sha256": "acc060523586c69bafa1ad61a1d5214912952f4088ec1cf1d7c8e1e9c79c7f4b",
+   "size": [
+    1520,
+    2688
+   ],
+   "ratio": "9:16",
+   "kind": "hero",
+   "scene": "S04",
+   "allowed_families": [
+    "A01",
+    "A14"
+   ],
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "11c2020f-4a74-4d01-b2ff-31f0f45ed5c5",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art for new templates, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr_lines": [],
+    "engine": "windows.media.ocr en-US",
+    "checked_at": "2026-10-03T22:19:55+03:00",
+    "visual_checked": true,
+    "visual_by": "Claude",
+    "visual_note": "Claude 03.10: no text, letters, logos or UI; screens/paper blank"
+   },
+   "hero_bbox": [
+    0.52,
+    0.36,
+    0.48,
+    0.64
+   ],
+   "face_roi": [
+    0.67,
+    0.4,
+    0.23,
+    0.16
+   ],
+   "focal_point": [
+    0.73,
+    0.46
+   ],
+   "negative_space_roi": [
+    0.06,
+    0.02,
+    0.8,
+    0.33
+   ],
+   "persona_id": "man_48",
+   "casting_label": "P3 · man 50-62 (casting metadata, not drawn)",
+   "roi_history": [
+    {
+     "face_roi": [
+      0.66,
+      0.39,
+      0.14,
+      0.13
+     ],
+     "replaced": "2026-10-04",
+     "reason": "REVIEW-28 P0.1: previous face ROI excluded mouth/chin; re-measured forehead→chin on native art by Claude"
+    }
+   ]
+  },
+  {
+   "art_id": "art_17_hero_P3_man_48_desk_4x5",
+   "file": "assets/anim_art/art_17_hero_P3_man_48_desk_4x5.png",
+   "sha256": "963bb08cb4fd9c5854350d78bdc6f286e586ca64cf824a521aabc17e3d41a776",
+   "size": [
+    1792,
+    2240
+   ],
+   "ratio": "4:5",
+   "kind": "hero",
+   "scene": "S04",
+   "allowed_families": [
+    "A01",
+    "A14"
+   ],
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "073d8eb3-e7fe-470f-a591-7867f65e2e2c",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art for new templates, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr_lines": [],
+    "engine": "windows.media.ocr en-US",
+    "checked_at": "2026-10-03T22:19:55+03:00",
+    "visual_checked": true,
+    "visual_by": "Claude",
+    "visual_note": "Claude 03.10: no text, letters, logos or UI; screens/paper blank"
+   },
+   "hero_bbox": [
+    0.53,
+    0.32,
+    0.47,
+    0.68
+   ],
+   "face_roi": [
+    0.63,
+    0.37,
+    0.2,
+    0.17
+   ],
+   "focal_point": [
+    0.71,
+    0.44
+   ],
+   "negative_space_roi": [
+    0.05,
+    0.02,
+    0.75,
+    0.3
+   ],
+   "persona_id": "man_48",
+   "casting_label": "P3 · man 50-62 (casting metadata, not drawn)",
+   "roi_history": [
+    {
+     "face_roi": [
+      0.63,
+      0.36,
+      0.16,
+      0.15
+     ],
+     "replaced": "2026-10-04",
+     "reason": "REVIEW-28 P0.1: previous face ROI excluded mouth/chin; re-measured forehead→chin on native art by Claude"
+    }
+   ]
+  },
+  {
+   "art_id": "art_18_hero_P3_man_48_over_shoulder_9x16",
+   "file": "assets/anim_art/art_18_hero_P3_man_48_over_shoulder_9x16.png",
+   "sha256": "1f784739a4af5fb2cbe0a8096b632d88beb9a50a47e0dd6dceb1842bcbfdfeea",
+   "size": [
+    1520,
+    2688
+   ],
+   "ratio": "9:16",
+   "kind": "hero",
+   "scene": "S04",
+   "allowed_families": [
+    "A01",
+    "A14"
+   ],
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "2c5a8bc6-5c64-4b56-b770-ccda948b18bb",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art for new templates, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr_lines": [],
+    "engine": "windows.media.ocr en-US",
+    "checked_at": "2026-10-03T22:19:56+03:00",
+    "visual_checked": true,
+    "visual_by": "Claude",
+    "visual_note": "Claude 03.10: no text, letters, logos or UI; screens/paper blank"
+   },
+   "hero_bbox": [
+    0.22,
+    0.18,
+    0.78,
+    0.82
+   ],
+   "face_roi": [
+    0.78,
+    0.18,
+    0.22,
+    0.36
+   ],
+   "focal_point": [
+    0.89,
+    0.33
+   ],
+   "negative_space_roi": [
+    0.05,
+    0.02,
+    0.7,
+    0.17
+   ],
+   "persona_id": "man_48",
+   "casting_label": "P3 · man 50-62 (casting metadata, not drawn)"
+  },
+  {
+   "art_id": "art_19_hero_P3_man_48_over_shoulder_4x5",
+   "file": "assets/anim_art/art_19_hero_P3_man_48_over_shoulder_4x5.png",
+   "sha256": "82ec36063d4b90b48d716a6c00eecfbb8fe2e98f1db9cfc702bac86508e608d9",
+   "size": [
+    1792,
+    2240
+   ],
+   "ratio": "4:5",
+   "kind": "hero",
+   "scene": "S04",
+   "allowed_families": [
+    "A01",
+    "A14"
+   ],
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "46eb700d-eba0-42db-83e9-05a26c8c203d",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art for new templates, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr_lines": [],
+    "engine": "windows.media.ocr en-US",
+    "checked_at": "2026-10-03T22:19:56+03:00",
+    "visual_checked": true,
+    "visual_by": "Claude",
+    "visual_note": "Claude 03.10: no text, letters, logos or UI; screens/paper blank"
+   },
+   "hero_bbox": [
+    0.32,
+    0.0,
+    0.68,
+    1.0
+   ],
+   "face_roi": [
+    0.77,
+    0.0,
+    0.23,
+    0.51
+   ],
+   "focal_point": [
+    0.88,
+    0.3
+   ],
+   "negative_space_roi": [
+    0.2,
+    0.02,
+    0.45,
+    0.35
+   ],
+   "persona_id": "man_48",
+   "casting_label": "P3 · man 50-62 (casting metadata, not drawn)"
+  },
+  {
+   "art_id": "art_20_surface_phone_screen_9x16",
+   "file": "assets/anim_art/art_20_surface_phone_screen_9x16.png",
+   "sha256": "d6e04d5c663a9530d33a2a62c4afa7681ddea96fa1bcb4ed48bee13891ab9c19",
+   "size": [
+    1520,
+    2688
+   ],
+   "ratio": "9:16",
+   "kind": "surface",
+   "scene": "surface_phone_screen",
+   "allowed_families": [
+    "A04"
+   ],
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "c330ae97-1ab4-4456-b230-18eb1e58c794",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art for new templates, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr_lines": [],
+    "engine": "windows.media.ocr en-US",
+    "checked_at": "2026-10-03T22:19:57+03:00",
+    "visual_checked": true,
+    "visual_by": "Claude",
+    "visual_note": "Claude 03.10: no text, letters, logos or UI; screens/paper blank"
+   },
+   "surface_norm": [
+    0.2868,
+    0.2679,
+    0.4211,
+    0.4702
+   ],
+   "corners": [
+    [
+     0.2868,
+     0.2679
+    ],
+    [
+     0.7079,
+     0.2679
+    ],
+    [
+     0.7079,
+     0.7381
+    ],
+    [
+     0.2868,
+     0.7381
+    ]
+   ],
+   "transform": "affine"
+  },
+  {
+   "art_id": "art_21_surface_phone_screen_4x5",
+   "file": "assets/anim_art/art_21_surface_phone_screen_4x5.png",
+   "sha256": "2d663ce1862b7bd7045de62a9e4f9e85e53a764435694174b60c27f075d3f41c",
+   "size": [
+    1792,
+    2240
+   ],
+   "ratio": "4:5",
+   "kind": "surface",
+   "scene": "surface_phone_screen",
+   "allowed_families": [
+    "A04"
+   ],
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "991de717-cebc-4a82-97de-f7489c7189a4",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art for new templates, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr_lines": [],
+    "engine": "windows.media.ocr en-US",
+    "checked_at": "2026-10-03T22:19:58+03:00",
+    "visual_checked": true,
+    "visual_by": "Claude",
+    "visual_note": "Claude 03.10: no text, letters, logos or UI; screens/paper blank"
+   },
+   "surface_norm": [
+    0.3326,
+    0.1911,
+    0.3371,
+    0.6036
+   ],
+   "corners": [
+    [
+     0.3326,
+     0.1911
+    ],
+    [
+     0.6697,
+     0.1911
+    ],
+    [
+     0.6697,
+     0.7947
+    ],
+    [
+     0.3326,
+     0.7947
+    ]
+   ],
+   "transform": "affine"
+  },
+  {
+   "art_id": "art_22_surface_notebook_9x16",
+   "file": "assets/anim_art/art_22_surface_notebook_9x16.png",
+   "sha256": "94b738760552fe5907123a4a05afa39b0ba17e05b77d59691d23afe74ac644f3",
+   "size": [
+    1520,
+    2688
+   ],
+   "ratio": "9:16",
+   "kind": "surface",
+   "scene": "surface_notebook",
+   "allowed_families": [
+    "A04"
+   ],
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "bb9ae3d2-6355-4a5b-a8b2-52359b97b975",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art for new templates, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr_lines": [],
+    "engine": "windows.media.ocr en-US",
+    "checked_at": "2026-10-03T22:19:58+03:00",
+    "visual_checked": true,
+    "visual_by": "Claude",
+    "visual_note": "Claude 03.10: no text, letters, logos or UI; screens/paper blank"
+   },
+   "surface_norm": [
+    0.15,
+    0.256,
+    0.6816,
+    0.4851
+   ],
+   "corners": [
+    [
+     0.15,
+     0.256
+    ],
+    [
+     0.8316,
+     0.256
+    ],
+    [
+     0.8316,
+     0.7411
+    ],
+    [
+     0.15,
+     0.7411
+    ]
+   ],
+   "transform": "affine"
+  },
+  {
+   "art_id": "art_23_surface_notebook_4x5",
+   "file": "assets/anim_art/art_23_surface_notebook_4x5.png",
+   "sha256": "f042b4797bc45a6661b6d018f0ffbc95aca0608362f71385a819d3c22f4e8c49",
+   "size": [
+    1792,
+    2240
+   ],
+   "ratio": "4:5",
+   "kind": "surface",
+   "scene": "surface_notebook",
+   "allowed_families": [
+    "A04"
+   ],
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "f5f85ea1-1f7d-460e-a653-0fe2d2bce826",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art for new templates, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr_lines": [],
+    "engine": "windows.media.ocr en-US",
+    "checked_at": "2026-10-03T22:19:59+03:00",
+    "visual_checked": true,
+    "visual_by": "Claude",
+    "visual_note": "Claude 03.10: no text, letters, logos or UI; screens/paper blank"
+   },
+   "surface_norm": [
+    0.1942,
+    0.2214,
+    0.6183,
+    0.5679
+   ],
+   "corners": [
+    [
+     0.1942,
+     0.2214
+    ],
+    [
+     0.8125,
+     0.2214
+    ],
+    [
+     0.8125,
+     0.7893
+    ],
+    [
+     0.1942,
+     0.7893
+    ]
+   ],
+   "transform": "affine"
+  },
+  {
+   "art_id": "art_24_surface_sticky_note_9x16",
+   "file": "assets/anim_art/art_24_surface_sticky_note_9x16.png",
+   "sha256": "11e16564443234f5c825e31a6efc4ae71ff2d161e99378754afb4ebf9096ec7a",
+   "size": [
+    1520,
+    2688
+   ],
+   "ratio": "9:16",
+   "kind": "surface",
+   "scene": "surface_sticky_note",
+   "allowed_families": [
+    "A04"
+   ],
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "496a43c8-d1f1-4992-a1de-d6148eeb7d48",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art for new templates, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr_lines": [],
+    "engine": "windows.media.ocr en-US",
+    "checked_at": "2026-10-03T22:19:59+03:00",
+    "visual_checked": true,
+    "visual_by": "Claude",
+    "visual_note": "Claude 03.10: no text, letters, logos or UI; screens/paper blank"
+   },
+   "surface_norm": [
+    0.2211,
+    0.3229,
+    0.5605,
+    0.3155
+   ],
+   "corners": [
+    [
+     0.2211,
+     0.3229
+    ],
+    [
+     0.7816,
+     0.3229
+    ],
+    [
+     0.7816,
+     0.6384
+    ],
+    [
+     0.2211,
+     0.6384
+    ]
+   ],
+   "transform": "affine"
+  },
+  {
+   "art_id": "art_25_surface_sticky_note_4x5",
+   "file": "assets/anim_art/art_25_surface_sticky_note_4x5.png",
+   "sha256": "516fc0d6f322034d4f906d602f61cade957b8b327cf51e635d89276d081e82cb",
+   "size": [
+    1792,
+    2240
+   ],
+   "ratio": "4:5",
+   "kind": "surface",
+   "scene": "surface_sticky_note",
+   "allowed_families": [
+    "A04"
+   ],
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "7291eb75-fdee-4c23-b294-47df30d0d5a8",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art for new templates, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr_lines": [],
+    "engine": "windows.media.ocr en-US",
+    "checked_at": "2026-10-03T22:20:00+03:00",
+    "visual_checked": true,
+    "visual_by": "Claude",
+    "visual_note": "Claude 03.10: no text, letters, logos or UI; screens/paper blank"
+   },
+   "surface_norm": [
+    0.2545,
+    0.2607,
+    0.4911,
+    0.3964
+   ],
+   "corners": [
+    [
+     0.2545,
+     0.2607
+    ],
+    [
+     0.7456,
+     0.2607
+    ],
+    [
+     0.7456,
+     0.6571
+    ],
+    [
+     0.2545,
+     0.6571
+    ]
+   ],
+   "transform": "affine"
+  },
+  {
+   "art_id": "art_26_surface_letter_9x16",
+   "file": "assets/anim_art/art_26_surface_letter_9x16.png",
+   "sha256": "5c2dc2bbc05291d8e26e60e9609326da9ae59da36c886a5b9e842cee3b97d18d",
+   "size": [
+    1520,
+    2688
+   ],
+   "ratio": "9:16",
+   "kind": "surface",
+   "scene": "surface_letter",
+   "allowed_families": [
+    "A04"
+   ],
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "137acbcb-4c82-4ae2-a019-eed32e2a8644",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art for new templates, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr_lines": [],
+    "engine": "windows.media.ocr en-US",
+    "checked_at": "2026-10-03T22:20:01+03:00",
+    "visual_checked": true,
+    "visual_by": "Claude",
+    "visual_note": "Claude 03.10: no text, letters, logos or UI; screens/paper blank"
+   },
+   "surface_norm": [
+    0.21,
+    0.33,
+    0.58,
+    0.39
+   ],
+   "corners": [
+    [
+     0.21,
+     0.33
+    ],
+    [
+     0.79,
+     0.33
+    ],
+    [
+     0.79,
+     0.72
+    ],
+    [
+     0.21,
+     0.72
+    ]
+   ],
+   "transform": "affine"
+  },
+  {
+   "art_id": "art_27_surface_letter_4x5",
+   "file": "assets/anim_art/art_27_surface_letter_4x5.png",
+   "sha256": "ed6c2aea03a812dbd786fb298787f21eac2d28b08c7ff79b3a91b9efef948b8b",
+   "size": [
+    1792,
+    2240
+   ],
+   "ratio": "4:5",
+   "kind": "surface",
+   "scene": "surface_letter",
+   "allowed_families": [
+    "A04"
+   ],
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "e1faa8e0-3a5a-42a5-bd56-70bd0f9ee496",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art for new templates, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr_lines": [],
+    "engine": "windows.media.ocr en-US",
+    "checked_at": "2026-10-03T22:20:01+03:00",
+    "visual_checked": true,
+    "visual_by": "Claude",
+    "visual_note": "Claude 03.10: no text, letters, logos or UI; screens/paper blank"
+   },
+   "surface_norm": [
+    0.2098,
+    0.3143,
+    0.5714,
+    0.4232
+   ],
+   "corners": [
+    [
+     0.2098,
+     0.3143
+    ],
+    [
+     0.7812,
+     0.3143
+    ],
+    [
+     0.7812,
+     0.7375
+    ],
+    [
+     0.2098,
+     0.7375
+    ]
+   ],
+   "transform": "affine"
+  },
+  {
+   "art_id": "art_28_surface_laptop_9x16",
+   "file": "assets/anim_art/art_28_surface_laptop_9x16.png",
+   "sha256": "0a20e87807d502ebe7403498c188075e50b9bdc9830c86c2ccdf00bc0d7d41a2",
+   "size": [
+    1520,
+    2688
+   ],
+   "ratio": "9:16",
+   "kind": "surface",
+   "scene": "surface_laptop",
+   "allowed_families": [
+    "A04"
+   ],
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "53633bcc-d2a3-459d-b8f2-1037b708508a",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art for new templates, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr_lines": [],
+    "engine": "windows.media.ocr en-US",
+    "checked_at": "2026-10-03T22:20:02+03:00",
+    "visual_checked": true,
+    "visual_by": "Claude",
+    "visual_note": "Claude 03.10: no text, letters, logos or UI; screens/paper blank"
+   },
+   "surface_norm": [
+    0.16,
+    0.33,
+    0.69,
+    0.24
+   ],
+   "corners": [
+    [
+     0.16,
+     0.33
+    ],
+    [
+     0.85,
+     0.33
+    ],
+    [
+     0.85,
+     0.57
+    ],
+    [
+     0.16,
+     0.57
+    ]
+   ],
+   "transform": "affine"
+  },
+  {
+   "art_id": "art_29_surface_laptop_4x5",
+   "file": "assets/anim_art/art_29_surface_laptop_4x5.png",
+   "sha256": "726682cd3b875f12c961f1dbbb0ed0bbbe48fb15e8ce5d3550f3d831b691140a",
+   "size": [
+    1792,
+    2240
+   ],
+   "ratio": "4:5",
+   "kind": "surface",
+   "scene": "surface_laptop",
+   "allowed_families": [
+    "A04"
+   ],
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "6854a2fd-8c67-46d1-81f6-4de2ecd74038",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art for new templates, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr_lines": [],
+    "engine": "windows.media.ocr en-US",
+    "checked_at": "2026-10-03T22:20:02+03:00",
+    "visual_checked": true,
+    "visual_by": "Claude",
+    "visual_note": "Claude 03.10: no text, letters, logos or UI; screens/paper blank"
+   },
+   "surface_norm": [
+    0.17,
+    0.29,
+    0.64,
+    0.34
+   ],
+   "corners": [
+    [
+     0.17,
+     0.29
+    ],
+    [
+     0.81,
+     0.29
+    ],
+    [
+     0.81,
+     0.63
+    ],
+    [
+     0.17,
+     0.63
+    ]
+   ],
+   "transform": "affine"
+  },
+  {
+   "art_id": "art_30_surface_booklet_hands_4x5",
+   "file": "assets/anim_art/art_30_surface_booklet_hands_4x5.png",
+   "sha256": "4df1bf0383761949c8ef549243a57f7618bf6616ce7041ddd760446c558f5300",
+   "size": [
+    1792,
+    2240
+   ],
+   "ratio": "4:5",
+   "kind": "surface",
+   "scene": "surface_booklet_hands",
+   "allowed_families": [
+    "A06"
+   ],
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "9de764cd-9d17-420c-abd6-e4511b5a0b55",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art for new templates, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr_lines": [],
+    "engine": "windows.media.ocr en-US",
+    "checked_at": "2026-10-04T00:15:49+03:00",
+    "visual_checked": true,
+    "visual_by": "Claude",
+    "visual_note": "Claude 03.10: blank cover/sheet, no text/logos"
+   },
+   "surface_norm": [
+    0.2455,
+    0.1942,
+    0.5123,
+    0.5446
+   ],
+   "corners": [
+    [
+     0.2455,
+     0.1942
+    ],
+    [
+     0.7578,
+     0.1942
+    ],
+    [
+     0.7578,
+     0.7388
+    ],
+    [
+     0.2455,
+     0.7388
+    ]
+   ],
+   "transform": "affine"
+  },
+  {
+   "art_id": "art_31_surface_booklet_table_4x5",
+   "file": "assets/anim_art/art_31_surface_booklet_table_4x5.png",
+   "sha256": "640f2e4d97209c8d90444f25fdb82d750a058d116c6dfb10329e95533c827454",
+   "size": [
+    1792,
+    2240
+   ],
+   "ratio": "4:5",
+   "kind": "surface",
+   "scene": "surface_booklet_table",
+   "allowed_families": [
+    "A06"
+   ],
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "e199d800-ca88-44bf-b4ca-ba063eb2be68",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art for new templates, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr_lines": [],
+    "engine": "windows.media.ocr en-US",
+    "checked_at": "2026-10-04T00:15:49+03:00",
+    "visual_checked": true,
+    "visual_by": "Claude",
+    "visual_note": "Claude 03.10: blank cover/sheet, no text/logos"
+   },
+   "surface_norm": [
+    0.2606,
+    0.2357,
+    0.4833,
+    0.5263
+   ],
+   "corners": [
+    [
+     0.2606,
+     0.2357
+    ],
+    [
+     0.7439,
+     0.2357
+    ],
+    [
+     0.7439,
+     0.762
+    ],
+    [
+     0.2606,
+     0.762
+    ]
+   ],
+   "transform": "affine"
+  },
+  {
+   "art_id": "art_32_surface_clipboard_9x16",
+   "file": "assets/anim_art/art_32_surface_clipboard_9x16.png",
+   "sha256": "78028bbe976421ef5bf7e527a8cf7536c255fec00046b8a6a620fc9fff361f04",
+   "size": [
+    1520,
+    2688
+   ],
+   "ratio": "9:16",
+   "kind": "surface",
+   "scene": "surface_clipboard",
+   "allowed_families": [
+    "A04"
+   ],
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "8a3f796d-d396-4e75-8e53-d5506d7280ef",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art for new templates, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr_lines": [],
+    "engine": "windows.media.ocr en-US",
+    "checked_at": "2026-10-04T00:15:50+03:00",
+    "visual_checked": true,
+    "visual_by": "Claude",
+    "visual_note": "Claude 03.10: blank cover/sheet, no text/logos"
+   },
+   "surface_norm": [
+    0.1164,
+    0.2958,
+    0.7618,
+    0.3869
+   ],
+   "corners": [
+    [
+     0.1164,
+     0.2958
+    ],
+    [
+     0.8782,
+     0.2958
+    ],
+    [
+     0.8782,
+     0.6827
+    ],
+    [
+     0.1164,
+     0.6827
+    ]
+   ],
+   "transform": "affine"
+  },
+  {
+   "art_id": "art_33_surface_clipboard_4x5",
+   "file": "assets/anim_art/art_33_surface_clipboard_4x5.png",
+   "sha256": "e011adbeb715b57304d6f515b502f58383f41e04db601ece21f7d724a81ba6a9",
+   "size": [
+    1792,
+    2240
+   ],
+   "ratio": "4:5",
+   "kind": "surface",
+   "scene": "surface_clipboard",
+   "allowed_families": [
+    "A04"
+   ],
+   "provenance": {
+    "provider": "higgsfield",
+    "model": "gpt_image_2_5",
+    "params": {
+     "quality": "high",
+     "resolution": "2k"
+    },
+    "job_id": "d4feb204-35fc-435d-b798-fed8640cf305",
+    "credits": 2.75,
+    "created": "2026-10-03",
+    "approved_by": "Max (go for paid art for new templates, 03.10.2026)"
+   },
+   "text_free": {
+    "ocr_lines": [],
+    "engine": "windows.media.ocr en-US",
+    "checked_at": "2026-10-04T00:15:50+03:00",
+    "visual_checked": true,
+    "visual_by": "Claude",
+    "visual_note": "Claude 03.10: blank cover/sheet, no text/logos"
+   },
+   "surface_norm": [
+    0.2143,
+    0.2366,
+    0.5658,
+    0.5621
+   ],
+   "corners": [
+    [
+     0.2143,
+     0.2366
+    ],
+    [
+     0.7801,
+     0.2366
+    ],
+    [
+     0.7801,
+     0.7987
+    ],
+    [
+     0.2143,
+     0.7987
+    ]
+   ],
+   "transform": "affine"
+  }
+ ]
+}

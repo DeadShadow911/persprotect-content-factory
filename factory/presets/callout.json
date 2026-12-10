@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "lesson": "../AI generation/ai-kreativ-challenge/urok-15/lesson.md",
+  "note_ru": "Урок 15: обращение к сегменту прямо на картинке. Обращение по ситуации, не по возрасту и не по личным признакам (линтер досье). Обращение, мысль и кнопка — только одобренные строки банка; новые обращения вида A и D — черновики на одобрение Max.",
+  "structures": {
+    "A": {"title": "WE'RE LOOKING FOR…", "starts": ["we're looking for", "we are looking for"], "usable": true},
+    "B": {"title": "CALLING ALL… / OK, …", "starts": ["calling all", "ok,"], "usable": false,
+          "why_ru": "«CALLING ALL» — обращение, которое линтер блокирует по решению Max 02.10.2026 (guardrails, третий проход)"},
+    "C": {"title": "TO THE… / FOR…", "starts": ["to the", "for "], "usable": true},
+    "D": {"title": "WANTED… / RECRUITING…", "starts": ["wanted", "recruiting"], "usable": true}
+  },
+  "roles": {
+    "A": {"name": "safe", "title_ru": "спокойный, классический"},
+    "B": {"name": "direct", "title_ru": "прямой, по узнаваемой ситуации"},
+    "C": {"name": "empowerment", "title_ru": "статус и достоинство"},
+    "D": {"name": "bold", "title_ru": "смелый, но уважительный"}
+  },
+  "limits": {"callout": 8, "core": 10, "details": 12, "cta": 4, "total": 30, "blocks": 4},
+  "safe_zone": {"side": 0.08, "top": 0.10, "bottom": 0.15},
+  "ratio": "9:16",
+  "callout_hook_types": ["identity"],
+  "excluded_hooks": {"H031": "WE'RE LOOKING FOR PEOPLE… — PP_2, $167, 0 покупок (21.09.2026)", "H008": "обращение по возрасту, Meta personal attributes"},
+  "layouts": {
+    "poster": {"needs": "surface_norm", "title_ru": "текст напечатан на плакате"},
+    "paper": {"needs": "surface_norm", "title_ru": "текст на листе"},
+    "top_band": {"needs": null, "title_ru": "текст на свободной стене сверху"},
+    "side_column": {"needs": "face_roi", "title_ru": "колонка текста рядом с героем, не на лице"}
+  },
+  "looks": {
+    "poster": {"ink": "#1b2430", "accent": "#1b2430", "accent_ink": "#ffffff", "callout_font": "Cond", "core_font": "SansB", "upper": true},
+    "paper": {"ink": "#1c1c1a", "accent": "#b3261e", "accent_ink": "#ffffff", "callout_font": "Slab", "core_font": "Sans", "upper": false},
+    "top_band": {"ink": "#1f2a33", "accent": "#1f2a33", "accent_ink": "#ffffff", "callout_font": "SansB", "core_font": "Sans", "upper": false},
+    "side_column": {"ink": "#1f2a33", "panel": "#f7f3ec", "accent": "#2f5d62", "accent_ink": "#ffffff", "callout_font": "Slab", "core_font": "Sans", "upper": false}
+  },
+  "candidates": [
+    {"id": "CO1", "role": "A", "tone_ru": "спокойно", "callout": "H118", "core": "H130", "plate": "art_06_A04_poster_9x16", "layout": "poster",
+     "visual_en": "a blank paper poster taped to a sunlit pale exterior wall", "light_en": "soft daylight, gentle diagonal shadows"},
+    {"id": "CO2", "role": "B", "tone_ru": "прямо, узнаваемо", "callout": "H120", "core": "H166", "plate": "art_01_S02_9x16", "layout": "top_band",
+     "visual_en": "a smartphone lying face down on a worn wooden kitchen table beside a mug", "light_en": "morning window light, warm wood"},
+    {"id": "CO3", "role": "C", "tone_ru": "достоинство", "callout": "H121", "core": "H167", "plate": "art_12_hero_P1_woman_55_kitchen_9x16", "layout": "side_column",
+     "visual_en": "a woman in her fifties reading at a kitchen table, her phone beside her", "light_en": "calm soft window light, muted blue"},
+    {"id": "CO4", "role": "D", "tone_ru": "смело, коротко", "callout": "H118", "core": "H149", "plate": "art_32_surface_clipboard_9x16", "layout": "paper",
+     "visual_en": "a blank sheet on a clipboard on a wooden desk, a pen beside it", "light_en": "top-down even light, high-contrast ink"},
+    {"id": "CO5", "role": "C", "tone_ru": "достоинство", "callout": "H121", "core": "H133", "plate": "art_16_hero_P3_man_48_desk_9x16", "layout": "side_column",
+     "visual_en": "a man in his late forties at a desk, thinking, a monitor beside him", "light_en": "cool daylight office"},
+    {"id": "CO6", "role": "B", "tone_ru": "прямо", "callout": "H120", "core": "H132", "plate": "art_00_S01_9x16", "layout": "top_band",
+     "visual_en": "a phone on a rustic kitchen table next to a coffee mug, window behind", "light_en": "sunrise light from the window"}
+  ],
+  "diversity": {"weights": {"role": 4, "callout": 2, "core": 2, "plate": 2, "layout": 1}},
+  "prompt_format": ["Variant", "SIZE", "CREATIVE INTENT", "VISUAL", "COMPOSITION", "TEXT ON IMAGE — VERBATIM", "TYPOGRAPHY", "COLOR & FINISH", "CONSTRAINTS"]
+}

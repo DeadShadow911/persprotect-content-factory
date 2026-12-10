@@ -1,0 +1,20 @@
+PRODUCT: PersProtect.com
+CATEGORY: SaaS subscription (consumer privacy / data-broker removal), web funnel: Meta ad → quiz → free email breach check → paywall → Stripe
+VALUE PROP: We find the people-search sites that list your name, phone number and address, send removal requests for you as your authorized agent, and check again every 30 days. Start with a free check of your email against known data breaches (data removal available with a paid plan). The app adds call, text, email and link protection.
+TRANSFORMATION: "Hunted by my own phone, screening every ring" → "Harder to find, harder to fool, someone handles it"
+PRIMARY PAIN: Constant spam/scam calls (fake Medicare, car warranty, bank) that blocking and Do Not Call never stopped
+SECONDARY PAINS: fear of losing savings to one convincing call; shame after a near-miss; missing real calls (doctor, family); not knowing what's exposed; DIY opt-outs are endless
+KEY BENEFITS: "I'm not an easy target anymore" (safety/control); "someone finally has my back" (relief/dignity); "I can stop thinking about it" (peace of mind); "I'm being shown, not sold to" (trust)
+MECHANISM: As your authorized agent we send opt-out requests to people-search / data-broker sites that list you, re-check every 30 days and re-file when you reappear; free email check against known data breaches; app protection layers (calls named before you answer, scam texts / phishing / bad links flagged)
+PROOF: FTC "Do Not Call won't stop scammers"; FTC median phone-scam loss 60+ $2,210; FBI: 60+ reported losses $7.7B (2025); real HIBP-based result before paying; 30-day money-back; confirmed by Max 02.10: 4.8/5 from 2,140 reviews, 100,000+ people protected, member testimonials, "As seen in" Forbes Councils / Business Journals Leadership Trust / TechCrunch / Business Wire / GlobeNewswire / EIN Presswire / HackerNoon / Security Boulevard / Techopedia, "1,200+ people started protection this week"; INTERNAL: 65.7% of payers say "someone sold" their number, 60% want "do everything for me"
+PROOF GAPS: dashboard recording; app protection demo; proof of 30-day re-check; real removal coverage; ownership statement; sources for the confirmed rating/counts kept on file
+PRICE/MODEL: subscription per person (1/2/5): 4 weeks $24.99, 3 months $49.99, 6 months $83.32; 40% off first payment ($14.99 / $29.99 / $49.99); 30-day money-back; no trial; NO PRICE IN CREATIVES
+TARGET AUDIENCE: primary US 65+ (P1 Worn-Down Phone Owner, P2 Scam-Shaken); secondary 50–70 researchers (P3 Exposure Checker); test: adult children 40–60 (P4)
+TOP OBJECTIONS: "Will it actually stop the calls?"; "It just comes back"; "Is this a scam itself / you'll sell my data"; "Why pay for privacy / it's cheaper elsewhere"; "I'm not tech-savvy"
+AWARENESS LEVEL: mostly Problem Aware (~50%), then Solution Aware (~28%) — estimates
+TONE: calm, plain-spoken peer (65+ friendly), warm, indignant at scammers never at the reader; US English, 6th–8th grade; "scam" for the danger, "spam calls" for the symptom
+LANGUAGE: EN-US
+FORBIDDEN: insurance; "blocks every scam", "never get a scam call again"; "calls will stop", "forever", guarantees of outcome, removal timers, site counts (499/500+), "2 million"; "you've been hacked/scammed" as fact; age call-outs; other brands/logos (Amazon, USPS, banks, Facebook, Guardio); Medicare/CMS logos, Medicare cards or IDs, government look-alike visuals or anything implying affiliation with Medicare or any agency (the word "Medicare" only in quotes as the fake caller: "fake 'Medicare' calls"); AI-voice fear as a reason to buy; invented reviews, ratings or counts other than the confirmed ones; view counts; price in video; "free" removal or "free trial"; checking someone else's number; unlabeled stories (must say "Dramatization"); addressing "seniors"
+TOP 3 ANGLES: A1 Blocking alone is a losing game; A3 Fake "Medicare" season; A18 Spam is the symptom, scam is the danger, your listing is the cause
+TOP 3 TRIGGERS: Loss Aversion; Validation (not your fault); Authority (FTC/FBI)
+RECOMMENDED FORMULAS: PAS (problem aware), BAB (transformation), Hook-Story-Offer (UGC/video), FAB / 4Ps (solution aware, LP)

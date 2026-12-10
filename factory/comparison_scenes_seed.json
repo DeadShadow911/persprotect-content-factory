@@ -1,0 +1,326 @@
+{
+  "note": "Scene pairs for lesson 11, v2 (02.11.2026), written by Claude against the dossier rules: promise only what the product does (we file removal requests, re-check every 30 days, breach alerts); never 'calls will stop'; no fear, no shame. Every English string is literal and photographable, and nothing in the scene requires letters: paper faces away, screens are abstract blocks or angled away. status=needs_max_decision means the picture itself implies a result the dossier forbids unless Max accepts it.",
+  "pairs": [
+    {
+      "id": "diy_kitchen_table",
+      "angle": "data_brokers",
+      "logic": "method",
+      "group": "process",
+      "status": "active",
+      "idea": "The same woman sorts a pile of paperwork on the left and has put it all aside to read a book on the right.",
+      "framing": "Matched medium shots from the same spot at table height: the woman from the waist up with the whole table top in view.",
+      "placements": ["as_scene"],
+      "left": {
+        "subject": "a woman in her late 50s with short grey hair, grey cardigan, reading glasses",
+        "action": "sorting loose sheets of paper beside an open laptop, a pen in her hand",
+        "state": "focused and a little tired, not distressed",
+        "environment": "a home kitchen table in the evening, warm table lamp, dark window behind her",
+        "product_visibility": "no product visible",
+        "details": "six loose stacks of paper, a few plain yellow sticky notes and a half-empty mug on the table; the paper faces away from the camera and the laptop screen is angled away, so no writing is visible"
+      },
+      "right": {
+        "subject": "the same woman, same grey cardigan, same reading glasses",
+        "action": "reading a paperback held open with its pages facing her, her other hand around a mug",
+        "state": "relaxed, a small natural smile",
+        "environment": "the same kitchen table, same warm lamp, same dark window",
+        "product_visibility": "a closed laptop pushed to the far side of the table",
+        "details": "the table is clear of paper; the book cover is plain with no title; an unbranded phone lies face down beside the mug"
+      },
+      "same": ["woman", "outfit", "table", "lamp", "window", "camera angle", "time of day"],
+      "changed": ["paper stacks gone", "laptop closed", "posture and expression"],
+      "claim_ru": "Опора — «we file them for you»: заявки подаём мы. Не показывает, что данные исчезли.",
+      "blind_expected_ru": "Слева человек сам возится с кучей бумаг и ноутбуком, справа этим уже не занимается и отдыхает.",
+      "risk_ru": "Может читаться как реклама органайзера, если заголовок не про данные."
+    },
+    {
+      "id": "envelopes_by_hand",
+      "angle": "data_brokers",
+      "logic": "method",
+      "group": "process",
+      "status": "active",
+      "idea": "The same hands stamp a tall stack of envelopes on the left and simply hold a coffee on the right.",
+      "framing": "Matched close tabletop views of the hands and the table, seen from slightly above.",
+      "placements": ["as_scene"],
+      "left": {
+        "subject": "two adult hands, a wedding ring on the left hand",
+        "action": "pressing a stamp onto an envelope at the top of a tall stack",
+        "state": "busy, mid-task",
+        "environment": "a wooden dining table in soft daylight",
+        "product_visibility": "no product visible",
+        "details": "about thirty plain white envelopes in stacks, a roll of plain stamps and a pen; every envelope is completely blank"
+      },
+      "right": {
+        "subject": "the same two hands, same ring",
+        "action": "holding a mug of coffee with both hands",
+        "state": "unhurried",
+        "environment": "the same wooden dining table, same soft daylight",
+        "product_visibility": "a closed unbranded laptop on the table",
+        "details": "no envelopes and no stamps on the table"
+      },
+      "same": ["hands", "ring", "table", "daylight", "camera angle"],
+      "changed": ["envelopes and stamps gone", "laptop appears", "what the hands do"],
+      "claim_ru": "Сравнение способа: писать брокерам самому против «за вас». Без обещания результата.",
+      "blind_expected_ru": "Слева куча писем, которые человек рассылает вручную, справа этого больше делать не надо.",
+      "risk_ru": "Низкий."
+    },
+    {
+      "id": "two_ways_same_chore",
+      "angle": "data_brokers",
+      "logic": "method",
+      "group": "person",
+      "status": "active",
+      "idea": "The same man is buried in dozens of browser tabs and a paper list on the left and sits back from one calm window on the right.",
+      "framing": "Matched medium shots from a front-side angle: the man from the waist up and the open laptop.",
+      "placements": ["as_scene"],
+      "left": {
+        "subject": "a man in his 50s in a navy sweater",
+        "action": "rubbing his forehead while looking between an open laptop and a long paper list",
+        "state": "concentrating, mildly fed up, no distress",
+        "environment": "a home office desk, overcast daylight from the left",
+        "product_visibility": "the laptop screen shows a crowded row of many tiny tabs drawn as abstract colored blocks, nothing readable",
+        "details": "the paper list faces away from the camera"
+      },
+      "right": {
+        "subject": "the same man in the same navy sweater",
+        "action": "leaning back in the chair with a coffee, glancing at the open laptop",
+        "state": "at ease",
+        "environment": "the same home office desk, same overcast daylight",
+        "product_visibility": "the same unbranded laptop shows one simple window of abstract grey blocks with no readable text",
+        "details": "the paper list is gone"
+      },
+      "same": ["man", "outfit", "desk", "laptop", "light", "camera angle"],
+      "changed": ["many tabs become one window", "paper list gone", "posture"],
+      "claim_ru": "Сравнение способа. Экран — без бренда и без выдуманных функций, текст нечитаем.",
+      "blind_expected_ru": "Слева человек утонул во вкладках и списках, справа всё спокойно на одном экране.",
+      "risk_ru": "Выдуманный интерфейс: экран обязан оставаться нечитаемым."
+    },
+    {
+      "id": "directory_line",
+      "angle": "data_brokers",
+      "logic": "before_after",
+      "group": "environment",
+      "status": "active",
+      "idea": "One line in a thick printed directory is highlighted in yellow on the left and struck out with a black marker on the right.",
+      "framing": "Matched close tabletop views of the hands and the open page with very shallow depth of field.",
+      "placements": ["as_scene"],
+      "left": {
+        "subject": "two adult hands holding an open thick printed directory",
+        "action": "one finger resting on a line highlighted with a yellow marker",
+        "state": "still",
+        "environment": "a table in neutral daylight",
+        "product_visibility": "no product visible",
+        "details": "the printed columns dissolve into soft grey out-of-focus texture with no legible characters; one line is a bright yellow band"
+      },
+      "right": {
+        "subject": "the same hands and the same open directory page",
+        "action": "one hand holding a black marker that has just crossed out the same line",
+        "state": "still",
+        "environment": "the same table, same neutral daylight",
+        "product_visibility": "no product visible",
+        "details": "the same line is now a thick black stroke; the rest of the page stays the same soft grey out-of-focus texture"
+      },
+      "same": ["hands", "directory", "page", "framing", "light"],
+      "changed": ["yellow highlight becomes a black strike-through"],
+      "claim_ru": "Опора — запрос на удаление одной записи. Одна строка, а не «всё исчезло».",
+      "blind_expected_ru": "Моя строка в открытом справочнике — и её вычеркнули.",
+      "risk_ru": "Близко к метафоре: урок просит без символов, но это снимаемый предмет. На просмотр Max."
+    },
+    {
+      "id": "listing_row_requested",
+      "angle": "data_brokers",
+      "logic": "before_after",
+      "group": "screen",
+      "status": "active",
+      "idea": "A person points at one row of a search results page on the left; on the right the same row has faded and the person has sat back.",
+      "framing": "Matched over-the-shoulder views with the laptop screen filling the middle of each half.",
+      "placements": ["as_scene"],
+      "left": {
+        "subject": "an adult seen from behind one shoulder, at an unbranded laptop",
+        "action": "pointing a finger at one row on the screen",
+        "state": "attentive",
+        "environment": "a home desk in daylight",
+        "product_visibility": "a generic results page drawn as a small blurred portrait square and abstract grey bars, nothing readable",
+        "details": "no names, addresses or numbers exist on the screen, only abstract shapes"
+      },
+      "right": {
+        "subject": "the same adult from the same angle, at the same laptop",
+        "action": "hands resting in the lap, sitting back from the screen",
+        "state": "relieved but calm",
+        "environment": "the same home desk, same daylight",
+        "product_visibility": "the same page of abstract shapes; that one row has faded to very light grey, the other rows are unchanged",
+        "details": "nothing on the screen is readable"
+      },
+      "same": ["laptop", "desk", "person", "camera angle", "page layout"],
+      "changed": ["one row faded", "hand position"],
+      "claim_ru": "Запрос на удаление, а не гарантия; другие строки остаются, пустой страницы нет.",
+      "blind_expected_ru": "Моя запись на сайте — и она погашена.",
+      "risk_ru": "Выдуманный интерфейс: нечитаемый, без бренда; точный экран — только утверждённым снимком."
+    },
+    {
+      "id": "helping_parent",
+      "angle": "spam_calls",
+      "logic": "method",
+      "group": "person",
+      "status": "active",
+      "idea": "A daughter and her mother work through a pile of paper on the left and look at family photos together on the right.",
+      "framing": "Matched medium shots of both women across the kitchen table.",
+      "placements": ["as_scene"],
+      "left": {
+        "subject": "a woman in her 40s in a green shirt and her mother in her 70s in a blue blouse, at a kitchen table",
+        "action": "the daughter writes on a paper list with a pen while the mother reads from a phone",
+        "state": "patient, both a little worn out, no panic",
+        "environment": "a bright suburban kitchen, afternoon light",
+        "product_visibility": "no product visible",
+        "details": "several sheets of paper between them face away from the camera; a laptop is angled away"
+      },
+      "right": {
+        "subject": "the same two women in the same clothes",
+        "action": "looking at photos on a phone together and laughing",
+        "state": "warm and easy",
+        "environment": "the same kitchen, same afternoon light",
+        "product_visibility": "a closed laptop on the counter behind them",
+        "details": "the table holds only two mugs; the phone screen faces them, away from the camera"
+      },
+      "same": ["both women", "clothes", "kitchen", "light", "camera angle"],
+      "changed": ["paperwork gone", "what they do together"],
+      "claim_ru": "Помощь родителю: заявки подаём мы. Мать не беспомощна, это взрослый разговор на равных.",
+      "blind_expected_ru": "Дочь с мамой возились с бумагами, а теперь просто проводят время вместе.",
+      "risk_ru": "Не намекать на возраст в тексте."
+    },
+    {
+      "id": "card_on_the_call",
+      "angle": "scammers",
+      "logic": "process",
+      "group": "process",
+      "status": "active",
+      "idea": "The same man reads out a bank card over the phone on the left; on the right he has put the phone down and checks first.",
+      "framing": "Matched medium shots of the man at the kitchen counter from the waist up.",
+      "placements": ["as_scene"],
+      "left": {
+        "subject": "a man in his 60s in a checked shirt",
+        "action": "holding a phone to his ear with one hand and a plain bank card in the other, leaning over a kitchen counter",
+        "state": "hurried and absorbed in the call, not frightened",
+        "environment": "a home kitchen, morning light",
+        "product_visibility": "no product visible",
+        "details": "the card is a plain single color with no digits and no logo"
+      },
+      "right": {
+        "subject": "the same man in the same checked shirt",
+        "action": "arms folded, reading an open laptop on the counter",
+        "state": "calm, taking his time",
+        "environment": "the same kitchen, same morning light",
+        "product_visibility": "the laptop screen is angled away from the camera",
+        "details": "the phone lies on the counter, a closed wallet beside it; the card is not visible"
+      },
+      "same": ["man", "outfit", "kitchen", "light", "camera angle"],
+      "changed": ["phone put down", "card put away", "what he looks at"],
+      "claim_ru": "Сервис не ловит мошенников. Сцена про то, что звонившему меньше известно, — смысл несёт хук; без лица мошенника и без страха.",
+      "blind_expected_ru": "Слева человек вот-вот продиктует карту по телефону, справа отложил телефон и сначала проверяет.",
+      "risk_ru": "Без текста сцена рассказывает про поведение, а не про продукт. На просмотр Max."
+    },
+    {
+      "id": "link_and_parcel",
+      "angle": "fake_sites",
+      "logic": "process",
+      "group": "process",
+      "status": "active",
+      "idea": "A thumb hovers over a bright button on a phone next to a parcel on the left; on the right the phone is lowered and the person looks at the parcel first.",
+      "framing": "Matched close views of the hands, the phone and the parcel on an entry-hall table.",
+      "placements": ["as_scene"],
+      "left": {
+        "subject": "a woman's hands holding a phone above a cardboard parcel",
+        "action": "a thumb hovering over one bright rounded button on the phone screen",
+        "state": "in a hurry",
+        "environment": "an entry hall in daylight",
+        "product_visibility": "the phone screen shows abstract shapes and one bright button with no readable text",
+        "details": "the parcel has a blank white label and no logos"
+      },
+      "right": {
+        "subject": "the same hands and the same parcel",
+        "action": "the phone lowered with its screen dark, one hand turning the parcel to look at its blank label",
+        "state": "unhurried",
+        "environment": "the same entry hall, same daylight",
+        "product_visibility": "the phone screen is dark",
+        "details": "no logos anywhere"
+      },
+      "same": ["hands", "parcel", "phone", "hall", "camera angle"],
+      "changed": ["thumb off the button", "screen off"],
+      "claim_ru": "Не обещает проверку ссылок сервисом. Смысл «они знают ваш адрес» несёт хук.",
+      "blind_expected_ru": "Слева палец уже над ссылкой, справа человек не нажал и сверяет посылку.",
+      "risk_ru": "Без текста сцена про поведение, продукт виден только в хуке."
+    },
+    {
+      "id": "dinner_table_phone",
+      "angle": "spam_calls",
+      "logic": "before_after",
+      "group": "person",
+      "status": "needs_max_decision",
+      "decision_ru": "Картинка намекает, что звонков меньше; досье запрещает обещание «calls will stop». Самая понятная пара, но открывается только словом Max.",
+      "idea": "A buzzing phone interrupts a couple's dinner on the left; on the right the phone lies face down and they are talking.",
+      "framing": "Matched medium shots of the couple across the dinner table.",
+      "placements": ["as_scene"],
+      "left": {
+        "subject": "a couple in their 60s at a home dinner table",
+        "action": "the man picks up a phone buzzing on the table while the woman stops mid-sentence and looks at it",
+        "state": "mildly annoyed, ordinary evening",
+        "environment": "a warm dining room, evening lamp light",
+        "product_visibility": "no product visible",
+        "details": "the phone screen glows and faces away from the camera; dinner plates on the table"
+      },
+      "right": {
+        "subject": "the same couple in the same clothes",
+        "action": "talking and laughing over dinner; the phone lies face down at the edge of the table",
+        "state": "at ease",
+        "environment": "the same dining room, same lamp light",
+        "product_visibility": "no product visible",
+        "details": "the same plates and table setting"
+      },
+      "same": ["both people", "clothes", "table setting", "room", "light", "camera angle"],
+      "changed": ["phone state", "who looks where", "mood"],
+      "claim_ru": "Спорно: правая половина читается как «звонки прекратились».",
+      "blind_expected_ru": "Слева ужин прерывает звонок, справа телефон молчит и люди разговаривают.",
+      "risk_ru": "implied_calls_stop"
+    },
+    {
+      "id": "nightstand_phone",
+      "angle": "spam_calls",
+      "logic": "before_after",
+      "group": "environment",
+      "status": "needs_max_decision",
+      "decision_ru": "Та же граница: картинка намекает на тишину. Открывается только словом Max.",
+      "idea": "A lit phone on the nightstand wakes a person on the left; on the right the phone is dark and the person is asleep.",
+      "framing": "Matched medium-wide views of the bed and the nightstand.",
+      "placements": ["as_scene"],
+      "left": {
+        "subject": "an adult propped up on one elbow in bed",
+        "action": "squinting at a lit phone on the nightstand",
+        "state": "woken up, irritated, no distress",
+        "environment": "a bedroom at night, the phone is the only light",
+        "product_visibility": "no product visible",
+        "details": "the phone screen is a plain glow with nothing readable"
+      },
+      "right": {
+        "subject": "the same adult in the same bed",
+        "action": "asleep on one side",
+        "state": "peaceful",
+        "environment": "the same bedroom at night, soft moonlight from the window",
+        "product_visibility": "no product visible",
+        "details": "the phone lies dark on the nightstand"
+      },
+      "same": ["person", "bed linen", "nightstand", "room", "camera angle"],
+      "changed": ["phone lit or dark", "awake or asleep"],
+      "claim_ru": "Спорно: правая половина читается как «ночных звонков больше нет».",
+      "blind_expected_ru": "Слева телефон будит ночью, справа человек спит.",
+      "risk_ru": "implied_calls_stop"
+    }
+  ],
+  "label_pairs": [
+    {"id": "before_after", "left": "Before", "right": "After", "logics": ["before_after", "process"], "status": "needs_max_decision"},
+    {"id": "old_new_way", "left": "Old Way", "right": "New Way", "logics": ["method", "process"], "status": "needs_max_decision"},
+    {"id": "without_with", "left": "Without", "right": "With", "logics": ["method", "before_after"], "status": "needs_max_decision"},
+    {"id": "not_try", "left": "Not This", "right": "Try This", "logics": ["method", "process"], "status": "needs_max_decision"},
+    {"id": "manual_simplified", "left": "Manual", "right": "Simplified", "logics": ["method", "process"], "status": "needs_max_decision"},
+    {"id": "them_us", "left": "Them", "right": "Us", "logics": ["method"], "status": "needs_max_decision", "explicit_request_only": true},
+    {"id": "old_me_new_me", "left": "Old Me", "right": "New Me", "logics": ["before_after"], "status": "needs_max_decision", "first_person": true}
+  ]
+}

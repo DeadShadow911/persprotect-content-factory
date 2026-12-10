@@ -1,0 +1,60 @@
+{
+  "direction_to_angle": {
+    "Спам-звонки": [
+      "spam_calls"
+    ],
+    "Брокеры данных": [
+      "data_brokers"
+    ],
+    "Identity — кража личности": [
+      "identity_theft"
+    ],
+    "Мошенники: звонки и SMS": [
+      "scammers"
+    ],
+    "Утечки и пароли": [
+      "leaks"
+    ],
+    "Фейковые сайты и ссылки": [
+      "fake_sites"
+    ],
+    "Несколько тем": [
+      "spam_calls",
+      "data_brokers",
+      "identity_theft",
+      "scammers",
+      "fake_sites",
+      "leaks"
+    ],
+    "Общее / бренд": [
+      "spam_calls",
+      "data_brokers",
+      "identity_theft",
+      "scammers",
+      "fake_sites",
+      "leaks"
+    ],
+    "Урок 1": [
+      "spam_calls",
+      "data_brokers",
+      "identity_theft",
+      "scammers",
+      "fake_sites",
+      "leaks"
+    ],
+    "Урок 3": [
+      "spam_calls",
+      "data_brokers",
+      "identity_theft",
+      "scammers",
+      "fake_sites",
+      "leaks"
+    ]
+  },
+  "unknown_direction": "exclude",
+  "format_prefix": "Картинка",
+  "video_previews": "exclude",
+  "unknown_own_metadata": "exclude",
+  "lesson_max_share": 0.5,
+  "lesson_identity": "forbidden"
+}

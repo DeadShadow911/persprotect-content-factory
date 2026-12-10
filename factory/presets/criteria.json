@@ -1,0 +1,45 @@
+{
+ "version": "2026-10-06 (Max): one creative criterion for every test, CPA <= 80",
+ "target_cpa_usd": 80,
+ "winner": {
+  "min_purchases": 5,
+  "max_cpa": 80,
+  "note": "the project's winner criterion: 5+ purchases at CPA <= 80 (Max 06.10.2026; was 87 from 30.09)"
+ },
+ "proven": {
+  "min_purchases": 5,
+  "max_cpa": 130,
+  "note": "enough purchases to trust the mechanism, CPA above target: re-execute, do not scale as is"
+ },
+ "promising": {
+  "min_purchases": 2,
+  "max_cpa": 130,
+  "note": "UA-RULES: 2+ purchases at 1.2-1.5x target -> variations"
+ },
+ "loser": {
+  "min_spend_no_purchase": 150,
+  "max_cpa_with_purchases": 150,
+  "note": "UA-RULES stop rule: $150 without a purchase or CPA above $150"
+ },
+ "cp_result": {
+  "source": "sheets/concept_sync.gs CS.RULE (Max 21.09.2026): the CP book Result 1–5; tests/test_learn.py keeps the two in sync",
+  "min_spend_early": 50,
+  "max_cpc": 3,
+  "max_cpl": 15,
+  "max_cpa": 130,
+  "max_cpm": null,
+  "tiers": [[20000, 5], [5000, 4], [1000, 3], [0, 2]]
+ },
+ "explore_every": 3,
+ "explore_note": "in a spread every third slot of an angle x format goes to an untested hook (dossier / draft / test) so the bank keeps learning",
+ "tiers": [
+  "winner",
+  "proven",
+  "promising",
+  "season",
+  "test",
+  "dossier",
+  "low_data",
+  "loser"
+ ]
+}

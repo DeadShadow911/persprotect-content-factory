@@ -1,0 +1,78 @@
+{
+  "AIF_039_v1_1x1": {
+    "expected": [
+      "HOW TO GET RID OF SPAM CALLS",
+      "Blocking hides one caller. The lists they buy from still have the number. We ask those sites to take it down.",
+      "Take the free check"
+    ],
+    "ocr_lines": [
+      "HOW TO TO",
+      "CET RID OF",
+      "SPAM CALLS",
+      "Blocking hides one caller. The",
+      "lists they buy from still have",
+      "the number. We ask those",
+      "sites to take it down.",
+      "Take the free check"
+    ],
+    "seconds": 0.441
+  },
+  "AIF_039_v2_1x1": {
+    "expected": [
+      "HOW TO GET RID OF SPAM CALLS",
+      "Blocking hides one caller. The lists they buy from still have the number. We ask those sites to take it down.",
+      "Take the free check"
+    ],
+    "ocr_lines": [
+      "HOW TO GET RID",
+      "OF SPAM CALLS",
+      "Blocking hides one caller. The lists they",
+      "buy from still have the number. We ask",
+      "those sites to take it down.",
+      "Take the free check"
+    ],
+    "seconds": 0.433
+  },
+  "AIF_039_v7_1x1": {
+    "expected": [
+      "HOW TO GET RID OF SPAM CALLS",
+      "Blocking hides one caller. The lists they buy from still have the number. We ask those sites to take it down.",
+      "Take the free check"
+    ],
+    "ocr_lines": [
+      "HOW TO GET",
+      "RID OF SPAM",
+      "CALLS",
+      "Blocking hides one caller.",
+      "The lists they buy from",
+      "still have the number.",
+      "We ask those sites to",
+      "to take it down.",
+      "Take the free check"
+    ],
+    "seconds": 0.441
+  },
+  "AIF_040_v3_1x1": {
+    "expected": [
+      "F*CK SPAM CALLS",
+      "Go beyond blocking calls.",
+      "We send removal requests to sites that list you.",
+      "We re-check every 30 days.",
+      "Forms handled for you.",
+      "Alerts when listings return.",
+      "Check your email free",
+      "Illustrative example"
+    ],
+    "ocr_lines": [
+      "F*CK SPAM CALLS",
+      "Go beyond blocking calls.",
+      "We send removal requests to sites that list you.",
+      "We re-check every 30 days.",
+      "Forms handled for you.",
+      "Alerts when listings return.",
+      "Check your email free",
+      "Illustrative example"
+    ],
+    "seconds": 0.429
+  }
+}

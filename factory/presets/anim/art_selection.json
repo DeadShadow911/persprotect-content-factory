@@ -1,0 +1,51 @@
+{
+  "version": 2,
+  "scene_angles": {
+    "S01": [
+      "spam_calls"
+    ],
+    "S02": [
+      "spam_calls",
+      "scammers"
+    ],
+    "S04": [
+      "spam_calls",
+      "data_brokers",
+      "identity_theft",
+      "scammers"
+    ],
+    "S05": [
+      "spam_calls",
+      "data_brokers"
+    ],
+    "S08": [
+      "spam_calls"
+    ],
+    "S15": [
+      "spam_calls"
+    ]
+  },
+  "surfaces": {
+    "A04": [
+      "art_06_A04_poster_9x16",
+      "art_11_A04_poster_4x5"
+    ],
+    "A06": [
+      "art_07_A06_booklet_9x16"
+    ]
+  },
+  "photo_bands": {
+    "art_00_S01_9x16": [
+      0.07,
+      0.68,
+      0.55,
+      0.2
+    ],
+    "art_08_S01_4x5": [
+      0.2,
+      0.68,
+      0.45,
+      0.17
+    ]
+  }
+}

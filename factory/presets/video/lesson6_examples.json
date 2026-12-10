@@ -1,0 +1,309 @@
+{
+ "captured_at": "2026-10-19",
+ "note": "Кадры роликов (не целые ролики) и скрины страницы урока 6; целые ролики не скачивались.",
+ "items": [
+  {
+   "clip": "v01",
+   "block": "Примеры",
+   "duration": 9.2,
+   "frames": [
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v01-00.2s.png",
+     "second": 0.2,
+     "sha256": "c0b387d014f3836351b6b4b237fa5d8c5d8671efe7bb6230ed4868c195c4987e"
+    },
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v01-01.6s.png",
+     "second": 1.6,
+     "sha256": "26198fc641cf05ad86dc194008224595bb77d38c3bb3a4853405d540ae0d5e23"
+    },
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v01-04.6s.png",
+     "second": 4.6,
+     "sha256": "cf98750c42d478d274e83923ced543fa4bde3ba15b40ce40374e8ac0c08ba866"
+    },
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v01-08.9s.png",
+     "second": 8.9,
+     "sha256": "876de10b04fb97c769123efb8dec7b63dab498e29bfaca4f4ed1679ce6fc403a"
+    }
+   ],
+   "description_ru": "Радость, 3-е лицо, без речи: пара дома, девушка закрывает глаза руками, получает часы; плашка «The best valentine's pressie:» и «Save 25%»; финал — довольна на диване"
+  },
+  {
+   "clip": "v02",
+   "block": "Примеры",
+   "duration": 20.4,
+   "frames": [
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v02-00.4s.png",
+     "second": 0.4,
+     "sha256": "25bdd5a53a96aa2b7cfa38bfedfefdca32e361d584366bdf4f2bbaff9f156860"
+    },
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v02-03.5s.png",
+     "second": 3.5,
+     "sha256": "93fd1e84c98419e806c74b5337cd4fb5b58482d2003bd5d326aa75565ba692e7"
+    },
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v02-10.2s.png",
+     "second": 10.2,
+     "sha256": "078a0118e8b73983bd522c1d24b21b24b48c980915a1cd51773b7e5ea24cbc92"
+    },
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v02-20.1s.png",
+     "second": 20.1,
+     "sha256": "5efa24abe4754cfff939910477eb656d5e93ad8727ddcd41c4439a4975ddf0f9"
+    }
+   ],
+   "description_ru": "Слёзы, 1-е лицо телефона сына: мама плачет над кулоном «A Mi Mamá»; плашки по-испански («Si tu MADRE aún está viva…», «¡Ordénalo ahora!»); финал — объятие"
+  },
+  {
+   "clip": "v03",
+   "block": "Примеры",
+   "duration": 8.1,
+   "frames": [
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v03-00.2s.png",
+     "second": 0.2,
+     "sha256": "39fa0f29099d6ddf40764a181860d1b1455859d9cb39ab86470ed9e5bbd040bb"
+    },
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v03-01.4s.png",
+     "second": 1.4,
+     "sha256": "6205071993848c8e85b1465ea433f08cc7463600dcea838bbaf94d264650e461"
+    },
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v03-04.1s.png",
+     "second": 4.1,
+     "sha256": "a06e927247b5b483f1d51ee2f9d99d0e6fd740b6663319929c4f4c2d2cc37473"
+    },
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v03-07.8s.png",
+     "second": 7.8,
+     "sha256": "1c636f1c5ae6611fcd91e1e4b82327a70d84131699f425e9656907113bbf5346"
+    }
+   ],
+   "description_ru": "Слёзы, 3-е лицо: парень плачет на диване (итальянский текст про результаты теста о травмах) → экран результатов теста с барами → «Fai il test»"
+  },
+  {
+   "clip": "v04",
+   "block": "Примеры",
+   "duration": 7.6,
+   "frames": [
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v04-00.2s.png",
+     "second": 0.2,
+     "sha256": "aa4f1dd068b9358e69130b0868d78032906f19887f11978ee33058afac29f3dc"
+    },
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v04-01.5s.png",
+     "second": 1.5,
+     "sha256": "ac605ed0e56298d1c96904ef083d08f279aa72eb388e0bb9ec4bc1de3d43cf66"
+    },
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v04-03.8s.png",
+     "second": 3.8,
+     "sha256": "abf7c3e3fee2f9dbf3a31370d96cf99965d0d3b57efe18ba912f3878fe37f665"
+    },
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v04-07.3s.png",
+     "second": 7.3,
+     "sha256": "29f5ee5f41524fdd1ef0dda88948ba42fda41ce4440c5cfe5c2eb8f4e4b9ce95"
+    }
+   ],
+   "description_ru": "Тот же сценарий по-английски: девушка плачет с салфетками «My girlfriend's reaction when she saw my Trauma Test Results…» → экран TRAUMA TEST RESULTS → TAKE TEST"
+  },
+  {
+   "clip": "v05",
+   "block": "Примеры",
+   "duration": 34.4,
+   "frames": [
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v05-00.7s.png",
+     "second": 0.7,
+     "sha256": "3f24a1a8c1ef66a488fda48f63506eb6800d6f498cf3442e29dbd7391051be6d"
+    },
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v05-02.1s.png",
+     "second": 2.1,
+     "sha256": "ad5d0df033f4ab96c42b298624d43511a32a61156fee1b3439901a6390b6ef5d"
+    },
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v05-17.2s.png",
+     "second": 17.2,
+     "sha256": "af263a9ed8bb552b6d9b57977db0594a3ef58115c653caecbc84172b2b6f413d"
+    },
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v05-34.1s.png",
+     "second": 34.1,
+     "sha256": "7cc87fbc6ad124e17064deb45bc679ac87b7abe47cdd6ed85feee8f429a6b84d"
+    }
+   ],
+   "description_ru": "Эмоция-реакция говорящей головы поверх видео барбершопа («This barber gave… advice than any…») → анимация-человечек «for beginners over 30» → JOIN NOW"
+  },
+  {
+   "clip": "v06",
+   "block": "Примеры",
+   "duration": 18.5,
+   "frames": [
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v06-00.4s.png",
+     "second": 0.4,
+     "sha256": "19caeff043dd5b023fa88e4da11470cc089c38f1dff72a1c310861f9c1953128"
+    },
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v06-01.9s.png",
+     "second": 1.9,
+     "sha256": "f0285e175c92484f6f09b6b7a373490f77724fbf57de9409d7937e75505f17a9"
+    },
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v06-09.3s.png",
+     "second": 9.3,
+     "sha256": "110eabe3218a97e7bc73f31a7380d8f43fe9a436e83fb97d1d685ff5e2e33eb4"
+    },
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v06-18.2s.png",
+     "second": 18.2,
+     "sha256": "426f55d965bcd1f3d0e9a4611ed2989a8c05c3c33004d795a798d0c476bf86ad"
+    }
+   ],
+   "description_ru": "Срыв, 3-е лицо: профессор кричит на аудиторию («when your professor has a full on mental breakdown over the class using ai…») → ноутбук с квизом"
+  },
+  {
+   "clip": "v07",
+   "block": "Примеры",
+   "duration": 13.1,
+   "frames": [
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v07-00.3s.png",
+     "second": 0.3,
+     "sha256": "3039e52313b45d7e2e089cc32868e7eacf36660dcc9051738735c3bd2244e656"
+    },
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v07-01.6s.png",
+     "second": 1.6,
+     "sha256": "523c51267cfb2e93b1f19e318142ff94a4f2fd8d53068adb2f92cc347d21b9af"
+    },
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v07-06.5s.png",
+     "second": 6.5,
+     "sha256": "6ba6f16a834af32a7282d81ea747e6202b77391e79e261e8e6006525bcb1d1bd"
+    },
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v07-12.8s.png",
+     "second": 12.8,
+     "sha256": "740c849ce38755ad161ae89b44d1c8293c22fadda881a30faa55d6f75922d3cf"
+    }
+   ],
+   "description_ru": "Слёзы/срыв, 3-е лицо: студентка плачет перед аудиторией «it's literally 7AM…»"
+  },
+  {
+   "clip": "v08",
+   "block": "Мультисцены (Kling)",
+   "duration": 9.0,
+   "frames": [
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v08-00.2s.png",
+     "second": 0.2,
+     "sha256": "406b7b933451273f230ebcbf103935c4359426994c67932de7f146ae03eff2df"
+    },
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v08-02.7s.png",
+     "second": 2.7,
+     "sha256": "1755f91e4300847e794c9cde0baec1372fe9c08027540c9ff1abcd7b85829f81"
+    },
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v08-05.4s.png",
+     "second": 5.4,
+     "sha256": "2266895fccf9b3bb8eb0c4a013860e1b05674cfc652cf89e8dc9a48a0f0c4aae"
+    },
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v08-08.7s.png",
+     "second": 8.7,
+     "sha256": "4b1dfb3335a08502ce60258890b0a7a530f7e7f01dee6800f1d1dfa114834845"
+    }
+   ],
+   "description_ru": "Мультисцена Kling из одного изображения: спикер на сцене конференции → боковой крупный план → общий план с залом (промпт Scene 1–3 в lesson.md)"
+  },
+  {
+   "clip": "v09",
+   "block": "Что должно получиться",
+   "duration": 9.0,
+   "frames": [
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v09-00.2s.png",
+     "second": 0.2,
+     "sha256": "10b12134228d5813631f9832f1b50d6746391888e26c4de655bdf2918d310edd"
+    },
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v09-05.4s.png",
+     "second": 5.4,
+     "sha256": "69a19e930508b19e68ba2d19efad6c67715760c303b4a59db314263e1bb3b437"
+    }
+   ],
+   "description_ru": "Результат урока: женщина 50+ в синем худи плачет от радости → шкатулка с подсветкой «A Mi Mama» (промпт Shot 1–4 в lesson.md)"
+  },
+  {
+   "clip": "v10",
+   "block": "Что должно получиться",
+   "duration": 10.0,
+   "frames": [
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v10-00.2s.png",
+     "second": 0.2,
+     "sha256": "02a1ca4693bd2faa4604fa777f964a43b976ca8a3534613384754cfa7aaeb91d"
+    },
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v10-06.0s.png",
+     "second": 6.0,
+     "sha256": "5e8dc76aa3a1eb904f5c63ec100e60480d49654dd5bd4da89633728c3a6c8aaa"
+    }
+   ],
+   "description_ru": "Вариант того же результата: другая крупность, карточка «A Mi Mama» в венке"
+  },
+  {
+   "clip": "v11",
+   "block": "Что должно получиться",
+   "duration": 9.0,
+   "frames": [
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v11-00.2s.png",
+     "second": 0.2,
+     "sha256": "8d913024ac91025b99e49756e11624347dbdb09e9f167fcf767167cb2748e635"
+    },
+    {
+     "file": "../AI generation/ai-kreativ-challenge/urok-6/examples/v11-05.4s.png",
+     "second": 5.4,
+     "sha256": "b2b9c9cc9cb56213494ef3080eb2a9b2f76d14831917537d171c04b5de93276f"
+    }
+   ],
+   "description_ru": "Вариант того же результата: макро лица → кулон-сердце на карточке"
+  },
+  {
+   "screen": "../AI generation/ai-kreativ-challenge/urok-6/examples/ui-01.png",
+   "sha256": "5c9b75cd4ede015538465c47870f4a8e4881e439f7820828c463e9a4864a56b8",
+   "description_ru": "Скрин запроса к LLM: бабушка 70 лет, три сцены, первая — вытирает слёзы и говорит интригующее; ниже — текст гайда Kling"
+  },
+  {
+   "screen": "../AI generation/ai-kreativ-challenge/urok-6/examples/ui-02.png",
+   "sha256": "2581bc1eb87614e4e222c64bb015f3d5381c9629fae1bfb204507e1e9c1b305c",
+   "description_ru": "Скрин Kling: Multi-shot, Auto / Custom — «Create several shots and combine them into one video (max 15s total)»"
+  },
+  {
+   "screen": "../AI generation/ai-kreativ-challenge/urok-6/examples/ui-03.png",
+   "sha256": "4c2ff08cf074bf34152c34bb27aa3d1f4aa7a3ced96089c6c009a2b1b2fbc734",
+   "description_ru": "Скрин Kling: панель Multi-Shot / Custom Multi-Shot"
+  },
+  {
+   "screen": "../AI generation/ai-kreativ-challenge/urok-6/examples/ui-04.png",
+   "sha256": "b57e5a77c1f7970ce83d72da982a0146e3dfd51a30f22723659d1c7497404270",
+   "description_ru": "Скрин Kling: Custom Multi-Shot — Shot1 4s, Shot2 4s, + Shot, «Add start and end frames»"
+  },
+  {
+   "screen": "../AI generation/ai-kreativ-challenge/urok-6/examples/ui-05.png",
+   "sha256": "8a40e48ddd8cc8b12b84daac6462087b62b5e696089a413b74eb9ff1f97f6fb7",
+   "description_ru": "Скрин Kling: Auto Multi-Shot — «Use quotation marks for speaking/singing content…»"
+  }
+ ]
+}

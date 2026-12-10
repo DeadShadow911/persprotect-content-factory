@@ -1,0 +1,20 @@
+{
+ "model": "kling3_0",
+ "mode": "I2V",
+ "duration": 6,
+ "ratio": "9:16",
+ "native_audio": "OFF",
+ "references": [],
+ "prompt": "Use Start Frame as the first frame. Preserve the approved frame composition, object identity, materials, lighting and free zone; keep the unreadable screen unchanged. the phone makes one small vibration against the desk and settles in the same position. locked-off static camera. End with all motion settled; hold the result of the action. Start with 0.6s of stable material and end with 0.6s of stable material. Silent picture only. No generated audio, speech or music. Keep one continuous shot with no cuts. No lettering, logos, watermarks, extra people or extra objects. Keep the screen unreadable.",
+ "fields": {},
+ "params": {
+  "duration": 6,
+  "aspect_ratio": "9:16",
+  "mode": "std",
+  "sound": "off"
+ },
+ "media": {},
+ "preview_only": true,
+ "hard_constraints": "No lettering, logos, watermarks, extra people or extra objects. Keep the screen unreadable.",
+ "edit_note_ru": "Сохранить устойчивые границы; цикл требует отдельной проверки."
+}

@@ -1,0 +1,228 @@
+[
+  {
+    "concept": "C01",
+    "n": 1,
+    "vary": "ratio",
+    "ratios": [
+      "1:1"
+    ],
+    "change": {
+      "hook": "H002",
+      "style": "cinematic",
+      "brand": "on",
+      "text_density": "hook_sub_cta",
+      "text_side": "right",
+      "framing": "half_body",
+      "archetype": "peer",
+      "vibe": null
+    },
+    "label": "A0"
+  },
+  {
+    "concept": "C01",
+    "n": 1,
+    "vary": "ratio",
+    "ratios": [
+      "1:1"
+    ],
+    "change": {
+      "hook": "H002",
+      "style": "cinematic",
+      "brand": "on",
+      "text_density": "hook_sub_cta",
+      "text_side": "left",
+      "framing": "half_body",
+      "archetype": "peer",
+      "vibe": null
+    },
+    "label": "A_text_side",
+    "base": "A0"
+  },
+  {
+    "concept": "C01",
+    "n": 1,
+    "vary": "ratio",
+    "ratios": [
+      "1:1"
+    ],
+    "change": {
+      "hook": "H002",
+      "style": "cinematic",
+      "brand": "on",
+      "text_density": "hook_sub_cta",
+      "text_side": "right",
+      "framing": "half_body",
+      "archetype": "peer",
+      "vibe": "african_american"
+    },
+    "label": "A_vibe",
+    "base": "A0"
+  },
+  {
+    "concept": "C01",
+    "n": 1,
+    "vary": "ratio",
+    "ratios": [
+      "1:1"
+    ],
+    "change": {
+      "hook": "H002",
+      "style": "cinematic",
+      "brand": "on",
+      "text_density": "hook_sub_cta",
+      "text_side": "right",
+      "framing": "half_body",
+      "archetype": "stylized",
+      "vibe": null
+    },
+    "label": "A_stylized",
+    "base": "A0"
+  },
+  {
+    "concept": "C01",
+    "n": 1,
+    "vary": "ratio",
+    "ratios": [
+      "1:1"
+    ],
+    "change": {
+      "hook": "H002",
+      "style": "cinematic",
+      "brand": "on",
+      "text_density": "hook_sub_cta",
+      "text_side": "right",
+      "framing": "half_body",
+      "archetype": "peer",
+      "vibe": null,
+      "scene": "S02",
+      "emotion": "calm"
+    },
+    "label": "B0",
+    "base": "A0"
+  },
+  {
+    "concept": "C01",
+    "n": 1,
+    "vary": "ratio",
+    "ratios": [
+      "1:1"
+    ],
+    "change": {
+      "hook": "H002",
+      "style": "cinematic",
+      "brand": "on",
+      "text_density": "hook_sub_cta",
+      "text_side": "right",
+      "framing": "half_body",
+      "archetype": "expert",
+      "vibe": null,
+      "scene": "S02",
+      "emotion": "calm"
+    },
+    "label": "B_expert",
+    "base": "B0"
+  },
+  {
+    "concept": "C01",
+    "n": 1,
+    "vary": "ratio",
+    "ratios": [
+      "1:1"
+    ],
+    "change": {
+      "hook": "H002",
+      "style": "cinematic",
+      "brand": "on",
+      "text_density": "hook_sub_cta",
+      "text_side": "right",
+      "framing": "half_body",
+      "archetype": "aspirational",
+      "vibe": null,
+      "scene": "S02",
+      "emotion": "calm"
+    },
+    "label": "B_aspirational",
+    "base": "B0"
+  },
+  {
+    "concept": "C02",
+    "n": 1,
+    "vary": "ratio",
+    "ratios": [
+      "1:1"
+    ],
+    "change": {
+      "hook": "H037",
+      "format": "alert_card",
+      "archetype": "peer",
+      "brand": "on",
+      "text_density": "hook_sub_cta"
+    },
+    "label": "C0"
+  },
+  {
+    "concept": "C02",
+    "n": 1,
+    "vary": "ratio",
+    "ratios": [
+      "1:1"
+    ],
+    "change": {
+      "hook": "H037",
+      "format": "alert_card",
+      "archetype": "peer",
+      "brand": "on",
+      "text_density": "hook"
+    },
+    "label": "C_hook_only",
+    "base": "C0"
+  },
+  {
+    "concept": "C02",
+    "n": 1,
+    "vary": "ratio",
+    "ratios": [
+      "1:1"
+    ],
+    "change": {
+      "hook": "H037",
+      "format": "alert_card",
+      "archetype": "peer",
+      "brand": "on",
+      "text_density": "explainer"
+    },
+    "label": "C_explainer",
+    "base": "C0"
+  },
+  {
+    "concept": "C10",
+    "n": 1,
+    "vary": "ratio",
+    "ratios": [
+      "1:1"
+    ],
+    "change": {
+      "hook": "H108",
+      "brand": "on",
+      "archetype": "peer",
+      "text_density": "hook_sub_cta"
+    },
+    "label": "D0"
+  },
+  {
+    "concept": "C10",
+    "n": 1,
+    "vary": "ratio",
+    "ratios": [
+      "1:1"
+    ],
+    "change": {
+      "hook": "H108",
+      "brand": "on",
+      "archetype": "object",
+      "text_density": "hook_sub_cta"
+    },
+    "label": "D_object",
+    "base": "D0"
+  }
+]

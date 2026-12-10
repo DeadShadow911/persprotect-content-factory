@@ -1,0 +1,5206 @@
+{
+ "source_url": "https://persprotect.com/_next/static/chunks/7825-a7450476d3c7c938.js",
+ "captured_at": "2026-10-19T15:20:00+03:00",
+ "js_sha256": "6120dfb92c16f02a19eeff29cd6f58d54d758b718fb722e1c9c1e1e0b2463a21",
+ "note": "Parsed offline from the public site bundle; questions/options/buttons are the live quiz copy.",
+ "funnels": {
+  "identity-a": {
+   "label": "Identity protection 2",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "intro",
+     "text": "Check if your accounts are safe",
+     "options": [],
+     "intro": true
+    },
+    {
+     "id": "q0",
+     "text": "How familiar are you with digital security tools?",
+     "options": [
+      "Very familiar",
+      "Somewhat",
+      "Not familiar"
+     ]
+    },
+    {
+     "id": "q3",
+     "text": "Your age range?",
+     "options": [
+      "18–29",
+      "30–44",
+      "45–60",
+      "60+"
+     ],
+     "variants": [
+      "kids",
+      "parents"
+     ]
+    },
+    {
+     "id": "q4",
+     "text": "How long have you used your main email address?",
+     "options": [
+      "Under 2 years",
+      "2–5 years",
+      "5–10 years",
+      "10+ years"
+     ],
+     "variants": [
+      "kids",
+      "parents"
+     ]
+    },
+    {
+     "id": "q5",
+     "text": "Ever googled yourself?",
+     "options": [
+      "Never",
+      "Yes, found a little",
+      "Yes — and I didn't like it"
+     ],
+     "variants": [
+      "family",
+      "kids",
+      "parents",
+      "partner"
+     ]
+    },
+    {
+     "id": "q6",
+     "text": "Which of these have you shared online in the past year?",
+     "options": [
+      "Phone number",
+      "Home address",
+      "Date of birth",
+      "Card details",
+      "Photo ID",
+      "None of these"
+     ],
+     "multi": true,
+     "variants": [
+      "kids",
+      "parents"
+     ]
+    },
+    {
+     "id": "q7",
+     "text": "Where do {who} share personal info most?",
+     "options": [
+      "Online shopping",
+      "Social media",
+      "Apps & sign-ups",
+      "Contests & sweepstakes",
+      "Job or loan applications",
+      "Not sure"
+     ],
+     "multi": true,
+     "placeholder": true
+    },
+    {
+     "id": "q8",
+     "text": "Do you know what a data broker is?",
+     "options": [
+      "No",
+      "Heard of it",
+      "Yes"
+     ]
+    },
+    {
+     "id": "q9",
+     "text": "True or false: it's legal to sell your home address online.",
+     "options": [
+      "True",
+      "False"
+     ]
+    },
+    {
+     "id": "q10",
+     "text": "Have {who} moved or changed jobs in the last 3 years?",
+     "options": [
+      "No",
+      "Once",
+      "Multiple times"
+     ],
+     "placeholder": true,
+     "variants": [
+      "kids"
+     ]
+    },
+    {
+     "id": "q11",
+     "text": "Ever tried removing {poss} info from these sites yourself?",
+     "options": [
+      "Never",
+      "Tried, gave up",
+      "Did a few sites"
+     ],
+     "placeholder": true
+    },
+    {
+     "id": "q12",
+     "text": "How many spam or scam calls do {who} get a week?",
+     "options": [
+      "None",
+      "A few",
+      "10+",
+      "Nonstop"
+     ],
+     "placeholder": true,
+     "variants": [
+      "kids",
+      "parents"
+     ]
+    },
+    {
+     "id": "q13",
+     "text": "How's {poss} inbox?",
+     "options": [
+      "Clean",
+      "Some junk",
+      "Drowning in spam"
+     ],
+     "placeholder": true,
+     "variants": [
+      "kids",
+      "parents"
+     ]
+    },
+    {
+     "id": "q14",
+     "text": "Ever seen logins or devices you didn't recognize?",
+     "options": [
+      "Never",
+      "Maybe once",
+      "Yes, definitely"
+     ],
+     "variants": [
+      "kids",
+      "parents"
+     ]
+    },
+    {
+     "id": "q15",
+     "text": "Have you or someone close ever been scammed?",
+     "options": [
+      "No",
+      "Almost",
+      "Yes, me",
+      "Yes, someone in my family"
+     ]
+    },
+    {
+     "id": "q16",
+     "text": "Ever received a \"your data was leaked\" notice{for_them}?",
+     "options": [
+      "No",
+      "Once",
+      "Several"
+     ],
+     "placeholder": true
+    },
+    {
+     "id": "q17",
+     "text": "If identity theft hit, what would hurt most?",
+     "options": [
+      "Money stolen",
+      "Losing my accounts",
+      "My family targeted",
+      "My name misused",
+      "I don't want to find out"
+     ]
+    },
+    {
+     "id": "q18",
+     "text": "What should we tackle first?",
+     "options": [
+      "Remove {who_obj} from broker sites",
+      "Monitor new breaches",
+      "Stop spam calls",
+      "Cover my family",
+      "Clean up the inbox"
+     ],
+     "multi": true,
+     "placeholder": true
+    },
+    {
+     "id": "q19",
+     "text": "How hands-on do you want to be?",
+     "options": [
+      "Do everything for me",
+      "Alert me, I'll act",
+      "Both"
+     ]
+    },
+    {
+     "id": "q20",
+     "text": "Brokers re-list your data every 30–90 days after removal. What should we do?",
+     "options": [
+      "Re-remove automatically, forever",
+      "Notify me each time"
+     ]
+    },
+    {
+     "id": "q21",
+     "text": "Do you reuse passwords across accounts?",
+     "options": [
+      "Never",
+      "A few",
+      "Most of them"
+     ],
+     "variants": [
+      "kids",
+      "parents"
+     ]
+    },
+    {
+     "id": "q22",
+     "text": "If we find {poss} passwords or SSN traces for sale — how fast do you want to know?",
+     "options": [
+      "Instantly",
+      "Daily summary"
+     ],
+     "placeholder": true
+    },
+    {
+     "id": "q23",
+     "text": "Ready to see where {poss} data is exposed?",
+     "options": [
+      "Yes, show me",
+      "Nervous, but yes"
+     ],
+     "placeholder": true
+    },
+    {
+     "id": "q24",
+     "text": "Include known breach databases in the check? We scan 15+ billion leaked records.",
+     "options": [
+      "Yes",
+      "Yes — check everything"
+     ]
+    },
+    {
+     "id": "q25",
+     "text": "One promise before we start: we never sell your data. Deal?",
+     "options": [
+      "Deal",
+      "Deal, let's go"
+     ]
+    }
+   ],
+   "buttons": [
+    "REVEAL MY EXPOSURE",
+    "CHECK MY ACCOUNTS",
+    "SOUNDS GOOD — CONTINUE",
+    "BUILD MY DEFENSE",
+    "LAST STEP"
+   ]
+  },
+  "identity-b": {
+   "label": "Identity protection 3",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "q1",
+     "text": "What brings you here today?",
+     "options": [
+      "Too many spam calls & texts",
+      "I think my accounts were hacked",
+      "My personal info is public online",
+      "Just checking how exposed I am"
+     ]
+    },
+    {
+     "id": "q0",
+     "text": "How familiar are you with digital security tools?",
+     "options": [
+      "Very familiar",
+      "Somewhat",
+      "Not familiar"
+     ]
+    },
+    {
+     "id": "q3",
+     "text": "Your age range?",
+     "options": [
+      "18–29",
+      "30–44",
+      "45–60",
+      "60+"
+     ],
+     "variants": [
+      "kids",
+      "parents"
+     ]
+    },
+    {
+     "id": "q4",
+     "text": "How long have you used your main email address?",
+     "options": [
+      "Under 2 years",
+      "2–5 years",
+      "5–10 years",
+      "10+ years"
+     ],
+     "variants": [
+      "kids",
+      "parents"
+     ]
+    },
+    {
+     "id": "q5",
+     "text": "Ever googled yourself?",
+     "options": [
+      "Never",
+      "Yes, found a little",
+      "Yes — and I didn't like it"
+     ],
+     "variants": [
+      "family",
+      "kids",
+      "parents",
+      "partner"
+     ]
+    },
+    {
+     "id": "q6",
+     "text": "Which of these have you shared online in the past year?",
+     "options": [
+      "Phone number",
+      "Home address",
+      "Date of birth",
+      "Card details",
+      "Photo ID",
+      "None of these"
+     ],
+     "multi": true,
+     "variants": [
+      "kids",
+      "parents"
+     ]
+    },
+    {
+     "id": "q7",
+     "text": "Where do {who} share personal info most?",
+     "options": [
+      "Online shopping",
+      "Social media",
+      "Apps & sign-ups",
+      "Contests & sweepstakes",
+      "Job or loan applications",
+      "Not sure"
+     ],
+     "multi": true,
+     "placeholder": true
+    },
+    {
+     "id": "q8",
+     "text": "Do you know what a data broker is?",
+     "options": [
+      "No",
+      "Heard of it",
+      "Yes"
+     ]
+    },
+    {
+     "id": "q9",
+     "text": "True or false: it's legal to sell your home address online.",
+     "options": [
+      "True",
+      "False"
+     ]
+    },
+    {
+     "id": "q10",
+     "text": "Have {who} moved or changed jobs in the last 3 years?",
+     "options": [
+      "No",
+      "Once",
+      "Multiple times"
+     ],
+     "placeholder": true,
+     "variants": [
+      "kids"
+     ]
+    },
+    {
+     "id": "q11",
+     "text": "Ever tried removing {poss} info from these sites yourself?",
+     "options": [
+      "Never",
+      "Tried, gave up",
+      "Did a few sites"
+     ],
+     "placeholder": true
+    },
+    {
+     "id": "q12",
+     "text": "How many spam or scam calls do {who} get a week?",
+     "options": [
+      "None",
+      "A few",
+      "10+",
+      "Nonstop"
+     ],
+     "placeholder": true,
+     "variants": [
+      "kids",
+      "parents"
+     ]
+    },
+    {
+     "id": "q13",
+     "text": "How's {poss} inbox?",
+     "options": [
+      "Clean",
+      "Some junk",
+      "Drowning in spam"
+     ],
+     "placeholder": true,
+     "variants": [
+      "kids",
+      "parents"
+     ]
+    },
+    {
+     "id": "q14",
+     "text": "Ever seen logins or devices you didn't recognize?",
+     "options": [
+      "Never",
+      "Maybe once",
+      "Yes, definitely"
+     ],
+     "variants": [
+      "kids",
+      "parents"
+     ]
+    },
+    {
+     "id": "q15",
+     "text": "Have you or someone close ever been scammed?",
+     "options": [
+      "No",
+      "Almost",
+      "Yes, me",
+      "Yes, someone in my family"
+     ]
+    },
+    {
+     "id": "q16",
+     "text": "Ever received a \"your data was leaked\" notice{for_them}?",
+     "options": [
+      "No",
+      "Once",
+      "Several"
+     ],
+     "placeholder": true
+    },
+    {
+     "id": "q17",
+     "text": "If identity theft hit, what would hurt most?",
+     "options": [
+      "Money stolen",
+      "Losing my accounts",
+      "My family targeted",
+      "My name misused",
+      "I don't want to find out"
+     ]
+    },
+    {
+     "id": "q18",
+     "text": "What should we tackle first?",
+     "options": [
+      "Remove {who_obj} from broker sites",
+      "Monitor new breaches",
+      "Stop spam calls",
+      "Cover my family",
+      "Clean up the inbox"
+     ],
+     "multi": true,
+     "placeholder": true
+    },
+    {
+     "id": "q19",
+     "text": "How hands-on do you want to be?",
+     "options": [
+      "Do everything for me",
+      "Alert me, I'll act",
+      "Both"
+     ]
+    },
+    {
+     "id": "q20",
+     "text": "Brokers re-list your data every 30–90 days after removal. What should we do?",
+     "options": [
+      "Re-remove automatically, forever",
+      "Notify me each time"
+     ]
+    },
+    {
+     "id": "q21",
+     "text": "Do you reuse passwords across accounts?",
+     "options": [
+      "Never",
+      "A few",
+      "Most of them"
+     ],
+     "variants": [
+      "kids",
+      "parents"
+     ]
+    },
+    {
+     "id": "q22",
+     "text": "If we find {poss} passwords or SSN traces for sale — how fast do you want to know?",
+     "options": [
+      "Instantly",
+      "Daily summary"
+     ],
+     "placeholder": true
+    },
+    {
+     "id": "q23",
+     "text": "Ready to see where {poss} data is exposed?",
+     "options": [
+      "Yes, show me",
+      "Nervous, but yes"
+     ],
+     "placeholder": true
+    },
+    {
+     "id": "q24",
+     "text": "Include known breach databases in the check? We scan 15+ billion leaked records.",
+     "options": [
+      "Yes",
+      "Yes — check everything"
+     ]
+    },
+    {
+     "id": "q25",
+     "text": "One promise before we start: we never sell your data. Deal?",
+     "options": [
+      "Deal",
+      "Deal, let's go"
+     ]
+    }
+   ],
+   "buttons": [
+    "REVEAL MY EXPOSURE",
+    "SOUNDS GOOD — CONTINUE",
+    "BUILD MY DEFENSE",
+    "LAST STEP"
+   ]
+  },
+  "identity-c": {
+   "label": "Identity protection 4",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "q1",
+     "text": "What brings you here today?",
+     "options": [
+      "Too many spam calls & texts",
+      "I think my accounts were hacked",
+      "My personal info is public online",
+      "Just checking how exposed I am"
+     ]
+    },
+    {
+     "id": "q0",
+     "text": "How familiar are you with digital security tools?",
+     "options": [
+      "Very familiar",
+      "Somewhat",
+      "Not familiar"
+     ]
+    },
+    {
+     "id": "q3",
+     "text": "Your age range?",
+     "options": [
+      "18–29",
+      "30–44",
+      "45–60",
+      "60+"
+     ],
+     "variants": [
+      "kids",
+      "parents"
+     ]
+    },
+    {
+     "id": "q4",
+     "text": "How long have you used your main email address?",
+     "options": [
+      "Under 2 years",
+      "2–5 years",
+      "5–10 years",
+      "10+ years"
+     ],
+     "variants": [
+      "kids",
+      "parents"
+     ]
+    },
+    {
+     "id": "q5",
+     "text": "Ever googled yourself?",
+     "options": [
+      "Never",
+      "Yes, found a little",
+      "Yes — and I didn't like it"
+     ],
+     "variants": [
+      "family",
+      "kids",
+      "parents",
+      "partner"
+     ]
+    },
+    {
+     "id": "q6",
+     "text": "Which of these have you shared online in the past year?",
+     "options": [
+      "Phone number",
+      "Home address",
+      "Date of birth",
+      "Card details",
+      "Photo ID",
+      "None of these"
+     ],
+     "multi": true,
+     "variants": [
+      "kids",
+      "parents"
+     ]
+    },
+    {
+     "id": "q7",
+     "text": "Where do {who} share personal info most?",
+     "options": [
+      "Online shopping",
+      "Social media",
+      "Apps & sign-ups",
+      "Contests & sweepstakes",
+      "Job or loan applications",
+      "Not sure"
+     ],
+     "multi": true,
+     "placeholder": true
+    },
+    {
+     "id": "q8",
+     "text": "Do you know what a data broker is?",
+     "options": [
+      "No",
+      "Heard of it",
+      "Yes"
+     ]
+    },
+    {
+     "id": "q9",
+     "text": "True or false: it's legal to sell your home address online.",
+     "options": [
+      "True",
+      "False"
+     ]
+    },
+    {
+     "id": "q10",
+     "text": "Have {who} moved or changed jobs in the last 3 years?",
+     "options": [
+      "No",
+      "Once",
+      "Multiple times"
+     ],
+     "placeholder": true,
+     "variants": [
+      "kids"
+     ]
+    },
+    {
+     "id": "q11",
+     "text": "Ever tried removing {poss} info from these sites yourself?",
+     "options": [
+      "Never",
+      "Tried, gave up",
+      "Did a few sites"
+     ],
+     "placeholder": true
+    },
+    {
+     "id": "q12",
+     "text": "How many spam or scam calls do {who} get a week?",
+     "options": [
+      "None",
+      "A few",
+      "10+",
+      "Nonstop"
+     ],
+     "placeholder": true,
+     "variants": [
+      "kids",
+      "parents"
+     ]
+    },
+    {
+     "id": "q13",
+     "text": "How's {poss} inbox?",
+     "options": [
+      "Clean",
+      "Some junk",
+      "Drowning in spam"
+     ],
+     "placeholder": true,
+     "variants": [
+      "kids",
+      "parents"
+     ]
+    },
+    {
+     "id": "q14",
+     "text": "Ever seen logins or devices you didn't recognize?",
+     "options": [
+      "Never",
+      "Maybe once",
+      "Yes, definitely"
+     ],
+     "variants": [
+      "kids",
+      "parents"
+     ]
+    },
+    {
+     "id": "q15",
+     "text": "Have you or someone close ever been scammed?",
+     "options": [
+      "No",
+      "Almost",
+      "Yes, me",
+      "Yes, someone in my family"
+     ]
+    },
+    {
+     "id": "q16",
+     "text": "Ever received a \"your data was leaked\" notice{for_them}?",
+     "options": [
+      "No",
+      "Once",
+      "Several"
+     ],
+     "placeholder": true
+    },
+    {
+     "id": "q17",
+     "text": "If identity theft hit, what would hurt most?",
+     "options": [
+      "Money stolen",
+      "Losing my accounts",
+      "My family targeted",
+      "My name misused",
+      "I don't want to find out"
+     ]
+    },
+    {
+     "id": "q18",
+     "text": "What should we tackle first?",
+     "options": [
+      "Remove {who_obj} from broker sites",
+      "Monitor new breaches",
+      "Stop spam calls",
+      "Cover my family",
+      "Clean up the inbox"
+     ],
+     "multi": true,
+     "placeholder": true
+    },
+    {
+     "id": "q19",
+     "text": "How hands-on do you want to be?",
+     "options": [
+      "Do everything for me",
+      "Alert me, I'll act",
+      "Both"
+     ]
+    },
+    {
+     "id": "q20",
+     "text": "Brokers re-list your data every 30–90 days after removal. What should we do?",
+     "options": [
+      "Re-remove automatically, forever",
+      "Notify me each time"
+     ]
+    },
+    {
+     "id": "q21",
+     "text": "Do you reuse passwords across accounts?",
+     "options": [
+      "Never",
+      "A few",
+      "Most of them"
+     ],
+     "variants": [
+      "kids",
+      "parents"
+     ]
+    },
+    {
+     "id": "q22",
+     "text": "If we find {poss} passwords or SSN traces for sale — how fast do you want to know?",
+     "options": [
+      "Instantly",
+      "Daily summary"
+     ],
+     "placeholder": true
+    },
+    {
+     "id": "q23",
+     "text": "Ready to see where {poss} data is exposed?",
+     "options": [
+      "Yes, show me",
+      "Nervous, but yes"
+     ],
+     "placeholder": true
+    },
+    {
+     "id": "q24",
+     "text": "Include known breach databases in the check? We scan 15+ billion leaked records.",
+     "options": [
+      "Yes",
+      "Yes — check everything"
+     ]
+    },
+    {
+     "id": "q25",
+     "text": "One promise before we start: we never sell your data. Deal?",
+     "options": [
+      "Deal",
+      "Deal, let's go"
+     ]
+    }
+   ],
+   "buttons": [
+    "REVEAL MY EXPOSURE",
+    "SOUNDS GOOD — CONTINUE",
+    "BUILD MY DEFENSE",
+    "LAST STEP"
+   ]
+  },
+  "identity-d": {
+   "label": "Identity protection 5",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "q1",
+     "text": "What brings you here today?",
+     "options": [
+      "Too many spam calls & texts",
+      "I think my accounts were hacked",
+      "My personal info is public online",
+      "Just checking how exposed I am"
+     ]
+    },
+    {
+     "id": "q15",
+     "text": "Have you or someone close ever been scammed?",
+     "options": [
+      "No",
+      "Almost",
+      "Yes, me",
+      "Yes, someone in my family"
+     ]
+    },
+    {
+     "id": "q4",
+     "text": "How long have you used your main email address?",
+     "options": [
+      "Under 2 years",
+      "2–5 years",
+      "5–10 years",
+      "10+ years"
+     ]
+    },
+    {
+     "id": "q5",
+     "text": "Ever googled yourself?",
+     "options": [
+      "Never",
+      "Yes, found a little",
+      "Yes — and I didn't like it"
+     ]
+    },
+    {
+     "id": "q7",
+     "text": "Where do {who} share personal info most?",
+     "options": [
+      "Online shopping",
+      "Social media",
+      "Apps & sign-ups",
+      "Contests & sweepstakes",
+      "Job or loan applications",
+      "Not sure"
+     ],
+     "multi": true,
+     "placeholder": true
+    },
+    {
+     "id": "q0",
+     "text": "How familiar are you with digital security tools?",
+     "options": [
+      "Very familiar",
+      "Somewhat",
+      "Not familiar"
+     ]
+    },
+    {
+     "id": "q8",
+     "text": "Do you know what a data broker is?",
+     "options": [
+      "No",
+      "Heard of it",
+      "Yes"
+     ]
+    },
+    {
+     "id": "q9",
+     "text": "True or false: it's legal to sell your home address online.",
+     "options": [
+      "True",
+      "False"
+     ]
+    },
+    {
+     "id": "q10",
+     "text": "Have {who} moved or changed jobs in the last 3 years?",
+     "options": [
+      "No",
+      "Once",
+      "Multiple times"
+     ],
+     "placeholder": true
+    },
+    {
+     "id": "q11",
+     "text": "Ever tried removing {poss} info from these sites yourself?",
+     "options": [
+      "Never",
+      "Tried, gave up",
+      "Did a few sites"
+     ],
+     "placeholder": true
+    },
+    {
+     "id": "q12",
+     "text": "How many spam or scam calls do {who} get a week?",
+     "options": [
+      "None",
+      "A few",
+      "10+",
+      "Nonstop"
+     ],
+     "placeholder": true
+    },
+    {
+     "id": "q13",
+     "text": "How's {poss} inbox?",
+     "options": [
+      "Clean",
+      "Some junk",
+      "Drowning in spam"
+     ],
+     "placeholder": true
+    },
+    {
+     "id": "q14",
+     "text": "Ever seen logins or devices you didn't recognize?",
+     "options": [
+      "Never",
+      "Maybe once",
+      "Yes, definitely"
+     ]
+    },
+    {
+     "id": "q16",
+     "text": "Ever received a \"your data was leaked\" notice{for_them}?",
+     "options": [
+      "No",
+      "Once",
+      "Several"
+     ],
+     "placeholder": true
+    },
+    {
+     "id": "q17",
+     "text": "If identity theft hit, what would hurt most?",
+     "options": [
+      "Money stolen",
+      "Losing my accounts",
+      "My family targeted",
+      "My name misused",
+      "I don't want to find out"
+     ]
+    },
+    {
+     "id": "q18",
+     "text": "What should we tackle first?",
+     "options": [
+      "Remove {who_obj} from broker sites",
+      "Monitor new breaches",
+      "Stop spam calls",
+      "Cover my family",
+      "Clean up the inbox"
+     ],
+     "multi": true,
+     "placeholder": true
+    },
+    {
+     "id": "q19",
+     "text": "How hands-on do you want to be?",
+     "options": [
+      "Do everything for me",
+      "Alert me, I'll act",
+      "Both"
+     ]
+    },
+    {
+     "id": "q21",
+     "text": "Do you reuse passwords across accounts?",
+     "options": [
+      "Never",
+      "A few",
+      "Most of them"
+     ]
+    },
+    {
+     "id": "q22",
+     "text": "If we find {poss} passwords or SSN traces for sale — how fast do you want to know?",
+     "options": [
+      "Instantly",
+      "Daily summary"
+     ],
+     "placeholder": true
+    },
+    {
+     "id": "q23",
+     "text": "Ready to see where {poss} data is exposed? One scan against 15+ billion leaked records. We never sell your data.",
+     "options": [
+      "Yes, show me",
+      "Nervous, but yes"
+     ],
+     "placeholder": true
+    }
+   ],
+   "buttons": [
+    "SHOW MY RESULTS",
+    "SOUNDS GOOD — CONTINUE",
+    "BUILD MY DEFENSE",
+    "LAST STEP"
+   ]
+  },
+  "identity-e": {
+   "label": "Identity protection 6",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "q1",
+     "text": "What brings you here today?",
+     "options": [
+      "Too many spam calls & texts",
+      "I think my accounts were hacked",
+      "My personal info is public online",
+      "Just checking how exposed I am"
+     ]
+    },
+    {
+     "id": "q15",
+     "text": "Have you or someone close ever been scammed?",
+     "options": [
+      "No",
+      "Almost",
+      "Yes, me",
+      "Yes, someone in my family"
+     ]
+    },
+    {
+     "id": "q4",
+     "text": "How long have you used your main email address?",
+     "options": [
+      "Under 2 years",
+      "2–5 years",
+      "5–10 years",
+      "10+ years"
+     ]
+    },
+    {
+     "id": "q5",
+     "text": "Ever googled yourself?",
+     "options": [
+      "Never",
+      "Yes, found a little",
+      "Yes — and I didn't like it"
+     ]
+    },
+    {
+     "id": "q7",
+     "text": "Where do {who} share personal info most?",
+     "options": [
+      "Online shopping",
+      "Social media",
+      "Apps & sign-ups",
+      "Contests & sweepstakes",
+      "Job or loan applications",
+      "Not sure"
+     ],
+     "multi": true,
+     "placeholder": true
+    },
+    {
+     "id": "q0",
+     "text": "How familiar are you with digital security tools?",
+     "options": [
+      "Very familiar",
+      "Somewhat",
+      "Not familiar"
+     ]
+    },
+    {
+     "id": "q8",
+     "text": "Do you know what a data broker is?",
+     "options": [
+      "No",
+      "Heard of it",
+      "Yes"
+     ]
+    },
+    {
+     "id": "q9",
+     "text": "True or false: it's legal to sell your home address online.",
+     "options": [
+      "True",
+      "False"
+     ]
+    },
+    {
+     "id": "q10",
+     "text": "Have {who} moved or changed jobs in the last 3 years?",
+     "options": [
+      "No",
+      "Once",
+      "Multiple times"
+     ],
+     "placeholder": true
+    },
+    {
+     "id": "q11",
+     "text": "Ever tried removing {poss} info from these sites yourself?",
+     "options": [
+      "Never",
+      "Tried, gave up",
+      "Did a few sites"
+     ],
+     "placeholder": true
+    },
+    {
+     "id": "q12",
+     "text": "How many spam or scam calls do {who} get a week?",
+     "options": [
+      "None",
+      "A few",
+      "10+",
+      "Nonstop"
+     ],
+     "placeholder": true
+    },
+    {
+     "id": "q13",
+     "text": "How's {poss} inbox?",
+     "options": [
+      "Clean",
+      "Some junk",
+      "Drowning in spam"
+     ],
+     "placeholder": true
+    },
+    {
+     "id": "q14",
+     "text": "Ever seen logins or devices you didn't recognize?",
+     "options": [
+      "Never",
+      "Maybe once",
+      "Yes, definitely"
+     ]
+    },
+    {
+     "id": "q16",
+     "text": "Ever received a \"your data was leaked\" notice{for_them}?",
+     "options": [
+      "No",
+      "Once",
+      "Several"
+     ],
+     "placeholder": true
+    },
+    {
+     "id": "q17",
+     "text": "If identity theft hit, what would hurt most?",
+     "options": [
+      "Money stolen",
+      "Losing my accounts",
+      "My family targeted",
+      "My name misused",
+      "I don't want to find out"
+     ]
+    },
+    {
+     "id": "q18",
+     "text": "What should we tackle first?",
+     "options": [
+      "Remove {who_obj} from broker sites",
+      "Monitor new breaches",
+      "Stop spam calls",
+      "Cover my family",
+      "Clean up the inbox"
+     ],
+     "multi": true,
+     "placeholder": true
+    },
+    {
+     "id": "q19",
+     "text": "How hands-on do you want to be?",
+     "options": [
+      "Do everything for me",
+      "Alert me, I'll act",
+      "Both"
+     ]
+    },
+    {
+     "id": "q21",
+     "text": "Do you reuse passwords across accounts?",
+     "options": [
+      "Never",
+      "A few",
+      "Most of them"
+     ]
+    },
+    {
+     "id": "q22",
+     "text": "If we find {poss} passwords or SSN traces for sale — how fast do you want to know?",
+     "options": [
+      "Instantly",
+      "Daily summary"
+     ],
+     "placeholder": true
+    },
+    {
+     "id": "q23",
+     "text": "Ready to see where {poss} data is exposed? One scan against 15+ billion leaked records. We never sell your data.",
+     "options": [
+      "Yes, show me",
+      "Nervous, but yes"
+     ],
+     "placeholder": true
+    }
+   ],
+   "buttons": [
+    "SHOW MY RESULTS",
+    "SOUNDS GOOD — CONTINUE",
+    "BUILD MY DEFENSE",
+    "LAST STEP"
+   ]
+  },
+  "data-a": {
+   "label": "Data brokers 2",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "q1",
+     "text": "What brings you here today?",
+     "options": [
+      "I found myself on a people-search site",
+      "I want my address & phone off the internet",
+      "Someone looked me up",
+      "Just checking how exposed I am"
+     ]
+    },
+    {
+     "id": "q2",
+     "text": "Ever found your own address or phone on a website you never signed up for?",
+     "options": [
+      "Never looked",
+      "Looked — found nothing",
+      "Found some listings",
+      "Found it — and it scared me"
+     ]
+    },
+    {
+     "id": "q3",
+     "text": "Have you moved or changed jobs in the last 3 years?",
+     "options": [
+      "No",
+      "Once",
+      "Multiple times"
+     ]
+    },
+    {
+     "id": "q4",
+     "text": "How long have you used your main phone number?",
+     "options": [
+      "Under 2 years",
+      "2–5 years",
+      "5–10 years",
+      "10+ years"
+     ]
+    },
+    {
+     "id": "q5",
+     "text": "Do you know what a data broker is?",
+     "options": [
+      "No",
+      "Heard of it",
+      "Yes"
+     ]
+    },
+    {
+     "id": "q6",
+     "text": "True or false: it's legal to sell your home address online.",
+     "options": [
+      "True",
+      "False"
+     ]
+    },
+    {
+     "id": "q7",
+     "text": "Where do you share personal info most?",
+     "options": [
+      "Online shopping",
+      "Social media",
+      "Apps & sign-ups",
+      "Contests & sweepstakes",
+      "Job or loan applications",
+      "Not sure"
+     ],
+     "multi": true
+    },
+    {
+     "id": "q8",
+     "text": "Ever tried removing your info from these sites yourself?",
+     "options": [
+      "Never",
+      "Tried, gave up",
+      "Did a few sites"
+     ]
+    },
+    {
+     "id": "q9",
+     "text": "Who are you protecting?",
+     "options": [
+      "Just me",
+      "Me + partner",
+      "The whole family"
+     ]
+    },
+    {
+     "id": "q10",
+     "text": "How many spam or scam calls do you get a week?",
+     "options": [
+      "None",
+      "A few",
+      "10+",
+      "Nonstop"
+     ]
+    },
+    {
+     "id": "q11",
+     "text": "What would hurt most if it stayed public?",
+     "options": [
+      "My home address",
+      "My phone number",
+      "My relatives & family ties",
+      "All of it"
+     ]
+    },
+    {
+     "id": "q12",
+     "text": "If we find your listings — what do you want?",
+     "options": [
+      "Remove my exposed data",
+      "Just alert me",
+      "Both"
+     ]
+    },
+    {
+     "id": "q13",
+     "text": "How hands-on do you want to be?",
+     "options": [
+      "Do everything for me",
+      "Alert me, I'll act",
+      "Both"
+     ]
+    },
+    {
+     "id": "q14",
+     "text": "When your data resurfaces — how fast do you want to know?",
+     "options": [
+      "Instantly",
+      "Daily summary"
+     ]
+    },
+    {
+     "id": "q15",
+     "text": "How urgently do you want this handled?",
+     "options": [
+      "ASAP",
+      "Soon",
+      "Just exploring"
+     ]
+    }
+   ],
+   "buttons": [
+    "SHOW MY RESULTS",
+    "SOUNDS GOOD — CONTINUE",
+    "BUILD MY REMOVAL PLAN"
+   ]
+  },
+  "data-2-70": {
+   "label": "Data 2-70 · googled myself",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "q1",
+     "text": "Have you ever looked yourself up online?",
+     "options": [
+      "No — and I'm worried what's out there",
+      "Yes — I googled myself and found things",
+      "Not yet — I keep putting it off",
+      "Just want to see how exposed I am"
+     ]
+    },
+    {
+     "id": "q2",
+     "text": "What have you found — or most fear finding — public?",
+     "options": [
+      "My home address",
+      "My phone number",
+      "My kids' or family's names",
+      "My age & date of birth",
+      "My job & income estimate",
+      "Haven't checked yet"
+     ],
+     "multi": true
+    },
+    {
+     "id": "q3",
+     "text": "Have you moved or changed jobs in the last 3 years?",
+     "options": [
+      "No",
+      "Once",
+      "Multiple times"
+     ]
+    },
+    {
+     "id": "q4",
+     "text": "How long have you used your main phone number?",
+     "options": [
+      "Under 2 years",
+      "2–5 years",
+      "5–10 years",
+      "10+ years"
+     ]
+    },
+    {
+     "id": "q5",
+     "text": "Do you know what a data broker is?",
+     "options": [
+      "No",
+      "Heard of it",
+      "Yes"
+     ]
+    },
+    {
+     "id": "q6",
+     "text": "True or false: it's legal to sell your home address online.",
+     "options": [
+      "True",
+      "False"
+     ]
+    },
+    {
+     "id": "q7",
+     "text": "Where do you share personal info most?",
+     "options": [
+      "Online shopping",
+      "Social media",
+      "Apps & sign-ups",
+      "Contests & sweepstakes",
+      "Job or loan applications",
+      "Not sure"
+     ],
+     "multi": true
+    },
+    {
+     "id": "q8",
+     "text": "Ever tried removing your info from these sites yourself?",
+     "options": [
+      "Never",
+      "Tried, gave up",
+      "Did a few sites"
+     ]
+    },
+    {
+     "id": "q9",
+     "text": "Who are you protecting?",
+     "options": [
+      "Just me",
+      "Me + partner",
+      "The whole family"
+     ]
+    },
+    {
+     "id": "q10",
+     "text": "How many spam or scam calls do you get a week?",
+     "options": [
+      "None",
+      "A few",
+      "10+",
+      "Nonstop"
+     ]
+    },
+    {
+     "id": "q11",
+     "text": "What would hurt most if it stayed public?",
+     "options": [
+      "My home address",
+      "My phone number",
+      "My kids' & family's names",
+      "All of it"
+     ]
+    },
+    {
+     "id": "q12",
+     "text": "If we find your listings — what do you want?",
+     "options": [
+      "Remove my exposed data",
+      "Just alert me",
+      "Both"
+     ]
+    },
+    {
+     "id": "q13",
+     "text": "How hands-on do you want to be?",
+     "options": [
+      "Do everything for me",
+      "Alert me, I'll act",
+      "Both"
+     ]
+    },
+    {
+     "id": "q14",
+     "text": "When your data resurfaces — how fast do you want to know?",
+     "options": [
+      "Instantly",
+      "Daily summary"
+     ]
+    },
+    {
+     "id": "q15",
+     "text": "How urgently do you want this handled?",
+     "options": [
+      "ASAP",
+      "Soon",
+      "Just exploring"
+     ]
+    }
+   ],
+   "buttons": [
+    "SHOW MY RESULTS",
+    "SOUNDS GOOD — CONTINUE",
+    "SHOW ME WHERE I’M EXPOSED"
+   ]
+  },
+  "breach-2-15": {
+   "label": "Breach 2-15 · leak alert",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "q1",
+     "text": "How many data breaches do you think your email is in?",
+     "options": [
+      "Probably several",
+      "At least one — I got a notice",
+      "No idea — but I've had strange logins",
+      "None that I know of"
+     ]
+    },
+    {
+     "id": "q2",
+     "text": "Have your accounts ever been hacked — or came close?",
+     "options": [
+      "No",
+      "Almost — caught it in time",
+      "Yes, once",
+      "Yes, more than once"
+     ]
+    },
+    {
+     "id": "q3",
+     "text": "Which accounts do you use most?",
+     "options": [
+      "Email",
+      "Banking",
+      "Social",
+      "Shopping",
+      "Work"
+     ],
+     "multi": true
+    },
+    {
+     "id": "q4",
+     "text": "Reuse the same password across accounts?",
+     "options": [
+      "Never",
+      "A few",
+      "Most"
+     ]
+    },
+    {
+     "id": "q5",
+     "text": "Use 2FA / two-step login?",
+     "options": [
+      "Always",
+      "Sometimes",
+      "Never"
+     ]
+    },
+    {
+     "id": "q6",
+     "text": "Seen logins or devices you don't recognize?",
+     "options": [
+      "No",
+      "Maybe once",
+      "Yes, several"
+     ]
+    },
+    {
+     "id": "q7",
+     "text": "Messages asking to confirm your password or login?",
+     "options": [
+      "No",
+      "A few",
+      "Often"
+     ]
+    },
+    {
+     "id": "q8",
+     "text": "Store IDs, bills or private docs in email or cloud?",
+     "options": [
+      "No",
+      "Some",
+      "Many"
+     ]
+    },
+    {
+     "id": "q9",
+     "text": "Seen a \"your data was leaked\" alert before?",
+     "options": [
+      "No",
+      "Not sure",
+      "Yes, recently"
+     ]
+    },
+    {
+     "id": "q10",
+     "text": "Who are you protecting?",
+     "options": [
+      "Just me",
+      "Me + partner",
+      "The whole family"
+     ]
+    },
+    {
+     "id": "q11",
+     "text": "If we find your email in breaches — what do you want?",
+     "options": [
+      "Lock down every leak",
+      "Just alert me",
+      "Both"
+     ]
+    },
+    {
+     "id": "q12",
+     "text": "How concerned are you about identity theft?",
+     "options": [
+      "Not really",
+      "Somewhat",
+      "Very"
+     ]
+    },
+    {
+     "id": "q13",
+     "text": "If we find your passwords for sale — how fast do you want to know?",
+     "options": [
+      "Instantly",
+      "Daily summary"
+     ]
+    },
+    {
+     "id": "q14",
+     "text": "How urgently do you want this handled?",
+     "options": [
+      "ASAP",
+      "Soon",
+      "Just exploring"
+     ]
+    }
+   ],
+   "buttons": [
+    "RUN MY BREACH CHECK",
+    "SOUNDS GOOD — CONTINUE"
+   ]
+  },
+  "identity-001": {
+   "label": "Identity 001 · scam sites",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "q1",
+     "text": "What brings you here today?",
+     "options": [
+      "Scam texts & emails keep coming",
+      "I can't always tell a real site from a fake",
+      "My personal info is public online",
+      "Just checking how exposed I am"
+     ]
+    },
+    {
+     "id": "q15",
+     "text": "Have you or someone close ever been scammed?",
+     "options": [
+      "No",
+      "Almost",
+      "Yes, me",
+      "Yes, someone in my family"
+     ]
+    },
+    {
+     "id": "q24",
+     "text": "Ever landed on a site that looked right — but turned out to be fake?",
+     "options": [
+      "Yes — and I entered something",
+      "Yes, caught it in time",
+      "Not that I noticed",
+      "I double-check every link"
+     ]
+    },
+    {
+     "id": "q4",
+     "text": "How long have you used your main email address?",
+     "options": [
+      "Under 2 years",
+      "2–5 years",
+      "5–10 years",
+      "10+ years"
+     ]
+    },
+    {
+     "id": "q5",
+     "text": "Ever googled yourself?",
+     "options": [
+      "Never",
+      "Yes, found a little",
+      "Yes — and I didn't like it"
+     ]
+    },
+    {
+     "id": "q7",
+     "text": "Where do {who} share personal info most?",
+     "options": [
+      "Online shopping",
+      "Social media",
+      "Apps & sign-ups",
+      "Contests & sweepstakes",
+      "Job or loan applications",
+      "Not sure"
+     ],
+     "multi": true,
+     "placeholder": true
+    },
+    {
+     "id": "q0",
+     "text": "How familiar are you with digital security tools?",
+     "options": [
+      "Very familiar",
+      "Somewhat",
+      "Not familiar"
+     ]
+    },
+    {
+     "id": "q8",
+     "text": "Do you know what a data broker is?",
+     "options": [
+      "No",
+      "Heard of it",
+      "Yes"
+     ]
+    },
+    {
+     "id": "q9",
+     "text": "True or false: it's legal to sell your home address online.",
+     "options": [
+      "True",
+      "False"
+     ]
+    },
+    {
+     "id": "q10",
+     "text": "Have {who} moved or changed jobs in the last 3 years?",
+     "options": [
+      "No",
+      "Once",
+      "Multiple times"
+     ],
+     "placeholder": true
+    },
+    {
+     "id": "q11",
+     "text": "Ever tried removing {poss} info from these sites yourself?",
+     "options": [
+      "Never",
+      "Tried, gave up",
+      "Did a few sites"
+     ],
+     "placeholder": true
+    },
+    {
+     "id": "q12",
+     "text": "How many spam or scam calls do {who} get a week?",
+     "options": [
+      "None",
+      "A few",
+      "10+",
+      "Nonstop"
+     ],
+     "placeholder": true
+    },
+    {
+     "id": "q13",
+     "text": "How's {poss} inbox?",
+     "options": [
+      "Clean",
+      "Some junk",
+      "Drowning in spam"
+     ],
+     "placeholder": true
+    },
+    {
+     "id": "q14",
+     "text": "Ever seen logins or devices you didn't recognize?",
+     "options": [
+      "Never",
+      "Maybe once",
+      "Yes, definitely"
+     ]
+    },
+    {
+     "id": "q16",
+     "text": "Ever received a \"your data was leaked\" notice{for_them}?",
+     "options": [
+      "No",
+      "Once",
+      "Several"
+     ],
+     "placeholder": true
+    },
+    {
+     "id": "q17",
+     "text": "If identity theft hit, what would hurt most?",
+     "options": [
+      "Money stolen",
+      "Losing my accounts",
+      "My family targeted",
+      "My name misused",
+      "I don't want to find out"
+     ]
+    },
+    {
+     "id": "q18",
+     "text": "What should we tackle first?",
+     "options": [
+      "Remove {who_obj} from broker sites",
+      "Monitor new breaches",
+      "Stop spam calls",
+      "Cover my family",
+      "Catch scam mail in my inbox"
+     ],
+     "multi": true,
+     "placeholder": true
+    },
+    {
+     "id": "q19",
+     "text": "How hands-on do you want to be?",
+     "options": [
+      "Do everything for me",
+      "Alert me, I'll act",
+      "Both"
+     ]
+    },
+    {
+     "id": "q21",
+     "text": "Do you reuse passwords across accounts?",
+     "options": [
+      "Never",
+      "A few",
+      "Most of them"
+     ]
+    },
+    {
+     "id": "q22",
+     "text": "If we find {poss} passwords or SSN traces for sale — how fast do you want to know?",
+     "options": [
+      "Instantly",
+      "Daily summary"
+     ],
+     "placeholder": true
+    },
+    {
+     "id": "q23",
+     "text": "Ready to see what a scammer could buy about you? One free scan against 15+ billion leaked records and 499 broker sites. We never sell your data.",
+     "options": [
+      "Yes, show me",
+      "Nervous, but yes"
+     ]
+    }
+   ],
+   "buttons": [
+    "CHECK MY EXPOSURE — FREE",
+    "SOUNDS GOOD — CONTINUE",
+    "BUILD MY DEFENSE",
+    "LAST STEP"
+   ]
+  },
+  "spam-a": {
+   "label": "Spam calls 2",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "q1",
+     "text": "What brings you here today?",
+     "options": [
+      "The calls just won't stop",
+      "Scam texts are getting worse",
+      "My number leaked somewhere",
+      "Just checking how exposed I am"
+     ]
+    },
+    {
+     "id": "q2",
+     "text": "How many spam or scam calls did you get THIS week?",
+     "options": [
+      "None",
+      "A few",
+      "10+",
+      "I stopped counting"
+     ]
+    },
+    {
+     "id": "q3",
+     "text": "How long have you had your phone number?",
+     "options": [
+      "Under 2 years",
+      "2–5 years",
+      "5–10 years",
+      "10+ years"
+     ]
+    },
+    {
+     "id": "q4",
+     "text": "Ever answered a spam call by accident?",
+     "options": [
+      "Never",
+      "A few times",
+      "All the time, I have to"
+     ]
+    },
+    {
+     "id": "q5",
+     "text": "Where do you think spammers get your number?",
+     "options": [
+      "Random dialing",
+      "Someone sold it",
+      "A leak or breach"
+     ]
+    },
+    {
+     "id": "q6",
+     "text": "True or false: it's legal to sell your phone number online.",
+     "options": [
+      "True",
+      "False"
+     ]
+    },
+    {
+     "id": "q7",
+     "text": "How's your inbox?",
+     "options": [
+      "Clean",
+      "Some junk",
+      "Drowning in spam"
+     ]
+    },
+    {
+     "id": "q8",
+     "text": "Ever tried blocking apps or carrier filters?",
+     "options": [
+      "Never",
+      "Tried — calls still come",
+      "Blocked a few numbers"
+     ]
+    },
+    {
+     "id": "q9",
+     "text": "Who are you protecting?",
+     "options": [
+      "Just me",
+      "Me + partner",
+      "My parents",
+      "The whole family"
+     ]
+    },
+    {
+     "id": "q10",
+     "text": "Ever received a \"your data was leaked\" notice?",
+     "options": [
+      "No",
+      "Once",
+      "Several"
+     ]
+    },
+    {
+     "id": "q11",
+     "text": "Have you or someone close ever been scammed by a call?",
+     "options": [
+      "No",
+      "Almost",
+      "Yes"
+     ]
+    },
+    {
+     "id": "q12",
+     "text": "What do you want us to do?",
+     "options": [
+      "Remove my number from broker lists",
+      "Just alert me",
+      "Both"
+     ]
+    },
+    {
+     "id": "q13",
+     "text": "How hands-on do you want to be?",
+     "options": [
+      "Do everything for me",
+      "Alert me, I'll act",
+      "Both"
+     ]
+    },
+    {
+     "id": "q14",
+     "text": "When your number surfaces on a new list — how fast do you want to know?",
+     "options": [
+      "Instantly",
+      "Daily summary"
+     ]
+    },
+    {
+     "id": "q15",
+     "text": "How urgently do you want the calls handled?",
+     "options": [
+      "ASAP",
+      "Soon",
+      "Just exploring"
+     ]
+    }
+   ],
+   "buttons": [
+    "SHOW MY RESULTS",
+    "SOUNDS GOOD — CONTINUE",
+    "BUILD MY DEFENSE"
+   ]
+  },
+  "scam-a": {
+   "label": "Scam protection",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "q1",
+     "text": "What brings you here today?",
+     "options": [
+      "I lost money to a scam",
+      "Someone close to me was scammed",
+      "I almost fell for one",
+      "I want protection before it happens"
+     ]
+    },
+    {
+     "id": "q2",
+     "text": "What did the scam look like?",
+     "options": [
+      "A call \"from the bank\"",
+      "A phishing email or text",
+      "A fake store or investment",
+      "A romance or friend-in-need scam",
+      "Haven't been hit yet"
+     ]
+    },
+    {
+     "id": "q3",
+     "text": "Do you know how they picked you?",
+     "options": [
+      "They knew my name and number",
+      "Random, I think",
+      "Never thought about it"
+     ]
+    },
+    {
+     "id": "q4",
+     "text": "How many scam calls or texts do you get a week?",
+     "options": [
+      "None",
+      "A few",
+      "10+",
+      "Nonstop"
+     ]
+    },
+    {
+     "id": "q5",
+     "text": "Where do scammers get their target lists?",
+     "options": [
+      "The dark web",
+      "Data brokers",
+      "No idea"
+     ]
+    },
+    {
+     "id": "q6",
+     "text": "Ever seen logins or devices you didn't recognize?",
+     "options": [
+      "Never",
+      "Maybe once",
+      "Yes, definitely"
+     ]
+    },
+    {
+     "id": "q7",
+     "text": "Do you reuse passwords across accounts?",
+     "options": [
+      "Never",
+      "A few",
+      "Most of them"
+     ]
+    },
+    {
+     "id": "q8",
+     "text": "True or false: scam victims usually get targeted again.",
+     "options": [
+      "True",
+      "False"
+     ]
+    },
+    {
+     "id": "q9",
+     "text": "Who are you protecting?",
+     "options": [
+      "Just me",
+      "Me + partner",
+      "My parents",
+      "The whole family"
+     ]
+    },
+    {
+     "id": "q10",
+     "text": "Ever received a \"your data was leaked\" notice?",
+     "options": [
+      "No",
+      "Once",
+      "Several"
+     ]
+    },
+    {
+     "id": "q11",
+     "text": "What would hurt most if it happened (again)?",
+     "options": [
+      "Money stolen",
+      "Losing my accounts",
+      "My family targeted",
+      "I don't want to find out"
+     ]
+    },
+    {
+     "id": "q12",
+     "text": "What should we do first?",
+     "options": [
+      "Cut off their data supply",
+      "Watch & alert me",
+      "Both"
+     ]
+    },
+    {
+     "id": "q13",
+     "text": "How hands-on do you want to be?",
+     "options": [
+      "Do everything for me",
+      "Alert me, I'll act",
+      "Both"
+     ]
+    },
+    {
+     "id": "q14",
+     "text": "If your passwords or SSN traces show up for sale — how fast do you want to know?",
+     "options": [
+      "Instantly",
+      "Daily summary"
+     ]
+    },
+    {
+     "id": "q15",
+     "text": "How urgently do you want this handled?",
+     "options": [
+      "ASAP",
+      "Soon",
+      "Just exploring"
+     ]
+    }
+   ],
+   "buttons": [
+    "SHOW MY RESULTS",
+    "SOUNDS GOOD — CONTINUE",
+    "BUILD MY DEFENSE"
+   ]
+  },
+  "breach-a": {
+   "label": "Breach check 2",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "q1",
+     "text": "What brings you here today?",
+     "options": [
+      "I think my accounts were hacked",
+      "Strange logins or password resets",
+      "Got a \"your data leaked\" notice",
+      "Just checking how exposed I am"
+     ]
+    },
+    {
+     "id": "q2",
+     "text": "Have your accounts ever been hacked — or came close?",
+     "options": [
+      "No",
+      "Almost — caught it in time",
+      "Yes, once",
+      "Yes, more than once"
+     ]
+    },
+    {
+     "id": "q3",
+     "text": "Which accounts do you use most?",
+     "options": [
+      "Email",
+      "Banking",
+      "Social",
+      "Shopping",
+      "Work"
+     ],
+     "multi": true
+    },
+    {
+     "id": "q4",
+     "text": "Reuse the same password across accounts?",
+     "options": [
+      "Never",
+      "A few",
+      "Most"
+     ]
+    },
+    {
+     "id": "q5",
+     "text": "Use 2FA / two-step login?",
+     "options": [
+      "Always",
+      "Sometimes",
+      "Never"
+     ]
+    },
+    {
+     "id": "q6",
+     "text": "Seen logins or devices you don't recognize?",
+     "options": [
+      "No",
+      "Maybe once",
+      "Yes, several"
+     ]
+    },
+    {
+     "id": "q7",
+     "text": "Messages asking to confirm your password or login?",
+     "options": [
+      "No",
+      "A few",
+      "Often"
+     ]
+    },
+    {
+     "id": "q8",
+     "text": "Store IDs, bills or private docs in email or cloud?",
+     "options": [
+      "No",
+      "Some",
+      "Many"
+     ]
+    },
+    {
+     "id": "q9",
+     "text": "Seen a \"your data was leaked\" alert before?",
+     "options": [
+      "No",
+      "Not sure",
+      "Yes, recently"
+     ]
+    },
+    {
+     "id": "q10",
+     "text": "Who are you protecting?",
+     "options": [
+      "Just me",
+      "Me + partner",
+      "The whole family"
+     ]
+    },
+    {
+     "id": "q11",
+     "text": "If we find exposed logins — what do you want?",
+     "options": [
+      "Remove my exposed data",
+      "Just alert me",
+      "Both"
+     ]
+    },
+    {
+     "id": "q12",
+     "text": "How concerned are you about identity theft?",
+     "options": [
+      "Not really",
+      "Somewhat",
+      "Very"
+     ]
+    },
+    {
+     "id": "q13",
+     "text": "If we find your passwords for sale — how fast do you want to know?",
+     "options": [
+      "Instantly",
+      "Daily summary"
+     ]
+    },
+    {
+     "id": "q14",
+     "text": "How urgently do you want this handled?",
+     "options": [
+      "ASAP",
+      "Soon",
+      "Just exploring"
+     ]
+    }
+   ],
+   "buttons": [
+    "SHOW MY RESULTS",
+    "SOUNDS GOOD — CONTINUE",
+    "RUN MY BREACH CHECK"
+   ]
+  },
+  "links-a": {
+   "label": "Scam links",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "q1",
+     "text": "What brings you here today?",
+     "options": [
+      "I clicked something I shouldn't have",
+      "Sketchy texts and emails keep coming",
+      "A deal or store turned out fake",
+      "I want to stop second-guessing every link"
+     ]
+    },
+    {
+     "id": "q2",
+     "text": "What did you do on that page?",
+     "options": [
+      "Typed a password",
+      "Entered card details",
+      "Closed it fast",
+      "Honestly not sure"
+     ]
+    },
+    {
+     "id": "q3",
+     "text": "A text says your package is waiting. The link reads dhl-delivery-support.com. Real or fake?",
+     "options": [
+      "Real",
+      "Fake",
+      "No way to tell"
+     ]
+    },
+    {
+     "id": "q4",
+     "text": "How many scam texts, DMs or emails reach you in a week?",
+     "options": [
+      "Barely any",
+      "A few",
+      "10 or more",
+      "Nonstop"
+     ]
+    },
+    {
+     "id": "q5",
+     "text": "Where do the sketchy links usually show up?",
+     "options": [
+      "Text messages",
+      "Email",
+      "DMs on social",
+      "Search results and ads",
+      "Marketplace and shopping apps"
+     ],
+     "multi": true
+    },
+    {
+     "id": "q6",
+     "text": "True or false: the padlock in the address bar means a site is safe.",
+     "options": [
+      "True",
+      "False",
+      "What padlock?"
+     ]
+    },
+    {
+     "id": "q7",
+     "text": "Have you ever typed a password or card number on a page you later doubted?",
+     "options": [
+      "Yes — a password",
+      "Yes — card details",
+      "Almost, then stopped",
+      "Never"
+     ]
+    },
+    {
+     "id": "q8",
+     "text": "Do you reuse passwords across accounts?",
+     "options": [
+      "Never",
+      "A few",
+      "Most of them"
+     ]
+    },
+    {
+     "id": "q9",
+     "text": "How do scammers know which brands to fake for you?",
+     "options": [
+      "They guess",
+      "They buy my data",
+      "Never thought about it"
+     ]
+    },
+    {
+     "id": "q10",
+     "text": "Who are you protecting?",
+     "options": [
+      "Just me",
+      "Me + partner",
+      "My parents",
+      "The whole family"
+     ]
+    },
+    {
+     "id": "q11",
+     "text": "We spot a page pretending to be your bank. What should we do?",
+     "options": [
+      "Block it before it opens",
+      "Block it and tell me why",
+      "Block everything like it too"
+     ]
+    },
+    {
+     "id": "q12",
+     "text": "Want us to check whether those details have already leaked?",
+     "options": [
+      "Yes, check them",
+      "I already changed them",
+      "Not sure which ones"
+     ]
+    },
+    {
+     "id": "q13",
+     "text": "How hands-on do you want to be?",
+     "options": [
+      "Do everything for me",
+      "Alert me, I'll act",
+      "Both"
+     ]
+    }
+   ],
+   "buttons": [
+    "SHOW ME WHAT THEY SEE",
+    "SOUNDS GOOD — CONTINUE",
+    "BUILD MY SHIELD"
+   ]
+  },
+  "links-b": {
+   "label": "Scam links 2",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "q1",
+     "text": "Ever deleted a suspicious text message from your phone?",
+     "options": [
+      "Yes",
+      "No",
+      "Not sure"
+     ]
+    },
+    {
+     "id": "q2",
+     "text": "What do you spend most of your time doing online?",
+     "options": [
+      "Shopping",
+      "Managing finance",
+      "Reading news",
+      "Checking email",
+      "Searching for information",
+      "Staying in touch with family"
+     ],
+     "multi": true
+    },
+    {
+     "id": "q3",
+     "text": "How often do you use social apps like Facebook or Instagram?",
+     "options": [
+      "Never",
+      "Sometimes",
+      "Daily or almost daily"
+     ]
+    },
+    {
+     "id": "q4",
+     "text": "Do you pay bills or shop online?",
+     "options": [
+      "Never",
+      "Occasionally",
+      "Yes, often"
+     ]
+    },
+    {
+     "id": "q5",
+     "text": "When you shop online, what device do you usually use?",
+     "options": [
+      "Computer",
+      "Phone",
+      "Both"
+     ]
+    },
+    {
+     "id": "q6",
+     "text": "Which of these details have you ever shared online?",
+     "options": [
+      "Social Security number",
+      "Passwords",
+      "Credit card information",
+      "Phone numbers",
+      "Home address",
+      "Email address"
+     ],
+     "multi": true
+    },
+    {
+     "id": "q7",
+     "text": "Do you have payment apps on your phone?",
+     "options": [
+      "Yes",
+      "No",
+      "Not sure"
+     ]
+    },
+    {
+     "id": "q8",
+     "text": "A text says your package is waiting. The link reads dhl-delivery-support.com. Real or fake?",
+     "options": [
+      "Real",
+      "Fake",
+      "No way to tell"
+     ]
+    },
+    {
+     "id": "q9",
+     "text": "True or false: the padlock in the address bar means a site is safe.",
+     "options": [
+      "True",
+      "False",
+      "What padlock?"
+     ]
+    },
+    {
+     "id": "q10",
+     "text": "How do scammers know which brands to fake for you?",
+     "options": [
+      "They guess",
+      "They buy my data",
+      "Never thought about it"
+     ]
+    },
+    {
+     "id": "q11",
+     "text": "Have you ever typed a password or card number on a page you later doubted?",
+     "options": [
+      "Yes — a password",
+      "Yes — card details",
+      "Almost, then stopped",
+      "Never"
+     ]
+    },
+    {
+     "id": "q12",
+     "text": "Want us to check whether those details have already leaked?",
+     "options": [
+      "Yes, check them",
+      "I already changed them",
+      "Not sure which ones"
+     ]
+    },
+    {
+     "id": "q13",
+     "text": "We spot a page pretending to be your bank. What should we do?",
+     "options": [
+      "Block it before it opens",
+      "Block it and tell me why",
+      "Block everything like it too"
+     ]
+    },
+    {
+     "id": "q14",
+     "text": "Who are you protecting?",
+     "options": [
+      "Just me",
+      "Me + partner",
+      "My parents",
+      "The whole family"
+     ]
+    }
+   ],
+   "buttons": [
+    "SHOW ME WHAT THEY SEE",
+    "BUILD MY SHIELD"
+   ]
+  },
+  "g-links-a": {
+   "label": "G Scam links A",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "q1",
+     "text": "What suspicious message did you get last?",
+     "options": [
+      "A package delivery text",
+      "An email from \"my bank\"",
+      "A prize or refund notice",
+      "Just want to check"
+     ]
+    },
+    {
+     "id": "q2",
+     "text": "Have you or someone close lost money to a scam?",
+     "options": [
+      "No, not yet",
+      "Almost — caught it in time",
+      "Yes, me",
+      "Yes, someone close to me"
+     ]
+    },
+    {
+     "id": "q3",
+     "text": "Where do these messages show up?",
+     "options": [
+      "Text messages",
+      "Email",
+      "Facebook or WhatsApp",
+      "Phone calls",
+      "Ads and search results"
+     ],
+     "multi": true
+    },
+    {
+     "id": "q4",
+     "text": "How many of them arrive in a week?",
+     "options": [
+      "Barely any",
+      "A few",
+      "10 or more",
+      "Every single day"
+     ]
+    },
+    {
+     "id": "q5",
+     "text": "What do you usually do with a link you don't trust?",
+     "options": [
+      "Delete it right away",
+      "Open it to see what it is",
+      "Ask family to look at it",
+      "Honestly, it depends"
+     ]
+    },
+    {
+     "id": "q6",
+     "text": "A text says your USPS package needs a $1 fee. The link is usps-package-center.com. Real or fake?",
+     "options": [
+      "Real",
+      "Fake",
+      "No way to tell"
+     ]
+    },
+    {
+     "id": "q7",
+     "text": "How do scammers decide who gets these messages?",
+     "options": [
+      "They send them to everyone",
+      "They buy my info somewhere",
+      "Never thought about it"
+     ]
+    },
+    {
+     "id": "q8",
+     "text": "Do you use the same password on several accounts?",
+     "options": [
+      "Never",
+      "On a few",
+      "On most of them",
+      "Not sure"
+     ]
+    },
+    {
+     "id": "q9",
+     "text": "Ever typed a password or card number on a page you later doubted?",
+     "options": [
+      "Yes — a password",
+      "Yes — card details",
+      "Almost, then stopped",
+      "Never"
+     ]
+    },
+    {
+     "id": "q10",
+     "text": "What have you already tried against these messages?",
+     "options": [
+      "Blocking numbers",
+      "Deleting and ignoring",
+      "Reporting as spam",
+      "A new email or number",
+      "Nothing yet"
+     ],
+     "multi": true
+    },
+    {
+     "id": "q11",
+     "text": "Who are you protecting?",
+     "options": [
+      "Just me",
+      "Me + partner",
+      "My parents",
+      "The whole family"
+     ]
+    },
+    {
+     "id": "q12",
+     "text": "What should we shut down first?",
+     "options": [
+      "The fake texts and emails",
+      "Dangerous links and sites",
+      "My leaked passwords",
+      "My info on sale lists"
+     ]
+    },
+    {
+     "id": "q13",
+     "text": "Where should your protection run?",
+     "options": [
+      "On my phone",
+      "On my computer",
+      "On both"
+     ]
+    },
+    {
+     "id": "q14",
+     "text": "Want us to check if those details already leaked?",
+     "options": [
+      "Yes, check them",
+      "I changed them since",
+      "Not sure which ones"
+     ]
+    },
+    {
+     "id": "q15",
+     "text": "Ready to run your free check?",
+     "options": [
+      "Yes, run my check",
+      "Nervous, but yes"
+     ]
+    }
+   ],
+   "buttons": [
+    "SHOW MY RESULTS",
+    "GOOD — KEEP GOING",
+    "RUN MY FREE CHECK"
+   ]
+  },
+  "g-links-b": {
+   "label": "G Scam links B",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "q1",
+     "text": "Where do sketchy links usually reach you?",
+     "options": [
+      "Text messages",
+      "Email",
+      "Social media and ads",
+      "I'm just here to check"
+     ]
+    },
+    {
+     "id": "q2",
+     "text": "Has a scam ever cost you or family money?",
+     "options": [
+      "Not that I know of",
+      "It came close once",
+      "Yes — me",
+      "Yes — someone close to me"
+     ]
+    },
+    {
+     "id": "q3",
+     "text": "What's part of your normal week online?",
+     "options": [
+      "Banking",
+      "Shopping",
+      "Facebook or Instagram",
+      "Email and news",
+      "Games or streaming"
+     ],
+     "multi": true
+    },
+    {
+     "id": "q4",
+     "text": "A text says your card is locked. First move?",
+     "options": [
+      "Tap the link to fix it",
+      "Call the bank myself",
+      "Delete it and worry",
+      "Depends on the day"
+     ]
+    },
+    {
+     "id": "q5",
+     "text": "Which address is the real Amazon?",
+     "options": [
+      "amazon.com",
+      "amazon-deals-shop.com",
+      "They look the same to me"
+     ]
+    },
+    {
+     "id": "q6",
+     "text": "Can looks alone prove a page is real?",
+     "options": [
+      "Yes, if it looks right",
+      "Probably not",
+      "Never thought about it"
+     ]
+    },
+    {
+     "id": "q7",
+     "text": "How do you keep track of passwords?",
+     "options": [
+      "Same one most places",
+      "My browser remembers them",
+      "A notebook at home",
+      "A password app"
+     ]
+    },
+    {
+     "id": "q8",
+     "text": "Ever typed your card on a page, then wondered?",
+     "options": [
+      "Yes — my card number",
+      "Yes — a password",
+      "Stopped myself once",
+      "No, never"
+     ]
+    },
+    {
+     "id": "q9",
+     "text": "Guess: how many new scam sites daily?",
+     "options": [
+      "A few hundred",
+      "A few thousand",
+      "Tens of thousands",
+      "No idea"
+     ]
+    },
+    {
+     "id": "q10",
+     "text": "How long have you used your main email?",
+     "options": [
+      "Under 5 years",
+      "5–15 years",
+      "Over 15 years",
+      "Too long to count"
+     ]
+    },
+    {
+     "id": "q11",
+     "text": "What do you already do to stay safe?",
+     "options": [
+      "Antivirus",
+      "I read links carefully",
+      "I avoid unknown sites",
+      "Family checks things for me",
+      "Nothing special"
+     ],
+     "multi": true
+    },
+    {
+     "id": "q12",
+     "text": "Do more scam messages show up since then?",
+     "options": [
+      "Yes, noticeably more",
+      "About the same",
+      "Hard to say"
+     ]
+    },
+    {
+     "id": "q13",
+     "text": "Who are you protecting?",
+     "options": [
+      "Just me",
+      "Me + partner",
+      "My parents",
+      "The whole family"
+     ]
+    },
+    {
+     "id": "q14",
+     "text": "What should we lock down first?",
+     "options": [
+      "Fake bank and card pages",
+      "Shopping and deal scams",
+      "Links in texts and email",
+      "My leaked info"
+     ]
+    },
+    {
+     "id": "q15",
+     "text": "Where do you spend your time online?",
+     "options": [
+      "Mostly my phone",
+      "Mostly my computer",
+      "Both, every day"
+     ]
+    },
+    {
+     "id": "q16",
+     "text": "Ready to see your real record?",
+     "options": [
+      "Yes — show me",
+      "Nervous, but yes"
+     ]
+    }
+   ],
+   "buttons": [
+    "SEE WHAT THEY HAVE",
+    "SOUNDS GOOD — NEXT",
+    "RUN MY FREE CHECK"
+   ]
+  },
+  "g-links-c": {
+   "label": "G Scam link C",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "q1",
+     "text": "Where do you see links you don’t trust?",
+     "options": [
+      "In text messages",
+      "In emails",
+      "In ads I scroll past",
+      "Not sure — just checking"
+     ]
+    },
+    {
+     "id": "q1b",
+     "text": "Have you ever bought from an ad you tapped?",
+     "options": [
+      "Yes, more than once",
+      "Once or twice",
+      "Never bought that way",
+      "I don’t remember"
+     ]
+    },
+    {
+     "id": "q2",
+     "text": "Has one of these ever cost real money?",
+     "options": [
+      "Yes — it happened to me",
+      "Yes — someone close to me",
+      "Almost — I caught it in time",
+      "No, not that I know of"
+     ]
+    },
+    {
+     "id": "q3",
+     "text": "How often do you have to judge a link?",
+     "options": [
+      "Most days",
+      "A few times a week",
+      "Maybe once a month",
+      "I never really think about it"
+     ]
+    },
+    {
+     "id": "q4",
+     "text": "What do you use your phone for?",
+     "options": [
+      "Banking and paying bills",
+      "Shopping and tracking packages",
+      "Medicare or health portals",
+      "Messaging family and friends",
+      "Mostly just calls and texts"
+     ],
+     "multi": true
+    },
+    {
+     "id": "q5",
+     "text": "When a link looks urgent, what do you do?",
+     "options": [
+      "I usually just tap it",
+      "I look at the address first",
+      "I call the company myself",
+      "Depends how tired I am"
+     ]
+    },
+    {
+     "id": "q6",
+     "text": "Where do you open most links?",
+     "options": [
+      "On my phone",
+      "On a computer",
+      "Both about the same",
+      "Never thought about it"
+     ]
+    },
+    {
+     "id": "q7",
+     "text": "What’s saved on your phone or browser?",
+     "options": [
+      "A card number",
+      "Passwords",
+      "My home address",
+      "Nothing that I know of"
+     ],
+     "multi": true
+    },
+    {
+     "id": "q8",
+     "text": "Which one is the real address?",
+     "options": [
+      "amazon.com",
+      "arnazon.com",
+      "amazon-orders-help.com",
+      "I honestly can’t tell"
+     ]
+    },
+    {
+     "id": "q9",
+     "text": "What can a fake page do in seconds?",
+     "options": [
+      "Nothing until I type something",
+      "Take my card details",
+      "Copy my password",
+      "I’ve never thought about it"
+     ]
+    },
+    {
+     "id": "q10",
+     "text": "What have you already tried?",
+     "options": [
+      "Blocking numbers and senders",
+      "Changing passwords",
+      "Just ignoring them",
+      "Nothing yet"
+     ]
+    },
+    {
+     "id": "q11",
+     "text": "Who are you protecting?",
+     "options": [
+      "Just me",
+      "Me + partner",
+      "My parents",
+      "Whole family"
+     ]
+    },
+    {
+     "id": "q12",
+     "text": "What should we shut down first?",
+     "options": [
+      "Fake texts and their pages",
+      "Scam emails",
+      "Scam ads in my feed",
+      "My details being sold"
+     ]
+    },
+    {
+     "id": "q13",
+     "text": "Ready for us to run your check?",
+     "options": [
+      "Yes, run it now",
+      "Yes — and email me a copy",
+      "Show me and I’ll decide"
+     ]
+    }
+   ],
+   "buttons": [
+    "Got it — keep going",
+    "Continue",
+    "Makes sense — next",
+    "Show me the fix",
+    "Good — carry on",
+    "Run my check",
+    "Show me my results"
+   ]
+  },
+  "g-links-d": {
+   "label": "G Scam link d",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "d1",
+     "text": "What did the last suspicious message ask for?",
+     "options": [
+      "Pay a small fee",
+      "Log into an account",
+      "Claim a prize",
+      "Nothing yet, just curious"
+     ]
+    },
+    {
+     "id": "d2",
+     "text": "Has a fake page ever taken your money?",
+     "options": [
+      "Yes, it happened to me",
+      "Almost — I stopped in time",
+      "Yes, someone in my family",
+      "Not that I know of"
+     ]
+    },
+    {
+     "id": "d3",
+     "text": "How often does something like that reach you?",
+     "options": [
+      "Almost every day",
+      "A few times a week",
+      "Once or twice a month",
+      "Hard to say, I delete them"
+     ]
+    },
+    {
+     "id": "d4",
+     "text": "What is saved on your phone right now?",
+     "options": [
+      "A card in the browser or wallet",
+      "A banking app",
+      "A store or delivery account",
+      "Your email account",
+      "None of these"
+     ],
+     "multi": true
+    },
+    {
+     "id": "d5",
+     "text": "How do you usually pay when you buy online?",
+     "options": [
+      "A card saved in the browser",
+      "Apple Pay or Google Pay",
+      "I type the card in each time",
+      "Depends on the store"
+     ]
+    },
+    {
+     "id": "d6",
+     "text": "Ever bought something you saw in a feed ad?",
+     "options": [
+      "Yes, more than once",
+      "Once or twice",
+      "No, never",
+      "I don’t remember"
+     ]
+    },
+    {
+     "id": "d7",
+     "text": "How many fake websites go live every day?",
+     "options": [
+      "About 100",
+      "About 1,000",
+      "About 10,000",
+      "No idea"
+     ]
+    },
+    {
+     "id": "d8",
+     "text": "Which one of these is the real Amazon address?",
+     "options": [
+      "amazon.com",
+      "amazon-orders.com",
+      "amazon.secure-login.com",
+      "I couldn’t tell them apart"
+     ]
+    },
+    {
+     "id": "d9",
+     "text": "If money left your account, when would you notice?",
+     "options": [
+      "Straight away, I get alerts",
+      "Within a day or two",
+      "When the statement arrives",
+      "I’m honestly not sure"
+     ]
+    },
+    {
+     "id": "d10",
+     "text": "Do you reuse the same password anywhere?",
+     "options": [
+      "Yes, on several",
+      "A couple share one",
+      "They’re all different",
+      "I’m not sure"
+     ]
+    },
+    {
+     "id": "d11",
+     "text": "What have you already tried to stop this?",
+     "options": [
+      "Blocked the numbers",
+      "Deleted the messages",
+      "Changed a password",
+      "Called the bank",
+      "Nothing yet"
+     ],
+     "multi": true
+    },
+    {
+     "id": "d12",
+     "text": "Who are you protecting?",
+     "options": [
+      "Just me",
+      "Me + partner",
+      "My parents",
+      "Whole family"
+     ]
+    },
+    {
+     "id": "d13",
+     "text": "What should we close off first?",
+     "options": [
+      "My cards and bank",
+      "My email and passwords",
+      "My name and address on those sites",
+      "Someone else in the family"
+     ]
+    },
+    {
+     "id": "d14",
+     "text": "Ready for us to run your check?",
+     "options": [
+      "Yes, run it",
+      "Yes, but keep it short",
+      "Show me what you find first"
+     ]
+    }
+   ],
+   "buttons": [
+    "GOT IT, NEXT",
+    "CONTINUE",
+    "RUN MY CHECK",
+    "SHOW MY RESULTS"
+   ]
+  },
+  "g-links-e": {
+   "label": "G Scam link e",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "e1",
+     "text": "Ever tapped a link, then wondered if you should?",
+     "options": [
+      "Yes, more than once",
+      "Once or twice",
+      "I stop myself first",
+      "Not sure, just checking"
+     ]
+    },
+    {
+     "id": "e2",
+     "text": "Has a fake page cost you or someone close?",
+     "options": [
+      "Yes — it happened to me",
+      "Yes — someone close to me",
+      "A close call, no money lost",
+      "Not that I know of"
+     ]
+    },
+    {
+     "id": "e3",
+     "text": "What do you handle on your phone?",
+     "options": [
+      "Banking",
+      "Shopping",
+      "Paying bills",
+      "Sending money to family",
+      "Tracking deliveries",
+      "None of these"
+     ],
+     "multi": true
+    },
+    {
+     "id": "e4",
+     "text": "A page asks you to sign in. Then what?",
+     "options": [
+      "Type the password in",
+      "Let the phone fill it",
+      "Open the app instead",
+      "Depends on the message"
+     ]
+    },
+    {
+     "id": "e5",
+     "text": "How long does a fake page usually stay online?",
+     "options": [
+      "A few months",
+      "A few weeks",
+      "About a day",
+      "Under an hour",
+      "No idea"
+     ]
+    },
+    {
+     "id": "e6",
+     "text": "How many new web addresses belong to criminals?",
+     "options": [
+      "1 in 100",
+      "1 in 20",
+      "1 in 5",
+      "No idea"
+     ]
+    },
+    {
+     "id": "e7",
+     "text": "Ever bought something from an ad in your feed?",
+     "options": [
+      "Yes, more than once",
+      "Once",
+      "No, but I’ve been tempted",
+      "Never"
+     ]
+    },
+    {
+     "id": "e8",
+     "text": "Same password in more than one place?",
+     "options": [
+      "Mostly one password",
+      "A few I reuse",
+      "All different",
+      "Not sure"
+     ]
+    },
+    {
+     "id": "e9",
+     "text": "What do you do with a suspicious link?",
+     "options": [
+      "Look at the web address",
+      "Delete anything I didn’t expect",
+      "Ask someone I trust",
+      "Call the company myself",
+      "Something on my phone blocks them",
+      "Nothing in particular"
+     ],
+     "multi": true
+    },
+    {
+     "id": "e10",
+     "text": "Ever checked what’s already out there about you?",
+     "options": [
+      "Yes — worse than I thought",
+      "Yes — it looked fine",
+      "No, never",
+      "I wouldn’t know how"
+     ]
+    },
+    {
+     "id": "e11",
+     "text": "After that happened, what changed?",
+     "options": [
+      "Changed some passwords",
+      "Called the bank",
+      "Stopped opening links",
+      "Nothing really changed"
+     ]
+    },
+    {
+     "id": "e12",
+     "text": "What would you most want stopped first?",
+     "options": [
+      "Fake payment pages",
+      "Fake sign-in pages",
+      "The texts and emails themselves",
+      "My details being sold at all",
+      "Whatever matters most"
+     ]
+    },
+    {
+     "id": "e13",
+     "text": "Who are you protecting?",
+     "options": [
+      "Just me",
+      "Me + my partner",
+      "My parents",
+      "My kids",
+      "The whole family"
+     ]
+    },
+    {
+     "id": "e14",
+     "text": "Ready for us to run your check?",
+     "options": [
+      "Yes — run my check",
+      "Yes, if it’s quick",
+      "Yes, if my details stay private",
+      "I’m still deciding"
+     ]
+    }
+   ],
+   "buttons": [
+    "Got it — next",
+    "Show me why",
+    "Continue",
+    "Run my check",
+    "Show my results"
+   ]
+  },
+  "g-links-f": {
+   "label": "G Scam link F",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "q1",
+     "text": "How often do you get links you don’t trust?",
+     "options": [
+      "Almost every day",
+      "A few times a week",
+      "Once in a while",
+      "Hardly ever"
+     ]
+    },
+    {
+     "id": "q2",
+     "text": "Where do these links show up?",
+     "options": [
+      "Text messages",
+      "Email",
+      "Facebook or Messenger",
+      "Ads in my feed",
+      "Not sure"
+     ],
+     "multi": true
+    },
+    {
+     "id": "q3",
+     "text": "Has a fake page ever caught you?",
+     "options": [
+      "Yes — I entered something",
+      "Almost — I caught it",
+      "Someone close to me",
+      "Not that I know of"
+     ]
+    },
+    {
+     "id": "q4",
+     "text": "Which one is the real Amazon address?",
+     "options": [
+      "amazon.com",
+      "arnazon.com",
+      "amazon-orders.com",
+      "They look identical to me"
+     ]
+    },
+    {
+     "id": "q5",
+     "text": "Do sites remember your card details?",
+     "options": [
+      "Yes, most of them",
+      "One or two",
+      "I type them each time",
+      "Not sure"
+     ]
+    },
+    {
+     "id": "q6",
+     "text": "How do you usually open a link?",
+     "options": [
+      "Tap it right away",
+      "Check the address first",
+      "Ask someone I trust",
+      "Depends on the day"
+     ]
+    },
+    {
+     "id": "q7",
+     "text": "Do you reuse the same password?",
+     "options": [
+      "Yes, on most sites",
+      "A few, reused",
+      "Different one everywhere",
+      "I couldn’t tell you"
+     ]
+    },
+    {
+     "id": "q8",
+     "text": "Have you checked if your email leaked?",
+     "options": [
+      "Yes, a while back",
+      "No, never",
+      "I got an alert once",
+      "Didn’t know I could"
+     ]
+    },
+    {
+     "id": "q9",
+     "text": "What have you tried so far?",
+     "options": [
+      "Deleting the messages",
+      "Blocking the sender",
+      "Changed some passwords",
+      "Called my bank",
+      "Nothing yet"
+     ],
+     "multi": true
+    },
+    {
+     "id": "q10",
+     "text": "What should we protect first?",
+     "options": [
+      "My bank and card",
+      "My email account",
+      "My phone number",
+      "All of it"
+     ]
+    },
+    {
+     "id": "q11",
+     "text": "Who are you protecting?",
+     "options": [
+      "Just me",
+      "Me + partner",
+      "My parents",
+      "Whole family"
+     ]
+    },
+    {
+     "id": "q12",
+     "text": "Ready for us to run your check?",
+     "options": [
+      "Yes — check my email",
+      "Yes, and my family too",
+      "Show me what you find"
+     ]
+    }
+   ],
+   "buttons": [
+    "Got it — next",
+    "Keep going",
+    "Show me the check",
+    "Show my results",
+    "Unlock my discount"
+   ]
+  },
+  "g-links-g": {
+   "label": "G Links G",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "g7-q1",
+     "text": "What has landed in your messages lately?",
+     "options": [
+      "Nothing yet — just checking",
+      "A delivery notice",
+      "A bank alert",
+      "A prize or coupon"
+     ]
+    },
+    {
+     "id": "g7-q2",
+     "text": "Has a fake message ever caught someone you know?",
+     "options": [
+      "No, not that I know",
+      "It nearly got me",
+      "Yes — someone close to me",
+      "Yes — it got me"
+     ]
+    },
+    {
+     "id": "g7-q3",
+     "text": "Where do links usually reach you?",
+     "options": [
+      "Text messages",
+      "Email",
+      "Facebook or Messenger",
+      "Ads and posts",
+      "Hard to say"
+     ],
+     "multi": true
+    },
+    {
+     "id": "g7-q4",
+     "text": "What do you handle from your phone?",
+     "options": [
+      "Banking",
+      "Shopping",
+      "Email",
+      "Medicare or health",
+      "Bills and taxes"
+     ],
+     "multi": true
+    },
+    {
+     "id": "g7-q5",
+     "text": "Which address is really Amazon?",
+     "options": [
+      "amazon.com",
+      "arnazon.com",
+      "They look the same"
+     ]
+    },
+    {
+     "id": "g7-q6",
+     "text": "How long does a fake page stay online?",
+     "options": [
+      "A few months",
+      "A few weeks",
+      "A few hours",
+      "No idea"
+     ]
+    },
+    {
+     "id": "g7-q7",
+     "text": "How many passwords do you use?",
+     "options": [
+      "A different one everywhere",
+      "A few I rotate",
+      "Mostly the same one",
+      "I would have to think"
+     ]
+    },
+    {
+     "id": "g7-q8",
+     "text": "Do your accounts alert you when money moves?",
+     "options": [
+      "Yes, all of them",
+      "Some of them",
+      "No",
+      "I do not know"
+     ]
+    },
+    {
+     "id": "g7-q9",
+     "text": "What do you do when something looks off?",
+     "options": [
+      "Delete it",
+      "Ask someone I trust",
+      "Call the company myself",
+      "Tap it to find out"
+     ]
+    },
+    {
+     "id": "g7-q10",
+     "text": "Who are you protecting?",
+     "options": [
+      "Just me",
+      "Me + partner",
+      "My parents",
+      "Whole family"
+     ]
+    },
+    {
+     "id": "g7-q11",
+     "text": "What should we block first?",
+     "options": [
+      "Fake payment pages",
+      "Fake sign-in pages",
+      "Fake delivery notices",
+      "Fake prize offers"
+     ]
+    },
+    {
+     "id": "g7-q12",
+     "text": "Ready for us to run your check?",
+     "options": [
+      "Yes — run it",
+      "Yes, and keep watching after",
+      "Show me what you found"
+     ]
+    }
+   ],
+   "buttons": [
+    "Got it — next",
+    "Next — why the fakes work",
+    "Next — what we switch on",
+    "Show me the fix",
+    "See the fix",
+    "Build my check",
+    "Show my results",
+    "Build my protection plan"
+   ]
+  },
+  "g-links-h": {
+   "label": "G Scam links H",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "q1-1",
+     "text": "How often does a link you don't trust arrive?",
+     "options": [
+      "Almost every day",
+      "A few times a week",
+      "Once in a while",
+      "I just want to check"
+     ]
+    },
+    {
+     "id": "q1-2",
+     "text": "Where do most of them land?",
+     "options": [
+      "Texts",
+      "Email",
+      "Facebook or Messenger",
+      "Ads in my feed"
+     ]
+    },
+    {
+     "id": "q1-3",
+     "text": "Has one ever caught you or someone close?",
+     "options": [
+      "Yes — it cost me money",
+      "Yes — someone I know",
+      "I almost did",
+      "No, never"
+     ]
+    },
+    {
+     "id": "q2-1",
+     "text": "What's on the phone you read messages on?",
+     "options": [
+      "Banking app",
+      "My main email",
+      "Stores with my card saved",
+      "None of these"
+     ],
+     "multi": true
+    },
+    {
+     "id": "q2-2",
+     "text": "Where is your card saved for one-tap buying?",
+     "options": [
+      "Amazon or Walmart",
+      "Apple Pay or Google Pay",
+      "Several shopping sites",
+      "Nowhere — I type it"
+     ]
+    },
+    {
+     "id": "q2-3",
+     "text": "Have you ever bought from a feed ad?",
+     "options": [
+      "Yes, more than once",
+      "Once or twice",
+      "I look but don't buy",
+      "Never"
+     ]
+    },
+    {
+     "id": "q3-1",
+     "text": "Is one password used in more than one place?",
+     "options": [
+      "Yes, in a few places",
+      "A couple of old ones",
+      "No, all different",
+      "I couldn't say"
+     ]
+    },
+    {
+     "id": "q3-2",
+     "text": "Have you ever checked if your email leaked?",
+     "options": [
+      "Yes, at some point",
+      "Only heard about breaches",
+      "Never",
+      "Not sure how"
+     ]
+    },
+    {
+     "id": "q3-3",
+     "text": "Which web address belongs to the real PayPal?",
+     "options": [
+      "paypal.com",
+      "paypal-secure.com",
+      "paypal.verify-login.net",
+      "I couldn't tell them apart"
+     ]
+    },
+    {
+     "id": "q4-1",
+     "text": "What do you do when a link looks off?",
+     "options": [
+      "Delete it and move on",
+      "Read the web address",
+      "Call the company myself",
+      "Nothing in particular"
+     ]
+    },
+    {
+     "id": "q4-2",
+     "text": "Who are you protecting?",
+     "options": [
+      "Just me",
+      "Me + partner",
+      "My parents",
+      "The whole family"
+     ]
+    },
+    {
+     "id": "q4-3",
+     "text": "What would hurt most to lose?",
+     "options": [
+      "Money in my accounts",
+      "My email and passwords",
+      "My home address",
+      "My family's details"
+     ]
+    },
+    {
+     "id": "q4-4",
+     "text": "Ready for us to run your check?",
+     "options": [
+      "Yes, run it",
+      "Yes — check my phone too",
+      "Show me what you find"
+     ]
+    }
+   ],
+   "buttons": [
+    "Got it — next",
+    "CONTINUE",
+    "RUN MY CHECK",
+    "SHOW MY RESULTS"
+   ]
+  },
+  "g-links-i": {
+   "label": "G Scam links I",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "q1",
+     "text": "Which message with a link reached you last?",
+     "options": [
+      "A package or delivery notice",
+      "A coupon, deal or refund",
+      "A bank or PayPal alert",
+      "Not sure, just checking"
+     ]
+    },
+    {
+     "id": "q2",
+     "text": "How often do unexpected links reach you?",
+     "options": [
+      "Almost every day",
+      "A few times a week",
+      "Only now and then",
+      "Hard to say"
+     ]
+    },
+    {
+     "id": "q3",
+     "text": "Has a link ever cost you or someone close?",
+     "options": [
+      "Yes, money was taken",
+      "Close call, caught it",
+      "Someone close to me",
+      "Not that I know of"
+     ]
+    },
+    {
+     "id": "q4",
+     "text": "Where do most of your links come from?",
+     "options": [
+      "Text messages",
+      "Email",
+      "Facebook or Instagram",
+      "Family group chats",
+      "All over"
+     ]
+    },
+    {
+     "id": "q5",
+     "text": "Where do you pay online?",
+     "options": [
+      "Amazon or online stores",
+      "PayPal or Venmo",
+      "Bank or card app",
+      "Bills and subscriptions",
+      "I don’t pay online"
+     ],
+     "multi": true
+    },
+    {
+     "id": "q6",
+     "text": "Where is your card saved?",
+     "options": [
+      "In my phone wallet",
+      "On store sites",
+      "I type it each time",
+      "Not sure"
+     ]
+    },
+    {
+     "id": "q7",
+     "text": "Do you reuse one password for shopping and email?",
+     "options": [
+      "Yes, mostly one",
+      "A few different ones",
+      "A different one everywhere",
+      "Not sure"
+     ]
+    },
+    {
+     "id": "q8",
+     "text": "Which step gives a fake page your money?",
+     "options": [
+      "Opening the page",
+      "Typing your card or password",
+      "Getting the text",
+      "Not sure"
+     ]
+    },
+    {
+     "id": "q9",
+     "text": "How long does a fake page usually stay online?",
+     "options": [
+      "About 33 minutes",
+      "A few days",
+      "Weeks or more",
+      "No idea"
+     ]
+    },
+    {
+     "id": "q10",
+     "text": "What do you do with a doubtful link?",
+     "options": [
+      "Delete it",
+      "Read the address closely",
+      "Call the company",
+      "Ask a relative",
+      "Nothing special"
+     ]
+    },
+    {
+     "id": "q11",
+     "text": "What would hurt most if a page took it?",
+     "options": [
+      "Card or bank",
+      "Email login",
+      "Amazon or PayPal",
+      "Phone number",
+      "SSN or ID"
+     ]
+    },
+    {
+     "id": "q12",
+     "text": "Who are you protecting?",
+     "options": [
+      "Just me",
+      "Me + partner",
+      "My parents",
+      "Whole family"
+     ]
+    },
+    {
+     "id": "q13",
+     "text": "Ready to see what a fake page already knows?",
+     "options": [
+      "Yes, run my check",
+      "Show me first",
+      "Just curious"
+     ]
+    }
+   ],
+   "buttons": [
+    "Got it, next",
+    "Keep going",
+    "Makes sense, next",
+    "Got it",
+    "Run my check",
+    "Show my results",
+    "Start my first month"
+   ]
+  },
+  "g-spam-a": {
+   "label": "G Spam calls A",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "calls-often",
+     "text": "How often do unknown numbers call you?",
+     "options": [
+      "A few times a week",
+      "Several times a day",
+      "Not often — just checking",
+      "I stopped counting"
+     ]
+    },
+    {
+     "id": "caller-claims",
+     "text": "Who do the callers usually say they are?",
+     "options": [
+      "Medicare or a health plan",
+      "My bank or card company",
+      "A delivery or order problem",
+      "Social Security or the IRS",
+      "A different story every time"
+     ]
+    },
+    {
+     "id": "cost-money",
+     "text": "Has a scam call ever cost you money?",
+     "options": [
+      "No, I hang up",
+      "Someone close to me",
+      "Yes, it happened to me",
+      "Not sure"
+     ]
+    },
+    {
+     "id": "source-guess",
+     "text": "Where do you think they got your number?",
+     "options": [
+      "A store or warranty card",
+      "An online sign-up",
+      "A data leak",
+      "No idea"
+     ]
+    },
+    {
+     "id": "shared-where",
+     "text": "Where has your number been shared over the years?",
+     "options": [
+      "Doctor or pharmacy forms",
+      "Store cards or contests",
+      "Online orders and deliveries",
+      "No idea, honestly"
+     ],
+     "multi": true
+    },
+    {
+     "id": "number-age",
+     "text": "How long have you had this number?",
+     "options": [
+      "Less than 5 years",
+      "5 to 15 years",
+      "More than 15 years",
+      "Most of my life"
+     ]
+    },
+    {
+     "id": "checked-listings",
+     "text": "Have you checked what is listed under your name?",
+     "options": [
+      "Never looked",
+      "Looked once — did not like it",
+      "Asked a site to remove me",
+      "Would not know where to start"
+     ]
+    },
+    {
+     "id": "tried-what",
+     "text": "What have you already tried to stop them?",
+     "options": [
+      "Blocked numbers one by one",
+      "Silenced unknown callers",
+      "Joined the Do Not Call list",
+      "Nothing yet"
+     ],
+     "multi": true
+    },
+    {
+     "id": "priority",
+     "text": "What would you want taken down first?",
+     "options": [
+      "My phone number",
+      "My home address",
+      "My email address",
+      "My family’s names",
+      "Everything"
+     ]
+    },
+    {
+     "id": "protecting",
+     "text": "Who are you protecting?",
+     "options": [
+      "Just me",
+      "Me + partner",
+      "My parents",
+      "Whole family"
+     ]
+    },
+    {
+     "id": "bank-codes",
+     "text": "Does your bank text codes to that number?",
+     "options": [
+      "Yes, it does",
+      "No, different number",
+      "Probably — never thought about it"
+     ]
+    },
+    {
+     "id": "ready",
+     "text": "Ready for us to run your check?",
+     "options": [
+      "Yes, show me",
+      "Yes — keep it private",
+      "Show me what you find first"
+     ]
+    }
+   ],
+   "buttons": [
+    "GOT IT — WHAT’S NEXT",
+    "SO WHAT NOW?",
+    "RUN MY CHECK",
+    "SHOW MY RESULTS",
+    "SEE MY PLAN"
+   ]
+  },
+  "g-spam-b": {
+   "label": "G Spam calls B",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "q1",
+     "text": "How many calls from unknown numbers do you get?",
+     "options": [
+      "Several a day",
+      "A few a week",
+      "Now and then",
+      "Just checking"
+     ]
+    },
+    {
+     "id": "q2",
+     "text": "What do the calls and texts claim?",
+     "options": [
+      "Medicare or Social Security",
+      "Car warranty or surveys",
+      "Tolls, packages, prizes",
+      "Your bank or Amazon",
+      "A bit of everything"
+     ]
+    },
+    {
+     "id": "q3",
+     "text": "Has a call ever cost you or someone close?",
+     "options": [
+      "Yes, money was lost",
+      "Close call, hung up",
+      "Someone close to me",
+      "Not that I know of"
+     ]
+    },
+    {
+     "id": "q4",
+     "text": "Where do they reach you most?",
+     "options": [
+      "Phone calls",
+      "Text messages",
+      "Both, all day",
+      "Mostly voicemails"
+     ]
+    },
+    {
+     "id": "q5",
+     "text": "Where have you given out your number?",
+     "options": [
+      "Doctor or pharmacy forms",
+      "Online orders",
+      "Store loyalty cards",
+      "Contests or warranties",
+      "Not sure"
+     ],
+     "multi": true
+    },
+    {
+     "id": "q6",
+     "text": "Why doesn’t blocking a number stop the calls?",
+     "options": [
+      "They use a new number",
+      "My number stays listed",
+      "Blocking works for me",
+      "Not sure"
+     ]
+    },
+    {
+     "id": "q7",
+     "text": "Do you answer calls you don’t recognize?",
+     "options": [
+      "Usually, could be important",
+      "Sometimes",
+      "Never",
+      "Voicemail decides"
+     ]
+    },
+    {
+     "id": "q8",
+     "text": "How long have you had this number?",
+     "options": [
+      "Over 10 years",
+      "3 to 10 years",
+      "Under 3 years",
+      "Not sure"
+     ]
+    },
+    {
+     "id": "q9",
+     "text": "What have you tried against the calls?",
+     "options": [
+      "Blocking numbers",
+      "Silencing unknown callers",
+      "The Do Not Call list",
+      "A call-blocking app",
+      "Nothing yet"
+     ]
+    },
+    {
+     "id": "q10",
+     "text": "What should stop first?",
+     "options": [
+      "The calls",
+      "The texts",
+      "Fake bank or Medicare calls",
+      "My address online",
+      "All of it"
+     ]
+    },
+    {
+     "id": "q11",
+     "text": "Who are you protecting?",
+     "options": [
+      "Just me",
+      "Me + partner",
+      "My parents",
+      "Whole family"
+     ]
+    },
+    {
+     "id": "q12",
+     "text": "Ready to see who hands out your number?",
+     "options": [
+      "Yes, run my check",
+      "Show me first",
+      "Just curious"
+     ]
+    }
+   ],
+   "buttons": [
+    "Got it, next",
+    "Keep going",
+    "Makes sense, next",
+    "Got it",
+    "Run my check",
+    "Show my results",
+    "Start my first month"
+   ]
+  },
+  "g-spam-c": {
+   "label": "G Spam calls C",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "q1",
+     "text": "Ever hung up on a suspicious phone call?",
+     "options": [
+      "Yes",
+      "No",
+      "Not sure",
+      "Just curious"
+     ]
+    },
+    {
+     "id": "q2",
+     "text": "How often do unknown numbers call you?",
+     "options": [
+      "Every day",
+      "A few a week",
+      "Once in a while",
+      "Never counted"
+     ]
+    },
+    {
+     "id": "q3",
+     "text": "Ever lost money or sleep over a scam call?",
+     "options": [
+      "Lost money",
+      "Lost sleep, not money",
+      "Someone close to me",
+      "Not yet"
+     ]
+    },
+    {
+     "id": "q4",
+     "text": "Do you pick up numbers you don’t know?",
+     "options": [
+      "Usually, could be important",
+      "Sometimes",
+      "No, voicemail can have it",
+      "Depends on the day"
+     ]
+    },
+    {
+     "id": "q5",
+     "text": "Where do scam callers get your number?",
+     "options": [
+      "From sites that sell it",
+      "They dial at random",
+      "My phone leaks it",
+      "No idea"
+     ]
+    },
+    {
+     "id": "q6",
+     "text": "Which of these have you ever done?",
+     "options": [
+      "Answered a “Medicare” call",
+      "Pressed 1 to opt out",
+      "Tapped a text link",
+      "Called a number back",
+      "None of these"
+     ],
+     "multi": true
+    },
+    {
+     "id": "q7",
+     "text": "What do the callers usually want?",
+     "options": [
+      "A payment or gift card",
+      "A code or password",
+      "To “confirm” an order",
+      "I hang up first"
+     ]
+    },
+    {
+     "id": "q8",
+     "text": "Ever checked if your number is for sale online?",
+     "options": [
+      "Yes, recently",
+      "Years ago",
+      "Never",
+      "Didn’t know you could"
+     ]
+    },
+    {
+     "id": "q9",
+     "text": "What have you tried so far?",
+     "options": [
+      "Blocking numbers",
+      "The Do Not Call list",
+      "Ignoring unknown calls",
+      "A blocker app",
+      "Nothing yet"
+     ]
+    },
+    {
+     "id": "q10",
+     "text": "What should we shut off first?",
+     "options": [
+      "The calls",
+      "The texts",
+      "The links inside texts",
+      "Fake “bank” and “Medicare” calls",
+      "All of it"
+     ]
+    },
+    {
+     "id": "q11",
+     "text": "Who are you protecting?",
+     "options": [
+      "Just me",
+      "Me + partner",
+      "My parents",
+      "Whole family"
+     ]
+    },
+    {
+     "id": "q12",
+     "text": "Want to see who sells your number?",
+     "options": [
+      "Yes, check now",
+      "Show me first",
+      "Just curious"
+     ]
+    }
+   ],
+   "buttons": [
+    "Got it",
+    "Keep going",
+    "Makes sense",
+    "Okay",
+    "Check my number",
+    "See my results",
+    "Start my month"
+   ]
+  },
+  "g-spam-d": {
+   "label": "G Spam calls D",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "q1",
+     "text": "Got a call from “Medicare” or “Social Security” lately?",
+     "options": [
+      "Yes, this week",
+      "A while ago",
+      "Not that I remember",
+      "Not sure"
+     ]
+    },
+    {
+     "id": "q2",
+     "text": "What do you do when an unknown number calls?",
+     "options": [
+      "Let it ring",
+      "Pick up, could be anyone",
+      "Look it up first",
+      "Depends on my mood"
+     ]
+    },
+    {
+     "id": "q3",
+     "text": "Ever felt shaky after a call that seemed off?",
+     "options": [
+      "Yes, more than once",
+      "Once",
+      "Never",
+      "Not sure"
+     ]
+    },
+    {
+     "id": "q4",
+     "text": "Who else in your house picks up unknown calls?",
+     "options": [
+      "My spouse",
+      "My parents",
+      "Kids or grandkids",
+      "Just me"
+     ]
+    },
+    {
+     "id": "q5",
+     "text": "What happens when you press 1 to opt out?",
+     "options": [
+      "The calls stop",
+      "More calls come",
+      "Nothing changes",
+      "Not sure"
+     ]
+    },
+    {
+     "id": "q6",
+     "text": "Which of these calls reached you this year?",
+     "options": [
+      "Medicare or Social Security",
+      "Car warranty",
+      "“Your package” or a toll",
+      "A prize or sweepstakes",
+      "None of these"
+     ],
+     "multi": true
+    },
+    {
+     "id": "q7",
+     "text": "How much could one wrong “yes” cost you?",
+     "options": [
+      "Under $100",
+      "A few hundred",
+      "Thousands",
+      "Never thought about it"
+     ]
+    },
+    {
+     "id": "q8",
+     "text": "If a caller asks for a code, you…",
+     "options": [
+      "Never share it",
+      "Depends who is asking",
+      "Have shared it once",
+      "Not sure what that means"
+     ]
+    },
+    {
+     "id": "q9",
+     "text": "What do you do about spam calls today?",
+     "options": [
+      "Block each number",
+      "Silence unknown callers",
+      "The Do Not Call list",
+      "A blocker app",
+      "Nothing yet"
+     ]
+    },
+    {
+     "id": "q10",
+     "text": "Which would you switch off first?",
+     "options": [
+      "The calls",
+      "The texts",
+      "The links",
+      "Callers who know my name",
+      "All of it"
+     ]
+    },
+    {
+     "id": "q11",
+     "text": "Who are you protecting?",
+     "options": [
+      "Just me",
+      "Me + partner",
+      "My parents",
+      "Whole family"
+     ]
+    },
+    {
+     "id": "q12",
+     "text": "Ready to see who has your number for sale?",
+     "options": [
+      "Yes, show me",
+      "Let me see first",
+      "Just looking"
+     ]
+    }
+   ],
+   "buttons": [
+    "Understood",
+    "Keep going",
+    "I see",
+    "Okay",
+    "Look up my number",
+    "Show my report",
+    "Begin my first month"
+   ]
+  },
+  "g-spam-e": {
+   "label": "G Spam calls E",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "e1",
+     "text": "Do spam callers sound like they know you?",
+     "options": [
+      "Yes, my name",
+      "My name and more",
+      "No, random calls",
+      "Just checking my number"
+     ]
+    },
+    {
+     "id": "e2",
+     "text": "Has a scam call ever cost you money?",
+     "options": [
+      "Yes, it cost me",
+      "Yes, someone close to me",
+      "Came close, hung up",
+      "Not so far"
+     ]
+    },
+    {
+     "id": "e4",
+     "text": "What do you do when an unknown number calls?",
+     "options": [
+      "Pick up, could be important",
+      "Let it ring",
+      "Block it right away",
+      "Depends on the day"
+     ]
+    },
+    {
+     "id": "e5",
+     "text": "How does a caller get your name and number?",
+     "options": [
+      "Dials numbers at random",
+      "Buys it from a site",
+      "An app leaked it",
+      "No idea"
+     ]
+    },
+    {
+     "id": "e6",
+     "text": "The caller says the call is being recorded. Why?",
+     "options": [
+      "It is a real office",
+      "To sound official",
+      "To record my voice",
+      "No idea"
+     ]
+    },
+    {
+     "id": "e7",
+     "text": "After a spam call, what else shows up?",
+     "options": [
+      "Texts with links",
+      "Emails from a “bank”",
+      "Both texts and emails",
+      "Have not noticed"
+     ]
+    },
+    {
+     "id": "e8",
+     "text": "Ever read a text code back to a caller?",
+     "options": [
+      "Yes, once or twice",
+      "No, I refused",
+      "Never been asked",
+      "Not sure"
+     ]
+    },
+    {
+     "id": "e9",
+     "text": "What have you tried against the calls?",
+     "options": [
+      "Blocking numbers",
+      "The Do Not Call list",
+      "Not answering unknowns",
+      "Nothing yet"
+     ],
+     "multi": true
+    },
+    {
+     "id": "e10",
+     "text": "Who are you protecting?",
+     "options": [
+      "Just me",
+      "Me + partner",
+      "My parents",
+      "Whole family"
+     ]
+    },
+    {
+     "id": "e11",
+     "text": "What should stop first?",
+     "options": [
+      "The scam calls",
+      "The texts with links",
+      "The sites selling my info",
+      "The calls to my family",
+      "All of it"
+     ]
+    },
+    {
+     "id": "e12",
+     "text": "Ready to see who sells your number?",
+     "options": [
+      "Yes, run my check",
+      "Show me what you find",
+      "Curious, go ahead"
+     ]
+    }
+   ],
+   "buttons": [
+    "Got it, next",
+    "Show me where",
+    "Okay, next",
+    "Show me the fix",
+    "Keep going",
+    "Run my check",
+    "See my results",
+    "Continue"
+   ]
+  },
+  "spam-b": {
+   "label": "Spam calls 2",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "q1",
+     "text": "Ever ignored a call because you didn’t know the number?",
+     "options": [
+      "Yes",
+      "No",
+      "Not sure"
+     ]
+    },
+    {
+     "id": "q3",
+     "text": "How often do unknown numbers call you?",
+     "options": [
+      "Daily or almost daily",
+      "Sometimes",
+      "Never"
+     ]
+    },
+    {
+     "id": "q2",
+     "text": "What usually reaches your phone?",
+     "options": [
+      "Robocalls",
+      "“Medicare” calls",
+      "Car warranty offers",
+      "Texts with links",
+      "Voicemails from unknown numbers",
+      "Something else"
+     ],
+     "multi": true
+    },
+    {
+     "id": "q4",
+     "text": "Ever called a number back to see who it was?",
+     "options": [
+      "Never",
+      "Once or twice",
+      "Yes, often"
+     ]
+    },
+    {
+     "id": "q5",
+     "text": "How long have you had this number?",
+     "options": [
+      "Under a year",
+      "A few years",
+      "10 years or more"
+     ]
+    },
+    {
+     "id": "q6",
+     "text": "Which of these details have you ever shared online?",
+     "options": [
+      "Phone number",
+      "Home address",
+      "Date of birth",
+      "Medicare ID",
+      "Social Security number",
+      "Email address"
+     ],
+     "multi": true
+    },
+    {
+     "id": "q7",
+     "text": "Ever blocked a number, then got the same call from a new one?",
+     "options": [
+      "Yes",
+      "No",
+      "Not sure"
+     ]
+    }
+   ],
+   "buttons": [
+    "CHECK MY NUMBER",
+    "SHOW ME WHO SELLS IT",
+    "Continue to my plan"
+   ]
+  },
+  "spam-wwa": {
+   "label": "Spam calls WWA",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "q1",
+     "text": "What brings you here today?",
+     "options": [
+      "The calls just won't stop",
+      "Scam texts are getting worse",
+      "My number leaked somewhere",
+      "Just checking how exposed I am"
+     ]
+    },
+    {
+     "id": "q2",
+     "text": "How many spam or scam calls did you get THIS week?",
+     "options": [
+      "None",
+      "A few",
+      "10+",
+      "I stopped counting"
+     ]
+    },
+    {
+     "id": "q3",
+     "text": "How long have you had your phone number?",
+     "options": [
+      "Under 2 years",
+      "2–5 years",
+      "5–10 years",
+      "10+ years"
+     ]
+    },
+    {
+     "id": "q4",
+     "text": "Ever answered a spam call by accident?",
+     "options": [
+      "Never",
+      "A few times",
+      "All the time, I have to"
+     ]
+    },
+    {
+     "id": "q5",
+     "text": "Where do you think spammers get your number?",
+     "options": [
+      "Random dialing",
+      "Someone sold it",
+      "A leak or breach"
+     ]
+    },
+    {
+     "id": "q6",
+     "text": "True or false: your phone number can be bought online.",
+     "options": [
+      "True",
+      "False"
+     ]
+    },
+    {
+     "id": "q7",
+     "text": "How's your inbox?",
+     "options": [
+      "Clean",
+      "Some junk",
+      "Drowning in spam"
+     ]
+    },
+    {
+     "id": "q8",
+     "text": "Ever tried blocking apps or call filters?",
+     "options": [
+      "Never",
+      "Tried — calls still come",
+      "Blocked a few numbers"
+     ]
+    },
+    {
+     "id": "q9",
+     "text": "Who are you protecting?",
+     "options": [
+      "Just me",
+      "Me + partner",
+      "My parents",
+      "The whole family"
+     ]
+    },
+    {
+     "id": "q10",
+     "text": "Ever received a \"your data was leaked\" notice?",
+     "options": [
+      "No",
+      "Once",
+      "Several"
+     ]
+    },
+    {
+     "id": "q11",
+     "text": "Have you or someone close ever been scammed by a call?",
+     "options": [
+      "No",
+      "Almost",
+      "Yes"
+     ]
+    },
+    {
+     "id": "q12",
+     "text": "What do you want us to do?",
+     "options": [
+      "Remove my number from broker lists",
+      "Just alert me",
+      "Both"
+     ]
+    },
+    {
+     "id": "q13",
+     "text": "How hands-on do you want to be?",
+     "options": [
+      "Do everything for me",
+      "Alert me, I'll act",
+      "Both"
+     ]
+    },
+    {
+     "id": "q14",
+     "text": "When your number surfaces on a new list — how fast do you want to know?",
+     "options": [
+      "Instantly",
+      "Daily summary"
+     ]
+    },
+    {
+     "id": "q15",
+     "text": "How urgently do you want the calls handled?",
+     "options": [
+      "ASAP",
+      "Soon",
+      "Just exploring"
+     ]
+    }
+   ],
+   "buttons": [
+    "SHOW MY RESULTS",
+    "SOUNDS GOOD — CONTINUE",
+    "BUILD MY DEFENSE"
+   ]
+  },
+  "spam-b-wwa": {
+   "label": "Spam calls 2 WWA",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "q1",
+     "text": "Ever ignored a call because you didn’t know the number?",
+     "options": [
+      "Yes",
+      "No",
+      "Not sure"
+     ]
+    },
+    {
+     "id": "q3",
+     "text": "How often do unknown numbers call you?",
+     "options": [
+      "Daily or almost daily",
+      "Sometimes",
+      "Never"
+     ]
+    },
+    {
+     "id": "q2",
+     "text": "What usually reaches your phone?",
+     "options": [
+      "Automated calls",
+      "“Your bank” calls",
+      "Accident claim calls",
+      "Texts with links",
+      "Voicemails from unknown numbers",
+      "Something else"
+     ],
+     "multi": true
+    },
+    {
+     "id": "q4",
+     "text": "Ever called a number back to see who it was?",
+     "options": [
+      "Never",
+      "Once or twice",
+      "Yes, often"
+     ]
+    },
+    {
+     "id": "q5",
+     "text": "How long have you had this number?",
+     "options": [
+      "Under a year",
+      "A few years",
+      "10 years or more"
+     ]
+    },
+    {
+     "id": "q6",
+     "text": "Which of these details have you ever shared online?",
+     "options": [
+      "Phone number",
+      "Home address",
+      "Date of birth",
+      "Bank details",
+      "ID or passport number",
+      "Email address"
+     ],
+     "multi": true
+    },
+    {
+     "id": "q7",
+     "text": "Ever blocked a number, then got the same call from a new one?",
+     "options": [
+      "Yes",
+      "No",
+      "Not sure"
+     ]
+    }
+   ],
+   "buttons": [
+    "CHECK MY NUMBER",
+    "SHOW ME WHO SELLS IT",
+    "Continue to my plan"
+   ]
+  },
+  "spam-aa": {
+   "label": "Spam calls 2 AA",
+   "no_intro": true,
+   "questions": [
+    {
+     "id": "q1",
+     "text": "What brings you here today?",
+     "options": [
+      "The calls just won't stop",
+      "Scam texts are getting worse",
+      "My number leaked somewhere",
+      "Just checking how exposed I am"
+     ]
+    },
+    {
+     "id": "q2",
+     "text": "How many spam or scam calls did you get THIS week?",
+     "options": [
+      "None",
+      "A few",
+      "10+",
+      "I stopped counting"
+     ]
+    },
+    {
+     "id": "q3",
+     "text": "How long have you had your phone number?",
+     "options": [
+      "Under 2 years",
+      "2–5 years",
+      "5–10 years",
+      "10+ years"
+     ]
+    },
+    {
+     "id": "q4",
+     "text": "Ever answered a spam call by accident?",
+     "options": [
+      "Never",
+      "A few times",
+      "All the time, I have to"
+     ]
+    },
+    {
+     "id": "q5",
+     "text": "Where do you think spammers get your number?",
+     "options": [
+      "Random dialing",
+      "Someone sold it",
+      "A leak or breach"
+     ]
+    },
+    {
+     "id": "q6",
+     "text": "True or false: it's legal to sell your phone number online.",
+     "options": [
+      "True",
+      "False"
+     ]
+    },
+    {
+     "id": "q7",
+     "text": "How's your inbox?",
+     "options": [
+      "Clean",
+      "Some junk",
+      "Drowning in spam"
+     ]
+    },
+    {
+     "id": "q8",
+     "text": "Ever tried blocking apps or carrier filters?",
+     "options": [
+      "Never",
+      "Tried — calls still come",
+      "Blocked a few numbers"
+     ]
+    },
+    {
+     "id": "q9",
+     "text": "Who are you protecting?",
+     "options": [
+      "Just me",
+      "Me + partner",
+      "My parents",
+      "The whole family"
+     ]
+    },
+    {
+     "id": "q10",
+     "text": "Ever received a \"your data was leaked\" notice?",
+     "options": [
+      "No",
+      "Once",
+      "Several"
+     ]
+    },
+    {
+     "id": "q11",
+     "text": "Have you or someone close ever been scammed by a call?",
+     "options": [
+      "No",
+      "Almost",
+      "Yes"
+     ]
+    },
+    {
+     "id": "q12",
+     "text": "What do you want us to do?",
+     "options": [
+      "Remove my number from broker lists",
+      "Just alert me",
+      "Both"
+     ]
+    },
+    {
+     "id": "q13",
+     "text": "How hands-on do you want to be?",
+     "options": [
+      "Do everything for me",
+      "Alert me, I'll act",
+      "Both"
+     ]
+    },
+    {
+     "id": "q14",
+     "text": "When your number surfaces on a new list — how fast do you want to know?",
+     "options": [
+      "Instantly",
+      "Daily summary"
+     ]
+    },
+    {
+     "id": "q15",
+     "text": "How urgently do you want the calls handled?",
+     "options": [
+      "ASAP",
+      "Soon",
+      "Just exploring"
+     ]
+    }
+   ],
+   "buttons": [
+    "SHOW MY RESULTS",
+    "SOUNDS GOOD — CONTINUE",
+    "BUILD MY DEFENSE"
+   ]
+  }
+ }
+}

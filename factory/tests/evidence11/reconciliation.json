@@ -1,0 +1,16 @@
+{
+  "window": [
+    "2026-10-03T11:58:00+03:00",
+    "2026-10-03T12:02:00+03:00"
+  ],
+  "submitted_items": 6,
+  "estimated": 10.0,
+  "actual": 10.0,
+  "confirmed": true,
+  "candidates": [],
+  "note": "presumptive attribution: the statement carries no job ids, matching is by model inside the batch window",
+  "matched": 6,
+  "unmatched_items": 0,
+  "foreign_spend_in_window": 0,
+  "delta": 0.0
+}

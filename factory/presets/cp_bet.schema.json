@@ -1,0 +1,32 @@
+{
+ "type": "object", "required": ["week", "summary_ru", "bets"], "additionalProperties": false,
+ "properties": {
+  "week": {"type": "string", "pattern": "^[0-9]{4}-W[0-9]{2}$"},
+  "summary_ru": {"type": "string", "minLength": 1},
+  "needs_ru": {"type": ["string", "array"]},
+  "bets": {"type": "array", "items": {"type": "object", "additionalProperties": false,
+   "required": ["id", "kind", "move", "source", "hypothesis_ru", "keep", "vary", "values", "hook_ids", "draft_hooks", "refs", "format", "ratio", "media", "images", "win", "kill", "next_if_win_ru", "next_if_lose_ru"],
+   "properties": {
+    "id": {"type": "string", "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,63}$"},
+    "kind": {"enum": ["own", "competitor"]}, "move": {"enum": ["A", "B", "C", "V"]},
+    "source": {"type": "object", "additionalProperties": false, "required": ["refs", "files", "numbers"], "properties": {
+     "refs": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+     "files": {"type": "array", "items": {"type": "string"}}, "numbers": {"type": "string"}}},
+    "hypothesis_ru": {"type": "string", "minLength": 1},
+    "keep": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "vary": {"enum": ["hook", "persona", "scene", "cta", "layout", "emotion", "style"]},
+    "values": {"type": "array", "minItems": 3, "maxItems": 4, "uniqueItems": true, "items": {"type": "string"}},
+    "hook_ids": {"type": "array", "items": {"type": "string", "pattern": "^H[0-9]{3,}$"}},
+    "draft_hooks": {"type": "array", "items": {"type": "object", "required": ["text", "angle"], "additionalProperties": false,
+     "properties": {"text": {"type": "string"}, "angle": {"type": "string"}}}},
+    "refs": {"type": "array", "minItems": 1, "maxItems": 3, "items": {"type": "object", "required": ["id", "role"], "additionalProperties": false,
+     "properties": {"id": {"type": "string", "pattern": "^R[0-9]{3,}$"}, "role": {"enum": ["layout", "style", "identity"]}}}},
+    "format": {"type": "string"}, "ratio": {"enum": ["1:1", "4:5", "9:16"]}, "media": {"enum": ["static", "video", "video_edit"]},
+    "images": {"type": "integer", "minimum": 0, "maximum": 4},
+    "win": {"type": "string"}, "kill": {"type": "string"},
+    "next_if_win_ru": {"type": "string", "minLength": 1}, "next_if_lose_ru": {"type": "string", "minLength": 1},
+    "concept": {"type": "string"}, "new_evidence": {"type": "string"}, "recipe": {"type": "string"}
+   }
+  }}
+ }
+}

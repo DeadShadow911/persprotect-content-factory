@@ -1,0 +1,231 @@
+{
+ "source": "C:\\Users\\Max\\AppData\\Local\\Temp\\claude\\C--Users-Max-ai-stack-nexpanse\\2897adfb-e1b9-4063-96e3-15f25dcb5865\\scratchpad\\stage16\\factory\\out-vif\\video\\VIV-20261003-003",
+ "records": {
+  "character": {
+   "index": 0,
+   "id": "VIV_003.character",
+   "output_id": "VIV_003",
+   "stage": "character",
+   "kind": "image",
+   "job_id": "c56fc38c-66ff-460f-af00-b2b6293bab12",
+   "path": "media/VIV_003.character.c56fc38c.png",
+   "bytes": 6471908,
+   "sha256": "93ba713a342c8288a379c156735b796bfd96d4f10ec0498cf338cb489bbcf6fd",
+   "probe": {
+    "format": "png_pipe",
+    "duration": null,
+    "video": {
+     "codec": "png",
+     "width": 1536,
+     "height": 2752,
+     "pix_fmt": "rgba",
+     "fps": 25.0
+    }
+   },
+   "fetched_at": "2026-10-03T02:25:04+03:00",
+   "fixture_path": "C:\\Users\\Max\\AppData\\Local\\Temp\\claude\\C--Users-Max-ai-stack-nexpanse\\2897adfb-e1b9-4063-96e3-15f25dcb5865\\scratchpad\\stage16\\factory\\_review18\\fixtures\\VIV_003.character.c56fc38c.png"
+  },
+  "voice_a": {
+   "index": 1,
+   "id": "VIV_003.voice_a",
+   "output_id": "VIV_003",
+   "stage": "voice_a",
+   "kind": "audio",
+   "job_id": "aed3f3ad-97d8-4bd3-9ba5-a6bf4bad343a",
+   "path": "media/VIV_003.voice_a.aed3f3ad.mp3",
+   "bytes": 104534,
+   "sha256": "4bb70fae81f807f0cf5fdb6e1a87facdfc3a4a365c60727e4cb8a6a29eea136b",
+   "probe": {
+    "format": "mp3",
+    "duration": 6.530563,
+    "audio": {
+     "codec": "mp3",
+     "sample_rate": 44100,
+     "channels": 1,
+     "duration": 6.530563
+    }
+   },
+   "fetched_at": "2026-10-03T02:25:48+03:00",
+   "fixture_path": "C:\\Users\\Max\\AppData\\Local\\Temp\\claude\\C--Users-Max-ai-stack-nexpanse\\2897adfb-e1b9-4063-96e3-15f25dcb5865\\scratchpad\\stage16\\factory\\_review18\\fixtures\\VIV_003.voice_a.aed3f3ad.mp3"
+  },
+  "voice_b": {
+   "index": 2,
+   "id": "VIV_003.voice_b",
+   "output_id": "VIV_003",
+   "stage": "voice_b",
+   "kind": "audio",
+   "job_id": "45425500-0a09-47b8-8aa5-a515d3b662e5",
+   "path": "media/VIV_003.voice_b.45425500.mp3",
+   "bytes": 197739,
+   "sha256": "cfab77697ebdd57749035937875b3f3f3c60664e523e9ed8e7a9f816fea19c1f",
+   "probe": {
+    "format": "mp3",
+    "duration": 12.355875,
+    "audio": {
+     "codec": "mp3",
+     "sample_rate": 44100,
+     "channels": 1,
+     "duration": 12.355875
+    }
+   },
+   "fetched_at": "2026-10-03T02:25:49+03:00",
+   "fixture_path": "C:\\Users\\Max\\AppData\\Local\\Temp\\claude\\C--Users-Max-ai-stack-nexpanse\\2897adfb-e1b9-4063-96e3-15f25dcb5865\\scratchpad\\stage16\\factory\\_review18\\fixtures\\VIV_003.voice_b.45425500.mp3"
+  },
+  "voice_c": {
+   "index": 3,
+   "id": "VIV_003.voice_c",
+   "output_id": "VIV_003",
+   "stage": "voice_c",
+   "kind": "audio",
+   "job_id": "717f6a9f-9a5e-489d-951a-9980b2714b6c",
+   "path": "media/VIV_003.voice_c.717f6a9f.mp3",
+   "bytes": 104534,
+   "sha256": "2cfd4b0b366833c97d4ca056908a8535d76b716c86740409af5b4f6bc2c67c89",
+   "probe": {
+    "format": "mp3",
+    "duration": 6.530563,
+    "audio": {
+     "codec": "mp3",
+     "sample_rate": 44100,
+     "channels": 1,
+     "duration": 6.530563
+    }
+   },
+   "fetched_at": "2026-10-03T02:25:50+03:00",
+   "fixture_path": "C:\\Users\\Max\\AppData\\Local\\Temp\\claude\\C--Users-Max-ai-stack-nexpanse\\2897adfb-e1b9-4063-96e3-15f25dcb5865\\scratchpad\\stage16\\factory\\_review18\\fixtures\\VIV_003.voice_c.717f6a9f.mp3"
+  },
+  "lipsync_a": {
+   "index": 4,
+   "id": "VIV_003.lipsync_a",
+   "output_id": "VIV_003",
+   "stage": "lipsync_a",
+   "kind": "video",
+   "job_id": "7026f52f-ba19-4dff-870e-0c26626443bf",
+   "path": "media/VIV_003.lipsync_a.7026f52f.mp4",
+   "bytes": 2790529,
+   "sha256": "b397a01e29bdadd013c70e8b2be2f748782457afccf366d110ec0e8814425500",
+   "probe": {
+    "format": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration": 7.035011,
+    "video": {
+     "codec": "h264",
+     "width": 720,
+     "height": 1280,
+     "pix_fmt": "yuv420p",
+     "fps": 30.0
+    },
+    "audio": {
+     "codec": "aac",
+     "sample_rate": 44100,
+     "channels": 2,
+     "duration": 7.035011
+    }
+   },
+   "fetched_at": "2026-10-03T02:29:37+03:00",
+   "fixture_path": "C:\\Users\\Max\\AppData\\Local\\Temp\\claude\\C--Users-Max-ai-stack-nexpanse\\2897adfb-e1b9-4063-96e3-15f25dcb5865\\scratchpad\\stage16\\factory\\_review18\\fixtures\\VIV_003.lipsync_a.7026f52f.mp4"
+  },
+  "lipsync_c": {
+   "index": 5,
+   "id": "VIV_003.lipsync_c",
+   "output_id": "VIV_003",
+   "stage": "lipsync_c",
+   "kind": "video",
+   "job_id": "fd350c6a-e55e-4f19-a2ab-81af11a7eb9f",
+   "path": "media/VIV_003.lipsync_c.fd350c6a.mp4",
+   "bytes": 2644238,
+   "sha256": "3e86f4b51db7a8a390434584a3af11471b654d5cd420ab7f0a6abc631bf2c87f",
+   "probe": {
+    "format": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration": 7.035011,
+    "video": {
+     "codec": "h264",
+     "width": 720,
+     "height": 1280,
+     "pix_fmt": "yuv420p",
+     "fps": 30.0
+    },
+    "audio": {
+     "codec": "aac",
+     "sample_rate": 44100,
+     "channels": 2,
+     "duration": 7.035011
+    }
+   },
+   "fetched_at": "2026-10-03T02:31:08+03:00",
+   "fixture_path": "C:\\Users\\Max\\AppData\\Local\\Temp\\claude\\C--Users-Max-ai-stack-nexpanse\\2897adfb-e1b9-4063-96e3-15f25dcb5865\\scratchpad\\stage16\\factory\\_review18\\fixtures\\VIV_003.lipsync_c.fd350c6a.mp4"
+  },
+  "insert1": {
+   "index": 6,
+   "id": "VIV_003.insert1",
+   "output_id": "VIV_003",
+   "stage": "insert",
+   "kind": "image",
+   "job_id": "54d8440e-2975-42e5-a3b7-55c7f9eedbfc",
+   "path": "media/VIV_003.insert1.54d8440e.png",
+   "bytes": 7129936,
+   "sha256": "3fd53e906e6b4e48d4b6691e5e91eac998d0d12327f7ae132133dd9aa7b6a2a5",
+   "probe": {
+    "format": "png_pipe",
+    "duration": null,
+    "video": {
+     "codec": "png",
+     "width": 1536,
+     "height": 2752,
+     "pix_fmt": "rgba",
+     "fps": 25.0
+    }
+   },
+   "fetched_at": "2026-10-03T02:31:10+03:00",
+   "fixture_path": "C:\\Users\\Max\\AppData\\Local\\Temp\\claude\\C--Users-Max-ai-stack-nexpanse\\2897adfb-e1b9-4063-96e3-15f25dcb5865\\scratchpad\\stage16\\factory\\_review18\\fixtures\\VIV_003.insert1.54d8440e.png"
+  },
+  "insert2": {
+   "index": 7,
+   "id": "VIV_003.insert2",
+   "output_id": "VIV_003",
+   "stage": "insert",
+   "kind": "image",
+   "job_id": "a438b113-dadb-4854-b8ed-620ce9285d03",
+   "path": "media/VIV_003.insert2.a438b113.png",
+   "bytes": 7767170,
+   "sha256": "acf526314121658a0cf2a3de133db45021a052568ce134c5b4495e746f15d74a",
+   "probe": {
+    "format": "png_pipe",
+    "duration": null,
+    "video": {
+     "codec": "png",
+     "width": 1536,
+     "height": 2752,
+     "pix_fmt": "rgba",
+     "fps": 25.0
+    }
+   },
+   "fetched_at": "2026-10-03T02:31:12+03:00",
+   "fixture_path": "C:\\Users\\Max\\AppData\\Local\\Temp\\claude\\C--Users-Max-ai-stack-nexpanse\\2897adfb-e1b9-4063-96e3-15f25dcb5865\\scratchpad\\stage16\\factory\\_review18\\fixtures\\VIV_003.insert2.a438b113.png"
+  },
+  "insert3": {
+   "index": 8,
+   "id": "VIV_003.insert3",
+   "output_id": "VIV_003",
+   "stage": "insert",
+   "kind": "image",
+   "job_id": "63f05c03-006c-446b-96ad-6bf24ba92501",
+   "path": "media/VIV_003.insert3.63f05c03.png",
+   "bytes": 7222472,
+   "sha256": "0c05a3f05530e9895159e412a80a04c564032a7f1647c96241a6e014806037c4",
+   "probe": {
+    "format": "png_pipe",
+    "duration": null,
+    "video": {
+     "codec": "png",
+     "width": 1536,
+     "height": 2752,
+     "pix_fmt": "rgba",
+     "fps": 25.0
+    }
+   },
+   "fetched_at": "2026-10-03T02:31:15+03:00",
+   "fixture_path": "C:\\Users\\Max\\AppData\\Local\\Temp\\claude\\C--Users-Max-ai-stack-nexpanse\\2897adfb-e1b9-4063-96e3-15f25dcb5865\\scratchpad\\stage16\\factory\\_review18\\fixtures\\VIV_003.insert3.63f05c03.png"
+  }
+ },
+ "warning": "Historical P3/H020 footage, mismatched C01 speech/face/scene. Protocol fixtures only; not creative proof."
+}

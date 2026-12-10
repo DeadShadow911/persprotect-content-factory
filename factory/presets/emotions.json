@@ -1,0 +1,113 @@
+{
+  "emotions": {
+    "annoyed": {
+      "id": "annoyed",
+      "label": "Annoyed",
+      "face": "looking annoyed but composed",
+      "body": "with tense shoulders and one hand resting by the phone",
+      "arc_role": "before",
+      "dossier": "§13 Liberation / Vindication / Redemption"
+    },
+    "worried": {
+      "id": "worried",
+      "label": "Worried",
+      "face": "looking worried and attentive",
+      "body": "with shoulders slightly raised and hands held close",
+      "arc_role": "before",
+      "dossier": "§13 Liberation / Vindication / Redemption"
+    },
+    "ashamed": {
+      "id": "ashamed",
+      "label": "Ashamed",
+      "face": "looking embarrassed but treated with dignity",
+      "body": "with a lowered gaze and hands resting together",
+      "arc_role": "before",
+      "dossier": "§13 Liberation / Vindication / Redemption"
+    },
+    "determined": {
+      "id": "determined",
+      "label": "Determined",
+      "face": "looking determined and focused",
+      "body": "sitting upright with a steady, deliberate posture",
+      "arc_role": "either",
+      "dossier": "§13 Liberation / Vindication / Redemption"
+    },
+    "relieved": {
+      "id": "relieved",
+      "label": "Relieved",
+      "face": "looking relieved and at ease",
+      "body": "with relaxed shoulders and open hands",
+      "arc_role": "after",
+      "dossier": "§13 Liberation / Vindication / Redemption"
+    },
+    "in_control": {
+      "id": "in_control",
+      "label": "In control",
+      "face": "looking quietly confident and in control",
+      "body": "with an upright, unhurried posture",
+      "arc_role": "after",
+      "dossier": "§13 Liberation / Vindication / Redemption"
+    },
+    "calm": {
+      "id": "calm",
+      "label": "Calm",
+      "face": "looking calm and peaceful",
+      "body": "with relaxed shoulders and hands resting loosely",
+      "arc_role": "after",
+      "dossier": "§13 Liberation / Vindication / Redemption"
+    },
+    "tired_knowing": {
+      "id": "tired_knowing",
+      "label": "Tired, knowing",
+      "face": "looking tired with a knowing expression",
+      "body": "with a patient, self-aware posture",
+      "arc_role": "before",
+      "dossier": "§13 Liberation / Vindication / Redemption"
+    },
+    "skeptical": {
+      "id": "skeptical",
+      "label": "Skeptical",
+      "face": "looking skeptical",
+      "body": "with a natural, steady posture",
+      "arc_role": "before",
+      "dossier": "Legacy persona default"
+    },
+    "ashamed_but_composed": {
+      "id": "ashamed_but_composed",
+      "label": "Ashamed but composed",
+      "face": "looking ashamed but composed",
+      "body": "with a natural, steady posture",
+      "arc_role": "before",
+      "dossier": "Legacy persona default"
+    },
+    "shaken_but_relieved": {
+      "id": "shaken_but_relieved",
+      "label": "Shaken but relieved",
+      "face": "looking shaken but relieved",
+      "body": "with a natural, steady posture",
+      "arc_role": "after",
+      "dossier": "Legacy persona default",
+      "mixed_state_justification": "The incident has passed; residual shock accompanies relief."
+    },
+    "mild_concern": {
+      "id": "mild_concern",
+      "label": "Mild concern",
+      "face": "a mildly worried, attentive expression, not alarmed",
+      "body": "with naturally lowered shoulders and a comfortable posture",
+      "arc_role": "before",
+      "dossier": "Max approved mild concern 2026-10-06; DOSSIER §13"
+    },
+    "caring_calm": {
+      "id": "caring_calm",
+      "label": "Calm and caring",
+      "face": "with calm, attentive and caring expressions",
+      "body": "with both faces visible and hands naturally positioned for viewing the parent-held phone",
+      "arc_role": "after",
+      "dossier": "Approved calm caring casting scene, no recovery or promised outcome"
+    }
+  },
+  "aliases": {
+    "ashamed but composed": "ashamed_but_composed",
+    "shaken but relieved": "shaken_but_relieved"
+  }
+}

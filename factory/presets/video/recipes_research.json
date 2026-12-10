@@ -1,0 +1,1008 @@
+{
+ "source": "outputs\\factory-upgrade-2026-10-03\\research\\recipes.json",
+ "source_sha256": "9a6537503821ac44b5c351f6abe4194318373907ad39093ba8f73b0a828d7115",
+ "recipes": [
+  {
+   "recipe_id": "ugc_talking_head_ui_sandwich",
+   "name_ru": "UGC-говорящая голова + вставки экрана продукта (сэндвич A-roll / UI / A-roll)",
+   "priority": 1,
+   "why": "Most common Guardio winner format (33 of 68 winner videos tagged 'UGC-селфи'); includes the #1 ranked winner.",
+   "guardio_evidence": [
+    {
+     "ref_id": "guardio:1040456075347458",
+     "role": "rank #1 winner, 99 days",
+     "timestamps": {
+      "hook_headline": [
+       0.0,
+       2.64
+      ],
+      "problem_visual_cutout": [
+       2.64,
+       6.14
+      ],
+      "demo": [
+       12.25,
+       20.69
+      ],
+      "cta": [
+       31.13,
+       35.67
+      ]
+     }
+    },
+    {
+     "ref_id": "guardio:1489191792901571",
+     "role": "same script, other presenter (Tyver long-runner)",
+     "timestamps": {
+      "hook": [
+       0.0,
+       8.5
+      ],
+      "demo_handheld": [
+       12.0,
+       22.0
+      ],
+      "cta": [
+       30.5,
+       33.19
+      ]
+     }
+    },
+    {
+     "ref_id": "guardio:2859335471078930",
+     "role": "winner rank 4, 132 days",
+     "timestamps": {
+      "hook": [
+       0.0,
+       5.14
+      ],
+      "demo": [
+       5.14,
+       15.85
+      ],
+      "result_cta": [
+       15.85,
+       23.04
+      ]
+     }
+    },
+    {
+     "ref_id": "guardio:1307782464541679",
+     "role": "rapid list inserts",
+     "timestamps": {
+      "split_hook": [
+       0.0,
+       3.0
+      ],
+      "rapid_inserts": [
+       5.67,
+       10.0
+      ],
+      "demo": [
+       15.2,
+       22.9
+      ]
+     }
+    },
+    {
+     "ref_id": "guardio:2186693835467842",
+     "role": "symptom vs cause angle",
+     "timestamps": {
+      "label_hook": [
+       0.0,
+       4.2
+      ],
+      "symptom": [
+       4.2,
+       9.4
+      ],
+      "cause": [
+       9.4,
+       13.0
+      ]
+     }
+    },
+    {
+     "ref_id": "guardio:1020293434113407",
+     "role": "proof beat + reverse CTA",
+     "timestamps": {
+      "demo": [
+       11.0,
+       16.67
+      ],
+      "proof": [
+       16.67,
+       21.6
+      ],
+      "cta": [
+       21.6,
+       28.7
+      ]
+     }
+    }
+   ],
+   "beats": [
+    {
+     "id": "hook",
+     "dur_s": [
+      2.5,
+      5
+     ],
+     "visual": "A-roll talking head, optional 2-line headline box",
+     "purpose": "contrarian or problem statement"
+    },
+    {
+     "id": "problem",
+     "dur_s": [
+      3,
+      7
+     ],
+     "visual": "A-roll + 1-2 problem inserts (call log mock, our own spam-text mock labelled as example)"
+    },
+    {
+     "id": "mechanism",
+     "dur_s": [
+      3,
+      6
+     ],
+     "visual": "A-roll",
+     "purpose": "why it happens: personal info listed on people-search sites"
+    },
+    {
+     "id": "demo",
+     "dur_s": [
+      6,
+      10
+     ],
+     "visual": "OUR product UI: quiz -> email field -> check result screen (real recording or exact editor mock of our real screen)"
+    },
+    {
+     "id": "offer",
+     "dur_s": [
+      3,
+      6
+     ],
+     "visual": "A-roll / UI of removal requests list",
+     "purpose": "paid plan does removal requests + 30-day re-check"
+    },
+    {
+     "id": "cta",
+     "dur_s": [
+      2.5,
+      4
+     ],
+     "visual": "A-roll",
+     "purpose": "run the free email check; 'Data removal available with a paid plan' super"
+    }
+   ],
+   "target_duration_s": [
+    24,
+    36
+   ],
+   "edit_grammar": {
+    "avg_shot_s": [
+     1.5,
+     3.0
+    ],
+    "a_roll_share": [
+     0.45,
+     0.65
+    ],
+    "caption_words": [
+     1,
+     4
+    ],
+    "hook_headline": "optional, ALL CAPS 2 lines max, only first 3 s"
+   },
+   "awareness": [
+    "problem_aware",
+    "solution_aware"
+   ],
+   "hook_archetypes": [
+    "contrarian ('Blocking alone doesn't fix why they have your number')",
+    "question ('Ever wonder how spam callers got your number?')",
+    "symptom->cause"
+   ],
+   "variation_axes": [
+    "presenter persona",
+    "hook (keep body fixed)",
+    "caption style",
+    "setting",
+    "CTA phrasing"
+   ],
+   "required_capabilities": [
+    "presenter_image_gen",
+    "tts_voice",
+    "lipsync_talking_video",
+    "our_ui_screen_assets",
+    "ffmpeg_compose_cuts",
+    "asr_captions",
+    "caption_render"
+   ],
+   "research_feasibility": "Full version needs a working lipsync/avatar route (paid; lesson 2 notes Higgsfield lipsync ~8-15 s per clip => split into 3-4 clips by beat). Without lipsync it degrades to recipe 'faceless_voiced_ui_montage' — do not call that a talking head."
+  },
+  {
+   "recipe_id": "greenscreen_presenter_over_broll",
+   "name_ru": "Ведущий-вырезка поверх сменяющихся фонов/UI (green-screen / PiP)",
+   "priority": 2,
+   "guardio_evidence": [
+    {
+     "ref_id": "guardio:1801202894377639",
+     "role": "winner rank 1 (87 days)",
+     "timestamps": {
+      "hook": [
+       0.0,
+       1.77
+      ],
+      "bg_swaps": [
+       1.77,
+       3.53
+      ],
+      "ui_with_cutout": [
+       3.53,
+       7.53
+      ],
+      "proof_card": [
+       12.03,
+       13.8
+      ],
+      "cta": [
+       13.8,
+       18.69
+      ]
+     }
+    },
+    {
+     "ref_id": "guardio:1478237027655533",
+     "role": "winner rank 6, listicle with PiP",
+     "timestamps": {
+      "headline_hook": [
+       0.0,
+       3.94
+      ],
+      "item1": [
+       3.94,
+       9.2
+      ],
+      "item2": [
+       9.2,
+       16.0
+      ],
+      "item3": [
+       16.0,
+       22.46
+      ],
+      "demo": [
+       22.46,
+       36.0
+      ],
+      "cta": [
+       45.0,
+       49.17
+      ]
+     }
+    },
+    {
+     "ref_id": "lesson:u2/003",
+     "role": "course example: cut-out with outline stroke over 0.3-0.8 s app cuts",
+     "timestamps": {
+      "hook": [
+       0.0,
+       2.7
+      ],
+      "rapid_demo": [
+       5.6,
+       13.3
+      ],
+      "end_card": [
+       22.0,
+       25.6
+      ]
+     }
+    }
+   ],
+   "beats": [
+    {
+     "id": "hook",
+     "dur_s": [
+      1.5,
+      4
+     ],
+     "visual": "cut-out presenter over a problem background; headline box optional"
+    },
+    {
+     "id": "items",
+     "dur_s": [
+      8,
+      18
+     ],
+     "visual": "background changes every 1.5-2.5 s (generated scenes or our UI); presenter cut-out stays in a lower corner, ~35-45% frame height",
+     "purpose": "numbered list or step chain"
+    },
+    {
+     "id": "demo",
+     "dur_s": [
+      5,
+      10
+     ],
+     "visual": "our UI full-screen with presenter PiP"
+    },
+    {
+     "id": "cta",
+     "dur_s": [
+      2.5,
+      4
+     ],
+     "visual": "presenter larger, CTA caption"
+    }
+   ],
+   "target_duration_s": [
+    18,
+    35
+   ],
+   "edit_grammar": {
+    "avg_shot_s": [
+     1.2,
+     2.4
+    ],
+    "presenter_layer": "persistent, position alternates L/R",
+    "number_bumpers": "large glitch numerals '#1 #2 #3' for listicles"
+   },
+   "awareness": [
+    "unaware",
+    "problem_aware"
+   ],
+   "required_capabilities": [
+    "presenter_video_on_solid_bg_or_matte",
+    "chroma_key_or_matte",
+    "background_image_or_video_gen",
+    "tts_voice",
+    "lipsync_talking_video",
+    "ffmpeg_overlay",
+    "asr_captions"
+   ],
+   "research_feasibility": "Compositing (colorkey/overlay/scale/position) is fully doable in ffmpeg offline. Still needs one lipsynced presenter clip per beat. Backgrounds can be generated stills with slow zoom (honestly labelled as illustration)."
+  },
+  {
+   "recipe_id": "podcast_tier_list_reply",
+   "name_ru": "Подкаст-эксперт: ответ на комментарий + тир-лист решений",
+   "priority": 2,
+   "guardio_evidence": [
+    {
+     "ref_id": "guardio:1044259298499268",
+     "role": "winner rank 9, spam-call angle",
+     "timestamps": {
+      "comment_sticker_hook": [
+       0.0,
+       4.4
+      ],
+      "tier_list": [
+       0.0,
+       19.48
+      ],
+      "split_screen_reframe": [
+       19.48,
+       27.3
+      ],
+      "demo": [
+       27.3,
+       39.6
+      ],
+      "features": [
+       39.6,
+       48.0
+      ],
+      "cta": [
+       48.0,
+       52.05
+      ]
+     }
+    }
+   ],
+   "beats": [
+    {
+     "id": "hook",
+     "dur_s": [
+      3,
+      5
+     ],
+     "visual": "locked-off podcast A-roll + question sticker ('What's the best way to deal with spam calls?') – label as example question, not a real comment"
+    },
+    {
+     "id": "tiers",
+     "dur_s": [
+      12,
+      20
+     ],
+     "visual": "S-F tier graphic lower half, each option drops into a tier on its line"
+    },
+    {
+     "id": "reframe",
+     "dur_s": [
+      5,
+      8
+     ],
+     "visual": "split screen A-roll top / call-log mock bottom",
+     "purpose": "calls are a symptom; your info is listed on people-search sites"
+    },
+    {
+     "id": "demo_offer",
+     "dur_s": [
+      8,
+      12
+     ],
+     "visual": "our UI"
+    },
+    {
+     "id": "cta",
+     "dur_s": [
+      3,
+      4
+     ],
+     "visual": "A-roll"
+    }
+   ],
+   "target_duration_s": [
+    35,
+    52
+   ],
+   "honest_tier_content": "Do Not Call registry and iOS 'Screen Unknown Callers' are legitimate free tools (rank them fairly, e.g. 'helps, but doesn't remove your listings'); manual opt-outs = 'works, takes hours'; removal requests on a paid plan = our offer; never 'S tier = calls stop'.",
+   "required_capabilities": [
+    "presenter_image_gen",
+    "tts_voice",
+    "lipsync_talking_video (long: 35-50 s => 4-6 clips)",
+    "tier_graphic_render (editor)",
+    "ffmpeg_overlay",
+    "asr_captions"
+   ],
+   "research_feasibility": "Graphic layer is offline-implementable; long lipsync is the cost/risk driver."
+  },
+  {
+   "recipe_id": "staged_dialogue_two_roles",
+   "name_ru": "Сценка-диалог (один актёр/персонаж в двух ролях или два персонажа)",
+   "priority": 3,
+   "guardio_evidence": [
+    {
+     "ref_id": "guardio:1083822894310809",
+     "role": "winner rank 14, tagged 'Сценка / диалог'",
+     "timestamps": {
+      "hook_question": [
+       0.0,
+       3.1
+      ],
+      "shot_reverse_shot": [
+       0.0,
+       9.6
+      ],
+      "demo": [
+       11.8,
+       16.5
+      ],
+      "objection": [
+       16.5,
+       22.6
+      ],
+      "features": [
+       22.6,
+       30.2
+      ],
+      "fourth_wall_cta": [
+       32.8,
+       39.45
+      ]
+     }
+    },
+    {
+     "ref_id": "guardio:1392879732982225",
+     "role": "🔥 winner rank 9, spam-caller dialogue in a car; caption colour per speaker",
+     "timestamps": {
+      "hook": [
+       0.0,
+       3.87
+      ],
+      "reframe": [
+       6.37,
+       12.03
+      ],
+      "demo": [
+       12.03,
+       18.77
+      ],
+      "cta": [
+       27.87,
+       35.0
+      ]
+     }
+    },
+    {
+     "ref_id": "guardio:1014541274971156",
+     "role": "🔥 winner rank 5, SMS-scam rescue sketch",
+     "timestamps": {
+      "hook": [
+       0.0,
+       6.4
+      ],
+      "slapstick": [
+       6.4,
+       13.4
+      ],
+      "explain_demo": [
+       17.36,
+       23.84
+      ],
+      "cta": [
+       23.84,
+       29.25
+      ]
+     }
+    }
+   ],
+   "observed_pattern": "In all 3 reviewed Guardio dialogues ONE creator plays BOTH roles, separated by wardrobe and frame side; for us this maps to one generated character identity with two outfits (or two consistent characters).",
+   "caption_rule": "colour-code captions per speaker (yellow vs white seen in 1392879732982225)",
+   "beats": [
+    {
+     "id": "hook",
+     "dur_s": [
+      2,
+      4
+     ],
+     "visual": "character A asks a relatable question"
+    },
+    {
+     "id": "problem_dialogue",
+     "dur_s": [
+      5,
+      9
+     ],
+     "visual": "A/B alternating shots every 1.5-3 s"
+    },
+    {
+     "id": "discovery",
+     "dur_s": [
+      4,
+      6
+     ],
+     "visual": "B shows our check result on phone (our UI)"
+    },
+    {
+     "id": "objection",
+     "dur_s": [
+      3,
+      6
+     ],
+     "visual": "A doubts ('Is that a scam too?'), B answers with an honest fact (30-day money-back guarantee)"
+    },
+    {
+     "id": "cta",
+     "dur_s": [
+      3,
+      6
+     ],
+     "visual": "one character turns to camera"
+    }
+   ],
+   "target_duration_s": [
+    28,
+    40
+   ],
+   "required_capabilities": [
+    "two consistent character images",
+    "tts two voices",
+    "lipsync per line (8-12 short clips)",
+    "ffmpeg concat",
+    "asr_captions",
+    "Dramatization label"
+   ],
+   "research_feasibility": "Highest lipsync clip count => most expensive; good candidate only after single-presenter route is production-tested."
+  },
+  {
+   "recipe_id": "faceless_voiced_ui_montage",
+   "name_ru": "Безликий монтаж с голосом: B-roll + UI + титры (без говорящей головы)",
+   "priority": 1,
+   "guardio_evidence": [
+    {
+     "ref_id": "guardio:1478237027655533",
+     "role": "presenter is only a small PiP; frame is B-roll/UI ~80% of runtime",
+     "timestamps": {
+      "broll_items": [
+       3.94,
+       22.46
+      ],
+      "ui_demo": [
+       22.46,
+       45.0
+      ]
+     }
+    },
+    {
+     "ref_id": "guardio:1307782464541679",
+     "role": "VO-matched 1-second inserts",
+     "timestamps": {
+      "rapid_inserts": [
+       5.67,
+       10.0
+      ]
+     }
+    },
+    {
+     "ref_id": "guardio:1040456075347458",
+     "role": "shared B-roll pack segments without presenter",
+     "timestamps": {
+      "broll_only": [
+       12.25,
+       31.13
+      ]
+     }
+    }
+   ],
+   "evidence_gap": "No reviewed Guardio winner is 100% faceless with voice; this recipe is derived from the B-roll stretches of presenter videos. Treat as our cost-efficient variant, not a copied Guardio format.",
+   "beats": [
+    {
+     "id": "hook",
+     "dur_s": [
+      2,
+      3.5
+     ],
+     "visual": "big headline text over a moving problem shot (call screen mock / phone on table)"
+    },
+    {
+     "id": "problem",
+     "dur_s": [
+      4,
+      8
+     ],
+     "visual": "1-2 s inserts matched word-for-word to VO list"
+    },
+    {
+     "id": "mechanism",
+     "dur_s": [
+      3,
+      6
+     ],
+     "visual": "simple motion graphic: your profile -> people-search listing (illustrative, labelled)"
+    },
+    {
+     "id": "demo",
+     "dur_s": [
+      6,
+      10
+     ],
+     "visual": "our UI"
+    },
+    {
+     "id": "cta",
+     "dur_s": [
+      3,
+      4
+     ],
+     "visual": "CTA card with exact typography + 'Data removal available with a paid plan'"
+    }
+   ],
+   "target_duration_s": [
+    18,
+    30
+   ],
+   "required_capabilities": [
+    "tts_voice",
+    "image_or_video_broll_gen OR our recordings",
+    "ffmpeg_compose",
+    "asr_captions",
+    "caption_render"
+   ],
+   "research_feasibility": "Cheapest voiced format; fully assemblable offline once a TTS file exists. Captions must come from ASR of the real TTS audio."
+  },
+  {
+   "recipe_id": "living_static_text_story",
+   "name_ru": "«Живая статика»: одна атмосферная сцена + весь текст-история в кадре",
+   "priority": 1,
+   "guardio_evidence": [
+    {
+     "ref_id": "guardio:1934626817200740",
+     "role": "winner rank 5, 100 days, tagged 'Фото героя с цитатой'",
+     "timestamps": {
+      "single_shot": [
+       0.0,
+       24.0
+      ]
+     }
+    },
+    {
+     "ref_id": "guardio:1692037812075624",
+     "role": "Tyver long-runner: headline + white body card + 'Tap the link' over moving code background",
+     "timestamps": {
+      "whole": [
+       0.0,
+       20.29
+      ]
+     }
+    },
+    {
+     "ref_id": "guardio:2242971639789498",
+     "role": "Tyver long-runner: footage + centered text with animated drawn circle (age call-out NOT transferable)",
+     "timestamps": {
+      "whole": [
+       0.0,
+       12.14
+      ]
+     }
+    }
+   ],
+   "beats": [
+    {
+     "id": "whole",
+     "dur_s": [
+      12,
+      24
+     ],
+     "visual": "one dim, slow-moving shot (phone-lit face / hands with phone), semi-transparent dark panel holding 5-7 short first-person paragraphs; text static, background moves"
+    }
+   ],
+   "target_duration_s": [
+    10,
+    24
+   ],
+   "audio": "music bed only (licensed/royalty-free or none); no speech",
+   "required_capabilities": [
+    "one background clip (image-to-video or still + slow zoom)",
+    "exact text layout in editor",
+    "ffmpeg overlay"
+   ],
+   "honesty": "first-person text = 'Dramatization' label; no 'my phone finally feels quiet' (implies calls stop).",
+   "research_feasibility": "Fully offline-feasible with a still + zoompan; a generated motion clip is an optional paid upgrade."
+  },
+  {
+   "recipe_id": "motion_graphic_ui_card",
+   "name_ru": "Моушн-карточка с одним сообщением и кнопкой",
+   "priority": 1,
+   "guardio_evidence": [
+    {
+     "ref_id": "guardio:1037840218812265",
+     "role": "winner rank 1 on its page slice, tagged 'Текст / типографика' (byte-identical copy 1050616197908958 also a winner)",
+     "timestamps": {
+      "single_shot": [
+       0.0,
+       8.01
+      ]
+     }
+    }
+   ],
+   "beats": [
+    {
+     "id": "card",
+     "dur_s": [
+      6,
+      10
+     ],
+     "visual": "dark animated pattern background, centered glass card: headline + one line + button-shaped CTA; border glow pulse; wordmark top"
+    }
+   ],
+   "target_duration_s": [
+    6,
+    10
+   ],
+   "required_capabilities": [
+    "ffmpeg/HTML render",
+    "exact typography"
+   ],
+   "example_copy_ok": {
+    "headline": "Check if your email showed up in known data breaches",
+    "line": "Free email check. Data removal available with a paid plan.",
+    "button": "Start free check"
+   },
+   "research_feasibility": "Fully offline; zero generation credits."
+  },
+  {
+   "recipe_id": "chat_sms_reenactment",
+   "name_ru": "Реконструкция переписки/СМС (чат-сценка)",
+   "priority": 3,
+   "guardio_evidence": [
+    {
+     "ref_id": "guardio:1489191792901571",
+     "role": "SMS screenshot insert",
+     "timestamps": {
+      "sms_insert": [
+       8.0,
+       8.7
+      ]
+     }
+    },
+    {
+     "ref_id": "guardio:1040456075347458",
+     "role": "SMS + filtered-SMS inserts",
+     "timestamps": {
+      "sms": [
+       7.1,
+       7.9
+      ],
+      "filtered_sms": [
+       25.6,
+       26.96
+      ]
+     }
+    },
+    {
+     "ref_id": "guardio:1797834141057396",
+     "role": "feed-scroll then notification-card interrupt (NOT to copy: fake system alert)",
+     "timestamps": {
+      "feed": [
+       0.0,
+       0.25
+      ],
+      "alert_card": [
+       0.25,
+       7.55
+      ]
+     }
+    }
+   ],
+   "live_action_variant_evidence": {
+    "ref_id": "guardio:1014541274971156",
+    "note": "Guardio's proven SMS reenactment is live-action (person reads scam text, friend stops the tap) – see staged_dialogue_two_roles; timestamps sms_closeup [8.6, 11.16]"
+   },
+   "evidence_gap": "No reviewed Guardio winner is a full on-screen chat-UI reenactment; chat/SMS appears as 0.7-1.5 s inserts or as a live-action sketch. A standalone chat-UI format would be our extension; see also Guardio static winner 7a07939d2015 (daughter-messaged-twice story, image) in Виннеры.",
+   "beats": [
+    {
+     "id": "chat",
+     "dur_s": [
+      8,
+      14
+     ],
+     "visual": "messages appear one by one in an exact-typeset chat UI (generic, unbranded), each with pop sound"
+    },
+    {
+     "id": "turn",
+     "dur_s": [
+      2,
+      4
+     ],
+     "visual": "freeze + headline 'How did they know my name?'"
+    },
+    {
+     "id": "explain_cta",
+     "dur_s": [
+      5,
+      8
+     ],
+     "visual": "card: people-search listings -> free email check CTA"
+    }
+   ],
+   "target_duration_s": [
+    15,
+    25
+   ],
+   "required_capabilities": [
+    "chat UI render (editor)",
+    "optional tts",
+    "ffmpeg"
+   ],
+   "honesty": "Example messages labelled 'Dramatization / example'; no real bank/carrier/agency names or look-alikes; no fake OS notifications.",
+   "research_feasibility": "Fully offline-feasible."
+  },
+  {
+   "recipe_id": "loop_edit_cta_first",
+   "name_ru": "Петля: начинаем с ответа/CTA, заканчиваем вопросом",
+   "priority": 2,
+   "kind": "structure modifier (applies to dialogue / UGC)",
+   "guardio_evidence": [
+    {
+     "ref_id": "guardio:27203184359277116",
+     "role": "winner rank 16, 132 days",
+     "timestamps": {
+      "answer_first_cta": [
+       0.0,
+       5.0
+      ],
+      "question": [
+       5.0,
+       8.0
+      ],
+      "features": [
+       8.0,
+       17.2
+      ],
+      "loop_question": [
+       17.2,
+       20.1
+      ]
+     }
+    }
+   ],
+   "beats": [
+    {
+     "id": "answer",
+     "dur_s": [
+      3,
+      5
+     ],
+     "visual": "A-roll mid-sentence + UI",
+     "purpose": "our CTA line as the answer"
+    },
+    {
+     "id": "question",
+     "dur_s": [
+      2,
+      3
+     ],
+     "visual": "second role asks"
+    },
+    {
+     "id": "body",
+     "dur_s": [
+      7,
+      10
+     ],
+     "visual": "UI / B-roll"
+    },
+    {
+     "id": "loop_question",
+     "dur_s": [
+      2,
+      3
+     ],
+     "visual": "second role asks the question that the first line answers"
+    }
+   ],
+   "target_duration_s": [
+    15,
+    22
+   ],
+   "required_capabilities": [
+    "same as ugc_talking_head_ui_sandwich",
+    "audio crossfade-free hard start (no music swell at t=0)"
+   ],
+   "research_feasibility": "Pure script/edit structure; no extra capability beyond the base recipe."
+  },
+  {
+   "recipe_id": "hook_stack_variants",
+   "name_ru": "Ротация хуков на фиксированном теле сценария",
+   "priority": 1,
+   "kind": "variation_method (applies to any recipe)",
+   "guardio_evidence": [
+    {
+     "ref_id": "guardio:2885177335167414",
+     "role": "three hooks over one body in a single 177 s file",
+     "timestamps": {
+      "script_A": [
+       0.0,
+       55.0
+      ],
+      "script_B": [
+       55.26,
+       111.5
+      ],
+      "script_C": [
+       111.64,
+       177.47
+      ]
+     }
+    },
+    {
+     "ref_id": "guardio:1307782464541679",
+     "role": "body identical to 1485659413259549 with different hook",
+     "timestamps": {
+      "hook": [
+       0.0,
+       5.67
+      ]
+     }
+    },
+    {
+     "ref_id": "guardio:1040456075347458",
+     "role": "same script as 1489191792901571 with different presenter",
+     "timestamps": {
+      "hook": [
+       0.0,
+       2.64
+      ]
+     }
+    }
+   ],
+   "method": "Render body once (compliance-approved), generate N hooks across awareness levels (contrarian / identity confession / news-authority / question), and optionally N presenters; each variant = hook clip + shared body + CTA. Batch these in the factory queue; never vary claims.",
+   "required_capabilities": [
+    "timeline JSON with replaceable hook segment",
+    "ffmpeg concat with consistent audio loudness"
+   ]
+  }
+ ],
+ "issues": []
+}

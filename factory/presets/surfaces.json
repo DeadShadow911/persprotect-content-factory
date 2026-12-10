@@ -1,0 +1,2032 @@
+{
+  "schema_version": 1,
+  "source": "../AI generation/ai-kreativ-challenge/urok-5/lesson.md",
+  "meta_prompt": "../AI generation/ai-kreativ-challenge/urok-5/meta-prompt_text_on_surface.md",
+  "word_range": [
+    3,
+    10
+  ],
+  "campaign_size": 3,
+  "ratio": {
+    "allowed": [
+      "1:1",
+      "4:5",
+      "9:16",
+      "2:3",
+      "16:9"
+    ],
+    "recommended": {
+      "feed": "4:5",
+      "vertical": "9:16",
+      "square": "1:1"
+    },
+    "default": "4:5",
+    "decision": "Max 19.10.2026: 2:3 и 16:9 разрешены; 16:9 — только Nano Banana 2 (ChatGPT не шире 3:2), оверлей — только 1:1/4:5/9:16"
+  },
+  "tiers": {
+    "clean_credible": {
+      "label_ru": "Чисто и достоверно",
+      "prompt": "calm, orderly and credible surroundings"
+    },
+    "relatable_native": {
+      "label_ru": "Узнаваемо и нативно",
+      "prompt": "lived-in everyday surroundings that feel native to a social feed"
+    },
+    "bold_disruptive": {
+      "label_ru": "Смело и неожиданно",
+      "prompt": "an unexpected, pattern-breaking tactile setting"
+    }
+  },
+  "categories": {
+    "plain": {
+      "label_ru": "Однотонная подложка",
+      "why_ru": "Базовый вариант урока: только сообщение на ровном фоне — работает, если текст сам по себе силён",
+      "context_cues": []
+    },
+    "interfaces": {
+      "label_ru": "Интерфейсы",
+      "why_ru": "Знакомый экран считывается мгновенно и выглядит нативно в ленте",
+      "context_cues": [
+        "phone",
+        "screen",
+        "message",
+        "chat",
+        "email",
+        "notification",
+        "laptop",
+        "desktop",
+        "tabs",
+        "call",
+        "calls",
+        "unknown",
+        "spam",
+        "online",
+        "app",
+        "text"
+      ]
+    },
+    "household": {
+      "label_ru": "Бытовые вещи",
+      "why_ru": "Предмет из повседневной жизни даёт тексту характер и доверие",
+      "context_cues": [
+        "kitchen",
+        "table",
+        "mail",
+        "letter",
+        "bills",
+        "breakfast",
+        "dinner",
+        "lunch",
+        "coffee",
+        "paperwork",
+        "fridge",
+        "home",
+        "landline",
+        "meal"
+      ]
+    },
+    "city": {
+      "label_ru": "Город вокруг",
+      "why_ru": "Масштаб и публичность носителя усиливают заметность сообщения",
+      "context_cues": [
+        "street",
+        "store",
+        "shop",
+        "outside",
+        "commute",
+        "neighborhood",
+        "sign",
+        "public",
+        "walk"
+      ]
+    },
+    "nature": {
+      "label_ru": "Природа",
+      "why_ru": "Неожиданная природная фактура останавливает скролл",
+      "context_cues": [
+        "beach",
+        "park",
+        "garden",
+        "walk",
+        "outdoors",
+        "vacation",
+        "weekend"
+      ]
+    },
+    "body": {
+      "label_ru": "Части тела и одежда",
+      "why_ru": "Личное и телесное притягивает взгляд; требует аккуратности с политикой Meta",
+      "context_cues": [
+        "hand",
+        "hands",
+        "holding",
+        "wearing"
+      ]
+    },
+    "unusual": {
+      "label_ru": "Немного необычного",
+      "why_ru": "Нестандартный носитель делает даже простой текст заметным и даёт ему характер",
+      "context_cues": [
+        "night",
+        "mirror",
+        "morning",
+        "lamp",
+        "unable",
+        "sleep"
+      ]
+    }
+  },
+  "letterforms": {
+    "sans": "clean sans-serif lettering",
+    "serif": "classic serif lettering",
+    "handwritten": "casual handwriting",
+    "marker": "bold marker lettering",
+    "stencil": "stencil lettering",
+    "script": "flowing script lettering"
+  },
+  "textures": {
+    "clean": "clean edges",
+    "rough": "rough edges",
+    "smudged": "slightly smudged edges",
+    "wet": "wet, glistening edges",
+    "grainy": "grainy texture",
+    "imperfect": "intentionally imperfect edges"
+  },
+  "materials": {
+    "digital": {
+      "label_ru": "цифровой текст интерфейса",
+      "prompt": "crisp on-screen pixels",
+      "letterforms": [
+        "sans"
+      ],
+      "textures": [
+        "clean"
+      ]
+    },
+    "marker": {
+      "label_ru": "чёрный маркер",
+      "prompt": "a black marker",
+      "letterforms": [
+        "handwritten",
+        "marker"
+      ],
+      "textures": [
+        "clean",
+        "smudged",
+        "imperfect"
+      ]
+    },
+    "pen": {
+      "label_ru": "ручка",
+      "prompt": "a blue ballpoint pen",
+      "letterforms": [
+        "handwritten",
+        "script"
+      ],
+      "textures": [
+        "clean",
+        "imperfect"
+      ]
+    },
+    "pencil": {
+      "label_ru": "карандаш",
+      "prompt": "a soft graphite pencil",
+      "letterforms": [
+        "handwritten"
+      ],
+      "textures": [
+        "clean",
+        "grainy",
+        "imperfect"
+      ]
+    },
+    "chalk": {
+      "label_ru": "мел",
+      "prompt": "white chalk",
+      "letterforms": [
+        "handwritten",
+        "marker"
+      ],
+      "textures": [
+        "rough",
+        "grainy",
+        "imperfect"
+      ]
+    },
+    "lipstick": {
+      "label_ru": "помада",
+      "prompt": "red lipstick",
+      "letterforms": [
+        "script",
+        "handwritten"
+      ],
+      "textures": [
+        "smudged",
+        "imperfect"
+      ]
+    },
+    "stencil_paint": {
+      "label_ru": "трафаретная краска",
+      "prompt": "bold white stencil paint",
+      "letterforms": [
+        "stencil"
+      ],
+      "textures": [
+        "rough",
+        "clean"
+      ]
+    },
+    "spray_paint": {
+      "label_ru": "аэрозольная краска",
+      "prompt": "spray paint",
+      "letterforms": [
+        "stencil",
+        "marker"
+      ],
+      "textures": [
+        "rough",
+        "imperfect"
+      ]
+    },
+    "paint": {
+      "label_ru": "кисть и краска",
+      "prompt": "a brush and thick paint",
+      "letterforms": [
+        "handwritten",
+        "marker",
+        "script"
+      ],
+      "textures": [
+        "rough",
+        "imperfect",
+        "clean"
+      ]
+    },
+    "finger_trace": {
+      "label_ru": "палец по поверхности",
+      "prompt": "a fingertip",
+      "letterforms": [
+        "handwritten"
+      ],
+      "textures": [
+        "wet",
+        "smudged",
+        "imperfect"
+      ]
+    },
+    "printed": {
+      "label_ru": "печать на носителе",
+      "prompt": "printed ink",
+      "letterforms": [
+        "sans",
+        "serif",
+        "script"
+      ],
+      "textures": [
+        "clean",
+        "grainy"
+      ]
+    },
+    "neon_tube": {
+      "label_ru": "неоновые трубки",
+      "prompt": "glowing neon tubes",
+      "letterforms": [
+        "script",
+        "sans"
+      ],
+      "textures": [
+        "clean"
+      ]
+    },
+    "carved": {
+      "label_ru": "вырезано/процарапано",
+      "prompt": "carving into the material",
+      "letterforms": [
+        "stencil",
+        "handwritten"
+      ],
+      "textures": [
+        "rough",
+        "imperfect"
+      ]
+    },
+    "arranged_objects": {
+      "label_ru": "выложено из предметов",
+      "prompt": "neatly arranged everyday objects",
+      "letterforms": [
+        "sans"
+      ],
+      "textures": [
+        "imperfect",
+        "clean"
+      ],
+      "objects": [
+        "unbranded smartphones",
+        "plain envelopes",
+        "paper shreds",
+        "small padlocks",
+        "house keys",
+        "white pebbles",
+        "cargo ships"
+      ]
+    },
+    "footprints": {
+      "label_ru": "следы",
+      "prompt": "trampled footprints",
+      "letterforms": [
+        "sans"
+      ],
+      "textures": [
+        "imperfect",
+        "rough"
+      ]
+    },
+    "ink_tattoo": {
+      "label_ru": "татуировочная тушь",
+      "prompt": "fine-line tattoo ink",
+      "letterforms": [
+        "script",
+        "sans"
+      ],
+      "textures": [
+        "clean"
+      ]
+    },
+    "embroidery": {
+      "label_ru": "вышивка",
+      "prompt": "embroidered stitches",
+      "letterforms": [
+        "script",
+        "sans"
+      ],
+      "textures": [
+        "clean"
+      ]
+    },
+    "stickers": {
+      "label_ru": "виниловые буквы",
+      "prompt": "vinyl stickers",
+      "letterforms": [
+        "sans"
+      ],
+      "textures": [
+        "clean"
+      ]
+    },
+    "skywriting": {
+      "label_ru": "дым в небе",
+      "prompt": "skywriting smoke",
+      "letterforms": [
+        "script",
+        "sans"
+      ],
+      "textures": [
+        "imperfect"
+      ]
+    },
+    "projected_light": {
+      "label_ru": "проекция света",
+      "prompt": "projected light",
+      "letterforms": [
+        "sans"
+      ],
+      "textures": [
+        "clean"
+      ]
+    },
+    "icing": {
+      "label_ru": "глазурь кондитерским мешком",
+      "prompt": "piped cream icing",
+      "letterforms": [
+        "script",
+        "handwritten"
+      ],
+      "textures": [
+        "clean",
+        "imperfect"
+      ]
+    },
+    "cast_shadow": {
+      "label_ru": "тень от света",
+      "prompt": "a sharp cast shadow from a backlit cut-out",
+      "letterforms": [
+        "sans",
+        "stencil"
+      ],
+      "textures": [
+        "clean"
+      ]
+    }
+  },
+  "moods": {
+    "clean_ugc": {
+      "label_ru": "Чистая UGC-фотография",
+      "style": "iphone_ugc",
+      "prompt": "clean UGC photography that feels native to social feeds"
+    },
+    "editorial_minimal": {
+      "label_ru": "Редакционный минимализм",
+      "style": "editorial",
+      "prompt": "editorial minimalism that reads as trustworthy and credible"
+    },
+    "warm_morning": {
+      "label_ru": "Тёплый утренний свет",
+      "style": "natural_daylight",
+      "prompt": "warm morning daylight for comfort and optimism"
+    },
+    "high_contrast": {
+      "label_ru": "Контрастный реализм",
+      "style": "flash_lit",
+      "prompt": "high-contrast realism for immediate attention"
+    },
+    "nostalgic_film": {
+      "label_ru": "Ностальгическая плёнка",
+      "style": "vintage_film",
+      "prompt": "nostalgic film photography for emotional pull"
+    },
+    "raw_smartphone": {
+      "label_ru": "Сырой смартфон",
+      "style": "iphone_ugc",
+      "prompt": "raw smartphone realism with slight imperfections"
+    }
+  },
+  "constraints": {
+    "no_face": {
+      "label_ru": "без видимого лица",
+      "prompt": "no visible face anywhere in the frame",
+      "forbids_people": [
+        "face"
+      ]
+    },
+    "phone_no_face": {
+      "label_ru": "показать телефон, без лица",
+      "prompt": "a phone in the frame, but no visible face",
+      "forbids_people": [
+        "face"
+      ]
+    },
+    "calm_credible": {
+      "label_ru": "спокойно и достоверно",
+      "prompt": "a calm and credible atmosphere, nothing loud"
+    },
+    "clear_zone_top_right": {
+      "label_ru": "чистая зона справа сверху",
+      "prompt": "keep the upper-right area clean and empty"
+    },
+    "clear_zone_bottom": {
+      "label_ru": "чистая зона снизу",
+      "prompt": "keep the bottom band clean and empty"
+    },
+    "warm_neutral_palette": {
+      "label_ru": "тёплые нейтральные цвета",
+      "prompt": "warm neutral colours"
+    },
+    "no_stock_gloss": {
+      "label_ru": "без стокового глянца",
+      "negative": "no polished stock-photo styling"
+    }
+  },
+  "techniques": {
+    "curiosity_gap": {
+      "label_ru": "Разрыв любопытства",
+      "hook_types": [
+        "curiosity_gap",
+        "question"
+      ]
+    },
+    "pain_dream": {
+      "label_ru": "Боль → мечта",
+      "hook_types": [
+        "reframe",
+        "permission",
+        "story",
+        "story_irony"
+      ]
+    },
+    "value_framing": {
+      "label_ru": "Ценность",
+      "hook_types": [
+        "proof",
+        "data",
+        "already_happened"
+      ]
+    },
+    "identity_trigger": {
+      "label_ru": "Идентичность",
+      "hook_types": [
+        "identity"
+      ]
+    },
+    "pattern_disruption": {
+      "label_ru": "Вызов и слом шаблона",
+      "hook_types": [
+        "challenge",
+        "myth_bust",
+        "direct_command",
+        "fear_warning"
+      ]
+    }
+  },
+  "psychology_internal": [
+    "Pain → Dream → Bridge",
+    "Curiosity Gap",
+    "Identity and aspiration",
+    "Value Framing",
+    "Pattern Disruption",
+    "Specificity and cognitive ease",
+    "Loss aversion only when appropriate, never through shame or manipulation"
+  ],
+  "framework_terms": [
+    "pain → dream",
+    "pain-dream",
+    "curiosity gap",
+    "value framing",
+    "identity trigger",
+    "pattern disruption",
+    "loss aversion",
+    "cognitive ease",
+    "bridge"
+  ],
+  "shame_patterns": [
+    "\\bshame\\b",
+    "\\bshameful\\b",
+    "\\bstupid\\b",
+    "\\bidiot",
+    "\\bpathetic\\b",
+    "\\bit's your fault\\b",
+    "\\byour own fault\\b",
+    "\\bloser",
+    "\\bembarrass",
+    "\\bhumiliat",
+    "\\bdumb\\b",
+    "\\bfoolish\\b"
+  ],
+  "surfaces": [
+    {
+      "id": "plain_backdrop",
+      "category": "plain",
+      "tier": "clean_credible",
+      "status": "active",
+      "label_ru": "Однотонная подложка",
+      "setting": "a seamless solid-colour backdrop lit by soft studio light",
+      "text_zone": "the centre of the backdrop",
+      "interaction": "flat letters sitting directly on the backdrop",
+      "materials": [
+        "printed",
+        "digital"
+      ],
+      "default_material": "printed",
+      "camera": "straight-on centred composition",
+      "people": "none",
+      "risk": []
+    },
+    {
+      "id": "notes_app",
+      "category": "interfaces",
+      "tier": "clean_credible",
+      "status": "active",
+      "label_ru": "Экран заметок",
+      "setting": "a generic notes-app screen on an unbranded phone held in one hand",
+      "text_zone": "the note body",
+      "interaction": "crisp text on the glowing screen",
+      "materials": [
+        "digital"
+      ],
+      "default_material": "digital",
+      "camera": "casual eye-level smartphone photo of the phone",
+      "people": "hand_only",
+      "format": "F15",
+      "risk": []
+    },
+    {
+      "id": "social_post",
+      "category": "interfaces",
+      "tier": "relatable_native",
+      "status": "active",
+      "label_ru": "Пост в ленте",
+      "setting": "a generic social post card on an unbranded phone screen with no logos or avatars",
+      "text_zone": "the post text",
+      "interaction": "crisp text inside the post card",
+      "materials": [
+        "digital"
+      ],
+      "default_material": "digital",
+      "camera": "phone photographed casually from above",
+      "people": "hand_only",
+      "format": "F16",
+      "risk": []
+    },
+    {
+      "id": "system_dialog",
+      "category": "interfaces",
+      "tier": "bold_disruptive",
+      "status": "active",
+      "label_ru": "Системное окно",
+      "setting": "a generic desktop system dialog window on a plain screen with no operating-system branding",
+      "text_zone": "the body of the dialog window",
+      "interaction": "crisp text inside the dialog",
+      "materials": [
+        "digital"
+      ],
+      "default_material": "digital",
+      "camera": "straight-on screen photo",
+      "people": "none",
+      "format": "F05",
+      "risk": [
+        "system_alert_ui_requires_max"
+      ]
+    },
+    {
+      "id": "message_thread",
+      "category": "interfaces",
+      "tier": "relatable_native",
+      "status": "active",
+      "label_ru": "Диалог в мессенджере",
+      "setting": "a generic messaging thread on an unbranded phone with two neutral bubbles",
+      "text_zone": "the incoming bubble",
+      "interaction": "crisp text inside the bubble",
+      "materials": [
+        "digital"
+      ],
+      "default_material": "digital",
+      "camera": "phone held in one hand, eye level",
+      "people": "hand_only",
+      "format": "F18",
+      "risk": []
+    },
+    {
+      "id": "sms_thread",
+      "category": "interfaces",
+      "tier": "relatable_native",
+      "status": "active",
+      "label_ru": "SMS-переписка",
+      "setting": "a plain SMS thread on an unbranded phone lying on a table",
+      "text_zone": "the bubble on the thread",
+      "interaction": "crisp text inside the bubble",
+      "materials": [
+        "digital"
+      ],
+      "default_material": "digital",
+      "camera": "top-down phone photo",
+      "people": "none",
+      "format": "F31",
+      "risk": []
+    },
+    {
+      "id": "push_notification",
+      "category": "interfaces",
+      "tier": "bold_disruptive",
+      "status": "active",
+      "label_ru": "Push-уведомление",
+      "setting": "a generic notification banner on a locked unbranded phone screen",
+      "text_zone": "the notification banner",
+      "interaction": "crisp text inside the banner",
+      "materials": [
+        "digital"
+      ],
+      "default_material": "digital",
+      "camera": "phone on a nightstand, eye level",
+      "people": "none",
+      "format": "F41",
+      "risk": [
+        "push_ui_requires_max"
+      ]
+    },
+    {
+      "id": "fridge_sticky",
+      "category": "household",
+      "tier": "relatable_native",
+      "status": "active",
+      "label_ru": "Стикер на холодильнике",
+      "setting": "a yellow sticky note on a fridge door in a lived-in kitchen",
+      "text_zone": "the sticky note",
+      "interaction": "handwriting pressed into the paper",
+      "materials": [
+        "marker",
+        "pen",
+        "pencil"
+      ],
+      "default_material": "marker",
+      "camera": "casual arm's-length phone photo",
+      "people": "none",
+      "format": "F39",
+      "risk": []
+    },
+    {
+      "id": "store_receipt",
+      "category": "household",
+      "tier": "relatable_native",
+      "status": "active",
+      "label_ru": "Чек из магазина",
+      "setting": "a thermal paper receipt curling on a counter",
+      "text_zone": "the receipt body",
+      "interaction": "faint thermal ink on the paper",
+      "materials": [
+        "printed"
+      ],
+      "default_material": "printed",
+      "camera": "top-down close shot",
+      "people": "none",
+      "format": "F06",
+      "risk": [
+        "price_format_requires_max"
+      ]
+    },
+    {
+      "id": "food_packaging",
+      "category": "household",
+      "tier": "relatable_native",
+      "status": "active",
+      "label_ru": "Упаковка еды",
+      "setting": "an unbranded cardboard food box on a kitchen counter",
+      "text_zone": "the side of the box",
+      "interaction": "ink following the cardboard folds",
+      "materials": [
+        "printed",
+        "marker"
+      ],
+      "default_material": "printed",
+      "camera": "eye-level counter shot",
+      "people": "none",
+      "risk": []
+    },
+    {
+      "id": "polaroid_frame",
+      "category": "household",
+      "tier": "relatable_native",
+      "status": "active",
+      "label_ru": "Полароид",
+      "setting": "an instant photo with a wide white border lying on a wooden table",
+      "text_zone": "the white border below the picture",
+      "interaction": "handwriting on the glossy border",
+      "materials": [
+        "marker",
+        "pen"
+      ],
+      "default_material": "marker",
+      "camera": "top-down shot",
+      "people": "none",
+      "risk": []
+    },
+    {
+      "id": "old_newspaper",
+      "category": "household",
+      "tier": "clean_credible",
+      "status": "active",
+      "label_ru": "Старая газета",
+      "setting": "a folded aged newspaper page with blurred unreadable columns on a table",
+      "text_zone": "the top band of the page",
+      "interaction": "ink on yellowed newsprint",
+      "materials": [
+        "printed"
+      ],
+      "default_material": "printed",
+      "camera": "top-down shot",
+      "people": "none",
+      "risk": []
+    },
+    {
+      "id": "boarding_pass",
+      "category": "household",
+      "tier": "clean_credible",
+      "status": "active",
+      "label_ru": "Посадочный талон",
+      "setting": "an unbranded boarding pass held up against an airport window",
+      "text_zone": "the large printed field of the pass",
+      "interaction": "flat ink on card stock",
+      "materials": [
+        "printed"
+      ],
+      "default_material": "printed",
+      "camera": "eye-level close shot",
+      "people": "hand_only",
+      "risk": []
+    },
+    {
+      "id": "torn_notebook_page",
+      "category": "household",
+      "tier": "relatable_native",
+      "status": "active",
+      "label_ru": "Рваный лист из тетради",
+      "setting": "a torn ruled notebook page lying on a desk",
+      "text_zone": "the ruled lines",
+      "interaction": "handwriting following the ruled lines",
+      "materials": [
+        "pen",
+        "pencil",
+        "marker"
+      ],
+      "default_material": "pen",
+      "camera": "top-down desk shot",
+      "people": "none",
+      "format": "F10",
+      "risk": []
+    },
+    {
+      "id": "paper_flyer",
+      "category": "household",
+      "tier": "clean_credible",
+      "status": "active",
+      "label_ru": "Листовка на столе",
+      "setting": "a printed paper flyer on a table framed by scattered autumn leaves",
+      "text_zone": "the flyer",
+      "interaction": "flat ink on matte paper",
+      "materials": [
+        "printed"
+      ],
+      "default_material": "printed",
+      "camera": "top-down shot",
+      "people": "none",
+      "risk": []
+    },
+    {
+      "id": "held_note",
+      "category": "household",
+      "tier": "relatable_native",
+      "status": "active",
+      "label_ru": "Записка в руках",
+      "setting": "a torn piece of white paper held up by an adult, head outside the frame",
+      "text_zone": "the paper",
+      "interaction": "handwriting pressed into the slightly curled paper",
+      "materials": [
+        "marker",
+        "pen",
+        "pencil"
+      ],
+      "default_material": "marker",
+      "camera": "eye-level shot framed below the shoulders",
+      "people": "hand_only",
+      "risk": []
+    },
+    {
+      "id": "billboard",
+      "category": "city",
+      "tier": "bold_disruptive",
+      "status": "active",
+      "label_ru": "Билборд",
+      "setting": "a large blank roadside billboard on an ordinary suburban street",
+      "text_zone": "the billboard panel",
+      "interaction": "large letters across the billboard panel",
+      "materials": [
+        "printed",
+        "projected_light"
+      ],
+      "default_material": "printed",
+      "camera": "wide street-level shot",
+      "people": "none",
+      "format": "F11",
+      "risk": []
+    },
+    {
+      "id": "road_marking",
+      "category": "city",
+      "tier": "bold_disruptive",
+      "status": "active",
+      "label_ru": "Дорожная разметка",
+      "setting": "a quiet asphalt road with fresh white road-marking paint",
+      "text_zone": "the asphalt lane",
+      "interaction": "paint soaked into the asphalt texture",
+      "materials": [
+        "stencil_paint",
+        "spray_paint"
+      ],
+      "default_material": "stencil_paint",
+      "camera": "high angle looking down the lane",
+      "people": "none",
+      "risk": []
+    },
+    {
+      "id": "pole_sticker",
+      "category": "city",
+      "tier": "relatable_native",
+      "status": "active",
+      "label_ru": "Наклейка на столбе",
+      "setting": "a weathered street pole with a plain sticker at eye level",
+      "text_zone": "the sticker",
+      "interaction": "ink on the slightly peeling sticker",
+      "materials": [
+        "printed",
+        "marker",
+        "stickers"
+      ],
+      "default_material": "printed",
+      "camera": "eye-level close shot",
+      "people": "none",
+      "risk": []
+    },
+    {
+      "id": "shop_sign",
+      "category": "city",
+      "tier": "clean_credible",
+      "status": "active",
+      "label_ru": "Вывеска",
+      "setting": "a small shop facade with a plain blank board above the door",
+      "text_zone": "the board above the door",
+      "interaction": "letters across the board",
+      "materials": [
+        "printed",
+        "neon_tube",
+        "paint"
+      ],
+      "default_material": "printed",
+      "camera": "eye-level shot from across the street",
+      "people": "none",
+      "risk": []
+    },
+    {
+      "id": "sidewalk_chalk",
+      "category": "city",
+      "tier": "relatable_native",
+      "status": "active",
+      "label_ru": "Надпись на тротуаре",
+      "setting": "a concrete sidewalk in morning light",
+      "text_zone": "the pavement slabs",
+      "interaction": "chalk dust caught in the concrete texture",
+      "materials": [
+        "chalk"
+      ],
+      "default_material": "chalk",
+      "camera": "top-down shot with a passer-by's shoes at the edge",
+      "people": "none",
+      "risk": []
+    },
+    {
+      "id": "protest_banner",
+      "category": "city",
+      "tier": "bold_disruptive",
+      "status": "active",
+      "label_ru": "Транспарант",
+      "setting": "a hand-held cloth banner raised at a calm street gathering, people turned away from the camera",
+      "text_zone": "the banner cloth",
+      "interaction": "paint soaked into the cloth weave",
+      "materials": [
+        "paint",
+        "marker",
+        "printed"
+      ],
+      "default_material": "paint",
+      "camera": "eye level, banner filling the frame",
+      "people": "body",
+      "risk": []
+    },
+    {
+      "id": "neon_sign",
+      "category": "city",
+      "tier": "bold_disruptive",
+      "status": "active",
+      "label_ru": "Неоновая вывеска",
+      "setting": "a glowing neon sign mounted on a rooftop frame at dusk",
+      "text_zone": "the neon tubes",
+      "interaction": "glowing tubes reflecting on the wet rooftop",
+      "materials": [
+        "neon_tube"
+      ],
+      "default_material": "neon_tube",
+      "camera": "low angle from the street at dusk",
+      "people": "none",
+      "risk": []
+    },
+    {
+      "id": "wet_sand",
+      "category": "nature",
+      "tier": "bold_disruptive",
+      "status": "active",
+      "label_ru": "Мокрый песок",
+      "setting": "wet beach sand near the waterline at low tide",
+      "text_zone": "the smooth wet sand",
+      "interaction": "letters drawn into the wet sand with a stick",
+      "materials": [
+        "finger_trace",
+        "carved"
+      ],
+      "default_material": "finger_trace",
+      "camera": "top-down shot",
+      "people": "none",
+      "risk": []
+    },
+    {
+      "id": "sky_clouds",
+      "category": "nature",
+      "tier": "bold_disruptive",
+      "status": "active",
+      "label_ru": "Небо",
+      "setting": "a clear blue sky above an open field",
+      "text_zone": "the sky",
+      "interaction": "smoke letters slowly drifting",
+      "materials": [
+        "skywriting"
+      ],
+      "default_material": "skywriting",
+      "camera": "wide upward shot",
+      "people": "none",
+      "risk": []
+    },
+    {
+      "id": "ice_surface",
+      "category": "nature",
+      "tier": "bold_disruptive",
+      "status": "active",
+      "label_ru": "Лёд",
+      "setting": "a frosted frozen lake surface",
+      "text_zone": "the frost layer",
+      "interaction": "letters scratched through the frost",
+      "materials": [
+        "carved",
+        "finger_trace"
+      ],
+      "default_material": "carved",
+      "camera": "top-down shot",
+      "people": "none",
+      "risk": []
+    },
+    {
+      "id": "wood_carving",
+      "category": "nature",
+      "tier": "relatable_native",
+      "status": "active",
+      "label_ru": "Дерево",
+      "setting": "a weathered wooden plank on an old bench",
+      "text_zone": "the wood grain",
+      "interaction": "letters following the wood grain",
+      "materials": [
+        "carved",
+        "paint",
+        "marker"
+      ],
+      "default_material": "carved",
+      "camera": "eye-level close shot",
+      "people": "none",
+      "risk": []
+    },
+    {
+      "id": "water_surface",
+      "category": "nature",
+      "tier": "bold_disruptive",
+      "status": "active",
+      "label_ru": "Вода",
+      "setting": "still dark water in a shallow pool at night",
+      "text_zone": "the water surface",
+      "interaction": "letters shimmering on the water",
+      "materials": [
+        "projected_light",
+        "arranged_objects"
+      ],
+      "default_material": "projected_light",
+      "camera": "top-down shot",
+      "people": "none",
+      "risk": [],
+      "default_objects": "white pebbles"
+    },
+    {
+      "id": "palms",
+      "category": "body",
+      "tier": "relatable_native",
+      "status": "active",
+      "label_ru": "Ладони",
+      "setting": "two open adult palms held toward the camera",
+      "text_zone": "the palms",
+      "interaction": "ink sitting in the skin creases",
+      "materials": [
+        "marker",
+        "pen",
+        "ink_tattoo"
+      ],
+      "default_material": "marker",
+      "camera": "straight-on close shot, no face",
+      "people": "hand_only",
+      "risk": []
+    },
+    {
+      "id": "forearm_tattoo",
+      "category": "body",
+      "tier": "bold_disruptive",
+      "status": "active",
+      "label_ru": "Татуировка на предплечье",
+      "setting": "an adult forearm resting on a table",
+      "text_zone": "the forearm skin",
+      "interaction": "fine ink lines under the skin",
+      "materials": [
+        "ink_tattoo",
+        "marker"
+      ],
+      "default_material": "ink_tattoo",
+      "camera": "close shot of the forearm, no face",
+      "people": "body",
+      "risk": [
+        "skin_closeup_review"
+      ]
+    },
+    {
+      "id": "back_skin",
+      "category": "body",
+      "tier": "bold_disruptive",
+      "status": "active",
+      "label_ru": "Спина",
+      "setting": "an adult back seen from behind",
+      "text_zone": "the upper back",
+      "interaction": "ink on skin",
+      "materials": [
+        "ink_tattoo",
+        "marker"
+      ],
+      "default_material": "ink_tattoo",
+      "camera": "straight-on shot from behind",
+      "people": "body",
+      "risk": [
+        "body_focus_requires_max"
+      ]
+    },
+    {
+      "id": "belly_skin",
+      "category": "body",
+      "tier": "bold_disruptive",
+      "status": "active",
+      "label_ru": "Живот",
+      "setting": "an adult midriff framed without a face",
+      "text_zone": "the stomach",
+      "interaction": "ink on skin",
+      "materials": [
+        "ink_tattoo",
+        "marker"
+      ],
+      "default_material": "marker",
+      "camera": "straight-on shot without a face",
+      "people": "body",
+      "risk": [
+        "body_focus_requires_max"
+      ]
+    },
+    {
+      "id": "legs_skin",
+      "category": "body",
+      "tier": "bold_disruptive",
+      "status": "active",
+      "label_ru": "Ноги",
+      "setting": "an adult thigh framed without a face",
+      "text_zone": "the thigh",
+      "interaction": "ink on skin",
+      "materials": [
+        "ink_tattoo",
+        "marker",
+        "printed"
+      ],
+      "default_material": "printed",
+      "camera": "close shot without a face",
+      "people": "body",
+      "risk": [
+        "body_focus_requires_max"
+      ]
+    },
+    {
+      "id": "face_skin",
+      "category": "body",
+      "tier": "bold_disruptive",
+      "status": "active",
+      "label_ru": "Лицо",
+      "setting": "an adult face in soft light",
+      "text_zone": "the cheek",
+      "interaction": "ink on skin",
+      "materials": [
+        "marker",
+        "ink_tattoo"
+      ],
+      "default_material": "marker",
+      "camera": "close portrait",
+      "people": "face",
+      "risk": [
+        "text_on_face_requires_max"
+      ]
+    },
+    {
+      "id": "clothing_print",
+      "category": "body",
+      "tier": "relatable_native",
+      "status": "active",
+      "label_ru": "Надпись на одежде",
+      "setting": "the front of a plain cotton t-shirt worn by an adult, framed from shoulders to waist",
+      "text_zone": "the shirt front",
+      "interaction": "ink following the folds of the fabric",
+      "materials": [
+        "printed",
+        "embroidery"
+      ],
+      "default_material": "printed",
+      "camera": "straight-on shot framed below the shoulders",
+      "people": "body",
+      "risk": []
+    },
+    {
+      "id": "fogged_mirror",
+      "category": "unusual",
+      "tier": "bold_disruptive",
+      "status": "active",
+      "label_ru": "Запотевшее зеркало",
+      "setting": "a fogged bathroom mirror after a hot shower",
+      "text_zone": "the condensation",
+      "interaction": "letters wiped into the condensation with water drops running down",
+      "materials": [
+        "finger_trace",
+        "lipstick"
+      ],
+      "default_material": "finger_trace",
+      "camera": "straight-on shot with no reflected person",
+      "people": "none",
+      "risk": []
+    },
+    {
+      "id": "snow_footprints",
+      "category": "unusual",
+      "tier": "bold_disruptive",
+      "status": "active",
+      "label_ru": "Следы на снегу",
+      "setting": "fresh untouched snow in a yard seen from a balcony",
+      "text_zone": "the snow",
+      "interaction": "letters trampled into the snow",
+      "materials": [
+        "footprints"
+      ],
+      "default_material": "footprints",
+      "camera": "high angle looking down",
+      "people": "none",
+      "risk": []
+    },
+    {
+      "id": "lipstick_print",
+      "category": "unusual",
+      "tier": "bold_disruptive",
+      "status": "active",
+      "label_ru": "Отпечаток помады",
+      "setting": "a clean bathroom mirror in warm light",
+      "text_zone": "the mirror glass",
+      "interaction": "waxy lipstick strokes on the glass",
+      "materials": [
+        "lipstick"
+      ],
+      "default_material": "lipstick",
+      "camera": "straight-on shot with no reflected person",
+      "people": "none",
+      "risk": []
+    },
+    {
+      "id": "object_assembly",
+      "category": "unusual",
+      "tier": "bold_disruptive",
+      "status": "active",
+      "label_ru": "Текст из предметов",
+      "setting": "a flat tabletop seen from directly above with everyday objects arranged into letters",
+      "text_zone": "the arranged objects",
+      "interaction": "letters built from the arranged objects",
+      "materials": [
+        "arranged_objects"
+      ],
+      "default_material": "arranged_objects",
+      "camera": "top-down shot",
+      "people": "none",
+      "risk": [],
+      "default_objects": "unbranded smartphones"
+    },
+    {
+      "id": "satellite_view",
+      "category": "unusual",
+      "tier": "bold_disruptive",
+      "status": "active",
+      "label_ru": "Спутниковый снимок",
+      "setting": "a satellite view of a calm sea with ships arranged into letters",
+      "text_zone": "the sea surface",
+      "interaction": "letters formed by the arranged ships and their wakes",
+      "materials": [
+        "arranged_objects"
+      ],
+      "default_material": "arranged_objects",
+      "camera": "satellite top-down view",
+      "people": "none",
+      "risk": [],
+      "default_objects": "cargo ships"
+    },
+    {
+      "id": "frosted_cake",
+      "category": "household",
+      "tier": "bold_disruptive",
+      "status": "active",
+      "label_ru": "Торт с надписью кремом",
+      "setting": "a homemade round cake on a kitchen table",
+      "text_zone": "the flat frosted top of the cake",
+      "interaction": "letters piped in cream sitting slightly raised on the frosting",
+      "materials": [
+        "icing"
+      ],
+      "default_material": "icing",
+      "camera": "top-down close shot",
+      "people": "none",
+      "risk": []
+    },
+    {
+      "id": "wall_shadow",
+      "category": "unusual",
+      "tier": "bold_disruptive",
+      "status": "active",
+      "label_ru": "Тень на стене",
+      "setting": "a plain living-room wall in warm evening light",
+      "text_zone": "the lit patch of wall",
+      "interaction": "letters formed by a sharp shadow cast across the wall",
+      "materials": [
+        "cast_shadow"
+      ],
+      "default_material": "cast_shadow",
+      "camera": "straight-on wall shot",
+      "people": "none",
+      "risk": []
+    },
+    {
+      "id": "bed_sheet",
+      "category": "household",
+      "tier": "relatable_native",
+      "status": "active",
+      "label_ru": "Простыня у будильника",
+      "setting": "a rumpled white bed sheet beside a bedside alarm clock at night",
+      "text_zone": "the smooth part of the sheet",
+      "interaction": "marker letters following the folds of the fabric",
+      "materials": [
+        "marker",
+        "embroidery"
+      ],
+      "default_material": "marker",
+      "camera": "close shot from above the bed",
+      "people": "none",
+      "risk": []
+    },
+    {
+      "id": "chalkboard",
+      "category": "household",
+      "tier": "relatable_native",
+      "status": "active",
+      "label_ru": "Школьная доска",
+      "setting": "a green school chalkboard in an empty classroom",
+      "text_zone": "the middle of the board",
+      "interaction": "chalk strokes with faint smudges of old chalk dust around them",
+      "materials": [
+        "chalk"
+      ],
+      "default_material": "chalk",
+      "camera": "straight-on shot with the front desks at the bottom edge",
+      "people": "none",
+      "risk": []
+    }
+  ],
+  "lesson_examples": [
+    {
+      "n": 1,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-01.png",
+      "sha256": "8651b42cc6caa3d41a2884d30c39bb84a4eadb3d6d7e101612b0d18bc4c89d88",
+      "surface": "neon_sign",
+      "description_ru": "Неоновая вывеска на крыше ночью: SENSITIVE TO EVERYTHING? … TRY DEEP REST"
+    },
+    {
+      "n": 2,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-02.png",
+      "sha256": "bd85f7f6b60b96375c1d9edc010e35283347410f64a252ca3098c2de1d58c188",
+      "surface": "clothing_print",
+      "description_ru": "Текст напечатан на облегающих шортах/бедре: FEELING HEAVY AND NUMB? … TRY DEEP REST"
+    },
+    {
+      "n": 3,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-03.png",
+      "sha256": "b51038db67a2b1b6c68bb897814f8ab1c26b8f4d0894b82de841208a67f2df74",
+      "surface": "held_note",
+      "description_ru": "Белый силуэт-вырезка человека с рукописным текстом: Tight chest. Clenched jaw… Try Calm."
+    },
+    {
+      "n": 4,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-04.png",
+      "sha256": "8f964c0da3c1cee6832295c66311b9b6d7734139c8cf02138955899eb2c6b2a5",
+      "surface": "paper_flyer",
+      "description_ru": "Листовка среди осенних листьев: WE ARE LOOKING FOR MEN … TAI CHI PROGRAM! + кнопка PRINT NOW"
+    },
+    {
+      "n": 5,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-05.png",
+      "sha256": "dbe12dc34709d1e9148ce90002b1f2bbcd0c0806058f9ab81582566c87aa1d6b",
+      "surface": "legs_skin",
+      "description_ru": "Гравюрная иллюстрация бедра с текстом (польский): MĘŻCZYŹNI POWYŻEJ 220 FUNTÓW …"
+    },
+    {
+      "n": 6,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-06.png",
+      "sha256": "748060f32eb5e945a8dac664aea3b03492477fcc3c37b3434da400c0023f0c6e",
+      "surface": "legs_skin",
+      "description_ru": "Иллюстрация: ягодицы в белье с яблоками, текст на коже: To all my lazy Queens! …"
+    },
+    {
+      "n": 7,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-07.png",
+      "sha256": "8ac0b7e4f385361a437826433ffcf75f2acf44e9c3df7c5ba7b8d37f10911604",
+      "surface": "frosted_cake",
+      "description_ru": "Торт: надпись кремом How many children will you have? + плашка TAKE TEST (поверхность «еда/выпечка» — нет в каталоге)"
+    },
+    {
+      "n": 8,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-08.png",
+      "sha256": "896b1530d4a2a5de88b5eff794e441f03ebbc0566940ddc74f116f48f2307c2f",
+      "surface": "wall_shadow",
+      "description_ru": "Тень на стене: текст проецируется светом THIS WILL GIVE YOU GOOSEBUMPS … + TAKE TEST (поверхность «тень/свет» — нет в каталоге)"
+    },
+    {
+      "n": 9,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-09.png",
+      "sha256": "5cb15301c94f593cfa21dece0675bcd5237c7549bfb7c9c4cdcff4b34afd6afd",
+      "surface": "plain_backdrop",
+      "description_ru": "Однотонный постер, типографика: 10 MIN A DAY MONTESSORI CURRICULUM … список пунктов"
+    },
+    {
+      "n": 10,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-10.png",
+      "sha256": "fa77e0aeb41406516fdbce22485062327a0f9a129d34c44df9d2f68853464e3e",
+      "surface": "old_newspaper",
+      "description_ru": "Пергамент в викингской рамке: TEENAGERS ARE BUILDING BUSINESSES WITH AI … TAP THE SCREEN"
+    },
+    {
+      "n": 11,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-11.png",
+      "sha256": "5bdaee68ae0a05af11fbc9e9d622cdba09dae25711afeca36b456d4371fe9c4e",
+      "surface": "legs_skin",
+      "description_ru": "Подошва ступни крупно, текст на коже: TO ALL MEN OVER 200LBS … TAP THE LINK"
+    },
+    {
+      "n": 12,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-12.png",
+      "sha256": "90851b167f00df53737c15c1bb5b9a70b591bf4fc8c9d5b0cd053668bc5fd46c",
+      "surface": "back_skin",
+      "description_ru": "Иллюстрация спины и шорт: TO MY BUSY MOMMIES! WALL PILATES PROGRAM IS NOW FOR FREE!"
+    },
+    {
+      "n": 13,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-13.png",
+      "sha256": "d716435ea7689379af18ff381c8e954cf5d833d08f31c53ef086528059644b1d",
+      "surface": "legs_skin",
+      "description_ru": "Фото: ягодицы в купальнике с вишнями, рукописный текст на коже: To my tired Queens! …"
+    },
+    {
+      "n": 14,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-14.png",
+      "sha256": "13da90850faec92f8559bb21ec91977faa0fffef33c1acce9056a117c4ac5ed3",
+      "surface": "legs_skin",
+      "description_ru": "Фото: бедро под юбкой, рукописный текст (испанский): ¡Atentas chicas! …"
+    },
+    {
+      "n": 15,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-15.png",
+      "sha256": "802fe43f4f89ba85f13455a4dd65c52f8eb56291f48ff8fd0ea7974271b0525c",
+      "surface": "torn_notebook_page",
+      "description_ru": "Лист бумаги на газетном фоне, машинопись: You're not toxic. You're just traumatized …"
+    },
+    {
+      "n": 16,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-16.png",
+      "sha256": "4059a84e7109047426f596351f5be27c23dde679ab93ccefad59d0760b3a8378",
+      "surface": "notes_app",
+      "description_ru": "Экран заметок iPhone: тот же текст You're not toxic … Just take 1-minute test"
+    },
+    {
+      "n": 17,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-17.png",
+      "sha256": "4043ffc9c08a70459ada16215fb96743933b5173dd01e3277694dfeae5fa6690",
+      "surface": "held_note",
+      "description_ru": "Лист в руке на улице, рукописно: TO MY GENTLEMEN! CHAIR YOGA WORKOUT IS NOW FOR FREE"
+    },
+    {
+      "n": 18,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-18.png",
+      "sha256": "777773b1491bfbd9d9fa649bd0b89d8e3be347e3aa592fd3404124c3c80f9a40",
+      "surface": "back_skin",
+      "description_ru": "Спина пожилой женщины, текст: TO MY SENIOR LADIES! CHAIR YOGA WORKOUT IS NOW FOR FREE"
+    },
+    {
+      "n": 19,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-19.png",
+      "sha256": "b88c165430713fac53bed96e951b90ede73e51a7b5ba75707cbf502b2c18a7f8",
+      "surface": "plain_backdrop",
+      "description_ru": "Голубой фон, жирный текст с подчёркиваниями: OK GUYS, ON THURSDAY, NOV 14 … YOU IN?"
+    },
+    {
+      "n": 20,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-20.png",
+      "sha256": "65ecb16e855046910112dc7a113124a8f05074cdce9adc0ce73286112d935ac9",
+      "surface": "belly_skin",
+      "description_ru": "Живот в платье, текст (итальянский): SE PESI PIÙ DI 90 KG …"
+    },
+    {
+      "n": 21,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-21.png",
+      "sha256": "8cd19e0f580f57d6263450e27710148b274314191debab3e38c8297a6dd16775",
+      "surface": "social_post",
+      "description_ru": "Скрин твита с фото: Élodie Laurent … Je ne chasse pas. Je me détache."
+    },
+    {
+      "n": 22,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-22.png",
+      "sha256": "73227edb1e38534afb14c0eefddef4b9e0a608cb6d944be7a2488813ca197556",
+      "surface": "shop_sign",
+      "description_ru": "Стоячий щит в холле: NOBODY TELLS YOU GENERALIZED ANXIETY DISORDER …"
+    },
+    {
+      "n": 23,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-23.png",
+      "sha256": "9b76c59e7a70e2151e730e92f67f6ea5fd5f8c92cdf3927c26a3d75ae54a2c33",
+      "surface": "paper_flyer",
+      "description_ru": "Лист на бельевой верёвке на закате, цветной рукописный: Nobody tells you that anxiety …"
+    },
+    {
+      "n": 24,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-24.png",
+      "sha256": "ed033954e9d3ee277bdffdb7de7c5b1b18d9256a9a98f2c43b858f5c95b3b7f4",
+      "surface": "plain_backdrop",
+      "description_ru": "Цветной «каракулевый» постер: DUOLINGO BUT FOR ANXIETY … (плоский постер с каракулевой фактурой — однотонная подложка)"
+    },
+    {
+      "n": 25,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-25.png",
+      "sha256": "91767f74b861d599c574fc503dc6639d307c38ef4436a64ca3716754fc302249",
+      "surface": "fogged_mirror",
+      "description_ru": "Запотевшее окно ночью, текст пальцем: It's not you and your stress. It's your circadian rhythm"
+    },
+    {
+      "n": 26,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-26.png",
+      "sha256": "0e20775f7cb8a9cbdacb163ad6dda3c2ca1e4229aa4d7208fecbafa605010a09",
+      "surface": "bed_sheet",
+      "description_ru": "Простыня у будильника, рукописно: IT'S NOT YOU AND YOUR STRESS … (поверхность «ткань/постель» — нет в каталоге)"
+    },
+    {
+      "n": 27,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-27.png",
+      "sha256": "1e9c1287c34148f7f16c279da073a228580205e8a7e9d4677c3e2b3f6b29d856",
+      "surface": "store_receipt",
+      "description_ru": "Чек на столе у кружки и телефона: You keep telling yourself you're fine …"
+    },
+    {
+      "n": 28,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-28.png",
+      "sha256": "dc78674f07a1dda7101b582458351cd2941196cd9eb23ce0da31ed0527518061",
+      "surface": "satellite_view",
+      "description_ru": "Спутниковый снимок: корабли выстроились в текст STOP FISHING WITHOUT PROPER WEATHER APP"
+    },
+    {
+      "n": 29,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-29.png",
+      "sha256": "3af0cb0477198fcde2dca9ee126b3c1e0ed80d029c29bbcffbb5c4348bd09ce3",
+      "surface": "chalkboard",
+      "description_ru": "Школьная доска мелом: If you can answer these questions, your IQ is over 140 (поверхность «доска» — нет в каталоге)"
+    },
+    {
+      "n": 30,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-30.png",
+      "sha256": "b8646bb2df6b9e003af5d0edccd5bc695ae0cd7145dfaf5e40139b2d280d8e5c",
+      "surface": "face_skin",
+      "description_ru": "Портрет, мелкое тату на щеке и текст на шее: WE ARE LOOKING FOR THOSE WHO WANT TO LOSE WEIGHT"
+    },
+    {
+      "n": 31,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-31.png",
+      "sha256": "c11ade5ed6152e7f1d02b5feb5a684a942baed016b0eb73d419e6f0f35dc8584",
+      "surface": "fogged_mirror",
+      "description_ru": "Запотевшее окно поезда, телефон в руке: FLUENT STARTS WITH 5 MINUTES."
+    },
+    {
+      "n": 32,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-32.png",
+      "sha256": "793d424270a22c0bd43634dd4f10a99472d9a1dd0e88adb1376184a832fdb30c",
+      "surface": "fridge_sticky",
+      "description_ru": "Жёлтый стикер на столе у кофе и телефона: MAKE PAYDAY LAST."
+    },
+    {
+      "n": 33,
+      "file": "../AI generation/ai-kreativ-challenge/urok-5/examples/ex-33.png",
+      "sha256": "13e21e97e14d2819694766ecec9ea86f7064381e46fdb433c658744ba6140483",
+      "surface": "held_note",
+      "description_ru": "Лист на скотче в шкафчике спортзала: STRONG HAS NO DEADLINE."
+    }
+  ],
+  "max_decisions": {
+    "system_dialog": "19.10.2026 Max: «разрешаю» — системное окно без бренда ОС; риск модерации Meta (имитация системного интерфейса) принят Max",
+    "push_notification": "19.10.2026 Max: «разрешаю» — push на заблокированном телефоне без бренда; риск модерации Meta (имитация уведомления) принят Max",
+    "store_receipt": "19.10.2026 Max: «разрешаю» — чек: на нём только хук банка, никаких цен и сумм (цифры — только из банка с Source)",
+    "back_skin": "19.10.2026 Max: «разрешаю» — спина взрослого со спины, без обнажения сверх обычной одежды/купальника",
+    "belly_skin": "19.10.2026 Max: «разрешаю» — живот взрослого без лица, без сексуализации",
+    "legs_skin": "19.10.2026 Max: «разрешаю» — бедро взрослого без лица, без сексуализации",
+    "face_skin": "19.10.2026 Max: «разрешаю» — текст на щеке взрослого"
+  },
+  "max_decisions_note": "Решения Max по поверхностям с риском *_requires_max (риски заданы в коде surfaces.POLICY): ключ — id поверхности, значение — «ДД.ММ.ГГГГ Max: …» с реальной датой не позже сегодняшней. 19.10.2026 Max открыл все семь закрытых поверхностей.",
+  "profanity_patterns": [
+    "f\\*+ck",
+    "\\bfuck",
+    "\\bshit\\b",
+    "\\bdamn\\b",
+    "\\bcrap\\b",
+    "\\bwtf\\b",
+    "\\bbastard",
+    "\\bbitch"
+  ],
+  "doubt_routes": {
+    "_note": "Route words for the interview step 2: the first dossier §8 objection whose quote or theme contains one of them is shown as the buyer doubt of this angle. Routing table, not copy.",
+    "spam_calls": [
+      "stop the calls",
+      "blocker",
+      "don't answer",
+      "still got calls"
+    ],
+    "data_brokers": [
+      "comes back",
+      "do it myself",
+      "data broker",
+      "sell my data"
+    ],
+    "identity_theft": [
+      "nothing worth stealing",
+      "personal info",
+      "identity"
+    ],
+    "scammers": [
+      "don't fall for scams",
+      "scam itself",
+      "nothing worth stealing"
+    ],
+    "fake_sites": [
+      "scam itself",
+      "sponsored",
+      "reviews"
+    ],
+    "leaks": [
+      "email",
+      "more spam after",
+      "breach"
+    ]
+  },
+  "surface_context_cues": {
+    "fridge_sticky": [
+      "kitchen",
+      "fridge",
+      "home",
+      "breakfast",
+      "family"
+    ],
+    "food_packaging": [
+      "kitchen",
+      "breakfast",
+      "lunch",
+      "dinner",
+      "meal"
+    ],
+    "polaroid_frame": [
+      "family",
+      "grandchild",
+      "grandson",
+      "photo",
+      "memory"
+    ],
+    "old_newspaper": [
+      "morning",
+      "coffee",
+      "retired",
+      "news"
+    ],
+    "boarding_pass": [
+      "travel",
+      "airport",
+      "trip",
+      "vacation",
+      "flight"
+    ],
+    "torn_notebook_page": [
+      "desk",
+      "notes",
+      "paperwork",
+      "list"
+    ],
+    "paper_flyer": [
+      "mail",
+      "letter",
+      "bills",
+      "mailbox"
+    ],
+    "held_note": [
+      "hand",
+      "holding",
+      "letter"
+    ],
+    "notes_app": [
+      "phone",
+      "notes",
+      "list"
+    ],
+    "social_post": [
+      "online",
+      "post",
+      "feed",
+      "facebook"
+    ],
+    "message_thread": [
+      "message",
+      "chat",
+      "messages",
+      "grandson",
+      "grandchild"
+    ],
+    "sms_thread": [
+      "text",
+      "sms",
+      "phone",
+      "unknown",
+      "spam"
+    ],
+    "pole_sticker": [
+      "street",
+      "walk",
+      "neighborhood"
+    ],
+    "shop_sign": [
+      "store",
+      "shop",
+      "pharmacy"
+    ],
+    "fogged_mirror": [
+      "morning",
+      "bathroom",
+      "mirror"
+    ],
+    "satellite_view": [
+      "address",
+      "street",
+      "house",
+      "home"
+    ],
+    "frosted_cake": [
+      "kitchen",
+      "family",
+      "birthday",
+      "dinner"
+    ],
+    "wall_shadow": [
+      "night",
+      "lamp",
+      "evening",
+      "home"
+    ],
+    "bed_sheet": [
+      "night",
+      "sleep",
+      "unable",
+      "bed",
+      "morning"
+    ],
+    "chalkboard": [
+      "school",
+      "test",
+      "learn",
+      "class"
+    ]
+  },
+  "psychology_cues": {
+    "note": "Deterministic reading of a bank line, never a rewrite: specificity = a number or a named piece of personal data; bridge = the product action that leads from the pain to the outcome (in the hook or the CTA); loss = loss framing, appropriate only when the lost thing is the angle's real harm. A bank line with an action word counts as a bridge only by its reviewed reading (`reviewed`: role bridge | pain | result | other); an unreviewed line leaves every action word `unknown`.",
+    "specific": [
+      "address",
+      "addresses",
+      "phone",
+      "number",
+      "email",
+      "emails",
+      "name",
+      "names",
+      "ssn",
+      "logins",
+      "login",
+      "password",
+      "passwords",
+      "medicare",
+      "birthday",
+      "relatives",
+      "calls",
+      "texts",
+      "listing",
+      "listings",
+      "brokers",
+      "card",
+      "bank",
+      "account",
+      "accounts",
+      "info"
+    ],
+    "bridge": [
+      "check",
+      "remove",
+      "removes",
+      "removed",
+      "removal",
+      "delete",
+      "deleted",
+      "erase",
+      "stop",
+      "stops",
+      "block",
+      "blocks",
+      "protect",
+      "protects",
+      "scan",
+      "see",
+      "find",
+      "opt",
+      "monitor",
+      "alerts",
+      "alert"
+    ],
+    "loss": [
+      "lose",
+      "lost",
+      "losing",
+      "loss",
+      "stolen",
+      "steal",
+      "stole",
+      "drained",
+      "gone",
+      "wiped",
+      "exposed",
+      "leaked",
+      "sold",
+      "selling"
+    ],
+    "loss_harms": {
+      "spam_calls": [
+        "info",
+        "number",
+        "phone",
+        "time",
+        "peace",
+        "sleep",
+        "calls"
+      ],
+      "data_brokers": [
+        "address",
+        "info",
+        "data",
+        "phone",
+        "name",
+        "home",
+        "relatives"
+      ],
+      "identity_theft": [
+        "identity",
+        "email",
+        "information",
+        "info",
+        "ssn",
+        "credit",
+        "accounts",
+        "name"
+      ],
+      "scammers": [
+        "money",
+        "savings",
+        "account",
+        "accounts",
+        "info",
+        "trust"
+      ],
+      "fake_sites": [
+        "money",
+        "card",
+        "password",
+        "login",
+        "logins",
+        "info"
+      ],
+      "leaks": [
+        "logins",
+        "login",
+        "password",
+        "passwords",
+        "email",
+        "info",
+        "data",
+        "accounts"
+      ]
+    },
+    "reviewed": {
+      "H001": {
+        "role": "bridge",
+        "bridge": [
+          "check"
+        ]
+      },
+      "H003": {
+        "role": "pain",
+        "bridge": []
+      },
+      "H006": {
+        "role": "bridge",
+        "bridge": [
+          "check"
+        ]
+      },
+      "H081": {
+        "role": "other",
+        "bridge": []
+      },
+      "H083": {
+        "role": "pain",
+        "bridge": []
+      },
+      "H086": {
+        "role": "pain",
+        "bridge": []
+      },
+      "H093": {
+        "role": "other",
+        "bridge": []
+      },
+      "H100": {
+        "role": "pain",
+        "bridge": []
+      },
+      "H108": {
+        "role": "bridge",
+        "bridge": [
+          "removal"
+        ]
+      },
+      "H111": {
+        "role": "bridge",
+        "bridge": [
+          "removal"
+        ]
+      },
+      "H121": {
+        "role": "other",
+        "bridge": []
+      },
+      "H122": {
+        "role": "other",
+        "bridge": []
+      },
+      "H124": {
+        "role": "pain",
+        "bridge": []
+      },
+      "H125": {
+        "role": "bridge",
+        "bridge": [
+          "removal"
+        ]
+      },
+      "H127": {
+        "role": "bridge",
+        "bridge": [
+          "see"
+        ]
+      },
+      "H128": {
+        "role": "bridge",
+        "bridge": [
+          "check"
+        ]
+      },
+      "H133": {
+        "role": "other",
+        "bridge": []
+      },
+      "H134": {
+        "role": "pain",
+        "bridge": []
+      },
+      "H136": {
+        "role": "bridge",
+        "bridge": [
+          "check"
+        ]
+      },
+      "H142": {
+        "role": "pain",
+        "bridge": []
+      },
+      "H149": {
+        "role": "result",
+        "bridge": []
+      },
+      "H150": {
+        "role": "bridge",
+        "bridge": [
+          "see"
+        ]
+      },
+      "H152": {
+        "role": "bridge",
+        "bridge": [
+          "check"
+        ]
+      },
+      "H163": {
+        "role": "pain",
+        "bridge": []
+      }
+    }
+  }
+}

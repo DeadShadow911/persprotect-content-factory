@@ -1,0 +1,2022 @@
+{
+  "concepts": [
+    {
+      "id": "C01",
+      "name": "Blocking: caller versus hero",
+      "dossier_angle": "A1",
+      "angle": "spam_calls",
+      "formula": "PAS",
+      "trigger_stack": [
+        "Relatability",
+        "Curiosity"
+      ],
+      "emotion": "tired_knowing",
+      "emotion_arc": [
+        "tired_knowing",
+        "relieved"
+      ],
+      "scene": "S11",
+      "alt_scenes": [
+        "S03",
+        "S08"
+      ],
+      "hook_ids": [
+        "H002",
+        "H004"
+      ],
+      "personas": [
+        "P1"
+      ],
+      "formats": [
+        "character_text",
+        "ugc_selfie"
+      ],
+      "awareness": "PA",
+      "status": "approved",
+      "source": "DOSSIER §11 A1; §13 emotional arcs; §14 formats and visual metaphors",
+      "note": "One resolved scene; formula is intended, not implemented in copy.",
+      "hook_scenes": {}
+    },
+    {
+      "id": "C02",
+      "name": "Blocking: blunt notification",
+      "dossier_angle": "A1",
+      "angle": "spam_calls",
+      "formula": "PAS",
+      "trigger_stack": [
+        "Relatability",
+        "Contrast"
+      ],
+      "emotion": "annoyed",
+      "emotion_arc": [
+        "annoyed",
+        "relieved"
+      ],
+      "scene": "S14",
+      "alt_scenes": [
+        "S13"
+      ],
+      "hook_ids": [
+        "H037",
+        "H020"
+      ],
+      "personas": [
+        "P1"
+      ],
+      "formats": [
+        "alert_card",
+        "meme_text"
+      ],
+      "awareness": "PA",
+      "status": "approved",
+      "source": "DOSSIER §11 A1; §13 emotional arcs; §14 formats and visual metaphors",
+      "note": "One resolved scene; formula is intended, not implemented in copy.",
+      "hook_scenes": {}
+    },
+    {
+      "id": "C03",
+      "name": "Afraid to answer",
+      "dossier_angle": "A2",
+      "angle": "spam_calls",
+      "formula": "BAB",
+      "trigger_stack": [
+        "Relatability",
+        "Immediate Relief"
+      ],
+      "emotion": "worried",
+      "emotion_arc": [
+        "worried",
+        "relieved"
+      ],
+      "scene": "S10",
+      "alt_scenes": [
+        "S01",
+        "S02"
+      ],
+      "hook_ids": [
+        "H139",
+        "H109",
+        "H166"
+      ],
+      "personas": [
+        "P1"
+      ],
+      "formats": [
+        "character_text",
+        "story_note"
+      ],
+      "awareness": "PA",
+      "status": "draft",
+      "source": "DOSSIER §11 A2; §13 emotional arcs; §14 formats and visual metaphors",
+      "note": "One resolved scene; formula is intended, not implemented in copy.",
+      "hook_scenes": {
+        "H139": "S10"
+      },
+      "story": "I was waiting for my doctor's office when another unfamiliar number lit up my phone. After so many unwanted calls, I let it ring and worried I had missed something important. Then I learned that people-search sites could list my details. I started with the free email check. I could choose the service to file removal requests for me, with a re-check every 30 days. I still choose which calls to answer. Now I have a next step beyond blocking.",
+      "static_formula_roles": {
+        "problem": "Unfamiliar calls make answering feel uncertain.",
+        "pain": "You may worry about missing an important call.",
+        "before": "Unfamiliar calls leave you unsure whether to answer.",
+        "story": "I was waiting for an important call."
+      },
+      "static_formula_story_roles": {
+        "story": "I was waiting for an important call.",
+        "problem": "I kept screening unfamiliar calls.",
+        "pain": "I worried about missing an important call.",
+        "before": "Unfamiliar calls left me unsure whether to answer."
+      },
+      "static_formula_source": "BRIEF-20 explicit role revision; DOSSIER §11 A2; §13 emotional arcs; §14 formats and visual metaphors"
+    },
+    {
+      "id": "C04",
+      "name": "One number for decades",
+      "dossier_angle": "A4",
+      "angle": "spam_calls",
+      "formula": "HSO",
+      "trigger_stack": [
+        "Relatability",
+        "Curiosity"
+      ],
+      "emotion": "determined",
+      "emotion_arc": [
+        "worried",
+        "determined"
+      ],
+      "scene": "S04",
+      "alt_scenes": [
+        "S01",
+        "S03"
+      ],
+      "hook_ids": [
+        "H118"
+      ],
+      "personas": [
+        "P1"
+      ],
+      "formats": [
+        "character_text",
+        "meme_text"
+      ],
+      "awareness": "UA",
+      "status": "draft",
+      "source": "DOSSIER §11 A4; §13 emotional arcs; §14 formats and visual metaphors",
+      "note": "One resolved scene; formula is intended, not implemented in copy.",
+      "hook_scenes": {},
+      "scene_by_format": {
+        "meme_text": "S16"
+      },
+      "static_formula_roles": {
+        "problem": "Unwanted calls reach a long-held number.",
+        "pain": "Another unwanted call can still arrive.",
+        "before": "Unfamiliar calls on my old number left me unsure.",
+        "story": "I wanted to keep my long-held number."
+      },
+      "static_formula_story_roles": {
+        "story": "I wanted to keep my long-held number."
+      },
+      "static_formula_source": "BRIEF-20 explicit role revision; DOSSIER §11 A4; §13 emotional arcs; §14 formats and visual metaphors"
+    },
+    {
+      "id": "C05",
+      "name": "Calls follow a move",
+      "dossier_angle": "A5",
+      "angle": "spam_calls",
+      "formula": "PAS",
+      "trigger_stack": [
+        "Curiosity",
+        "Situational"
+      ],
+      "emotion": "worried",
+      "emotion_arc": [
+        "worried",
+        "relieved"
+      ],
+      "scene": "S15",
+      "alt_scenes": [],
+      "hook_ids": [
+        "H141"
+      ],
+      "personas": [
+        "P1"
+      ],
+      "formats": [
+        "chat_screenshot",
+        "character_text"
+      ],
+      "awareness": "UA",
+      "status": "draft",
+      "source": "DOSSIER §11 A5; §13 emotional arcs; §14 formats and visual metaphors",
+      "note": "One resolved scene; formula is intended, not implemented in copy.",
+      "hook_scenes": {},
+      "chat": [
+        "outgoing: I moved, but the strange calls followed.",
+        "incoming: New records can put the same number on new lists.",
+        "outgoing: I will start with the free email check."
+      ],
+      "sub": "New records can put your details on new lists after a move. Start with the free email check.",
+      "static_formula_roles": {
+        "problem": "New listings can include your number after a move.",
+        "pain": "Those unfamiliar calls can leave you unsure.",
+        "before": "After a move, unfamiliar calls left me unsure.",
+        "mechanism": "New public records can feed people-search sites.",
+        "story": "I moved, but unfamiliar calls followed."
+      },
+      "static_formula_story_roles": {
+        "story": "I moved, but unfamiliar calls followed.",
+        "problem": "After I moved, unfamiliar calls followed.",
+        "pain": "Those unfamiliar calls left me unsure.",
+        "before": "After a move, unfamiliar calls left me unsure.",
+        "mechanism": "I learned new public records can feed people-search sites."
+      },
+      "static_formula_source": "BRIEF-20 explicit role revision; DOSSIER §11 A5; §13 emotional arcs; §14 formats and visual metaphors"
+    },
+    {
+      "id": "C07",
+      "name": "Do Not Call cannot stop scammers",
+      "dossier_angle": "A10",
+      "angle": "spam_calls",
+      "formula": "PAS",
+      "trigger_stack": [
+        "Authority",
+        "Contrast"
+      ],
+      "emotion": "determined",
+      "emotion_arc": [
+        "worried",
+        "determined"
+      ],
+      "scene": "S08",
+      "alt_scenes": [
+        "S03",
+        "S04"
+      ],
+      "hook_ids": [
+        "H100"
+      ],
+      "personas": [
+        "P1"
+      ],
+      "formats": [
+        "meme_text",
+        "character_text"
+      ],
+      "awareness": "SA",
+      "status": "draft",
+      "source": "DOSSIER §11 A10; §13 emotional arcs; §14 formats and visual metaphors",
+      "note": "One resolved scene; formula is intended, not implemented in copy.",
+      "hook_scenes": {},
+      "scene_by_format": {
+        "meme_text": "S17"
+      },
+      "static_formula_roles": {
+        "problem": "A registry cannot stop every unwanted call.",
+        "pain": "Unwanted calls can still arrive.",
+        "before": "Unwanted calls after registration left me unsure.",
+        "story": "I wanted help beyond a call registry."
+      },
+      "static_formula_story_roles": {
+        "story": "I wanted help beyond a call registry."
+      },
+      "static_formula_source": "BRIEF-20 explicit role revision; DOSSIER §11 A10; §13 emotional arcs; §14 formats and visual metaphors"
+    },
+    {
+      "id": "C08",
+      "name": "The details explain the shame",
+      "dossier_angle": "A11",
+      "angle": "scammers",
+      "formula": "HSO",
+      "trigger_stack": [
+        "Validation",
+        "Control"
+      ],
+      "emotion": "ashamed",
+      "emotion_arc": [
+        "ashamed",
+        "relieved"
+      ],
+      "scene": "S04",
+      "alt_scenes": [
+        "S03",
+        "S07"
+      ],
+      "hook_ids": [
+        "H131"
+      ],
+      "personas": [
+        "P2"
+      ],
+      "formats": [
+        "story_note",
+        "character_text"
+      ],
+      "awareness": "PA",
+      "status": "draft",
+      "source": "DOSSIER §11 A11; §13 emotional arcs; §14 formats and visual metaphors",
+      "note": "One resolved scene; formula is intended, not implemented in copy.",
+      "hook_scenes": {},
+      "story": "I felt ashamed when a caller knew my name and made the story sound personal. I kept replaying what I should have noticed. Then I learned how people-search listings can put private details within reach. I wasn't careless, I was listed. I started with the free email check. Then I considered the service with removal requests filed for me and a re-check every 30 days. That gave me something practical to do. I could move forward without making shame the whole story.",
+      "static_formula_roles": {
+        "problem": "Unfamiliar callers may know personal details.",
+        "pain": "That call can leave you worried.",
+        "before": "A convincing unfamiliar caller left me worried.",
+        "story": "I felt ashamed after an unfamiliar caller sounded convincing."
+      },
+      "static_formula_story_roles": {
+        "story": "I felt ashamed after an unfamiliar caller sounded convincing.",
+        "problem": "An unfamiliar caller knew my number.",
+        "pain": "I felt ashamed and worried after that call.",
+        "before": "That convincing caller left me worried."
+      },
+      "static_formula_source": "BRIEF-20 explicit role revision; DOSSIER §11 A11; §13 emotional arcs; §14 formats and visual metaphors"
+    },
+    {
+      "id": "C09",
+      "name": "The monthly loop",
+      "dossier_angle": "A19",
+      "angle": "data_brokers",
+      "formula": "FAB",
+      "trigger_stack": [
+        "Control",
+        "Convenience"
+      ],
+      "emotion": "in_control",
+      "emotion_arc": [
+        "worried",
+        "in_control"
+      ],
+      "scene": "S06",
+      "alt_scenes": [
+        "S05",
+        "S04"
+      ],
+      "hook_ids": [
+        "H165"
+      ],
+      "personas": [
+        "P3"
+      ],
+      "formats": [
+        "before_after",
+        "alert_card"
+      ],
+      "awareness": "SA",
+      "status": "draft",
+      "source": "DOSSIER §11 A19; §13 emotional arcs; §14 formats and visual metaphors",
+      "note": "One resolved scene; formula is intended, not implemented in copy.",
+      "hook_scenes": {},
+      "static_formula_roles": {
+        "problem": "Sites may list your number again.",
+        "pain": "Returning listings can leave you worried.",
+        "before": "Returning listings left me worried.",
+        "mechanism": "People-search listings may return as records change.",
+        "story": "I wanted help when listings returned."
+      },
+      "static_formula_story_roles": {
+        "story": "I wanted help when listings returned.",
+        "problem": "Sites could list my number again.",
+        "pain": "Returning listings left me worried.",
+        "before": "Returning listings left me worried.",
+        "mechanism": "I learned people-search listings may return as records change."
+      },
+      "static_formula_source": "BRIEF-20 explicit role revision; DOSSIER §11 A19; §13 emotional arcs; §14 formats and visual metaphors"
+    },
+    {
+      "id": "C10",
+      "name": "Blockers versus the source",
+      "dossier_angle": "A20",
+      "angle": "spam_calls",
+      "formula": "contrast",
+      "trigger_stack": [
+        "Contrast",
+        "Control"
+      ],
+      "emotion": "determined",
+      "emotion_arc": [
+        "worried",
+        "determined"
+      ],
+      "scene": "S03",
+      "alt_scenes": [
+        "S08",
+        "S04"
+      ],
+      "hook_ids": [
+        "H108",
+        "H112",
+        "H123"
+      ],
+      "personas": [
+        "P1"
+      ],
+      "formats": [
+        "before_after",
+        "alert_card"
+      ],
+      "awareness": "SA",
+      "status": "draft",
+      "source": "DOSSIER §11 A20; §13 emotional arcs; §14 formats and visual metaphors",
+      "note": "One resolved scene; formula is intended, not implemented in copy.",
+      "hook_scenes": {}
+    },
+    {
+      "id": "C11",
+      "name": "Before breakfast",
+      "dossier_angle": "A22",
+      "angle": "spam_calls",
+      "formula": "HSO",
+      "trigger_stack": [
+        "Curiosity",
+        "Situational"
+      ],
+      "emotion": "annoyed",
+      "emotion_arc": [
+        "annoyed",
+        "relieved"
+      ],
+      "scene": "S01",
+      "alt_scenes": [
+        "S03",
+        "S08"
+      ],
+      "hook_ids": [
+        "H169",
+        "H138",
+        "H142"
+      ],
+      "personas": [
+        "P1"
+      ],
+      "formats": [
+        "character_text",
+        "ugc_selfie"
+      ],
+      "awareness": "PA",
+      "status": "draft",
+      "source": "DOSSIER §11 A22; §13 emotional arcs; §14 formats and visual metaphors",
+      "note": "One resolved scene; formula is intended, not implemented in copy.",
+      "hook_scenes": {
+        "H169": "S01",
+        "H138": "S01",
+        "H142": "S01"
+      },
+      "static_formula_roles": {
+        "problem": "Unwanted calls can interrupt a quiet morning.",
+        "pain": "Another unwanted call can still arrive.",
+        "before": "Unfamiliar morning calls left me unsure.",
+        "story": "I wanted a quiet morning beyond blocking calls."
+      },
+      "static_formula_story_roles": {
+        "story": "I wanted a quiet morning beyond blocking calls."
+      },
+      "static_formula_source": "BRIEF-20 explicit role revision; DOSSIER §11 A22; §13 emotional arcs; §14 formats and visual metaphors"
+    },
+    {
+      "id": "C12",
+      "name": "DIY forms versus done-for-you",
+      "dossier_angle": "S10.5",
+      "angle": "data_brokers",
+      "formula": "contrast",
+      "trigger_stack": [
+        "Convenience",
+        "Contrast"
+      ],
+      "emotion": "determined",
+      "emotion_arc": [
+        "worried",
+        "determined"
+      ],
+      "scene": "S05",
+      "alt_scenes": [
+        "S06",
+        "S04"
+      ],
+      "hook_ids": [
+        "H164"
+      ],
+      "personas": [
+        "P3"
+      ],
+      "formats": [
+        "before_after",
+        "alert_card"
+      ],
+      "awareness": "SA",
+      "status": "draft",
+      "source": "DOSSIER §11 A20; §14 formats and visual metaphors; §10 stack 5",
+      "note": "One resolved scene; formula is intended, not implemented in copy.",
+      "hook_scenes": {},
+      "static_formula_roles": {
+        "problem": "Opt-out forms for your number take time.",
+        "pain": "Handling unfamiliar sites alone can leave you unsure.",
+        "before": "Handling opt-out forms alone left me unsure.",
+        "story": "I wanted help with opt-out forms."
+      },
+      "static_formula_story_roles": {
+        "story": "I wanted help with opt-out forms.",
+        "problem": "Opt-out forms for my number took time.",
+        "pain": "Handling unfamiliar sites alone left me unsure.",
+        "before": "Handling opt-out forms alone left me unsure."
+      },
+      "static_formula_source": "BRIEF-20 explicit role revision; DOSSIER §11 A20; §14 formats and visual metaphors; §10 stack 5"
+    },
+    {
+      "formula": "PAS",
+      "trigger_stack": [
+        "Curiosity",
+        "Convenience"
+      ],
+      "emotion": "worried",
+      "emotion_arc": [
+        "worried",
+        "in_control"
+      ],
+      "alt_scenes": [],
+      "formats": [
+        "alert_card"
+      ],
+      "status": "draft",
+      "hook_scenes": {},
+      "source": "BRIEF-30; REVIEW-30 P03/P04/P06; authored review drafts, not approved copy",
+      "cta": "Check your email free",
+      "copy_labels": [],
+      "id": "C13",
+      "name": "Masked contact dossier",
+      "dossier_angle": "A16",
+      "angle": "spam_calls",
+      "scene": "S04",
+      "hook_ids": [
+        "H087"
+      ],
+      "personas": [
+        "P2"
+      ],
+      "awareness": "PA",
+      "sub": "People-search sites may list contact details. We file removal requests for you.",
+      "note": "BRIEF-30 asked for data_brokers; the bank tags H087 spam_calls and REVIEW-30 P04 binds it to spam_calls, so the concept follows the hook tag (no cross-angle exemption). The sub explains possible public listings, never that a listing caused the call.",
+      "disclosure_copy_labels": [
+        "Illustrative example"
+      ]
+    },
+    {
+      "formula": "PAS",
+      "trigger_stack": [
+        "Curiosity",
+        "Convenience"
+      ],
+      "emotion": "worried",
+      "emotion_arc": [
+        "worried",
+        "in_control"
+      ],
+      "alt_scenes": [],
+      "formats": [
+        "alert_card"
+      ],
+      "status": "draft",
+      "hook_scenes": {},
+      "source": "BRIEF-30; REVIEW-30 P03/P04/P06; authored review drafts, not approved copy",
+      "cta": "Check your email free",
+      "copy_labels": [],
+      "id": "C14",
+      "name": "Fake toll message example",
+      "dossier_angle": "A23",
+      "angle": "fake_sites",
+      "scene": "S04",
+      "hook_ids": [
+        "H077"
+      ],
+      "personas": [
+        "P2"
+      ],
+      "awareness": "PA",
+      "sub": "An email check shows known breach exposure, not whether a message is safe.",
+      "static_formula_roles": {
+        "sender": "Road Notice",
+        "message": "Toll payment reminder. Please review the details."
+      },
+      "scene_angle_adaptation": {
+        "target_angle": "fake_sites",
+        "reason": "No registered scene carries fake_sites. The neutral identity still-life is only an illustrative carrier for image plans; A04 message uses the registered phone-screen surface. No detection or safety claim."
+      },
+      "disclosure_copy_labels": [
+        "Dramatization"
+      ]
+    },
+    {
+      "formula": "PAS",
+      "trigger_stack": [
+        "Curiosity",
+        "Convenience"
+      ],
+      "emotion": "worried",
+      "emotion_arc": [
+        "worried",
+        "in_control"
+      ],
+      "alt_scenes": [],
+      "formats": [
+        "alert_card"
+      ],
+      "status": "draft",
+      "hook_scenes": {},
+      "source": "BRIEF-30; REVIEW-30 P03/P04/P06; authored review drafts, not approved copy",
+      "cta": "Check your email free",
+      "copy_labels": [],
+      "id": "C15",
+      "name": "Removal request checklist",
+      "dossier_angle": "A19",
+      "angle": "spam_calls",
+      "scene": "S05",
+      "hook_ids": [
+        "H129"
+      ],
+      "personas": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "awareness": "PrA",
+      "sub": "Removal requests filed for you. Re-checked every 30 days.",
+      "static_formula_roles": {
+        "item_0": "We file removal requests.",
+        "item_1": "You skip the opt-out forms.",
+        "item_2": "We re-check every 30 days."
+      },
+      "disclosure_copy_labels": [
+        "Illustrative example"
+      ]
+    },
+    {
+      "id": "C16",
+      "name": "Blocking and removal request tasks",
+      "dossier_angle": "A19",
+      "angle": "spam_calls",
+      "formula": "PAS",
+      "trigger_stack": [
+        "Contrast",
+        "Convenience"
+      ],
+      "emotion": "worried",
+      "emotion_arc": [
+        "worried",
+        "in_control"
+      ],
+      "scene": "S05",
+      "alt_scenes": [],
+      "hook_ids": [
+        "H082"
+      ],
+      "hook_scenes": {},
+      "personas": [
+        "P1"
+      ],
+      "formats": [
+        "alert_card"
+      ],
+      "awareness": "SA",
+      "status": "draft",
+      "source": "BRIEF-34; REVIEW-33 R5; authored draft, not human-approved",
+      "sub": "People-search sites may list personal details.",
+      "cta": "Check your email free",
+      "copy_labels": [],
+      "static_formula_roles": {
+        "left_item": "Blocking hides one caller.",
+        "mechanism": "People-search sites may list personal details.",
+        "right_item_0": "We file removal requests for you.",
+        "right_item_1": "We re-check every 30 days."
+      },
+      "disclosure_copy_labels": [
+        "Illustrative example"
+      ]
+    },
+    {
+      "id": "C17",
+      "name": "Case file: what scam callers already know",
+      "grid": "G01",
+      "formats": [
+        "info_grid"
+      ],
+      "hook_ids": [
+        "H170"
+      ],
+      "personas": [
+        "P1",
+        "P2"
+      ],
+      "awareness": "PA",
+      "angle": "spam_calls",
+      "dossier_angle": "A18",
+      "status": "approved",
+      "formula": "contrast",
+      "trigger_stack": [
+        "Curiosity",
+        "Control"
+      ],
+      "source": "AI challenge lesson 3 · approved by Max 05.10.2026"
+    },
+    {
+      "id": "C18",
+      "name": "Myths vs Facts",
+      "grid": "G02",
+      "formats": [
+        "info_grid"
+      ],
+      "hook_ids": [
+        "H171"
+      ],
+      "personas": [
+        "P1"
+      ],
+      "awareness": "SA",
+      "angle": "spam_calls",
+      "dossier_angle": "A1",
+      "status": "approved",
+      "formula": "contrast",
+      "trigger_stack": [
+        "Curiosity",
+        "Control"
+      ],
+      "source": "AI challenge lesson 3 · approved by Max 05.10.2026"
+    },
+    {
+      "id": "C19",
+      "name": "routine_challenge",
+      "grid": "G03",
+      "formats": [
+        "info_grid"
+      ],
+      "hook_ids": [
+        "H081"
+      ],
+      "personas": [
+        "P1"
+      ],
+      "awareness": "SA",
+      "angle": "spam_calls",
+      "dossier_angle": "A1",
+      "status": "draft",
+      "formula": "contrast",
+      "trigger_stack": [
+        "Curiosity",
+        "Control"
+      ],
+      "source": "AI challenge lesson 3 concepts 1, draft adaptation; bank hook H081"
+    },
+    {
+      "id": "C20",
+      "name": "test_grid",
+      "grid": "G04",
+      "formats": [
+        "info_grid"
+      ],
+      "hook_ids": [
+        "H091"
+      ],
+      "personas": [
+        "P1"
+      ],
+      "awareness": "UA",
+      "angle": "spam_calls",
+      "dossier_angle": "A18",
+      "status": "draft",
+      "formula": "contrast",
+      "trigger_stack": [
+        "Curiosity",
+        "Control"
+      ],
+      "source": "AI challenge lesson 3 concepts 3, draft adaptation; bank hook H091"
+    },
+    {
+      "id": "C21",
+      "name": "decision_map",
+      "grid": "G05",
+      "formats": [
+        "info_grid"
+      ],
+      "hook_ids": [
+        "H069"
+      ],
+      "personas": [
+        "P1"
+      ],
+      "awareness": "PA",
+      "angle": "spam_calls",
+      "dossier_angle": "A18",
+      "status": "draft",
+      "formula": "contrast",
+      "trigger_stack": [
+        "Curiosity",
+        "Control"
+      ],
+      "source": "AI challenge lesson 3 concepts 4, draft adaptation; bank hook H069"
+    },
+    {
+      "id": "C22",
+      "name": "metaphor",
+      "grid": "G06",
+      "formats": [
+        "info_grid"
+      ],
+      "hook_ids": [
+        "H117"
+      ],
+      "personas": [
+        "P2"
+      ],
+      "awareness": "PA",
+      "angle": "spam_calls",
+      "dossier_angle": "A18",
+      "status": "draft",
+      "formula": "contrast",
+      "trigger_stack": [
+        "Curiosity",
+        "Control"
+      ],
+      "source": "AI challenge lesson 3 concepts 6, draft adaptation; bank hook H117"
+    },
+    {
+      "id": "C23",
+      "name": "Possible exposure — at-home character check",
+      "dossier_angle": "A17",
+      "angle": "identity_theft",
+      "formula": "HSO",
+      "trigger_stack": [
+        "Curiosity",
+        "Control"
+      ],
+      "emotion": "mild_concern",
+      "emotion_arc": [
+        "mild_concern"
+      ],
+      "scene": "S19",
+      "alt_scenes": [],
+      "hook_ids": [
+        "H172"
+      ],
+      "hook_scenes": {},
+      "personas": [
+        "P3"
+      ],
+      "formats": [
+        "character_text"
+      ],
+      "awareness": "PA",
+      "status": "draft",
+      "source": "Max explicitly approved exact copy and four casting intents 2026-10-06; DOSSIER §11 A17",
+      "note": "User-approved hypothesis, not inherited advertising performance; modal exposure only. Fictional casting, no testimonial. Internal provenance only.",
+      "cta": "Take the free check with PersProtect.",
+      "text_slots": [
+        "hook",
+        "cta"
+      ],
+      "fixed_controls": {
+        "format": "character_text",
+        "ratio": "9:16",
+        "style": "iphone_ugc",
+        "brand": "on",
+        "text_side": "right",
+        "framing": "half_body",
+        "text_density": null,
+        "vibe": null
+      },
+      "casting_presets": [
+        "exposure_woman_75",
+        "exposure_man_75",
+        "exposure_woman_40_50",
+        "exposure_man_40_50"
+      ],
+      "studio_fixed": {
+        "image_source": "chatgpt",
+        "format": "character_text",
+        "ratio": "9:16",
+        "hook": "H172",
+        "persona": "exposure_woman_75",
+        "scene": "S19",
+        "emotion": "mild_concern",
+        "brand": "on",
+        "zoom_profile": "breathe",
+        "duration": 15,
+        "pack_axis": "persona",
+        "pack_size": 4,
+        "music": "source_sha256:3ccd950625b4278992809e597575cb1fd3ec27629199c4825d9a0e61959e3e0d"
+      },
+      "music_requirement": {
+        "title": "Beautiful Dream",
+        "sha256": "3ccd950625b4278992809e597575cb1fd3ec27629199c4825d9a0e61959e3e0d",
+        "source": "user-selected local source from previous coffee pack; parent verifies license and registers source; no substitution"
+      },
+      "copy_approval": {
+        "by": "Max",
+        "date": "2026-10-06",
+        "evidence": "Да, добавить этот концепт и мой точный состав четырёх вариантов.",
+        "scope": "exact EN-US hook and CTA plus V01–V04 casting intents only; not assembled-card, sample or full-pack permission"
+      },
+      "visual_variants": [
+        {
+          "format": "F43",
+          "text_layout": "side_column",
+          "render_style": "iphone_ugc",
+          "typography": "sans"
+        },
+        {
+          "format": "F45",
+          "text_layout": "bottom_band",
+          "render_style": "bw_photo",
+          "typography": "serif"
+        },
+        {
+          "format": "F47",
+          "text_layout": "title_card",
+          "render_style": "paper_cut",
+          "typography": "condensed"
+        },
+        {
+          "format": "F48",
+          "text_layout": "highlight_strips",
+          "render_style": "pop_collage",
+          "typography": "meme_caps"
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "name": "Where scam callers get your number — at-home character",
+      "dossier_angle": "A2",
+      "angle": "scammers",
+      "formula": "HSO",
+      "trigger_stack": [
+        "Curiosity",
+        "Control"
+      ],
+      "emotion": "mild_concern",
+      "emotion_arc": [
+        "mild_concern"
+      ],
+      "scene": "S20",
+      "alt_scenes": [],
+      "hook_ids": [
+        "H090"
+      ],
+      "hook_scenes": {},
+      "personas": [
+        "P3"
+      ],
+      "formats": [
+        "character_text"
+      ],
+      "awareness": "PA",
+      "status": "draft",
+      "source": "Max approved four-static-packs brief 2026-10-06; new unmeasured hypothesis",
+      "note": "Question about caller data sources, not viewer-specific results or a free phone lookup.",
+      "cta": "Take the free check with PersProtect.",
+      "text_slots": [
+        "hook",
+        "cta"
+      ],
+      "fixed_controls": {
+        "format": "character_text",
+        "ratio": "9:16",
+        "style": "iphone_ugc",
+        "brand": "on",
+        "text_side": "right",
+        "framing": "half_body",
+        "text_density": null,
+        "vibe": null
+      },
+      "casting_presets": [
+        "exposure_woman_75",
+        "exposure_man_75",
+        "exposure_woman_40_50",
+        "exposure_man_40_50"
+      ],
+      "studio_fixed": {
+        "image_source": "chatgpt",
+        "format": "character_text",
+        "ratio": "9:16",
+        "hook": "H090",
+        "persona": "exposure_woman_75",
+        "scene": "S20",
+        "emotion": "mild_concern",
+        "brand": "on",
+        "pack_axis": "persona",
+        "pack_size": 4
+      },
+      "copy_approval": {
+        "by": "Max",
+        "date": "2026-10-06",
+        "evidence": "утверждаю",
+        "scope": "Approved creative brief only; not assembled-card, sample or full-pack permission"
+      },
+      "visual_variants": [
+        {
+          "format": "F43",
+          "text_layout": "side_column",
+          "render_style": "iphone_ugc",
+          "typography": "sans"
+        },
+        {
+          "format": "F45",
+          "text_layout": "bottom_band",
+          "render_style": "bw_photo",
+          "typography": "serif"
+        },
+        {
+          "format": "F47",
+          "text_layout": "title_card",
+          "render_style": "paper_cut",
+          "typography": "condensed"
+        },
+        {
+          "format": "F48",
+          "text_layout": "highlight_strips",
+          "render_style": "pop_collage",
+          "typography": "meme_caps"
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "name": "For the one who protects everyone else — parent and adult child",
+      "dossier_angle": "A11",
+      "angle": "spam_calls",
+      "formula": "HSO",
+      "trigger_stack": [
+        "Curiosity",
+        "Control"
+      ],
+      "emotion": "caring_calm",
+      "emotion_arc": [
+        "caring_calm"
+      ],
+      "scene": "S21",
+      "alt_scenes": [],
+      "hook_ids": [
+        "H121"
+      ],
+      "hook_scenes": {},
+      "personas": [
+        "P4"
+      ],
+      "formats": [
+        "character_text"
+      ],
+      "awareness": "PA",
+      "status": "draft",
+      "source": "Max approved four-static-packs brief 2026-10-06; new unmeasured hypothesis",
+      "note": "Explicit paired gender matrix; casting-combination comparison, not proof of one causal gender effect.",
+      "cta": "Take the free check with PersProtect.",
+      "text_slots": [
+        "hook",
+        "cta"
+      ],
+      "fixed_controls": {
+        "format": "character_text",
+        "ratio": "9:16",
+        "style": "iphone_ugc",
+        "brand": "on",
+        "text_side": "right",
+        "framing": "half_body",
+        "text_density": null,
+        "vibe": null
+      },
+      "casting_presets": [
+        "care_daughter_mother",
+        "care_daughter_father",
+        "care_son_mother",
+        "care_son_father"
+      ],
+      "studio_fixed": {
+        "image_source": "chatgpt",
+        "format": "character_text",
+        "ratio": "9:16",
+        "hook": "H121",
+        "persona": "care_daughter_mother",
+        "scene": "S21",
+        "emotion": "caring_calm",
+        "brand": "on",
+        "pack_axis": "persona",
+        "pack_size": 4
+      },
+      "copy_approval": {
+        "by": "Max",
+        "date": "2026-10-06",
+        "evidence": "утверждаю",
+        "scope": "Approved creative brief only; not assembled-card, sample or full-pack permission"
+      },
+      "visual_variants": [
+        {
+          "format": "F43",
+          "text_layout": "side_column",
+          "render_style": "iphone_ugc",
+          "typography": "sans"
+        },
+        {
+          "format": "F45",
+          "text_layout": "bottom_band",
+          "render_style": "bw_photo",
+          "typography": "serif"
+        },
+        {
+          "format": "F47",
+          "text_layout": "title_card",
+          "render_style": "paper_cut",
+          "typography": "condensed"
+        },
+        {
+          "format": "F48",
+          "text_layout": "highlight_strips",
+          "render_style": "pop_collage",
+          "typography": "meme_caps"
+        }
+      ]
+    },
+    {
+      "id": "C26",
+      "name": "Personal-data contact card — semantic message-content comparison",
+      "dossier_angle": "A2",
+      "angle": "scammers",
+      "formula": "HSO",
+      "trigger_stack": [
+        "Curiosity",
+        "Control"
+      ],
+      "emotion": "caring_calm",
+      "emotion_arc": [],
+      "scene": "S22",
+      "alt_scenes": [],
+      "hook_ids": [
+        "H090",
+        "H150",
+        "H074",
+        "H092"
+      ],
+      "hook_scenes": {},
+      "personas": [
+        "P3"
+      ],
+      "formats": [
+        "editorial_contact_card"
+      ],
+      "awareness": "PA",
+      "status": "draft",
+      "source": "Max approved four-static-packs brief 2026-10-06; new unmeasured hypothesis",
+      "note": "Semantic focus and corresponding headline vary together; fixed layout and brand. Free CTA means known EMAIL breaches only, not address/phone/profile lookup.",
+      "cta": "Take the free check with PersProtect.",
+      "text_slots": [
+        "hook",
+        "cta"
+      ],
+      "fixed_controls": {
+        "format": "editorial_contact_card",
+        "ratio": "9:16",
+        "style": "flat_illustration",
+        "brand": "on",
+        "text_side": null,
+        "framing": null,
+        "text_density": null,
+        "vibe": null
+      },
+      "studio_fixed": {
+        "image_source": "chatgpt",
+        "format": "editorial_contact_card",
+        "ratio": "9:16",
+        "hook": "H090",
+        "scene": "S22",
+        "brand": "on",
+        "pack_axis": "hook",
+        "pack_size": 4
+      },
+      "copy_approval": {
+        "by": "Max",
+        "date": "2026-10-06",
+        "evidence": "утверждаю",
+        "scope": "Approved creative brief only; not assembled-card, sample or full-pack permission"
+      },
+      "editorial_variants": [
+        "phone number",
+        "email",
+        "home address",
+        "combined personal profile"
+      ],
+      "visual_variants": [
+        {
+          "format": "F43",
+          "text_layout": "side_column",
+          "render_style": "iphone_ugc",
+          "typography": "sans"
+        },
+        {
+          "format": "F45",
+          "text_layout": "bottom_band",
+          "render_style": "bw_photo",
+          "typography": "serif"
+        },
+        {
+          "format": "F47",
+          "text_layout": "title_card",
+          "render_style": "paper_cut",
+          "typography": "condensed"
+        },
+        {
+          "format": "F48",
+          "text_layout": "highlight_strips",
+          "render_style": "pop_collage",
+          "typography": "meme_caps"
+        }
+      ]
+    },
+    {
+      "id": "C27",
+      "name": "Possible exposure — full-frame serif photographic poster",
+      "dossier_angle": "A17",
+      "angle": "identity_theft",
+      "formula": "HSO",
+      "trigger_stack": [
+        "Curiosity",
+        "Control"
+      ],
+      "emotion": "mild_concern",
+      "emotion_arc": [
+        "mild_concern"
+      ],
+      "scene": "S23",
+      "alt_scenes": [],
+      "hook_ids": [
+        "H172"
+      ],
+      "hook_scenes": {},
+      "personas": [
+        "P3"
+      ],
+      "formats": [
+        "character_text"
+      ],
+      "awareness": "PA",
+      "status": "draft",
+      "source": "Max approved first revised visual direction 2026-10-06; preserves C23 copy and ordered casting, not card/sample/pack approval",
+      "note": "First revised design only. Audio requires explicit selection; no inherited Beautiful Dream or silent default. Other three visual revisions deferred.",
+      "cta": "Take the free check with PersProtect.",
+      "text_slots": [
+        "hook",
+        "cta"
+      ],
+      "fixed_controls": {
+        "format": "character_text",
+        "ratio": "9:16",
+        "style": "iphone_ugc",
+        "brand": "on",
+        "text_side": "bottom",
+        "framing": "half_body",
+        "text_density": null,
+        "vibe": null
+      },
+      "casting_presets": [
+        "exposure_woman_75",
+        "exposure_man_75",
+        "exposure_woman_40_50",
+        "exposure_man_40_50"
+      ],
+      "studio_fixed": {
+        "image_source": "chatgpt",
+        "format": "character_text",
+        "ratio": "9:16",
+        "hook": "H172",
+        "persona": "exposure_woman_75",
+        "scene": "S23",
+        "emotion": "mild_concern",
+        "brand": "on",
+        "zoom_profile": "breathe",
+        "duration": 15,
+        "pack_axis": "persona",
+        "pack_size": 4
+      },
+      "copy_approval": {
+        "by": "Max",
+        "date": "2026-10-06",
+        "evidence": "Да, добавить этот концепт и мой точный состав четырёх вариантов.",
+        "scope": "exact EN-US hook and CTA plus V01–V04 casting intents only; not assembled-card, sample or full-pack permission"
+      },
+      "visual_profile": "exposure_fullframe_serif",
+      "studio_media": [
+        "static",
+        "animated"
+      ],
+      "visual_variants": [
+        {
+          "format": "F43",
+          "text_layout": "side_column",
+          "render_style": "iphone_ugc",
+          "typography": "sans"
+        },
+        {
+          "format": "F45",
+          "text_layout": "bottom_band",
+          "render_style": "bw_photo",
+          "typography": "serif"
+        },
+        {
+          "format": "F47",
+          "text_layout": "title_card",
+          "render_style": "paper_cut",
+          "typography": "condensed"
+        },
+        {
+          "format": "F48",
+          "text_layout": "highlight_strips",
+          "render_style": "pop_collage",
+          "typography": "meme_caps"
+        }
+      ]
+    }
+  ],
+  "hook_meta": {
+    "H001": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H002": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H003": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H004": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H005": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H006": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H007": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H008": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H009": {
+      "cast": "male",
+      "subject": "romance"
+    },
+    "H010": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H011": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H012": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H013": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H014": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H015": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H016": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H017": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H018": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H019": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H020": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H021": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H022": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H023": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H024": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H025": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H026": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H027": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H028": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H029": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H030": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H031": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H032": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H033": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H034": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H035": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H036": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H037": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H038": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H039": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H040": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H041": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H042": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H043": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H044": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H045": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H046": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H047": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H048": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H049": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H050": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H051": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H052": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H053": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H054": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H055": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H056": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H057": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H058": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H059": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H060": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H061": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H062": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H063": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H064": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H065": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H066": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H067": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H068": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H069": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H070": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H071": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H072": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H073": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H074": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H075": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H076": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H077": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H078": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H079": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H080": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H081": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H082": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H083": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H084": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H085": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H086": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H087": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H088": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H089": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H090": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H091": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H092": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H093": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H094": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H095": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H096": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H097": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H098": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H099": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H100": {
+      "cast": "neutral",
+      "subject": "dnc"
+    },
+    "H101": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H102": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H103": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H104": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H105": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H106": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H107": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H108": {
+      "cast": "neutral",
+      "subject": "blocker_source"
+    },
+    "H109": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H110": {
+      "cast": "neutral",
+      "subject": "paperwork"
+    },
+    "H111": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H112": {
+      "cast": "neutral",
+      "subject": "blocker_source"
+    },
+    "H113": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H114": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H115": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H116": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H117": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H118": {
+      "cast": "neutral",
+      "subject": "identity"
+    },
+    "H119": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H120": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H121": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H122": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H123": {
+      "cast": "neutral",
+      "subject": "blocker_source"
+    },
+    "H124": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H125": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H126": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H127": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H128": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H129": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H130": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H131": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H132": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H133": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H134": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H135": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H136": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H137": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H138": {
+      "cast": "neutral",
+      "subject": "morning"
+    },
+    "H139": {
+      "cast": "neutral",
+      "subject": "missed_call"
+    },
+    "H140": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H141": {
+      "cast": "neutral",
+      "subject": "move"
+    },
+    "H142": {
+      "cast": "neutral",
+      "subject": "morning"
+    },
+    "H143": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H144": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H145": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H146": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H147": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H148": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H149": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H150": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H151": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H152": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H153": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H154": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H155": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H156": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H157": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H158": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H159": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H160": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H161": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H162": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H163": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H164": {
+      "cast": "neutral",
+      "subject": "paperwork"
+    },
+    "H165": {
+      "cast": "neutral",
+      "subject": "recurrence"
+    },
+    "H166": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H167": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H168": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H169": {
+      "cast": "neutral",
+      "subject": "morning"
+    },
+    "H170": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H171": {
+      "cast": "neutral",
+      "subject": "general"
+    },
+    "H172": {
+      "cast": "neutral",
+      "subject": "general"
+    }
+  }
+}

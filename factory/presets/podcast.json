@@ -1,0 +1,142 @@
+{
+ "version": 1,
+ "formats": {
+  "podcast": {
+   "title_ru": "Подкаст",
+   "speakers": 2,
+   "blocking": "both people sit opposite each other across a small round wooden table, each with a black studio microphone on a desk boom arm, microphones below mouth level",
+   "room_props": "a small round wooden table, two black studio microphones on desk boom arms",
+   "cam_mic": "A black studio microphone on a desk boom arm is at the lower {side} of the frame, below the chin, the mouth is fully visible.",
+   "cams": {
+    "CAM1": "locked tripod, master two-shot of both people across the table",
+    "CAM2": "locked tripod, medium close-up of Person A, three-quarter view",
+    "CAM3": "locked tripod, medium close-up of Person B, three-quarter view"
+   },
+   "settings": {
+    "warm_studio": "a small warm podcast studio with acoustic foam panels, wooden shelves, warm practical lamps, dark background",
+    "bright_room": "a bright minimal room with white walls, wooden shelves, a large potted plant, soft daylight",
+    "dark_studio": "a dark studio with a soft blue rim light, black acoustic panels, one warm lamp"
+   }
+  },
+  "interview": {
+   "title_ru": "Интервью",
+   "speakers": 2,
+   "blocking": "interviewer and guest sit opposite each other at a slight angle in two armchairs, small lavalier microphones on their collars, nothing covers the mouth",
+   "room_props": "two armchairs, small lavalier microphones on collars",
+   "cam_mic": "A small lavalier microphone is clipped to the collar.",
+   "cams": {
+    "CAM1": "locked tripod, master two-shot of both people",
+    "CAM2": "locked tripod, medium close-up of Person A, three-quarter view",
+    "CAM3": "locked tripod, medium close-up of Person B, three-quarter view"
+   },
+   "settings": {
+    "living_room": "a calm living room with a bookshelf and warm evening light",
+    "office": "a quiet office with a window, soft daylight, plain walls"
+   },
+   "mouth_line": "The small microphone stays on the collar, the mouth stays fully visible."
+  },
+  "talk_show": {
+   "title_ru": "Ток-шоу",
+   "speakers": 2,
+   "blocking": "the host sits behind a wooden desk on the left with a desk microphone below mouth level, the guest sits in a leather armchair on the right, turned toward the host",
+   "room_props": "a wooden desk, a desk microphone, a leather armchair",
+   "cam_mic": "A desk microphone is low in the frame, below the chin.",
+   "cams": {
+    "CAM1": "locked tripod, wide two-shot of host and guest",
+    "CAM2": "locked tripod, medium close-up of Person A at the desk",
+    "CAM3": "locked tripod, medium close-up of Person B in the armchair"
+   },
+   "settings": {
+    "night_city": "a late-night television set with a blurred city skyline at night behind large windows, warm stage lights"
+   }
+  },
+  "stage": {
+   "title_ru": "Выступление на сцене",
+   "speakers": 1,
+   "blocking": "one speaker stands on a stage with a thin headset microphone that does not cover the mouth, a large blank glowing screen behind, dark audience silhouettes in the foreground",
+   "room_props": "a stage, a thin headset microphone, a large blank glowing screen, dark audience silhouettes",
+   "cam_mic": "A thin headset microphone runs along the cheek and does not cover the mouth.",
+   "cams": {
+    "CAM1": "locked tripod, wide shot from the audience",
+    "CAM2": "locked tripod, medium shot of the speaker",
+    "CAM3": "locked tripod, medium close-up of the speaker"
+   },
+   "settings": {
+    "conference": "a large conference hall with a dark stage, soft blue and purple stage lights"
+   },
+   "end_line": "End with the mouth closed, eyes over the audience, a short physical hold."
+  },
+  "selfie": {
+   "title_ru": "Селфи в телефон",
+   "speakers": 1,
+   "blocking": "one person holds a phone at arm's length and talks straight into the front camera at home",
+   "room_props": "an ordinary lived-in room, a sofa, a lamp, plants",
+   "cam_mic": "No microphone in the frame",
+   "camera_line": "The phone is handheld at arm's length, a small natural hand shake, no cuts",
+   "cams": {
+    "CAM1": "front phone camera at arm's length, chest up",
+    "CAM2": "front phone camera at arm's length, chest up",
+    "CAM3": "front phone camera at arm's length, a little closer, shoulders up"
+   },
+   "settings": {
+    "living_room": "an ordinary lived-in living room in daylight",
+    "kitchen": "an ordinary home kitchen in daylight",
+    "car": "the driver seat of a parked car in daylight"
+   },
+   "preserve_line": "Preserve the face, clothes, room and light.",
+   "mouth_line": "The mouth stays fully visible, no phone in the frame.",
+   "end_line": "End with the mouth closed, eyes on the lens, a short physical hold."
+  }
+ },
+ "models": {
+  "kling3_0": {
+   "clip_min": 3,
+   "clip_max": 10,
+   "speech_min": 7.5,
+   "speech_max": 8.5,
+   "shots_max": 3,
+   "media": "first_frame",
+   "credits_per_second": 2
+  },
+  "seedance_2_0": {
+   "clip_min": 4,
+   "clip_max": 15,
+   "speech_min": 11.5,
+   "speech_max": 13,
+   "shots_max": 4,
+   "media": "first_frame_and_references",
+   "credits_per_second": 4.5
+  },
+  "seedance_2_5": {
+   "clip_min": 4,
+   "clip_max": 15,
+   "speech_min": 11.5,
+   "speech_max": 13,
+   "shots_max": 4,
+   "media": "first_frame_and_references",
+   "credits_per_second": 7
+  },
+  "intone": {
+   "total_min": 2,
+   "total_max": 30,
+   "files_max": 6,
+   "media": "voices",
+   "credits_per_second": null
+  }
+ },
+ "prices_checked": "2026-11-04, 720p, бесплатный запрос стоимости Higgsfield",
+ "prompt_limit": 2000,
+ "prompt_target": 1800,
+ "delivery_wps": {
+  "calm": 2.0,
+  "natural": 2.3,
+  "energetic": 2.6
+ },
+ "timing": {
+  "lead": 0.4,
+  "gap": 0.3,
+  "tail": 0.8
+ },
+ "negatives_full": "No extra fingers, hands, faces or people; no fused hands; no duplicated microphones or props; no identity blending or drift; no voice or line swap; no sudden change of clothes, hair, light or room; no microphone over the mouth; no broken teeth or mouth artifacts; no frozen listener; no stutter, dropped or repeated words, no narrator; no subtitles, random writing, watermarks or logos; no background morphing; no camera jumps; no unplanned cuts or camera movement.",
+ "negatives_short": "No identity or voice swap, no extra people or hands, no microphone over the mouth, no frozen listener, no dropped or repeated words, no subtitles or logos, no background morphing, no unplanned cuts or camera movement."
+}

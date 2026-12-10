@@ -1,0 +1,563 @@
+{
+ "schema": "persprotect.broll/v1",
+ "items": [
+  {
+   "id": "spam-calm-01",
+   "source": "B-roll request 217973004e2c9a7e02b47d25dff0061395dfbe6a7ecf357b559a1e4150816927; job 04f62dc9-6c6a-44a8-bc8c-621079390008",
+   "generated_by": "kling3_0",
+   "sha256": "48767f7aaa078db6b7fb6f60ef292b9b9dafcd8806ad9ebb0910220462e48f53",
+   "file": "assets/broll/spam-calm-01.mp4",
+   "inspection": {
+    "metadata": {
+     "width": 720,
+     "height": 1280,
+     "duration_s": 6.041667,
+     "fps": 24.0,
+     "crop": null
+    },
+    "samples": [
+     {
+      "time_s": 0.0,
+      "frame_sha256": "fee5719ed0fd66b89a0403ecabae7142e97e191d5fdf3bd0aab9fcd8f59d7d2b",
+      "ocr_lines": [],
+      "ocr": {
+       "status": "PASS",
+       "issues": [],
+       "conflicts": [],
+       "recovered": false,
+       "exact_count": 5,
+       "exact_families": [
+        "binary",
+        "gray",
+        "original"
+       ],
+       "ocr_min_exact": 2,
+       "noise": [],
+       "clipped_tokens": [],
+       "position_deviations": [],
+       "token_count_deviations": [],
+       "alternatives": [],
+       "ocr_variant": "original",
+       "ocr_attempts": [
+        {
+         "variant": "original",
+         "transform": "identity",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\0.png",
+         "image_sha256": "fee5719ed0fd66b89a0403ecabae7142e97e191d5fdf3bd0aab9fcd8f59d7d2b"
+        },
+        {
+         "variant": "x2",
+         "transform": "scale=iw*2:-1:flags=lanczos",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\0.x2.png",
+         "image_sha256": "01b086aa2bfc9afa924f77900e4ba2f7992421ef0d872eb5a1d778197226d1f3"
+        },
+        {
+         "variant": "inv_x2",
+         "transform": "format=gray,negate,scale=iw*2:-1:flags=lanczos",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\0.inv_x2.png",
+         "image_sha256": "fe3d1e7219aee3c00f0d7ebc64de5e49c928ae4ae27023dd2355179da3a2e6c1"
+        },
+        {
+         "variant": "binary_x2",
+         "transform": "format=gray,lut=y='if(gte(val,180),255,0)',scale=iw*2:-1:flags=lanczos",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\0.binary_x2.png",
+         "image_sha256": "c76470b00833ddcfe9d5eb25d301ebe5b7654cbb03a054d3c0acd5578d9fed1d"
+        },
+        {
+         "variant": "binary_inv_x2",
+         "transform": "format=gray,lut=y='if(gte(val,180),0,255)',scale=iw*2:-1:flags=lanczos",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\0.binary_inv_x2.png",
+         "image_sha256": "4b0d70d7e7aae038248e8842f21a9d74d0ba526d473f9e10524219768fd73ce8"
+        }
+       ],
+       "retry_used": true,
+       "expected": "",
+       "crop_sha256": "fee5719ed0fd66b89a0403ecabae7142e97e191d5fdf3bd0aab9fcd8f59d7d2b",
+       "cache_hit": false,
+       "ocr_check_version": "233286a23c06d75c4875c88c14efc9014d0ac3eb6cda1502ecfc132fc21b1e6c"
+      }
+     },
+     {
+      "time_s": 0.6000000333333334,
+      "frame_sha256": "90457889b35fd36d8bf252c81b5f2cd94cef7de5a323fd0a081404b606b2001c",
+      "ocr_lines": [],
+      "ocr": {
+       "status": "PASS",
+       "issues": [],
+       "conflicts": [],
+       "recovered": false,
+       "exact_count": 5,
+       "exact_families": [
+        "binary",
+        "gray",
+        "original"
+       ],
+       "ocr_min_exact": 2,
+       "noise": [],
+       "clipped_tokens": [],
+       "position_deviations": [],
+       "token_count_deviations": [],
+       "alternatives": [],
+       "ocr_variant": "original",
+       "ocr_attempts": [
+        {
+         "variant": "original",
+         "transform": "identity",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\1.png",
+         "image_sha256": "90457889b35fd36d8bf252c81b5f2cd94cef7de5a323fd0a081404b606b2001c"
+        },
+        {
+         "variant": "x2",
+         "transform": "scale=iw*2:-1:flags=lanczos",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\1.x2.png",
+         "image_sha256": "c7c59c25462cd4941d0d4d1fa1333b240bd40dfa10fd33cb77b5c61ccbca4775"
+        },
+        {
+         "variant": "inv_x2",
+         "transform": "format=gray,negate,scale=iw*2:-1:flags=lanczos",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\1.inv_x2.png",
+         "image_sha256": "825c676ee4c6dfc48d4a4232015558d2cf46c50d2b1bc4efea820e59623f35dc"
+        },
+        {
+         "variant": "binary_x2",
+         "transform": "format=gray,lut=y='if(gte(val,180),255,0)',scale=iw*2:-1:flags=lanczos",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\1.binary_x2.png",
+         "image_sha256": "bdf32e6da5809744e442711cb9e51a003e1e4dcbc71d98ffd0d0b55b04baaa06"
+        },
+        {
+         "variant": "binary_inv_x2",
+         "transform": "format=gray,lut=y='if(gte(val,180),0,255)',scale=iw*2:-1:flags=lanczos",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\1.binary_inv_x2.png",
+         "image_sha256": "d54d4310ba92b5f59955fbf6929073267e3c241b04e85dfd977922e79bdf0952"
+        }
+       ],
+       "retry_used": true,
+       "expected": "",
+       "crop_sha256": "90457889b35fd36d8bf252c81b5f2cd94cef7de5a323fd0a081404b606b2001c",
+       "cache_hit": false,
+       "ocr_check_version": "233286a23c06d75c4875c88c14efc9014d0ac3eb6cda1502ecfc132fc21b1e6c"
+      }
+     },
+     {
+      "time_s": 1.5000000833333333,
+      "frame_sha256": "284480f10d81297b1b7fedccb63a9b2cf272dc294c88ebd4e7ad349fae7d0028",
+      "ocr_lines": [],
+      "ocr": {
+       "status": "PASS",
+       "issues": [],
+       "conflicts": [],
+       "recovered": false,
+       "exact_count": 5,
+       "exact_families": [
+        "binary",
+        "gray",
+        "original"
+       ],
+       "ocr_min_exact": 2,
+       "noise": [],
+       "clipped_tokens": [],
+       "position_deviations": [],
+       "token_count_deviations": [],
+       "alternatives": [],
+       "ocr_variant": "original",
+       "ocr_attempts": [
+        {
+         "variant": "original",
+         "transform": "identity",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\2.png",
+         "image_sha256": "284480f10d81297b1b7fedccb63a9b2cf272dc294c88ebd4e7ad349fae7d0028"
+        },
+        {
+         "variant": "x2",
+         "transform": "scale=iw*2:-1:flags=lanczos",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\2.x2.png",
+         "image_sha256": "5fee9fb591f95fddc760ad84df93e6439b8fc78022886e49cb7167bfd8294d28"
+        },
+        {
+         "variant": "inv_x2",
+         "transform": "format=gray,negate,scale=iw*2:-1:flags=lanczos",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\2.inv_x2.png",
+         "image_sha256": "78a05bd93e8337089706c7aac1cb94f3cb84c9477d20d6b56dcf124d8ed225a9"
+        },
+        {
+         "variant": "binary_x2",
+         "transform": "format=gray,lut=y='if(gte(val,180),255,0)',scale=iw*2:-1:flags=lanczos",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\2.binary_x2.png",
+         "image_sha256": "e8ec30e796687a13b42c235fc9564d861b6e2126aeaa9f7baac60f7a01406687"
+        },
+        {
+         "variant": "binary_inv_x2",
+         "transform": "format=gray,lut=y='if(gte(val,180),0,255)',scale=iw*2:-1:flags=lanczos",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\2.binary_inv_x2.png",
+         "image_sha256": "374fa23d707cae754a70c7f1bf81414623bd3e820d9bb73c623c2e9ca3f5ce4f"
+        }
+       ],
+       "retry_used": true,
+       "expected": "",
+       "crop_sha256": "284480f10d81297b1b7fedccb63a9b2cf272dc294c88ebd4e7ad349fae7d0028",
+       "cache_hit": false,
+       "ocr_check_version": "233286a23c06d75c4875c88c14efc9014d0ac3eb6cda1502ecfc132fc21b1e6c"
+      }
+     },
+     {
+      "time_s": 3.0000001666666667,
+      "frame_sha256": "45b81468202ae89b6ecc9f8d0f906b9b36417fa11d03cb1c4eb2a177f4037143",
+      "ocr_lines": [],
+      "ocr": {
+       "status": "PASS",
+       "issues": [],
+       "conflicts": [],
+       "recovered": false,
+       "exact_count": 5,
+       "exact_families": [
+        "binary",
+        "gray",
+        "original"
+       ],
+       "ocr_min_exact": 2,
+       "noise": [],
+       "clipped_tokens": [],
+       "position_deviations": [],
+       "token_count_deviations": [],
+       "alternatives": [],
+       "ocr_variant": "original",
+       "ocr_attempts": [
+        {
+         "variant": "original",
+         "transform": "identity",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\3.png",
+         "image_sha256": "45b81468202ae89b6ecc9f8d0f906b9b36417fa11d03cb1c4eb2a177f4037143"
+        },
+        {
+         "variant": "x2",
+         "transform": "scale=iw*2:-1:flags=lanczos",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\3.x2.png",
+         "image_sha256": "b81808dccfc1caeeb6414a822db94a73083c1a452489b71e0619245a0a50dbe0"
+        },
+        {
+         "variant": "inv_x2",
+         "transform": "format=gray,negate,scale=iw*2:-1:flags=lanczos",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\3.inv_x2.png",
+         "image_sha256": "40f3a95897d229b6248ffb0280910f03fabc81edc39aaadb3ef28147152b1911"
+        },
+        {
+         "variant": "binary_x2",
+         "transform": "format=gray,lut=y='if(gte(val,180),255,0)',scale=iw*2:-1:flags=lanczos",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\3.binary_x2.png",
+         "image_sha256": "5dd47d3df062b1a18da40af8216f8c273c9f794d367962622206735432581e1f"
+        },
+        {
+         "variant": "binary_inv_x2",
+         "transform": "format=gray,lut=y='if(gte(val,180),0,255)',scale=iw*2:-1:flags=lanczos",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\3.binary_inv_x2.png",
+         "image_sha256": "0bfc06d2d1c3e8a6e595b5918bd48abec22942a2570c5c43921c782f6526f755"
+        }
+       ],
+       "retry_used": true,
+       "expected": "",
+       "crop_sha256": "45b81468202ae89b6ecc9f8d0f906b9b36417fa11d03cb1c4eb2a177f4037143",
+       "cache_hit": false,
+       "ocr_check_version": "233286a23c06d75c4875c88c14efc9014d0ac3eb6cda1502ecfc132fc21b1e6c"
+      }
+     },
+     {
+      "time_s": 4.50000025,
+      "frame_sha256": "50e355b71461314e22416e8995b13fc28ae5ddfd3a48272d836254848cb2a986",
+      "ocr_lines": [],
+      "ocr": {
+       "status": "PASS",
+       "issues": [],
+       "conflicts": [],
+       "recovered": false,
+       "exact_count": 5,
+       "exact_families": [
+        "binary",
+        "gray",
+        "original"
+       ],
+       "ocr_min_exact": 2,
+       "noise": [],
+       "clipped_tokens": [],
+       "position_deviations": [],
+       "token_count_deviations": [],
+       "alternatives": [],
+       "ocr_variant": "original",
+       "ocr_attempts": [
+        {
+         "variant": "original",
+         "transform": "identity",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\4.png",
+         "image_sha256": "50e355b71461314e22416e8995b13fc28ae5ddfd3a48272d836254848cb2a986"
+        },
+        {
+         "variant": "x2",
+         "transform": "scale=iw*2:-1:flags=lanczos",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\4.x2.png",
+         "image_sha256": "65dd190fb41bf7322bfd99f155fa62f839f5a49c647c41dfd10e5b8f2f4e40cd"
+        },
+        {
+         "variant": "inv_x2",
+         "transform": "format=gray,negate,scale=iw*2:-1:flags=lanczos",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\4.inv_x2.png",
+         "image_sha256": "9e577370c46baab725f183ea4653134971e1e11ec92e0c779827da7d096c3403"
+        },
+        {
+         "variant": "binary_x2",
+         "transform": "format=gray,lut=y='if(gte(val,180),255,0)',scale=iw*2:-1:flags=lanczos",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\4.binary_x2.png",
+         "image_sha256": "cec6e61d72d60d362486103c0fc01ef5e581bc8fa2780f0a470c8a178394d067"
+        },
+        {
+         "variant": "binary_inv_x2",
+         "transform": "format=gray,lut=y='if(gte(val,180),0,255)',scale=iw*2:-1:flags=lanczos",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\4.binary_inv_x2.png",
+         "image_sha256": "b6cba949029a38f31e290d23007777e7ecc7757d958c9cbb2fca8eea2c563b72"
+        }
+       ],
+       "retry_used": true,
+       "expected": "",
+       "crop_sha256": "50e355b71461314e22416e8995b13fc28ae5ddfd3a48272d836254848cb2a986",
+       "cache_hit": false,
+       "ocr_check_version": "233286a23c06d75c4875c88c14efc9014d0ac3eb6cda1502ecfc132fc21b1e6c"
+      }
+     },
+     {
+      "time_s": 5.4000003,
+      "frame_sha256": "b7db1204a817c10e33660b2fd66d9e9e1eae5d005cc14aafbe6f28469f0ef650",
+      "ocr_lines": [],
+      "ocr": {
+       "status": "PASS",
+       "issues": [],
+       "conflicts": [],
+       "recovered": false,
+       "exact_count": 5,
+       "exact_families": [
+        "binary",
+        "gray",
+        "original"
+       ],
+       "ocr_min_exact": 2,
+       "noise": [],
+       "clipped_tokens": [],
+       "position_deviations": [],
+       "token_count_deviations": [],
+       "alternatives": [],
+       "ocr_variant": "original",
+       "ocr_attempts": [
+        {
+         "variant": "original",
+         "transform": "identity",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\5.png",
+         "image_sha256": "b7db1204a817c10e33660b2fd66d9e9e1eae5d005cc14aafbe6f28469f0ef650"
+        },
+        {
+         "variant": "x2",
+         "transform": "scale=iw*2:-1:flags=lanczos",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\5.x2.png",
+         "image_sha256": "ac3c23f853d7f543da21683fc1f9b94d1343417f91558d9b244f6365eda3b5f2"
+        },
+        {
+         "variant": "inv_x2",
+         "transform": "format=gray,negate,scale=iw*2:-1:flags=lanczos",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\5.inv_x2.png",
+         "image_sha256": "398f68352a327cdbfe7c77235ea8c29a72e3933fecdeb06a32175b55c92a8eef"
+        },
+        {
+         "variant": "binary_x2",
+         "transform": "format=gray,lut=y='if(gte(val,180),255,0)',scale=iw*2:-1:flags=lanczos",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\5.binary_x2.png",
+         "image_sha256": "1ac6181e0981f80f7db40cfa112a5d39a228e65c9017460f4af85be53ce32d28"
+        },
+        {
+         "variant": "binary_inv_x2",
+         "transform": "format=gray,lut=y='if(gte(val,180),0,255)',scale=iw*2:-1:flags=lanczos",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\5.binary_inv_x2.png",
+         "image_sha256": "b2307ae489c943e729267cc91062ff36c794105f6bdb5c95652dc309e27ac700"
+        }
+       ],
+       "retry_used": true,
+       "expected": "",
+       "crop_sha256": "b7db1204a817c10e33660b2fd66d9e9e1eae5d005cc14aafbe6f28469f0ef650",
+       "cache_hit": false,
+       "ocr_check_version": "233286a23c06d75c4875c88c14efc9014d0ac3eb6cda1502ecfc132fc21b1e6c"
+      }
+     },
+     {
+      "time_s": 6.000000333333333,
+      "frame_sha256": "1244d3a9ab0958ae2f27481c7588d9767a0aa76dabdb59343889fe71ca67f5af",
+      "ocr_lines": [],
+      "ocr": {
+       "status": "PASS",
+       "issues": [],
+       "conflicts": [],
+       "recovered": false,
+       "exact_count": 5,
+       "exact_families": [
+        "binary",
+        "gray",
+        "original"
+       ],
+       "ocr_min_exact": 2,
+       "noise": [],
+       "clipped_tokens": [],
+       "position_deviations": [],
+       "token_count_deviations": [],
+       "alternatives": [],
+       "ocr_variant": "original",
+       "ocr_attempts": [
+        {
+         "variant": "original",
+         "transform": "identity",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\6.png",
+         "image_sha256": "1244d3a9ab0958ae2f27481c7588d9767a0aa76dabdb59343889fe71ca67f5af"
+        },
+        {
+         "variant": "x2",
+         "transform": "scale=iw*2:-1:flags=lanczos",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\6.x2.png",
+         "image_sha256": "620359a8d9ea1784da7d498908d096291a648f82a123682412759c157c040c49"
+        },
+        {
+         "variant": "inv_x2",
+         "transform": "format=gray,negate,scale=iw*2:-1:flags=lanczos",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\6.inv_x2.png",
+         "image_sha256": "fda1d90e497b63bf97b0d7318ac6df9d19d1e2d006f72421e0573e19334d9ff4"
+        },
+        {
+         "variant": "binary_x2",
+         "transform": "format=gray,lut=y='if(gte(val,180),255,0)',scale=iw*2:-1:flags=lanczos",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\6.binary_x2.png",
+         "image_sha256": "f3a7c4a8bfc11ca571b3b7eb42696f5317060570fabc8e159e821ffbd544a784"
+        },
+        {
+         "variant": "binary_inv_x2",
+         "transform": "format=gray,lut=y='if(gte(val,180),0,255)',scale=iw*2:-1:flags=lanczos",
+         "ocr_lines": [],
+         "raw_ocr": [],
+         "error": null,
+         "image": "C:\\Users\\Max\\ai-stack\\nexpanse\\factory\\.tmp\\broll-tuox8x2_\\6.binary_inv_x2.png",
+         "image_sha256": "94dad0a977dfb6ec80370cbbd33c0edfd390dff945be2b2bd0e784dc6aeab152"
+        }
+       ],
+       "retry_used": true,
+       "expected": "",
+       "crop_sha256": "1244d3a9ab0958ae2f27481c7588d9767a0aa76dabdb59343889fe71ca67f5af",
+       "cache_hit": false,
+       "ocr_check_version": "233286a23c06d75c4875c88c14efc9014d0ac3eb6cda1502ecfc132fc21b1e6c"
+      }
+     }
+    ],
+    "full_decode": true,
+    "sha256": "48767f7aaa078db6b7fb6f60ef292b9b9dafcd8806ad9ebb0910220462e48f53"
+   },
+   "approval": {
+    "by": "max",
+    "evidence": "Max, опрос в чате 03.11.2026, вопрос: «Клип и повтор берём в фоны?», показан клип с повтором туда-обратно; ответ: «Да, берём»",
+    "sha256": "48767f7aaa078db6b7fb6f60ef292b9b9dafcd8806ad9ebb0910220462e48f53",
+    "at": "2026-11-03T10:17:00+03:00"
+   }
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+  "iphone_ugc": {
+    "id": "iphone_ugc",
+    "label": "Candid smartphone",
+    "prompt": "Use a candid smartphone photo, natural window light, slight grain and realistic skin, with no studio look.",
+    "default_model": "nano_banana_pro",
+    "medium": "photo"
+  },
+  "editorial": {
+    "id": "editorial",
+    "label": "Editorial",
+    "prompt": "Use a clean studio portrait, soft key light and a neutral background for a premium finish.",
+    "default_model": "nano_banana_pro",
+    "medium": "photo"
+  },
+  "dark_dramatic": {
+    "id": "dark_dramatic",
+    "label": "Dark dramatic",
+    "prompt": "Use low-key lighting, deep shadows and a cool blue-black palette to convey tension.",
+    "default_model": "nano_banana_pro",
+    "medium": "photo"
+  },
+  "flat_illustration": {
+    "id": "flat_illustration",
+    "label": "Flat illustration",
+    "prompt": "Use a flat vector illustration with a friendly 3–4 colour palette and no photoreal rendering.",
+    "default_model": "gpt_image_2_5",
+    "medium": "illustration"
+  },
+  "screenshot_ui": {
+    "id": "screenshot_ui",
+    "label": "Screenshot UI",
+    "prompt": "Use a flat UI mock with generic system fonts and high contrast, without real brand UI.",
+    "default_model": "gpt_image_2_5",
+    "medium": "ui"
+  },
+  "flash_lit": {
+    "id": "flash_lit",
+    "label": "Flash Lit",
+    "prompt": "Use harsh direct flash, a vintage party aesthetic and a candid smartphone camera feel with realistic skin.",
+    "default_model": "nano_banana_pro",
+    "medium": "photo"
+  },
+  "cinematic": {
+    "id": "cinematic",
+    "label": "Cinematic",
+    "prompt": "Use cinematic soft contrast, filmic colour and a DSLR camera feel with realistic skin.",
+    "default_model": "nano_banana_pro",
+    "medium": "photo"
+  },
+  "vintage_film": {
+    "id": "vintage_film",
+    "label": "Vintage Film",
+    "prompt": "Use vintage film grain, an analog camera look and warm muted colours with realistic skin.",
+    "default_model": "nano_banana_pro",
+    "medium": "photo"
+  },
+  "studio": {
+    "id": "studio",
+    "label": "Studio",
+    "prompt": "Use studio realism, clean soft key lighting, a seamless backdrop and a DSLR camera feel with realistic skin.",
+    "default_model": "nano_banana_pro",
+    "medium": "photo",
+    "concept_prompt": "Use studio realism with studio-quality soft key light and a DSLR camera feel with realistic skin."
+  },
+  "natural_daylight": {
+    "id": "natural_daylight",
+    "label": "Естественный дневной свет",
+    "prompt": "Soft natural daylight through a window, neutral everyday tones, subtle skin texture, DSLR camera.",
+    "concept_prompt": "Soft natural daylight through a window, neutral everyday tones, subtle skin texture, DSLR camera.",
+    "medium": "photo",
+    "default_model": "chatgpt",
+    "rev3_only": true
+  },
+  "editorial_magazine": {
+    "id": "editorial_magazine",
+    "label": "Журнальный портрет",
+    "prompt": "Fashion magazine editorial portrait, considered styling, clean editorial lighting, rich textures, medium-format DSLR camera.",
+    "concept_prompt": "Fashion magazine editorial portrait, considered styling, clean editorial lighting, rich textures, medium-format DSLR camera.",
+    "medium": "photo",
+    "default_model": "chatgpt",
+    "rev3_only": true
+  },
+  "engraving": {
+    "id": "engraving",
+    "label": "Гравюра",
+    "label_ru": "Гравюра",
+    "prompt": "Fine etched cross-hatching, printed ink on paper.",
+    "default_model": "gpt_image_2_5",
+    "medium": "illustration",
+    "static_execution_only": true
+  },
+  "cartoon_3d": {
+    "id": "cartoon_3d",
+    "label": "Объёмная мультипликация",
+    "label_ru": "Объёмная мультипликация",
+    "prompt": "Original rounded three-dimensional cartoon, tactile soft materials.",
+    "default_model": "gpt_image_2_5",
+    "medium": "illustration",
+    "static_execution_only": true
+  },
+  "low_poly_3d": {
+    "id": "low_poly_3d",
+    "label": "Геометрический объём",
+    "label_ru": "Геометрический объём",
+    "prompt": "Faceted low-polygon three-dimensional forms and angular shadows.",
+    "default_model": "gpt_image_2_5",
+    "medium": "illustration",
+    "static_execution_only": true
+  },
+  "line_sketch": {
+    "id": "line_sketch",
+    "label": "Линейный рисунок",
+    "label_ru": "Линейный рисунок",
+    "prompt": "Loose expressive pen line drawing on clean paper.",
+    "default_model": "gpt_image_2_5",
+    "medium": "illustration",
+    "static_execution_only": true
+  },
+  "bw_photo": {
+    "id": "bw_photo",
+    "label": "Чёрно-белое фото",
+    "label_ru": "Чёрно-белое фото",
+    "prompt": "Monochrome documentary photography, tonal contrast and film grain.",
+    "default_model": "gpt_image_2_5",
+    "medium": "photo",
+    "static_execution_only": true
+  },
+  "duotone": {
+    "id": "duotone",
+    "label": "Двухцветное изображение",
+    "label_ru": "Двухцветное изображение",
+    "prompt": "Two-tone screen print with crisp tonal separation.",
+    "default_model": "gpt_image_2_5",
+    "medium": "illustration",
+    "static_execution_only": true
+  },
+  "paper_cut": {
+    "id": "paper_cut",
+    "label": "Бумажная аппликация",
+    "label_ru": "Бумажная аппликация",
+    "prompt": "Layered cut-paper shapes with real paper edges and soft depth shadows.",
+    "default_model": "gpt_image_2_5",
+    "medium": "illustration",
+    "static_execution_only": true
+  },
+  "pop_collage": {
+    "id": "pop_collage",
+    "label": "Поп-арт коллаж",
+    "label_ru": "Поп-арт коллаж",
+    "prompt": "Original pop-art collage, halftone dots and cutout silhouettes.",
+    "default_model": "gpt_image_2_5",
+    "medium": "illustration",
+    "static_execution_only": true
+  },
+  "semi_real_illustration": {
+    "id": "semi_real_illustration",
+    "label": "Полуреалистичная иллюстрация",
+    "label_ru": "Полуреалистичная иллюстрация",
+    "prompt": "Hand-painted semi-realistic illustration with restrained brush texture.",
+    "default_model": "gpt_image_2_5",
+    "medium": "illustration",
+    "static_execution_only": true
+  },
+  "surreal_symbol": {
+    "id": "surreal_symbol",
+    "label": "Сюрреалистичный символ",
+    "label_ru": "Сюрреалистичный символ",
+    "prompt": "Surreal object metaphor with physically plausible materials and impossible scale.",
+    "default_model": "gpt_image_2_5",
+    "medium": "illustration",
+    "static_execution_only": true
+  },
+  "sepia_print": {
+    "id": "sepia_print",
+    "label": "Сепийная печать",
+    "label_ru": "Сепийная печать",
+    "prompt": "Sepia print, aged paper and fine ink grain; no printed letters.",
+    "default_model": "gpt_image_2_5",
+    "medium": "illustration",
+    "static_execution_only": true
+  }
+}

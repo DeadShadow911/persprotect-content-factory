@@ -1,0 +1,28 @@
+{
+ "schema": "persprotect.proven-voice/v1",
+ "note": "Что реально продало у нас: первые кадры и статика с покупками, база AdRadar own_creatives на 04.11.2026, покупки по Meta. Текст прочитан глазами с кадра. Это основа голоса, не закон: выборка мала, и на одном концепте работает много причин сразу.",
+ "evidence": [
+  {"creative": "PP_036_v3", "purchases": 90, "spend": 10101, "kind": "video", "hook": "HOW TO GET RID OF SPAM CALLS", "picture": "Молодая женщина дома, рука у лица, смотрит в сторону, усталый вид", "device": "как решить, простыми словами"},
+  {"creative": "PP_51-1", "purchases": 28, "spend": 3423, "kind": "video", "hook": "Your phone number is on 500 websites right now.", "picture": "Лицо женщины лет 60 с короткой седой стрижкой, говорит в камеру, снято с руки", "device": "конкретная цифра и сейчас"},
+  {"creative": "PP_036_v4", "purchases": 20, "spend": 2010, "kind": "video", "hook": "HOW TO GET RID OF SPAM CALLS", "picture": "Та же женщина, тот же кадр", "device": "как решить, простыми словами"},
+  {"creative": "PP_43-3", "purchases": 14, "spend": 1858, "kind": "video", "hook": "диалог двух людей на крыльце, без крупного заголовка на первом кадре", "picture": "Пожилая пара на крыльце, флаг США, у женщины шапочка из фольги", "device": "сценка и юмор, свой круг"},
+  {"creative": "PP_31-3", "purchases": 14, "spend": 1494, "kind": "video", "hook": "3 years blocking spam calls like an idiot", "picture": "Лицо женщины лет 60, улыбается, снято с руки", "device": "от первого лица, смеётся над собой"},
+  {"creative": "PP_056_v2", "purchases": 11, "spend": 1037, "kind": "static", "hook": "F*CK SPAM CALLS. If you want to be the guy whose phone only rings when it matters", "picture": "Седая женщина за 60 на крыльце дома с телефоном в руках, смотрит в камеру", "device": "грубо, с эмоцией; событие This Week; путь Day 1, Week 1, Month 1"},
+  {"creative": "PP_38_v1", "purchases": 8, "spend": 1043, "kind": "video", "hook": "первый кадр не прочитан", "picture": "", "device": ""},
+  {"creative": "PP_59-2", "purchases": 7, "spend": 414, "kind": "video", "hook": "This is where robocallers get your number", "picture": "Силуэт человека на стуле с микрофоном, тёмный фон", "device": "раскрытие тайны; лучшая цена покупки в этом списке, $59"},
+  {"creative": "PP_61-1", "purchases": 5, "spend": 503, "kind": "video", "hook": "stop blocking spam calls", "picture": "Блондинка в красной футболке, знак STOP на груди", "device": "переворот привычного совета"},
+  {"creative": "PP_41-1", "purchases": 4, "spend": 351, "kind": "video", "hook": "You're fighting spam calls the wrong way", "picture": "Молодая женщина на улице, смотрит в камеру", "device": "ты делаешь не так"},
+  {"creative": "PP_33-1", "purchases": 4, "spend": 421, "kind": "video", "hook": "Uncomfortable truth about why blocking spam calls is pointless", "picture": "Белая карточка с абзацем на фоне листвы", "device": "неудобная правда; путь Day 1, By week 3; призыв Take the 1-minute quiz today"},
+  {"creative": "PP_065_v3", "purchases": 4, "spend": 480, "kind": "video", "hook": "If your phone rings ten times a day and it's never someone you know, listen to this", "picture": "Женщина за 50 у дома, говорит в камеру", "device": "узнай себя в конкретной сцене"}
+ ],
+ "patterns": [
+  {"id": "belief_flip", "ru": "Переворот совета: блокировка не работает", "lines": ["Stop blocking spam calls", "You're fighting spam calls the wrong way", "3 years blocking spam calls like an idiot", "Uncomfortable truth about why blocking spam calls is pointless"], "why": "Человек уже пробовал блокировать. Реклама говорит, что дело не в нём, а в способе."},
+  {"id": "how_to", "ru": "Простой вопрос или обещание, как решить", "lines": ["How to get rid of spam calls"], "why": "Самый большой объём покупок: 110 на двух версиях."},
+  {"id": "secret", "ru": "Откуда они берут номер", "lines": ["This is where robocallers get your number"], "why": "Любопытство к причине."},
+  {"id": "specific_number", "ru": "Конкретная цифра вместо общих слов", "lines": ["Your phone number is on 500 websites right now", "If your phone rings ten times a day and it's never someone you know"], "why": "Конкретика читается как правда."},
+  {"id": "timeline_bridge", "ru": "Путь по дням связывает боль и первый шаг", "lines": ["Day 1, you'll see your exposure. Week 1, removal requests sent. Month 1, spam calls drop.", "Day 1: I took a quiz. By week 3, the calls slowed."], "why": "Объясняет, как проверка связана со звонками. Это ровно та связка, которой не хватает текстам с призывом про почту."},
+  {"id": "person", "ru": "Лицо человека, похожего на покупателя, вместо предмета", "lines": [], "why": "9 из 10 верхних первых кадров показывают лицо или человека, предмета без человека нет ни разу."}
+ ],
+ "next_step_seen": ["SCAN NOW", "Take the 1-minute quiz today", "Try it now"],
+ "limits": "Почти всё с покупками здесь видео и про спам-звонки. По утечкам, фейковым сайтам и Identity подтверждения в этом списке нет."
+}

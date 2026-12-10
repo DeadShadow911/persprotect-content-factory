@@ -1,0 +1,1582 @@
+{
+  "S01": {
+    "id": "S01",
+    "label": "Phone face-down at dawn",
+    "person": "optional",
+    "moment": "a phone lying face-down on the kitchen table at dawn",
+    "still_life": "An object-only illustration of a phone lying face-down on the kitchen table at dawn. No people or faces.",
+    "visual": "Eye-level half-body shot with a 35mm phone-camera feel; the seated hero rests both hands beside the mug. Keep the phone face-down at the near edge and the breakfast objects low in the frame.",
+    "props": [
+      "black glass phone lying face-down",
+      "white ceramic coffee mug",
+      "folded linen napkin"
+    ],
+    "angles": [
+      "spam_calls"
+    ],
+    "dossier": "§14 Visual metaphors / scenes; §13 Liberation",
+    "location": "a lived-in kitchen at the breakfast table beneath the window over the sink, with pale dawn light catching the worn edges of the tabletop",
+    "cast": "hero",
+    "time_state": "before",
+    "screen_text": null,
+    "subject": "morning",
+    "cast_roles": {
+      "hero": "neutral"
+    },
+    "visual_person": "Eye-level half-body shot with a 35mm phone-camera feel; the seated hero rests both hands beside the mug. Keep the phone face-down at the near edge and the breakfast objects low in the frame.",
+    "visual_object": "Eye-level close shot, 35mm phone-camera feel; keep the phone screen-side down at the near edge and the breakfast objects low in the frame.",
+    "location_illustrated": "a simple kitchen breakfast corner with a rectangular table beneath a window, drawn as clean outlines and broad solid colour blocks",
+    "props_illustrated": [
+      "phone rectangle with its screen side down",
+      "plain mug shape",
+      "folded napkin shape"
+    ],
+    "visual_object_illustrated": "Eye-level close view of the breakfast objects; keep the phone screen-side down at the near edge, with the mug and folded napkin behind it.",
+    "visual_person_illustrated": "Eye-level half-body view; the seated hero rests both hands beside the mug. Keep the phone screen-side down at the near edge of the table.",
+    "moment_object": "a phone lying screen-side down on the kitchen table at dawn",
+    "props_object": [
+      "black glass phone lying screen-side down",
+      "white ceramic coffee mug",
+      "folded linen napkin"
+    ],
+    "controlled_visual": "the seated hero rests both hands beside the mug. Keep the phone face-down at the near edge and the breakfast objects low in the frame.",
+    "controlled_visual_illustrated": "the seated hero rests both hands beside the mug. Keep the phone screen-side down at the near edge of the table.",
+    "density_visual": "Eye-level half-body shot with a 35mm phone-camera feel; the seated hero rests both hands beside the mug. Keep the phone face-down at the near edge and the breakfast objects low in the frame.",
+    "density_visual_illustrated": "Eye-level half-body view; the seated hero rests both hands beside the mug. Keep the phone screen-side down at the near edge of the table.",
+    "density_visual_object": "Eye-level close shot, 35mm phone-camera feel; keep the phone screen-side down at the near edge and the breakfast objects low in the frame.",
+    "density_visual_object_illustrated": "Eye-level close view of the breakfast objects; keep the phone screen-side down at the near edge, with the mug and folded napkin behind it.",
+    "hero_object": "the phone",
+    "headshot_compatible": false
+  },
+  "S02": {
+    "id": "S02",
+    "label": "Phone face-up weeks later",
+    "person": "optional",
+    "moment": "the phone face-up on the same kitchen table weeks later, with its screen dark",
+    "still_life": "An object-only illustration of a phone face-up on the same kitchen table weeks later, with its screen dark. No people or faces.",
+    "visual": "A gentle three-quarter half-body shot, 50mm lens feel; the seated hero rests one open hand beside the dark phone. Keep the mug behind the phone and the window outside the crop.",
+    "props": [
+      "black glass phone face-up with a dark screen",
+      "blue ceramic mug",
+      "folded cotton tea towel"
+    ],
+    "angles": [
+      "spam_calls",
+      "scammers"
+    ],
+    "dossier": "§14 Visual metaphors / scenes; §13 Liberation",
+    "location": "the breakfast corner of a lived-in kitchen beside the window over the sink, with soft late-morning window light making a quiet pool across the wooden table",
+    "cast": "hero",
+    "time_state": "after",
+    "screen_text": null,
+    "subject": "recovery",
+    "cast_roles": {
+      "hero": "neutral"
+    },
+    "visual_person": "A gentle three-quarter half-body shot, 50mm lens feel; the seated hero rests one open hand beside the dark phone. Keep the mug behind the phone and the window outside the crop.",
+    "visual_object": "A gentle three-quarter close shot, 50mm lens feel; keep the dark phone screen-side up in front of the mug, with the window outside the crop.",
+    "location_illustrated": "a simple kitchen breakfast corner with a table beneath a window, using quiet solid colour blocks and a clear empty area above the table",
+    "props_illustrated": [
+      "phone rectangle with a dark screen side up",
+      "blue mug shape",
+      "folded tea towel shape"
+    ],
+    "visual_object_illustrated": "Three-quarter close view of the table objects; place the dark phone screen-side up in front of the mug and folded towel.",
+    "visual_person_illustrated": "Three-quarter half-body view; the seated hero rests one open hand beside the dark phone. Keep the mug behind the phone.",
+    "moment_object": "the phone screen-side up on the same kitchen table weeks later, with its screen dark",
+    "props_object": [
+      "black glass phone screen-side up with a dark screen",
+      "blue ceramic mug",
+      "folded cotton tea towel"
+    ],
+    "controlled_visual": "the seated hero rests one open hand beside the dark phone. Keep the mug behind the phone.",
+    "controlled_visual_illustrated": "the seated hero rests one open hand beside the dark phone. Keep the mug behind the phone.",
+    "density_visual": "A gentle three-quarter half-body shot, 50mm lens feel; the seated hero rests one open hand beside the dark phone. Keep the mug behind the phone and the window outside the crop.",
+    "density_visual_illustrated": "Three-quarter half-body view; the seated hero rests one open hand beside the dark phone. Keep the mug behind the phone.",
+    "density_visual_object": "A gentle three-quarter close shot, 50mm lens feel; keep the dark phone screen-side up in front of the mug, with the window outside the crop.",
+    "density_visual_object_illustrated": "Three-quarter close view of the table objects; place the dark phone screen-side up in front of the mug and folded towel.",
+    "hero_object": "the phone",
+    "headshot_compatible": false
+  },
+  "S03": {
+    "id": "S03",
+    "label": "Unknown call stack",
+    "person": "optional",
+    "moment": "a generic phone call-log illustration with indistinct rows",
+    "still_life": "An object-only illustration of a generic phone call-log with indistinct rows. No people or faces.",
+    "visual": "Top-down close shot of the paired objects, 50mm lens feel; align the crossed-out caller icon at the left and the source request at the right. In person layouts the hero sits upright behind the table with hands resting at its edge.",
+    "props": [
+      "black glass phone with a generic caller icon",
+      "matte paper listing card with blurred details",
+      "cream paper request envelope"
+    ],
+    "angles": [
+      "spam_calls",
+      "scammers"
+    ],
+    "dossier": "§14 Visual metaphors / scenes; §13 Liberation",
+    "location": "the oak side table beside the reading chair in a home study, with warm light from a shaded brass desk lamp falling across the near corner and soft shadow behind it",
+    "cast": "hero",
+    "time_state": "either",
+    "screen_text": "Unknown",
+    "panels": {
+      "left_label": "BLOCKING",
+      "left": "a crossed-out generic caller icon on a black glass phone",
+      "right_label": "SOURCE",
+      "right": "a matte paper source listing card with blurred personal details",
+      "stamp": "Removal requested",
+      "subject": "blocker_source",
+      "cast_roles": {}
+    },
+    "subject": "blocker_source",
+    "cast_roles": {
+      "hero": "neutral"
+    },
+    "visual_person": "Top-down close shot of the paired objects, 50mm lens feel; align the crossed-out caller icon at the left and the source request at the right. the hero sits upright behind the table with hands resting at its edge.",
+    "visual_object": "Top-down close shot of the paired objects, 50mm lens feel; align the crossed-out caller icon at the left and the source request at the right.",
+    "location_illustrated": "a simple home study with a side table beside a reading chair, drawn in broad solid colour blocks with a plain empty wall behind the paired objects",
+    "props_illustrated": [
+      "phone rectangle with a generic caller icon",
+      "source listing card with indistinct detail lines",
+      "plain request envelope shape"
+    ],
+    "visual_object_illustrated": "Top-down close view of the paired objects; align the crossed-out caller icon at the left and the source request at the right.",
+    "visual_person_illustrated": "Top-down view of the paired objects in front of the seated hero; align the crossed-out caller icon at the left and source request at the right, with hands resting at the table edge.",
+    "panels_illustrated": {
+      "left_label": "BLOCKING",
+      "left": "a crossed-out generic caller icon on a plain phone rectangle",
+      "right_label": "SOURCE",
+      "right": "a flat source listing card with blurred personal details",
+      "stamp": "Removal requested",
+      "subject": "blocker_source",
+      "cast_roles": {}
+    },
+    "controlled_visual": "align the crossed-out caller icon at the left and the source request at the right. the hero sits upright behind the table with hands resting at its edge.",
+    "controlled_visual_illustrated": "align the crossed-out caller icon at the left and source request at the right, with hands resting at the table edge.",
+    "density_visual": "Top-down close shot of the paired objects, 50mm lens feel; align the crossed-out caller icon at the left and the source request at the right. the hero sits upright behind the table with hands resting at its edge.",
+    "density_visual_illustrated": "Top-down view of the paired objects in front of the seated hero; align the crossed-out caller icon at the left and source request at the right, with hands resting at the table edge.",
+    "density_visual_object": "Top-down close shot of the paired objects, 50mm lens feel; align the crossed-out caller icon at the left and the source request at the right.",
+    "density_visual_object_illustrated": "Top-down close view of the paired objects; align the crossed-out caller icon at the left and the source request at the right.",
+    "hero_object": "the paired phone and listing card",
+    "headshot_compatible": false
+  },
+  "S04": {
+    "id": "S04",
+    "label": "Phone book and tablet",
+    "person": "optional",
+    "moment": "a paper phone book next to a tablet with a completely blurred people-search listing; no readable names, addresses or numbers",
+    "still_life": "An object-only illustration of a paper phone book next to a tablet with a completely blurred people-search listing; no readable names, addresses or numbers. No people or faces.",
+    "visual": "Eye-level medium shot with a 35mm lens feel; place the book open at the left and the tablet upright at the right. The seated hero rests one hand on the book, looking toward the obscured listing.",
+    "props": [
+      "cloth-bound paper phone book",
+      "silver aluminium tablet",
+      "ceramic pencil cup"
+    ],
+    "angles": [
+      "spam_calls",
+      "data_brokers",
+      "identity_theft",
+      "scammers"
+    ],
+    "dossier": "§14 Visual metaphors / scenes; §13 Liberation",
+    "location": "the oak desk under a bookshelf in a quiet home study, with afternoon window light from the left picking out paper edges and a small amber lamp lighting the back corner",
+    "cast": "hero",
+    "time_state": "either",
+    "screen_text": null,
+    "panels": {
+      "left_label": "PAPER",
+      "left": "a paper phone book",
+      "right_label": "ONLINE",
+      "right": "a blurred people-search listing on a tablet",
+      "stamp": null,
+      "subject": "identity",
+      "cast_roles": {}
+    },
+    "subject": "identity",
+    "cast_roles": {
+      "hero": "neutral"
+    },
+    "visual_person": "Eye-level medium shot with a 35mm lens feel; place the book open at the left and the tablet upright at the right. The seated hero rests one hand on the book, looking toward the obscured listing.",
+    "visual_object": "Eye-level medium shot with a 35mm lens feel; place the book open at the left and the tablet upright at the right, with the pencil cup behind them.",
+    "location_illustrated": "a simple home study with a desk beneath a bookshelf, using clean rectangular outlines and solid colour blocks around the book and tablet shapes",
+    "props_illustrated": [
+      "open phone book shape",
+      "plain tablet rectangle",
+      "pencil cup shape"
+    ],
+    "visual_object_illustrated": "Eye-level medium view of the desk objects; place the open phone book at the left, the tablet upright at the right, and the cup behind them.",
+    "visual_person_illustrated": "Eye-level medium view; place the book open at the left and tablet upright at the right. The seated hero rests one hand on the book, looking toward the obscured listing.",
+    "panels_illustrated": {
+      "left_label": "PAPER",
+      "left": "a paper phone book",
+      "right_label": "ONLINE",
+      "right": "a blurred people-search listing on a tablet",
+      "stamp": null,
+      "subject": "identity",
+      "cast_roles": {}
+    },
+    "controlled_visual": "place the book open at the left and the tablet upright at the right. The seated hero rests one hand on the book, looking toward the obscured listing.",
+    "controlled_visual_illustrated": "place the book open at the left and tablet upright at the right. The seated hero rests one hand on the book, looking toward the obscured listing.",
+    "density_visual": "Eye-level medium shot with a 35mm lens feel; place the book open at the left and the tablet upright at the right. The seated hero rests one hand on the book, looking toward the obscured listing.",
+    "density_visual_illustrated": "Eye-level medium view; place the book open at the left and tablet upright at the right. The seated hero rests one hand on the book, looking toward the obscured listing.",
+    "density_visual_object": "Eye-level medium shot with a 35mm lens feel; place the book open at the left and the tablet upright at the right, with the pencil cup behind them.",
+    "density_visual_object_illustrated": "Eye-level medium view of the desk objects; place the open phone book at the left, the tablet upright at the right, and the cup behind them.",
+    "hero_object": "the paired phone book and tablet",
+    "headshot_compatible": false
+  },
+  "S05": {
+    "id": "S05",
+    "label": "The DIY paperwork",
+    "person": "optional",
+    "moment": "a pile of opt-out forms beside an ID photocopy with every detail obscured and unreadable",
+    "still_life": "An object-only illustration of a pile of opt-out forms beside an ID photocopy with every detail obscured and unreadable. No people or faces.",
+    "visual": "Overhead close shot, 50mm lens feel; fan the forms to the left and isolate the questionnaire at the right. In person layouts the seated hero keeps both hands flat beside the stack.",
+    "props": [
+      "matte paper opt-out forms",
+      "obscured paper ID photocopy",
+      "steel paper clip"
+    ],
+    "angles": [
+      "spam_calls",
+      "data_brokers"
+    ],
+    "dossier": "§14 Visual metaphors / scenes; §13 Liberation",
+    "location": "the paperwork corner of a home office at a scratched wooden desk, with angled afternoon light through a side window and a small pool of warm desk-lamp light on the papers",
+    "cast": "hero",
+    "time_state": "either",
+    "screen_text": null,
+    "panels": {
+      "left_label": "DIY",
+      "left": "a pile of opt-out forms and an obscured ID photocopy",
+      "right_label": "DONE FOR YOU",
+      "right": "one generic questionnaire card",
+      "stamp": null,
+      "subject": "paperwork",
+      "cast_roles": {}
+    },
+    "subject": "paperwork",
+    "cast_roles": {
+      "hero": "neutral"
+    },
+    "visual_person": "Overhead close shot, 50mm lens feel; fan the forms to the left and isolate the questionnaire at the right. the seated hero keeps both hands flat beside the stack.",
+    "visual_object": "Overhead close shot, 50mm lens feel; fan the forms to the left and isolate the questionnaire at the right.",
+    "location_illustrated": "a simple home office paperwork corner with a rectangular desk, drawn as clean flat shapes with a plain solid colour area around the forms",
+    "props_illustrated": [
+      "opt-out form shapes",
+      "obscured ID copy card",
+      "small clip shape"
+    ],
+    "visual_object_illustrated": "Overhead close view of the paperwork; fan the forms to the left and isolate the questionnaire at the right, with the clip beside the stack.",
+    "visual_person_illustrated": "Overhead view of the paperwork in front of the seated hero; fan the forms to the left and isolate the questionnaire at the right, with both hands flat beside the stack.",
+    "moment_illustrated": "a pile of opt-out forms beside an ID copy with every detail obscured and unreadable",
+    "panels_illustrated": {
+      "left_label": "DIY",
+      "left": "a pile of opt-out forms and an obscured ID copy",
+      "right_label": "DONE FOR YOU",
+      "right": "one generic questionnaire card",
+      "stamp": null,
+      "subject": "paperwork",
+      "cast_roles": {}
+    },
+    "controlled_visual": "fan the forms to the left and isolate the questionnaire at the right. the seated hero keeps both hands flat beside the stack.",
+    "controlled_visual_illustrated": "fan the forms to the left and isolate the questionnaire at the right, with both hands flat beside the stack.",
+    "density_visual": "Overhead close shot, 50mm lens feel; fan the forms to the left and isolate the questionnaire at the right. the seated hero keeps both hands flat beside the stack.",
+    "density_visual_illustrated": "Overhead view of the paperwork in front of the seated hero; fan the forms to the left and isolate the questionnaire at the right, with both hands flat beside the stack.",
+    "density_visual_object": "Overhead close shot, 50mm lens feel; fan the forms to the left and isolate the questionnaire at the right.",
+    "density_visual_object_illustrated": "Overhead close view of the paperwork; fan the forms to the left and isolate the questionnaire at the right, with the clip beside the stack.",
+    "hero_object": "the opt-out forms and questionnaire",
+    "headshot_compatible": false
+  },
+  "S06": {
+    "id": "S06",
+    "label": "Monthly re-check calendar",
+    "person": "optional",
+    "moment": "a wall calendar with every thirtieth day circled, all letters and numerals indistinct and unreadable",
+    "still_life": "An object-only illustration of a wall calendar with every thirtieth day circled, all letters and numerals indistinct and unreadable. No people or faces.",
+    "visual": "Straight-on calendar close shot, 50mm lens feel; isolate one circle at the left and repeated circles at the right. In person layouts the hero sits beside the calendar with one hand resting on the tray.",
+    "props": [
+      "matte paper wall calendar",
+      "red wooden pencil",
+      "oak pencil tray"
+    ],
+    "angles": [
+      "spam_calls",
+      "data_brokers"
+    ],
+    "dossier": "§14 Visual metaphors / scenes; §13 Liberation",
+    "location": "the pinboard above an oak worktable in a home office, with bright side-window light tracing the calendar edges and a shaded brass lamp illuminating the lower part of the wall",
+    "cast": "hero",
+    "time_state": "either",
+    "screen_text": null,
+    "panels": {
+      "left_label": "FIRST CHECK",
+      "left": "a calendar with one circled day",
+      "right_label": "RE-CHECK",
+      "right": "the same calendar with recurring circled days",
+      "stamp": null,
+      "subject": "recurrence",
+      "cast_roles": {}
+    },
+    "subject": "recurrence",
+    "cast_roles": {
+      "hero": "neutral"
+    },
+    "visual_person": "Straight-on calendar close shot, 50mm lens feel; isolate one circle at the left and repeated circles at the right. the hero sits beside the calendar with one hand resting on the tray.",
+    "visual_object": "Straight-on calendar close shot, 50mm lens feel; isolate one circle at the left and repeated circles at the right.",
+    "location_illustrated": "a simple home office pinboard above a rectangular worktable, drawn with flat outlines and solid colour blocks around the calendar and pencil tray",
+    "props_illustrated": [
+      "wall calendar shape with indistinct circles",
+      "red pencil shape",
+      "plain pencil tray shape"
+    ],
+    "visual_object_illustrated": "Straight-on calendar close view; isolate one circle at the left and repeated circles at the right. Keep the pencil and tray below the calendar.",
+    "visual_person_illustrated": "Straight-on calendar view beside the seated hero; isolate one circle at the left and repeated circles at the right, with one hand resting on the tray.",
+    "panels_illustrated": {
+      "left_label": "FIRST CHECK",
+      "left": "a calendar with one circled day",
+      "right_label": "RE-CHECK",
+      "right": "the same calendar with recurring circled days",
+      "stamp": null,
+      "subject": "recurrence",
+      "cast_roles": {}
+    },
+    "controlled_visual": "isolate one circle at the left and repeated circles at the right. the hero sits beside the calendar with one hand resting on the tray.",
+    "controlled_visual_illustrated": "isolate one circle at the left and repeated circles at the right, with one hand resting on the tray.",
+    "density_visual": "Straight-on calendar close shot, 50mm lens feel; isolate one circle at the left and repeated circles at the right. the hero sits beside the calendar with one hand resting on the tray.",
+    "density_visual_illustrated": "Straight-on calendar view beside the seated hero; isolate one circle at the left and repeated circles at the right, with one hand resting on the tray.",
+    "density_visual_object": "Straight-on calendar close shot, 50mm lens feel; isolate one circle at the left and repeated circles at the right.",
+    "density_visual_object_illustrated": "Straight-on calendar close view; isolate one circle at the left and repeated circles at the right. Keep the pencil and tray below the calendar.",
+    "hero_object": "the calendar",
+    "headshot_compatible": false
+  },
+  "S07": {
+    "id": "S07",
+    "label": "Relaxed help at a laptop",
+    "person": "required",
+    "moment": "the hero grandfather and his adult granddaughter at a laptop, in a moment of help after the incident",
+    "still_life": null,
+    "visual": "Eye-level two-person half-body shot, 35mm lens feel; the grandfather sits at the laptop and his adult granddaughter stands beside the chair, pointing at the screen. Keep both faces clear of the note area.",
+    "props": [
+      "silver aluminium laptop",
+      "green ceramic mug",
+      "cotton cushion on the chair"
+    ],
+    "angles": [
+      "spam_calls",
+      "scammers"
+    ],
+    "dossier": "§13 Redemption / Liberation; §14 Visual metaphors / scenes",
+    "location": "the laptop desk beside a bookcase in a lived-in living room, with warm evening light from a fabric-shaded floor lamp and a faint window reflection across the desk behind the two adults",
+    "cast": "hero+granddaughter",
+    "time_state": "after",
+    "screen_text": null,
+    "subject": "recovery",
+    "cast_roles": {
+      "hero": "male",
+      "helper": "female"
+    },
+    "visual_person": "Eye-level two-person half-body shot, 35mm lens feel; the grandfather sits at the laptop and his adult granddaughter stands beside the chair, pointing at the screen. Keep both faces clear of the note area.",
+    "visual_object": "Eye-level close view of the laptop, mug and cushion arranged beside the bookcase.",
+    "location_illustrated": "a simple living room desk beside a bookcase, drawn with clean flat shapes and solid colour blocks around the laptop and the two adults",
+    "props_illustrated": [
+      "plain laptop rectangle",
+      "green mug shape",
+      "cushion shape on the chair"
+    ],
+    "visual_object_illustrated": "Eye-level close view of the laptop, mug and cushion arranged beside the bookcase.",
+    "visual_person_illustrated": "Eye-level two-person half-body view; the grandfather sits at the laptop and his adult granddaughter stands beside the chair, pointing at the screen. Keep both faces clear of the note area.",
+    "controlled_visual": "the grandfather sits at the laptop and his adult granddaughter stands beside the chair, pointing at the screen. Keep both faces clear of the note area.",
+    "controlled_visual_illustrated": "the grandfather sits at the laptop and his adult granddaughter stands beside the chair, pointing at the screen. Keep both faces clear of the note area.",
+    "density_visual": "Eye-level two-person half-body shot, 35mm lens feel; the grandfather sits at the laptop and his adult granddaughter stands beside the chair, pointing at the screen. Keep both faces clear of the note area.",
+    "density_visual_illustrated": "Eye-level two-person half-body view; the grandfather sits at the laptop and his adult granddaughter stands beside the chair, pointing at the screen. Keep both faces clear of the note area.",
+    "density_visual_object": "Eye-level close view of the laptop, mug and cushion arranged beside the bookcase.",
+    "density_visual_object_illustrated": "Eye-level close view of the laptop, mug and cushion arranged beside the bookcase.",
+    "hero_object": "the laptop",
+    "headshot_compatible": false
+  },
+  "S08": {
+    "id": "S08",
+    "label": "Porch sign and ringing phone",
+    "person": "optional",
+    "moment": "a porch with a generic no-soliciting sign suggested by a crossed-out door-knocking icon with no lettering, while the phone rings with its screen turned away",
+    "still_life": "An object-only illustration of a porch with a generic no-soliciting sign suggested by a crossed-out door-knocking icon with no lettering, while the phone rings with its screen turned away. No people or faces.",
+    "visual": "Low three-quarter close shot, 35mm lens feel; the sign sits behind the phone at the table edge. In person layouts the hero sits beside the table with one hand resting on the arm of the chair.",
+    "props": [
+      "painted wooden icon sign",
+      "black glass phone turned screen-away",
+      "wicker side table"
+    ],
+    "angles": [
+      "spam_calls"
+    ],
+    "dossier": "§14 Visual metaphors / scenes; §13 Liberation",
+    "location": "a porch beside the front door of a modest house, with morning light falling through the wooden railing and a shaded patch on the wicker side table near the door",
+    "cast": "hero",
+    "time_state": "before",
+    "screen_text": null,
+    "panels": {
+      "left_label": "AT THE DOOR",
+      "left": "a crossed-out door-knocking icon",
+      "right_label": "ON THE PHONE",
+      "right": "a ringing phone with its screen turned away",
+      "stamp": null,
+      "subject": "dnc",
+      "cast_roles": {}
+    },
+    "subject": "dnc",
+    "cast_roles": {
+      "hero": "neutral"
+    },
+    "visual_person": "Low three-quarter close shot, 35mm lens feel; the sign sits behind the phone at the table edge. the hero sits beside the table with one hand resting on the arm of the chair.",
+    "visual_object": "Low three-quarter close shot, 35mm lens feel; place the sign behind the phone at the table edge with its screen turned away.",
+    "location_illustrated": "a simple porch beside a front door with a railing and a small side table, drawn as clean flat shapes and broad solid colour blocks",
+    "props_illustrated": [
+      "crossed-out door-knocking icon sign",
+      "phone rectangle with its screen turned away",
+      "plain side table shape"
+    ],
+    "visual_object_illustrated": "Low three-quarter close view of the porch objects; place the icon sign behind the ringing phone at the table edge, with its screen turned away.",
+    "visual_person_illustrated": "Low three-quarter view; place the sign behind the phone at the table edge, with its screen turned away. The hero sits beside the table with one hand resting on the chair arm.",
+    "panels_illustrated": {
+      "left_label": "AT THE DOOR",
+      "left": "a crossed-out door-knocking icon",
+      "right_label": "ON THE PHONE",
+      "right": "a ringing phone with its screen turned away",
+      "stamp": null,
+      "subject": "dnc",
+      "cast_roles": {}
+    },
+    "controlled_visual": "the sign sits behind the phone at the table edge. the hero sits beside the table with one hand resting on the arm of the chair.",
+    "controlled_visual_illustrated": "place the sign behind the phone at the table edge, with its screen turned away. The hero sits beside the table with one hand resting on the chair arm.",
+    "density_visual": "Low three-quarter close shot, 35mm lens feel; the sign sits behind the phone at the table edge. the hero sits beside the table with one hand resting on the arm of the chair.",
+    "density_visual_illustrated": "Low three-quarter view; place the sign behind the phone at the table edge, with its screen turned away. The hero sits beside the table with one hand resting on the chair arm.",
+    "density_visual_object": "Low three-quarter close shot, 35mm lens feel; place the sign behind the phone at the table edge with its screen turned away.",
+    "density_visual_object_illustrated": "Low three-quarter close view of the porch objects; place the icon sign behind the ringing phone at the table edge, with its screen turned away.",
+    "hero_object": "the paired phone and sign",
+    "headshot_compatible": false
+  },
+  "S09": {
+    "id": "S09",
+    "label": "Request illustration",
+    "person": "none",
+    "moment": "a blurred illustrative listing card with lines greyed out to suggest a removal request; no readable personal details and no claim of completed removal",
+    "still_life": "An object-only illustration of a blurred illustrative listing card with lines greyed out to suggest a removal request; no readable personal details and no claim of completed removal. No people or faces.",
+    "visual": "Overhead macro view, 50mm lens feel; fix the listing card flat with the clip and align the request envelope beneath it. Keep the illustrative stamp separate from the obscured personal details.",
+    "props": [
+      "matte paper listing card",
+      "cream paper request envelope",
+      "steel binder clip"
+    ],
+    "angles": [
+      "spam_calls",
+      "data_brokers",
+      "identity_theft",
+      "scammers"
+    ],
+    "dossier": "§14 Visual metaphors / scenes; §13 Liberation",
+    "location": "the near corner of a paper-craft studio desk beneath a white backdrop, with a soft overhead light casting a shallow shadow beneath the listing and reflected light along its right edge",
+    "cast": "hero",
+    "time_state": "either",
+    "screen_text": null,
+    "panels": {
+      "left_label": "BEFORE",
+      "left": "a blurred illustrative listing",
+      "right_label": "AFTER",
+      "right": "the same listing greyed out",
+      "stamp": "Removal requested",
+      "subject": "removal",
+      "cast_roles": {}
+    },
+    "subject": "removal",
+    "cast_roles": {
+      "hero": "neutral"
+    },
+    "visual_person": "Overhead macro view, 50mm lens feel; fix the listing card flat with the clip and align the request envelope beneath it. Keep the illustrative stamp separate from the obscured personal details.",
+    "visual_object": "Overhead macro view, 50mm lens feel; fix the listing card flat with the clip and align the request envelope beneath it. Keep the illustrative stamp separate from the obscured personal details.",
+    "location_illustrated": "a simple workspace corner with a listing card and request envelope arranged on a plain solid colour surface, using clean outlines and separated flat shapes",
+    "props_illustrated": [
+      "listing card shape with indistinct lines",
+      "request envelope shape",
+      "small binder clip shape"
+    ],
+    "visual_object_illustrated": "Overhead close view; align the clipped listing card above the request envelope. Keep the illustrative stamp separate from the obscured personal details.",
+    "visual_person_illustrated": "Overhead close view of the listing card and request envelope; keep the illustrative stamp separate from the obscured personal details.",
+    "panels_illustrated": {
+      "left_label": "BEFORE",
+      "left": "a blurred illustrative listing",
+      "right_label": "AFTER",
+      "right": "the same listing greyed out",
+      "stamp": "Removal requested",
+      "subject": "removal",
+      "cast_roles": {}
+    },
+    "controlled_visual": "fix the listing card flat with the clip and align the request envelope beneath it. Keep the illustrative stamp separate from the obscured personal details.",
+    "controlled_visual_illustrated": "keep the illustrative stamp separate from the obscured personal details.",
+    "density_visual": "Overhead macro view, 50mm lens feel. Keep the scene objects clear of the supplied overlay.",
+    "density_visual_illustrated": "Overhead close view of the listing card and request envelope. Keep the scene objects clear of the supplied overlay.",
+    "density_visual_object": "Overhead macro view, 50mm lens feel. Keep the scene objects clear of the supplied overlay.",
+    "density_visual_object_illustrated": "Overhead close view. Keep the scene objects clear of the supplied overlay.",
+    "hero_object": "the listing card and request envelope",
+    "headshot_compatible": false
+  },
+  "S10": {
+    "id": "S10",
+    "label": "Waiting for the doctor",
+    "person": "required",
+    "moment": "waiting for the doctor's office call while a generic phone is visible",
+    "still_life": null,
+    "visual": "Eye-level half-body shot, 35mm phone-camera feel; the hero sits upright holding the phone face-up at chest height while waiting for the doctor. Keep the cup and closed book on the table, away from the portrait and text.",
+    "props": [
+      "black glass phone",
+      "white ceramic tea cup",
+      "closed cloth-bound book"
+    ],
+    "angles": [
+      "spam_calls"
+    ],
+    "dossier": "§13 Redemption / Liberation; §14 Visual metaphors / scenes",
+    "location": "the reading chair beside a small oak side table in a quiet living room, with overcast afternoon window light on the chair arm and warm light from a fabric-shaded lamp behind the table",
+    "cast": "hero",
+    "time_state": "before",
+    "screen_text": "Unknown",
+    "subject": "missed_call",
+    "cast_roles": {
+      "hero": "neutral"
+    },
+    "visual_person": "Eye-level half-body shot, 35mm phone-camera feel; the hero sits upright holding the phone face-up at chest height while waiting for the doctor. Keep the cup and closed book on the table, away from the portrait and text.",
+    "visual_object": "Eye-level close view of the phone, cup and closed book on the side table.",
+    "location_illustrated": "a simple living room reading chair beside a small table, drawn in solid colour blocks with an uncluttered wall behind the waiting adult",
+    "props_illustrated": [
+      "plain phone rectangle",
+      "tea cup shape",
+      "closed book shape"
+    ],
+    "visual_object_illustrated": "Eye-level close view of the phone, cup and closed book on the side table.",
+    "visual_person_illustrated": "Eye-level half-body view; the hero sits upright holding the phone screen-side up at chest height while waiting for the doctor. Keep the cup and closed book on the table.",
+    "controlled_visual": "the hero sits upright holding the phone face-up at chest height while waiting for the doctor. Keep the cup and closed book on the table, away from the portrait and text.",
+    "controlled_visual_illustrated": "the hero sits upright holding the phone screen-side up at chest height while waiting for the doctor. Keep the cup and closed book on the table.",
+    "density_visual": "Eye-level half-body shot, 35mm phone-camera feel; the hero sits upright holding the phone face-up at chest height while waiting for the doctor. Keep the cup and closed book on the table, away from the portrait and text.",
+    "density_visual_illustrated": "Eye-level half-body view; the hero sits upright holding the phone screen-side up at chest height while waiting for the doctor. Keep the cup and closed book on the table.",
+    "density_visual_object": "Eye-level close view of the phone, cup and closed book on the side table.",
+    "density_visual_object_illustrated": "Eye-level close view of the phone, cup and closed book on the side table.",
+    "hero_object": "the phone",
+    "headshot_compatible": false
+  },
+  "S11": {
+    "id": "S11",
+    "label": "Caller versus hero",
+    "person": "required",
+    "location": "a lived-in kitchen at the breakfast table beneath the window over the sink, with soft morning light touching the chair back and a warmer reflection from the wooden counter across the breakfast place",
+    "moment": "the hero has just answered another unknown call",
+    "visual": "Eye-level half-body shot, 35mm phone-camera feel; the seated hero has answered the call with the phone at the ear, free hand resting beside the mug. Angle the screen slightly toward the camera so the generic caller words remain visible.",
+    "props": [
+      "black glass phone held at the ear",
+      "white ceramic coffee mug",
+      "linen napkin beside a toast plate"
+    ],
+    "cast": "hero",
+    "time_state": "before",
+    "screen_text": null,
+    "source_recipe": "H002",
+    "angles": [
+      "spam_calls"
+    ],
+    "still_life": null,
+    "dossier": "Recipe staging, neutral concept adaptation",
+    "subject": "blocking",
+    "cast_roles": {
+      "hero": "neutral"
+    },
+    "visual_person": "Eye-level half-body shot, 35mm phone-camera feel; the seated hero has answered the call with the phone at the ear, free hand resting beside the mug.",
+    "visual_object": "Eye-level close view of the coffee mug, napkin and toast plate at the breakfast table.",
+    "location_illustrated": "a simple kitchen breakfast table beneath a window over the sink, drawn in solid colour blocks with a clear empty area beside the seated adult",
+    "props_illustrated": [
+      "phone shape held at the ear",
+      "coffee mug shape",
+      "napkin shape beside a toast plate"
+    ],
+    "visual_object_illustrated": "Eye-level close view of the coffee mug, napkin and toast plate at the breakfast table.",
+    "visual_person_illustrated": "Eye-level half-body view; the seated hero has answered the call with the phone at the ear, free hand resting beside the mug.",
+    "controlled_visual": "the seated hero has answered the call with the phone at the ear, free hand resting beside the mug.",
+    "controlled_visual_illustrated": "the seated hero has answered the call with the phone at the ear, free hand resting beside the mug.",
+    "density_visual": "Eye-level half-body shot, 35mm phone-camera feel; the seated hero has answered the call with the phone at the ear, free hand resting beside the mug.",
+    "density_visual_illustrated": "Eye-level half-body view; the seated hero has answered the call with the phone at the ear, free hand resting beside the mug.",
+    "density_visual_object": "Eye-level close view of the coffee mug, napkin and toast plate at the breakfast table.",
+    "density_visual_object_illustrated": "Eye-level close view of the coffee mug, napkin and toast plate at the breakfast table.",
+    "hero_object": "the phone",
+    "headshot_compatible": false
+  },
+  "S12": {
+    "id": "S12",
+    "label": "Phone confession",
+    "person": "required",
+    "location": "the chair beside an oak side table in a lived-in sitting room, with late-afternoon window light on the chair arm and warm light from a fabric-shaded lamp filling the darker corner behind the hero",
+    "moment": "the hero recalls years of blocking calls with a phone in hand",
+    "visual": "Eye-level talking-head close shot, 35mm phone-camera feel; the hero holds the phone at waist height and looks straight into the camera. Keep the cup and notebook low beside the chair and the headline above the head.",
+    "props": [
+      "black glass phone",
+      "blue ceramic cup",
+      "cloth-bound notebook"
+    ],
+    "cast": "hero",
+    "time_state": "either",
+    "screen_text": null,
+    "source_recipe": "H004",
+    "angles": [
+      "spam_calls"
+    ],
+    "still_life": null,
+    "dossier": "Recipe staging, neutral concept adaptation",
+    "subject": "blocking",
+    "cast_roles": {
+      "hero": "neutral"
+    },
+    "visual_person": "Eye-level talking-head close shot, 35mm phone-camera feel; the hero holds the phone at waist height and looks straight into the camera. Keep the cup and notebook low beside the chair and the headline above the head.",
+    "visual_object": "Eye-level close view of the phone, cup and notebook beside the chair.",
+    "location_illustrated": "a simple sitting room chair beside a small table, drawn as clean flat shapes and solid colour blocks with an empty area above the adult",
+    "props_illustrated": [
+      "plain phone rectangle",
+      "blue cup shape",
+      "closed notebook shape"
+    ],
+    "visual_object_illustrated": "Eye-level close view of the phone, cup and notebook beside the chair.",
+    "visual_person_illustrated": "Eye-level talking-head close view; the hero holds the phone at waist height and looks straight ahead. Keep the cup and notebook low beside the chair and the headline above the head.",
+    "controlled_visual": "the hero holds the phone at waist height and looks straight into the camera. Keep the cup and notebook low beside the chair and the headline above the head.",
+    "controlled_visual_illustrated": "the hero holds the phone at waist height and looks straight ahead. Keep the cup and notebook low beside the chair and the headline above the head.",
+    "density_visual": "Eye-level talking-head close shot, 35mm phone-camera feel; the hero holds the phone at waist height and looks straight into the camera. Keep the cup and notebook low beside the chair and the headline above the head.",
+    "density_visual_illustrated": "Eye-level talking-head close view; the hero holds the phone at waist height and looks straight ahead. Keep the cup and notebook low beside the chair and the headline above the head.",
+    "density_visual_object": "Eye-level close view of the phone, cup and notebook beside the chair.",
+    "density_visual_object_illustrated": "Eye-level close view of the phone, cup and notebook beside the chair.",
+    "hero_object": "the phone",
+    "headshot_compatible": false
+  },
+  "S13": {
+    "id": "S13",
+    "label": "Tried checklist",
+    "person": "none",
+    "location": "the flat card area on a matte paper studio backdrop, with even overhead light and a shallow soft shadow underneath the near edge",
+    "moment": "a typographic checklist of previously tried methods",
+    "visual": "Straight-on graphic close shot with orthographic camera; stack the three supplied checklist lines and place one button beneath them. Keep the card flat and centered with no physical device or portrait.",
+    "props": [
+      "matte paper checklist card",
+      "charcoal paper button shape",
+      "cream paper backing sheet"
+    ],
+    "cast": "hero",
+    "time_state": "either",
+    "screen_text": null,
+    "source_recipe": "H003",
+    "angles": [
+      "spam_calls"
+    ],
+    "still_life": "An object-only illustration of a typographic checklist of previously tried methods. No people or faces.",
+    "dossier": "Recipe staging, neutral concept adaptation",
+    "subject": "blocking",
+    "cast_roles": {
+      "hero": "neutral"
+    },
+    "visual_person": "Straight-on graphic close shot with orthographic camera; stack the three supplied checklist lines and place one button beneath them. Keep the card flat and centered with no physical device or portrait.",
+    "visual_object": "Straight-on graphic close shot with orthographic camera; stack the three supplied checklist lines and place one button beneath them. Keep the card flat and centered with no physical device or portrait.",
+    "location_illustrated": "a plain solid colour checklist area with generous empty space around three short lines, using clean rectangular card shapes and a separate button beneath",
+    "props_illustrated": [
+      "flat checklist card shape",
+      "dark button rectangle",
+      "plain backing rectangle"
+    ],
+    "visual_object_illustrated": "Straight-on graphic close view; stack the three supplied checklist lines and place one button beneath them. Keep the card flat and centered with no physical device.",
+    "visual_person_illustrated": "Straight-on graphic close view of the checklist lines and one button beneath.",
+    "controlled_visual": "stack the three supplied checklist lines and place one button beneath them. Keep the card flat and centered with no physical device or portrait.",
+    "controlled_visual_illustrated": "Straight-on graphic close view of the checklist lines and one button beneath.",
+    "density_visual": "Straight-on graphic close shot with orthographic camera. Keep the scene objects clear of the supplied overlay.",
+    "density_visual_illustrated": "Straight-on graphic close view of the checklist lines and one button beneath.. Keep the scene objects clear of the supplied overlay.",
+    "density_visual_object": "Straight-on graphic close shot with orthographic camera. Keep the scene objects clear of the supplied overlay.",
+    "density_visual_object_illustrated": "Straight-on graphic close view. Keep the scene objects clear of the supplied overlay.",
+    "hero_object": "the checklist card",
+    "headshot_compatible": false
+  },
+  "S14": {
+    "id": "S14",
+    "label": "Blunt notification",
+    "person": "none",
+    "location": "the flat card area on a matte paper studio backdrop, with even overhead light and a slight soft shadow at the card edge",
+    "moment": "a static illustrative notification card about unwanted calls",
+    "visual": "Straight-on graphic close shot with orthographic camera; center one oversized headline on the flat notification card with one supporting line and one button beneath. Keep the card flat; no OS or brand look-alike.",
+    "props": [
+      "matte paper notification card",
+      "charcoal paper button shape",
+      "cream paper backing sheet"
+    ],
+    "cast": "hero",
+    "time_state": "either",
+    "screen_text": null,
+    "source_recipe": "H037",
+    "angles": [
+      "spam_calls"
+    ],
+    "still_life": "An object-only illustration of an illustrative notification about another unwanted call. No people or faces.",
+    "dossier": "Recipe staging, neutral concept adaptation",
+    "subject": "blocking",
+    "cast_roles": {
+      "hero": "neutral"
+    },
+    "visual_person": "Straight-on graphic close shot with orthographic camera; center one oversized headline on the flat notification card with one supporting line and one button beneath. Keep the card flat; no OS or brand look-alike.",
+    "visual_object": "Straight-on graphic close shot with orthographic camera; center one oversized headline on the flat notification card with one supporting line and one button beneath. Keep the card flat; no OS or brand look-alike.",
+    "location_illustrated": "a plain solid colour notification area with generous empty space inside a large card, using clean rectangular shapes and a separate button beneath the supporting line",
+    "props_illustrated": [
+      "flat notification card shape",
+      "dark button rectangle",
+      "plain backing rectangle"
+    ],
+    "visual_object_illustrated": "Straight-on graphic close view; center one oversized headline on the flat notification card with one supporting line and one button beneath. Keep the card flat; no OS or brand look-alike.",
+    "visual_person_illustrated": "Straight-on graphic close view of the notification card with one supporting line and one button beneath.",
+    "controlled_visual": "center one oversized headline on the flat notification card with one supporting line and one button beneath. Keep the card flat; no OS or brand look-alike.",
+    "controlled_visual_illustrated": "Straight-on graphic close view of the notification card with one supporting line and one button beneath.",
+    "density_visual": "Straight-on graphic close shot with orthographic camera. Keep the scene objects clear of the supplied overlay.",
+    "density_visual_illustrated": "Straight-on graphic close view of the notification card with one supporting line and one button beneath.. Keep the scene objects clear of the supplied overlay.",
+    "density_visual_object": "Straight-on graphic close shot with orthographic camera. Keep the scene objects clear of the supplied overlay.",
+    "density_visual_object_illustrated": "Straight-on graphic close view. Keep the scene objects clear of the supplied overlay.",
+    "hero_object": "the notification card",
+    "headshot_compatible": false
+  },
+  "S15": {
+    "id": "S15",
+    "label": "New home, unfamiliar caller",
+    "person": "optional",
+    "moment": "an unfamiliar caller rings after a move; all address labels on the boxes are obscured",
+    "still_life": "Moving boxes, keys and an unfamiliar call in a new kitchen; no people.",
+    "visual": "Eye-level half-body shot, 35mm phone-camera feel; the hero sits beside the boxes holding the ringing phone face-up. Place the keys on the near edge of the table; no readable address. In object layouts use the same props without a person.",
+    "props": [
+      "corrugated cardboard moving boxes",
+      "new brass keys",
+      "black glass phone"
+    ],
+    "angles": [
+      "spam_calls"
+    ],
+    "dossier": "§14 Visual metaphors / scenes; §13 Liberation",
+    "location": "the breakfast nook of a newly occupied kitchen beside a half-unpacked counter, with clear morning window light on the table and a soft reflection along the empty shelf behind it",
+    "cast": "hero",
+    "time_state": "before",
+    "screen_text": "Unknown caller",
+    "panels": null,
+    "subject": "move",
+    "cast_roles": {
+      "hero": "neutral"
+    },
+    "visual_person": "Eye-level half-body shot, 35mm phone-camera feel; the hero sits beside the boxes holding the ringing phone face-up. Place the keys on the near edge of the table; no readable address.",
+    "visual_object": "Eye-level close shot, 35mm phone-camera feel; arrange the boxes behind the ringing phone screen-side up on the table. Place the keys on the near edge; no readable address.",
+    "location_illustrated": "a simple newly occupied kitchen breakfast nook with a half-unpacked counter, drawn in solid colour blocks around boxes, new keys and a ringing phone",
+    "props_illustrated": [
+      "moving box shapes with obscured labels",
+      "new key shapes",
+      "plain ringing phone rectangle"
+    ],
+    "visual_object_illustrated": "Eye-level close view of the moving boxes, new keys and ringing phone screen-side up on the table. Place the keys at the near edge; no readable address.",
+    "visual_person_illustrated": "Eye-level half-body view; the hero sits beside the moving boxes holding the ringing phone screen-side up. Place the new keys on the near edge of the table; no readable address.",
+    "controlled_visual": "the hero sits beside the boxes holding the ringing phone face-up. Place the keys on the near edge of the table; no readable address.",
+    "controlled_visual_illustrated": "the hero sits beside the moving boxes holding the ringing phone screen-side up. Place the new keys on the near edge of the table; no readable address.",
+    "density_visual": "Eye-level half-body shot, 35mm phone-camera feel; the hero sits beside the boxes holding the ringing phone face-up. Place the keys on the near edge of the table; no readable address.",
+    "density_visual_illustrated": "Eye-level half-body view; the hero sits beside the moving boxes holding the ringing phone screen-side up. Place the new keys on the near edge of the table; no readable address.",
+    "density_visual_object": "Eye-level close shot, 35mm phone-camera feel; arrange the boxes behind the ringing phone screen-side up on the table. Place the keys on the near edge; no readable address.",
+    "density_visual_object_illustrated": "Eye-level close view of the moving boxes, new keys and ringing phone screen-side up on the table. Place the keys at the near edge; no readable address.",
+    "hero_object": "the phone beside moving boxes and keys",
+    "headshot_compatible": false
+  },
+  "S16": {
+    "id": "S16",
+    "label": "one number across decades",
+    "person": "none",
+    "location": "the flat card area on a matte paper studio backdrop, with even overhead light and a slight soft shadow at the card edge",
+    "moment": "a static typographic card about one number across decades",
+    "visual": "Straight-on graphic close shot, orthographic camera; center the identity headline above a small paper silhouette icon and one button. Keep the card flat, with no physical device or portrait.",
+    "props": [
+      "matte paper notification card",
+      "charcoal paper button shape",
+      "cream paper backing sheet"
+    ],
+    "cast": "hero",
+    "time_state": "either",
+    "screen_text": null,
+    "source_recipe": null,
+    "angles": [
+      "spam_calls"
+    ],
+    "still_life": "An object-only illustration of an illustrative notification about another unwanted call. No people or faces.",
+    "dossier": "Recipe staging, neutral concept adaptation",
+    "subject": "identity",
+    "cast_roles": {
+      "hero": "neutral"
+    },
+    "visual_person": "Straight-on graphic close shot, orthographic camera; center the identity headline above a small paper silhouette icon and one button. Keep the card flat, with no physical device or portrait.",
+    "visual_object": "Straight-on graphic close shot, orthographic camera; center the identity headline above a small paper silhouette icon and one button. Keep the card flat, with no physical device or portrait.",
+    "location_illustrated": "a plain solid colour identity card area with generous empty space around one oversized headline, a small generic identity icon and a separate button beneath",
+    "props_illustrated": [
+      "flat identity card shape",
+      "dark button rectangle",
+      "plain backing rectangle"
+    ],
+    "visual_object_illustrated": "Straight-on graphic close view; center the identity headline above a small generic identity icon and one button. Keep the card flat, with no physical device.",
+    "visual_person_illustrated": "Straight-on graphic close view of the identity headline and button.",
+    "controlled_visual": "center the identity headline above a small paper silhouette icon and one button. Keep the card flat, with no physical device or portrait.",
+    "controlled_visual_illustrated": "Straight-on graphic close view of the identity headline and button.",
+    "density_visual": "Straight-on graphic close shot, orthographic camera. Keep the scene objects clear of the supplied overlay.",
+    "density_visual_illustrated": "Straight-on graphic close view of the identity headline and button.. Keep the scene objects clear of the supplied overlay.",
+    "density_visual_object": "Straight-on graphic close shot, orthographic camera. Keep the scene objects clear of the supplied overlay.",
+    "density_visual_object_illustrated": "Straight-on graphic close view. Keep the scene objects clear of the supplied overlay.",
+    "hero_object": "the identity card",
+    "headshot_compatible": false
+  },
+  "S17": {
+    "id": "S17",
+    "label": "the limits of Do Not Call",
+    "person": "none",
+    "location": "the flat card area on a matte paper studio backdrop, with even overhead light and a slight soft shadow at the card edge",
+    "moment": "a static typographic card about the limits of Do Not Call",
+    "visual": "Straight-on graphic close shot, orthographic camera; place a small crossed-out door-knocking icon beneath the headline about Do Not Call. Keep one button at the bottom and the paper card flat; no physical device or portrait.",
+    "props": [
+      "matte paper notification card",
+      "charcoal paper button shape",
+      "cream paper backing sheet"
+    ],
+    "cast": "hero",
+    "time_state": "either",
+    "screen_text": null,
+    "source_recipe": null,
+    "angles": [
+      "spam_calls"
+    ],
+    "still_life": "An object-only illustration of an illustrative notification about another unwanted call. No people or faces.",
+    "dossier": "Recipe staging, neutral concept adaptation",
+    "subject": "dnc",
+    "cast_roles": {
+      "hero": "neutral"
+    },
+    "visual_person": "Straight-on graphic close shot, orthographic camera; place a small crossed-out door-knocking icon beneath the headline about Do Not Call. Keep one button at the bottom and the paper card flat; no physical device or portrait.",
+    "visual_object": "Straight-on graphic close shot, orthographic camera; place a small crossed-out door-knocking icon beneath the headline about Do Not Call. Keep one button at the bottom and the paper card flat; no physical device or portrait.",
+    "location_illustrated": "a plain solid colour Do Not Call card area with generous empty space around the headline, a small crossed-out door-knocking icon and a separate button beneath",
+    "props_illustrated": [
+      "flat headline card shape",
+      "dark button rectangle",
+      "plain backing rectangle"
+    ],
+    "visual_object_illustrated": "Straight-on graphic close view; place a small crossed-out door-knocking icon beneath the headline about Do Not Call. Keep one button at the bottom and the card flat; no physical device.",
+    "visual_person_illustrated": "Straight-on graphic close view of the Do Not Call headline and button.",
+    "controlled_visual": "place a small crossed-out door-knocking icon beneath the headline about Do Not Call. Keep one button at the bottom and the paper card flat; no physical device or portrait.",
+    "controlled_visual_illustrated": "Straight-on graphic close view of the Do Not Call headline and button.",
+    "density_visual": "Straight-on graphic close shot, orthographic camera. Keep the scene objects clear of the supplied overlay.",
+    "density_visual_illustrated": "Straight-on graphic close view of the Do Not Call headline and button.. Keep the scene objects clear of the supplied overlay.",
+    "density_visual_object": "Straight-on graphic close shot, orthographic camera. Keep the scene objects clear of the supplied overlay.",
+    "density_visual_object_illustrated": "Straight-on graphic close view. Keep the scene objects clear of the supplied overlay.",
+    "hero_object": "the card with the crossed-out door-knocking icon",
+    "headshot_compatible": false
+  },
+  "S18": {
+    "id": "S18",
+    "label": "Typographic blocking versus source",
+    "person": "none",
+    "location": "the flat card area on a matte paper studio backdrop, with even overhead light and a slight soft shadow at the card edge",
+    "moment": "a flat illustrative comparison card about blocking callers versus source requests",
+    "visual": "Straight-on graphic close shot, orthographic camera; align the crossed-out generic caller icon to the left and a blurred source listing card to the right. Keep both paper cards flat with a separate Removal requested stamp and no physical device.",
+    "props": [
+      "matte paper comparison card",
+      "charcoal paper caller icon",
+      "cream paper source listing card"
+    ],
+    "cast": "hero",
+    "time_state": "either",
+    "screen_text": null,
+    "source_recipe": null,
+    "angles": [
+      "spam_calls"
+    ],
+    "still_life": "An object-only illustration of an illustrative notification about another unwanted call. No people or faces.",
+    "dossier": "Recipe staging, neutral concept adaptation",
+    "subject": "blocker_source",
+    "cast_roles": {
+      "hero": "neutral"
+    },
+    "panels": {
+      "subject": "blocker_source",
+      "left_label": "BLOCKING",
+      "left": "a crossed-out generic caller icon on a matte paper card",
+      "right_label": "SOURCE",
+      "right": "a blurred paper source listing card",
+      "stamp": "Removal requested",
+      "cast_roles": {}
+    },
+    "visual_person": "Straight-on graphic close shot, orthographic camera; align the crossed-out generic caller icon to the left and a blurred source listing card to the right. Keep both paper cards flat with a separate Removal requested stamp and no physical device.",
+    "visual_object": "Straight-on graphic close shot, orthographic camera; align the crossed-out generic caller icon to the left and a blurred source listing card to the right. Keep both paper cards flat with a separate Removal requested stamp and no physical device.",
+    "location_illustrated": "a plain solid colour comparison card area with generous empty space around two separate panels, using clean rectangular shapes for the caller icon and source listing",
+    "props_illustrated": [
+      "flat comparison card shape",
+      "generic caller icon shape",
+      "source listing card shape"
+    ],
+    "visual_object_illustrated": "Straight-on graphic close view; align the crossed-out generic caller icon to the left and a blurred source listing card to the right. Keep both cards flat with a separate Removal requested stamp and no physical device.",
+    "visual_person_illustrated": "Straight-on graphic close view of the caller icon and source listing card.",
+    "panels_illustrated": {
+      "subject": "blocker_source",
+      "left_label": "BLOCKING",
+      "left": "a crossed-out generic caller icon on a flat card",
+      "right_label": "SOURCE",
+      "right": "a blurred paper source listing card",
+      "stamp": "Removal requested",
+      "cast_roles": {}
+    },
+    "controlled_visual": "align the crossed-out generic caller icon to the left and a blurred source listing card to the right. Keep both paper cards flat with a separate Removal requested stamp and no physical device.",
+    "controlled_visual_illustrated": "Straight-on graphic close view of the caller icon and source listing card.",
+    "density_visual": "Straight-on graphic close shot, orthographic camera. Keep the scene objects clear of the supplied overlay.",
+    "density_visual_illustrated": "Straight-on graphic close view of the caller icon and source listing card.. Keep the scene objects clear of the supplied overlay.",
+    "density_visual_object": "Straight-on graphic close shot, orthographic camera. Keep the scene objects clear of the supplied overlay.",
+    "density_visual_object_illustrated": "Straight-on graphic close view. Keep the scene objects clear of the supplied overlay.",
+    "hero_object": "the paired caller icon and source listing card",
+    "headshot_compatible": false
+  },
+  "S19": {
+    "id": "S19",
+    "label": "At home looking at a smartphone",
+    "person": "required",
+    "location": "the lived-in home living room, seated on a neutral fabric sofa beside a low wooden side table, soft natural light from a nearby window",
+    "moment": "the protagonist looking at a smartphone at home",
+    "props": [
+      "a black glass smartphone with an indistinct screen",
+      "a neutral fabric sofa cushion",
+      "a plain ceramic mug on the low wooden side table"
+    ],
+    "cast": "hero",
+    "time_state": "either",
+    "screen_text": null,
+    "angles": [
+      "identity_theft"
+    ],
+    "subject": "general",
+    "cast_roles": {
+      "hero": "neutral"
+    },
+    "visual": "Natural eye-level half-body photographic shot; the seated protagonist looks down at a smartphone held naturally. Keep a clear readable text area beside the person; no readable device text.",
+    "visual_person": "Natural eye-level half-body photographic shot; the seated protagonist looks down at a smartphone held naturally. Keep a clear readable text area beside the person; no readable device text.",
+    "visual_object": "Natural eye-level half-body photographic shot; the seated protagonist looks down at a smartphone held naturally. Keep a clear readable text area beside the person; no readable device text.",
+    "controlled_visual": "the seated protagonist looks at a smartphone held naturally; keep the phone and hands clear of the text area",
+    "density_visual": "Natural eye-level half-body photographic shot; the seated protagonist looks down at a smartphone held naturally. Keep a clear readable text area beside the person; no readable device text.",
+    "headshot_compatible": false,
+    "dossier": "DOSSIER §11 A17 possible exposure; user-approved scene 2026-10-06",
+    "location_illustrated": "a simple home living room with a sofa, side table and window, drawn in broad quiet colour blocks",
+    "props_illustrated": [
+      "a smartphone rectangle with an indistinct screen",
+      "a sofa cushion shape",
+      "a plain mug shape"
+    ],
+    "visual_person_illustrated": "Eye-level half-body view; the seated protagonist looks down at a smartphone held naturally; keep the text area clear beside the person.",
+    "visual_object_illustrated": "Eye-level view of a smartphone rectangle on a home side table.",
+    "controlled_visual_illustrated": "the seated protagonist looks down at a smartphone held naturally; keep the text area clear beside the person.",
+    "density_visual_illustrated": "Eye-level half-body view of the seated protagonist looking at a smartphone. Keep the objects clear of the supplied overlay."
+  },
+  "S20": {
+    "id": "S20",
+    "label": "At home looking at a smartphone",
+    "person": "required",
+    "location": "the lived-in home living room, seated on a neutral fabric sofa beside a low wooden side table, soft natural light from a nearby window",
+    "moment": "the protagonist looking at a smartphone at home",
+    "props": [
+      "a black glass smartphone with an indistinct screen",
+      "a neutral fabric sofa cushion",
+      "a plain ceramic mug on the low wooden side table"
+    ],
+    "cast": "hero",
+    "time_state": "either",
+    "screen_text": null,
+    "angles": [
+      "scammers"
+    ],
+    "subject": "general",
+    "cast_roles": {
+      "hero": "neutral"
+    },
+    "visual": "Natural eye-level half-body photographic shot; the seated protagonist looks down at a smartphone held naturally. Keep a clear readable text area beside the person; no readable device text.",
+    "visual_person": "Natural eye-level half-body photographic shot; the seated protagonist looks down at a smartphone held naturally. Keep a clear readable text area beside the person; no readable device text.",
+    "visual_object": "Natural eye-level half-body photographic shot; the seated protagonist looks down at a smartphone held naturally. Keep a clear readable text area beside the person; no readable device text.",
+    "controlled_visual": "the seated protagonist looks at a smartphone held naturally; keep the phone and hands clear of the text area",
+    "density_visual": "Natural eye-level half-body photographic shot; the seated protagonist looks down at a smartphone held naturally. Keep a clear readable text area beside the person; no readable device text.",
+    "headshot_compatible": false,
+    "dossier": "Approved four static packs 2026-10-06; caller-source question; no fabricated call log or testimonial",
+    "location_illustrated": "a simple home living room with a sofa, side table and window, drawn in broad quiet colour blocks",
+    "props_illustrated": [
+      "a smartphone rectangle with an indistinct screen",
+      "a sofa cushion shape",
+      "a plain mug shape"
+    ],
+    "visual_person_illustrated": "Eye-level half-body view; the seated protagonist looks down at a smartphone held naturally; keep the text area clear beside the person.",
+    "visual_object_illustrated": "Eye-level view of a smartphone rectangle on a home side table.",
+    "controlled_visual_illustrated": "the seated protagonist looks down at a smartphone held naturally; keep the text area clear beside the person.",
+    "density_visual_illustrated": "Eye-level half-body view of the seated protagonist looking at a smartphone. Keep the objects clear of the supplied overlay."
+  },
+  "S21": {
+    "id": "S21",
+    "label": "Adult child and parent at home table",
+    "person": "required",
+    "location": "a lived-in home dining room, seated together at a home table in natural window light",
+    "moment": "the parent holds the smartphone while the adult child looks at it alongside them",
+    "props": [
+      "one black glass smartphone with an indistinct screen",
+      "a plain wooden home table"
+    ],
+    "cast": "hero",
+    "time_state": "either",
+    "screen_text": null,
+    "angles": [
+      "spam_calls"
+    ],
+    "subject": "general",
+    "cast_roles": {
+      "hero": "neutral"
+    },
+    "visual": "Eye-level view. Both faces and required hands remain inside frame; the parent holds the smartphone and the adult child views it alongside them; keep a separate clear readable text area.",
+    "visual_person": "Eye-level view. Both faces and required hands remain inside frame; the parent holds the smartphone and the adult child views it alongside them; keep a separate clear readable text area.",
+    "visual_object": "Eye-level view. Both faces and required hands remain inside frame; the parent holds the smartphone and the adult child views it alongside them; keep a separate clear readable text area.",
+    "controlled_visual": "Eye-level view. Both faces and required hands remain inside frame; the parent holds the smartphone and the adult child views it alongside them; keep a separate clear readable text area.",
+    "density_visual": "Eye-level view. Both faces and required hands remain inside frame; the parent holds the smartphone and the adult child views it alongside them; keep a separate clear readable text area.",
+    "headshot_compatible": false,
+    "dossier": "Approved parent-child casting-combination brief; no causal one-axis performance claim",
+    "hero_context": "sharing an ordinary caring moment together at home, not a testimonial or claimed service result"
+  },
+  "S22": {
+    "id": "S22",
+    "still_life": true,
+    "hero_object": "editorial contact-card graphic",
+    "label": "Redacted editorial contact-card graphic",
+    "person": "none",
+    "location": "a clean editorial graphic field with one fixed contact-card layout and balanced flat light tones",
+    "moment": "an editorial contact-card graphic represents data categories, never a personal record or scan result",
+    "props": [
+      "a fixed contact-card graphic",
+      "redacted nontext graphic lines"
+    ],
+    "cast": "hero",
+    "time_state": "either",
+    "screen_text": null,
+    "angles": [
+      "scammers",
+      "identity_theft",
+      "data_brokers"
+    ],
+    "subject": "general",
+    "cast_roles": {},
+    "visual": "An editorial flat graphic view of a contact card with redacted nontext graphic lines; no portrait.",
+    "visual_person": "An editorial flat graphic view of a contact card with redacted nontext graphic lines; no portrait.",
+    "visual_object": "An editorial flat graphic view of a contact card with redacted nontext graphic lines; no portrait.",
+    "headshot_compatible": false,
+    "dossier": "Approved semantic data-focus brief; no real personal data, breach counts, search results or scanner scores"
+  },
+  "S23": {
+    "id": "S23",
+    "label": "Full-frame at-home exposure photograph",
+    "person": "required",
+    "location": "the lived-in home living room, seated on a neutral fabric sofa beside a low wooden side table, soft natural light from a nearby window",
+    "moment": "the protagonist looking at a smartphone at home",
+    "props": [
+      "a black glass smartphone with an indistinct screen",
+      "a neutral fabric sofa cushion",
+      "a plain ceramic mug on the low wooden side table"
+    ],
+    "cast": "hero",
+    "time_state": "either",
+    "screen_text": null,
+    "angles": [
+      "identity_theft"
+    ],
+    "subject": "general",
+    "cast_roles": {
+      "hero": "neutral"
+    },
+    "visual": "Full-frame eye-level half-body photographic shot at home; the seated protagonist looks at a smartphone held naturally. Reserve a readable lower-left area and a separate bottom strip; do not cover the face or phone; no readable device text.",
+    "visual_person": "Full-frame eye-level half-body photographic shot at home; the seated protagonist looks at a smartphone held naturally. Reserve a readable lower-left area and a separate bottom strip; do not cover the face or phone; no readable device text.",
+    "visual_object": "Full-frame eye-level half-body photographic shot at home; the seated protagonist looks at a smartphone held naturally. Reserve a readable lower-left area and a separate bottom strip; do not cover the face or phone; no readable device text.",
+    "controlled_visual": "the seated protagonist looks at a smartphone held naturally; keep the face, phone and hands clear of the lower-left text area and separate bottom strip",
+    "density_visual": "Full-frame eye-level half-body photographic shot at home; the seated protagonist looks at a smartphone held naturally. Reserve a readable lower-left area and a separate bottom strip; do not cover the face or phone; no readable device text.",
+    "headshot_compatible": false,
+    "dossier": "DOSSIER §11 A17 possible exposure; first revised visual direction approved 2026-10-06",
+    "location_illustrated": "a simple home living room with a sofa, side table and window, drawn in broad quiet colour blocks",
+    "props_illustrated": [
+      "a smartphone rectangle with an indistinct screen",
+      "a sofa cushion shape",
+      "a plain mug shape"
+    ],
+    "visual_person_illustrated": "Eye-level half-body view; the seated protagonist looks down at a smartphone held naturally; keep the text area clear beside the person.",
+    "visual_object_illustrated": "Eye-level view of a smartphone rectangle on a home side table.",
+    "controlled_visual_illustrated": "the seated protagonist looks down at a smartphone held naturally; keep the text area clear beside the person.",
+    "density_visual_illustrated": "Eye-level half-body view of the seated protagonist looking at a smartphone. Keep the objects clear of the supplied overlay.",
+    "hero_context": "looking at a smartphone at home, with only mild concern"
+  },
+  "S24": {
+    "id": "S24",
+    "label": "У входной двери ночью",
+    "person": "optional",
+    "location": "a residential entrance at night with a plain door, a brass handle and a broad uncluttered wall beside the adult, the porch lamp illuminating the threshold",
+    "moment": "the adult pauses beside the entrance with a steady upright posture",
+    "props": [
+      "a black glass phone",
+      "a steel key ring"
+    ],
+    "cast": "hero",
+    "time_state": "either",
+    "screen_text": null,
+    "source_recipe": null,
+    "angles": [
+      "spam_calls",
+      "data_brokers",
+      "identity_theft",
+      "scammers",
+      "fake_sites",
+      "leaks"
+    ],
+    "still_life": "The phone alone beside plain objects with an unreadable screen.",
+    "dossier": "BRIEF-38: profiles only; lesson 1 environment variation",
+    "subject": "general",
+    "cast_roles": {
+      "hero": "neutral"
+    },
+    "visual": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "visual_person": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "visual_object": "The phone rests on the described surface with an abstract unreadable screen.",
+    "location_illustrated": "A simple drawing of a residential entrance at night with a plain door, a brass handle and a broad uncluttered wall beside the adult, the porch lamp illuminating the threshold, with solid colour blocks.",
+    "moment_illustrated": "the adult pauses beside the entrance with a steady upright posture",
+    "moment_object": "The phone rests alone beside the other plain objects.",
+    "props_illustrated": [
+      "an abstract phone shape",
+      "a plain accessory shape"
+    ],
+    "props_object": [
+      "a black glass phone",
+      "a steel key ring"
+    ],
+    "props_object_illustrated": [
+      "an abstract phone shape",
+      "a plain accessory shape"
+    ],
+    "visual_person_illustrated": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "visual_object_illustrated": "An abstract phone shape rests on a plain surface.",
+    "controlled_visual": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "controlled_visual_illustrated": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "density_visual": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "density_visual_illustrated": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "density_visual_object": "The phone rests alone on the surface.",
+    "density_visual_object_illustrated": "An abstract phone shape rests alone.",
+    "hero_object": "the phone",
+    "headshot_compatible": false,
+    "hero_context": "in an everyday moment of considering personal data privacy",
+    "profiles_only": true
+  },
+  "S25": {
+    "id": "S25",
+    "label": "В припаркованной машине ночью",
+    "person": "optional",
+    "location": "the passenger seat of a safely parked car at night, with a cloth seat, a steel door trim and a broad dark window; ambient light outlines the seat back",
+    "moment": "the adult sits in the parked car holding the device below the chin",
+    "props": [
+      "a black glass phone",
+      "a cotton seat cover"
+    ],
+    "cast": "hero",
+    "time_state": "either",
+    "screen_text": null,
+    "source_recipe": null,
+    "angles": [
+      "spam_calls",
+      "data_brokers",
+      "identity_theft",
+      "scammers",
+      "fake_sites",
+      "leaks"
+    ],
+    "still_life": "The phone alone beside plain objects with an unreadable screen.",
+    "dossier": "BRIEF-38: profiles only; lesson 1 environment variation",
+    "subject": "general",
+    "cast_roles": {
+      "hero": "neutral"
+    },
+    "visual": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "visual_person": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "visual_object": "The phone rests on the described surface with an abstract unreadable screen.",
+    "location_illustrated": "A simple drawing of the passenger seat of a safely parked car at night, with a cloth seat, a steel door trim and a broad dark window; ambient light outlines the seat back, with solid colour blocks.",
+    "moment_illustrated": "the adult sits in the parked car holding the device below the chin",
+    "moment_object": "The phone rests alone beside the other plain objects.",
+    "props_illustrated": [
+      "an abstract phone shape",
+      "a plain accessory shape"
+    ],
+    "props_object": [
+      "a black glass phone",
+      "a cotton seat cover"
+    ],
+    "props_object_illustrated": [
+      "an abstract phone shape",
+      "a plain accessory shape"
+    ],
+    "visual_person_illustrated": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "visual_object_illustrated": "An abstract phone shape rests on a plain surface.",
+    "controlled_visual": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "controlled_visual_illustrated": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "density_visual": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "density_visual_illustrated": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "density_visual_object": "The phone rests alone on the surface.",
+    "density_visual_object_illustrated": "An abstract phone shape rests alone.",
+    "hero_object": "the phone",
+    "headshot_compatible": false,
+    "hero_context": "in an everyday moment of considering personal data privacy",
+    "profiles_only": true
+  },
+  "S26": {
+    "id": "S26",
+    "label": "Бесшовный студийный фон",
+    "person": "optional",
+    "location": "a plain seamless backdrop with generous empty space, subtle light across the neutral surface and a clean cotton collar; a brass accent and a linen edge remain outside the portrait crop",
+    "moment": "the adult faces the viewer with a steady posture",
+    "props": [
+      "a cotton collar",
+      "a linen edge outside the crop"
+    ],
+    "cast": "hero",
+    "time_state": "either",
+    "screen_text": null,
+    "source_recipe": null,
+    "angles": [
+      "spam_calls",
+      "data_brokers",
+      "identity_theft",
+      "scammers",
+      "fake_sites",
+      "leaks"
+    ],
+    "still_life": "The phone alone beside plain objects with an unreadable screen.",
+    "dossier": "BRIEF-38: profiles only; lesson 1 environment variation",
+    "subject": "general",
+    "cast_roles": {
+      "hero": "neutral"
+    },
+    "visual": "The adult faces the viewer with the complete head and shoulders visible.",
+    "visual_person": "The adult faces the viewer with the complete head and shoulders visible.",
+    "visual_object": "The phone rests on the described surface with an abstract unreadable screen.",
+    "location_illustrated": "A simple drawing of a plain seamless backdrop with generous empty space, subtle light across the neutral surface and a clean cotton collar; a brass accent and a linen edge remain outside the portrait crop, with solid colour blocks.",
+    "moment_illustrated": "the adult faces the viewer with a steady posture",
+    "moment_object": "The phone rests alone beside the other plain objects.",
+    "props_illustrated": [
+      "an abstract phone shape",
+      "a plain accessory shape"
+    ],
+    "props_object": [
+      "a cotton collar",
+      "a linen edge outside the crop"
+    ],
+    "props_object_illustrated": [
+      "an abstract phone shape",
+      "a plain accessory shape"
+    ],
+    "visual_person_illustrated": "The adult faces the viewer with the complete head and shoulders visible.",
+    "visual_object_illustrated": "An abstract phone shape rests on a plain surface.",
+    "controlled_visual": "The adult faces the viewer with the complete head and shoulders visible.",
+    "controlled_visual_illustrated": "The adult faces the viewer with the complete head and shoulders visible.",
+    "density_visual": "The adult faces the viewer with the complete head and shoulders visible.",
+    "density_visual_illustrated": "The adult faces the viewer with the complete head and shoulders visible.",
+    "density_visual_object": "The phone rests alone on the surface.",
+    "density_visual_object_illustrated": "An abstract phone shape rests alone.",
+    "hero_object": "the phone",
+    "headshot_compatible": true,
+    "hero_context": "in an everyday moment of considering personal data privacy",
+    "profiles_only": true
+  },
+  "S27": {
+    "id": "S27",
+    "label": "Крыльцо в сумерках",
+    "person": "optional",
+    "location": "a residential porch at dusk with a wooden railing, a wicker seat and an uncluttered wall; ambient light touches the linen cushion",
+    "moment": "the adult pauses beside the railing with an upright posture",
+    "props": [
+      "a black glass phone",
+      "a linen cushion"
+    ],
+    "cast": "hero",
+    "time_state": "either",
+    "screen_text": null,
+    "source_recipe": null,
+    "angles": [
+      "spam_calls",
+      "data_brokers",
+      "identity_theft",
+      "scammers",
+      "fake_sites",
+      "leaks"
+    ],
+    "still_life": "The phone alone beside plain objects with an unreadable screen.",
+    "dossier": "BRIEF-38: profiles only; lesson 1 environment variation",
+    "subject": "general",
+    "cast_roles": {
+      "hero": "neutral"
+    },
+    "visual": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "visual_person": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "visual_object": "The phone rests on the described surface with an abstract unreadable screen.",
+    "location_illustrated": "A simple drawing of a residential porch at dusk with a wooden railing, a wicker seat and an uncluttered wall; ambient light touches the linen cushion, with solid colour blocks.",
+    "moment_illustrated": "the adult pauses beside the railing with an upright posture",
+    "moment_object": "The phone rests alone beside the other plain objects.",
+    "props_illustrated": [
+      "an abstract phone shape",
+      "a plain accessory shape"
+    ],
+    "props_object": [
+      "a black glass phone",
+      "a linen cushion"
+    ],
+    "props_object_illustrated": [
+      "an abstract phone shape",
+      "a plain accessory shape"
+    ],
+    "visual_person_illustrated": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "visual_object_illustrated": "An abstract phone shape rests on a plain surface.",
+    "controlled_visual": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "controlled_visual_illustrated": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "density_visual": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "density_visual_illustrated": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "density_visual_object": "The phone rests alone on the surface.",
+    "density_visual_object_illustrated": "An abstract phone shape rests alone.",
+    "hero_object": "the phone",
+    "headshot_compatible": false,
+    "hero_context": "in an everyday moment of considering personal data privacy",
+    "profiles_only": true
+  },
+  "S28": {
+    "id": "S28",
+    "label": "Скамейка в парке",
+    "person": "optional",
+    "location": "a quiet public park beside a wooden bench and a plain path, with a broad open area beside the adult; ambient light touches the cotton clothing and the steel bench frame",
+    "moment": "the adult stands beside the bench with a deliberate posture",
+    "props": [
+      "a black glass phone",
+      "a cotton bag"
+    ],
+    "cast": "hero",
+    "time_state": "either",
+    "screen_text": null,
+    "source_recipe": null,
+    "angles": [
+      "spam_calls",
+      "data_brokers",
+      "identity_theft",
+      "scammers",
+      "fake_sites",
+      "leaks"
+    ],
+    "still_life": "The phone alone beside plain objects with an unreadable screen.",
+    "dossier": "BRIEF-38: profiles only; lesson 1 environment variation",
+    "subject": "general",
+    "cast_roles": {
+      "hero": "neutral"
+    },
+    "visual": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "visual_person": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "visual_object": "The phone rests on the described surface with an abstract unreadable screen.",
+    "location_illustrated": "A simple drawing of a quiet public park beside a wooden bench and a plain path, with a broad open area beside the adult; ambient light touches the cotton clothing and the steel bench frame, with solid colour blocks.",
+    "moment_illustrated": "the adult stands beside the bench with a deliberate posture",
+    "moment_object": "The phone rests alone beside the other plain objects.",
+    "props_illustrated": [
+      "an abstract phone shape",
+      "a plain accessory shape"
+    ],
+    "props_object": [
+      "a black glass phone",
+      "a cotton bag"
+    ],
+    "props_object_illustrated": [
+      "an abstract phone shape",
+      "a plain accessory shape"
+    ],
+    "visual_person_illustrated": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "visual_object_illustrated": "An abstract phone shape rests on a plain surface.",
+    "controlled_visual": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "controlled_visual_illustrated": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "density_visual": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "density_visual_illustrated": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "density_visual_object": "The phone rests alone on the surface.",
+    "density_visual_object_illustrated": "An abstract phone shape rests alone.",
+    "hero_object": "the phone",
+    "headshot_compatible": false,
+    "hero_context": "in an everyday moment of considering personal data privacy",
+    "profiles_only": true
+  },
+  "S29": {
+    "id": "S29",
+    "label": "Офисный стол",
+    "person": "optional",
+    "location": "a modest workspace with a wooden desk, a linen desk mat and an uncluttered wall, with ambient light outlining the blank surface beside the adult",
+    "moment": "the adult sits upright beside the desk considering the device",
+    "props": [
+      "a black glass phone",
+      "a ceramic pen cup"
+    ],
+    "cast": "hero",
+    "time_state": "either",
+    "screen_text": null,
+    "source_recipe": null,
+    "angles": [
+      "spam_calls",
+      "data_brokers",
+      "identity_theft",
+      "scammers",
+      "fake_sites",
+      "leaks"
+    ],
+    "still_life": "The phone alone beside plain objects with an unreadable screen.",
+    "dossier": "BRIEF-38: profiles only; lesson 1 environment variation",
+    "subject": "general",
+    "cast_roles": {
+      "hero": "neutral"
+    },
+    "visual": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "visual_person": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "visual_object": "The phone rests on the described surface with an abstract unreadable screen.",
+    "location_illustrated": "A simple drawing of a modest workspace with a wooden desk, a linen desk mat and an uncluttered wall, with ambient light outlining the blank surface beside the adult, with solid colour blocks.",
+    "moment_illustrated": "the adult sits upright beside the desk considering the device",
+    "moment_object": "The phone rests alone beside the other plain objects.",
+    "props_illustrated": [
+      "an abstract phone shape",
+      "a plain accessory shape"
+    ],
+    "props_object": [
+      "a black glass phone",
+      "a ceramic pen cup"
+    ],
+    "props_object_illustrated": [
+      "an abstract phone shape",
+      "a plain accessory shape"
+    ],
+    "visual_person_illustrated": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "visual_object_illustrated": "An abstract phone shape rests on a plain surface.",
+    "controlled_visual": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "controlled_visual_illustrated": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "density_visual": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "density_visual_illustrated": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "density_visual_object": "The phone rests alone on the surface.",
+    "density_visual_object_illustrated": "An abstract phone shape rests alone.",
+    "hero_object": "the phone",
+    "headshot_compatible": false,
+    "hero_context": "in an everyday moment of considering personal data privacy",
+    "profiles_only": true
+  },
+  "S30": {
+    "id": "S30",
+    "label": "Тумбочка ночью",
+    "person": "optional",
+    "location": "a quiet bedroom at night with a wooden bedside surface, a cotton bedspread and a broad plain wall; ambient light outlines the ceramic base of an unmarked lamp",
+    "moment": "the adult pauses beside the bedside surface with a steady posture",
+    "props": [
+      "a black glass phone",
+      "a ceramic lamp base"
+    ],
+    "cast": "hero",
+    "time_state": "either",
+    "screen_text": null,
+    "source_recipe": null,
+    "angles": [
+      "spam_calls",
+      "data_brokers",
+      "identity_theft",
+      "scammers",
+      "fake_sites",
+      "leaks"
+    ],
+    "still_life": "The phone alone beside plain objects with an unreadable screen.",
+    "dossier": "BRIEF-38: profiles only; lesson 1 environment variation",
+    "subject": "general",
+    "cast_roles": {
+      "hero": "neutral"
+    },
+    "visual": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "visual_person": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "visual_object": "The phone rests on the described surface with an abstract unreadable screen.",
+    "location_illustrated": "A simple drawing of a quiet bedroom at night with a wooden bedside surface, a cotton bedspread and a broad plain wall; ambient light outlines the ceramic base of an unmarked lamp, with solid colour blocks.",
+    "moment_illustrated": "the adult pauses beside the bedside surface with a steady posture",
+    "moment_object": "The phone rests alone beside the other plain objects.",
+    "props_illustrated": [
+      "an abstract phone shape",
+      "a plain accessory shape"
+    ],
+    "props_object": [
+      "a black glass phone",
+      "a ceramic lamp base"
+    ],
+    "props_object_illustrated": [
+      "an abstract phone shape",
+      "a plain accessory shape"
+    ],
+    "visual_person_illustrated": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "visual_object_illustrated": "An abstract phone shape rests on a plain surface.",
+    "controlled_visual": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "controlled_visual_illustrated": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "density_visual": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "density_visual_illustrated": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "density_visual_object": "The phone rests alone on the surface.",
+    "density_visual_object_illustrated": "An abstract phone shape rests alone.",
+    "hero_object": "the phone",
+    "headshot_compatible": false,
+    "hero_context": "in an everyday moment of considering personal data privacy",
+    "profiles_only": true
+  },
+  "S31": {
+    "id": "S31",
+    "label": "Почтовый ящик у дома",
+    "person": "optional",
+    "location": "a residential path beside a steel mailbox with a wooden fence, a wide plain wall and ambient light across the cotton sleeve of the adult",
+    "moment": "the adult stands beside the closed mailbox with a steady posture",
+    "props": [
+      "a black glass phone",
+      "a plain paper envelope"
+    ],
+    "cast": "hero",
+    "time_state": "either",
+    "screen_text": null,
+    "source_recipe": null,
+    "angles": [
+      "spam_calls",
+      "data_brokers",
+      "identity_theft",
+      "scammers",
+      "fake_sites",
+      "leaks"
+    ],
+    "still_life": "The phone alone beside plain objects with an unreadable screen.",
+    "dossier": "BRIEF-38: profiles only; lesson 1 environment variation",
+    "subject": "general",
+    "cast_roles": {
+      "hero": "neutral"
+    },
+    "visual": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "visual_person": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "visual_object": "The phone rests on the described surface with an abstract unreadable screen.",
+    "location_illustrated": "A simple drawing of a residential path beside a steel mailbox with a wooden fence, a wide plain wall and ambient light across the cotton sleeve of the adult, with solid colour blocks.",
+    "moment_illustrated": "the adult stands beside the closed mailbox with a steady posture",
+    "moment_object": "The phone rests alone beside the other plain objects.",
+    "props_illustrated": [
+      "an abstract phone shape",
+      "a plain accessory shape"
+    ],
+    "props_object": [
+      "a black glass phone",
+      "a plain paper envelope"
+    ],
+    "props_object_illustrated": [
+      "an abstract phone shape",
+      "a plain accessory shape"
+    ],
+    "visual_person_illustrated": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "visual_object_illustrated": "An abstract phone shape rests on a plain surface.",
+    "controlled_visual": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "controlled_visual_illustrated": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "density_visual": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "density_visual_illustrated": "The adult remains beside the described props, the device screen facing away from the viewer.",
+    "density_visual_object": "The phone rests alone on the surface.",
+    "density_visual_object_illustrated": "An abstract phone shape rests alone.",
+    "hero_object": "the phone",
+    "headshot_compatible": false,
+    "hero_context": "in an everyday moment of considering personal data privacy",
+    "profiles_only": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+ "model": "UNIVERSAL",
+ "mode": "I2V",
+ "duration": 6,
+ "ratio": "9:16",
+ "native_audio": "OFF",
+ "references": [],
+ "prompt": "9:16 photoreal video, 6 seconds. one unbranded matte dark phone with an unreadable screen; a quiet desk below a plain warm neutral wall. one face-down phone rests flat on the desk. the phone makes one small vibration against the desk and settles in the same position. desk below a plain wall, window on the left. close view of a face-down phone along the bottom edge; upper two thirds are a plain empty wall; natural perspective, restrained depth of field. locked-off static camera. soft window light from the left, muted warm neutrals with natural contrast; natural perspective, restrained depth of field; believable weight and contact, natural cloth folds and small asymmetries. the face-down phone rests motionless below the empty wall. Start with 0.6s of stable material and end with 0.6s of stable material. Silent picture only. No generated audio, speech or music. No lettering, logos, watermarks, extra people or extra objects. Keep the screen unreadable. Single continuous shot, no cuts.",
+ "fields": {},
+ "params": {
+  "duration": 6,
+  "aspect_ratio": "9:16"
+ },
+ "media": {},
+ "preview_only": true,
+ "hard_constraints": "No lettering, logos, watermarks, extra people or extra objects. Keep the screen unreadable.",
+ "edit_note_ru": "Сохранить устойчивые границы; цикл требует отдельной проверки."
+}

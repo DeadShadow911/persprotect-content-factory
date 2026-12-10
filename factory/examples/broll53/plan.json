@@ -1,0 +1,1922 @@
+{
+ "version": 1,
+ "brief": {
+  "topic": "спам-звонки",
+  "objective": "Спокойный фон под утверждённый абзац о спам-звонках",
+  "audience": "Взрослые пользователи PersProtect в США",
+  "platform": "Meta social",
+  "model": "kling3_0",
+  "interface": "higgsfield",
+  "mode": "T2V",
+  "architecture": "HYBRID SAFE",
+  "script": "",
+  "audio": "OFF",
+  "entities": [],
+  "references": [],
+  "must_show": "Наблюдаемое действие без обещания результата",
+  "must_avoid": "Текст, логотипы, читаемый экран, отзыв реального клиента",
+  "tone": "mix",
+  "style_references": [],
+  "experiment": "safe",
+  "purpose": "wall_text_background",
+  "product": {
+   "name": "PersProtect",
+   "type": "web_service"
+  },
+  "ratio": "9:16",
+  "duration": 6,
+  "assumptions": [
+   "script",
+   "entities",
+   "references",
+   "must_show",
+   "must_avoid",
+   "style_references",
+   "experiment"
+  ],
+  "input_notes": {},
+  "edit_duration": null,
+  "story_status": "synthetic_demonstrator",
+  "visible_text": [],
+  "dialogue": []
+ },
+ "routing": {
+  "model": "kling3_0",
+  "mode": "T2V",
+  "architecture": "HYBRID SAFE",
+  "audio": "OFF",
+  "why_ru": "Простой независимый кадр с управлением первым изображением.",
+  "limitation_ru": "Точность движения, границ и речи подтверждается только на готовом клипе.",
+  "fallback_ru": "I2V с одобренным опорным кадром даёт больше контроля.",
+  "preview_only": false,
+  "speech_warning": false
+ },
+ "ideas": [
+  {
+   "id": "S01",
+   "title_ru": "Телефон остаётся внизу кадра",
+   "action_ru": "Телефон коротко вибрирует на столе и замирает",
+   "job": "hook",
+   "scale": "close",
+   "framing": "close view of a face-down phone along the bottom edge; upper two thirds are a plain empty wall",
+   "initial": "one face-down phone rests flat on the desk",
+   "action": "the phone makes one small vibration against the desk and settles in the same position",
+   "end": "the face-down phone rests motionless below the empty wall",
+   "contact": "phone back against wooden desk",
+   "scores": [
+    0,
+    1,
+    0
+   ],
+   "face_free": true,
+   "tags": [
+    "premium",
+    "pattern_interrupt"
+   ],
+   "reason_ru": "Один входящий звонок обозначает отвлечение; никаких обещаний сервиса.",
+   "risk": {
+    "raw": 1,
+    "label": "LOW",
+    "adjusted": "LOW",
+    "scores": [
+     0,
+     1,
+     0
+    ],
+    "flags": {
+     "readable_text": false,
+     "lip_sync": false,
+     "many_reference_roles": false
+    },
+    "reduction": null
+   },
+   "duration": 6,
+   "ratio": "9:16",
+   "mode": "T2V",
+   "audio": {
+    "mode": "OFF",
+    "native": false,
+    "dialogue": [],
+    "voiceover": false,
+    "ambience": [],
+    "foley": [],
+    "human_sounds": [],
+    "music": []
+   },
+   "handles": [
+    0.6,
+    0.6
+   ],
+   "camera_moves": [
+    "static"
+   ],
+   "actions": [
+    "the phone makes one small vibration against the desk and settles in the same position"
+   ],
+   "gestures": [],
+   "thesis": "спам-звонки",
+   "script_span": null,
+   "script_phrase": "",
+   "refs": [],
+   "phone_screen": "unreadable",
+   "beat_count": 1,
+   "failure_ru": [
+    "Лишний текст или логотип",
+    "Неестественный контакт",
+    "Нет свободной зоны"
+   ],
+   "free_zone": [
+    0.08,
+    0.08,
+    0.84,
+    0.58
+   ],
+   "direction": "right",
+   "prop_hand": "right",
+   "camera": "locked-off static camera",
+   "edit": {
+    "cut": "clean hold",
+    "usable": [
+     0.6,
+     5.4
+    ],
+    "audio": "remove",
+    "speed_ramp": null,
+    "optional": false
+   },
+   "fallback": null
+  },
+  {
+   "id": "S02",
+   "title_ru": "Пустая стена над рабочим местом",
+   "action_ru": "Край занавески слегка шевелится у окна",
+   "job": "establish",
+   "scale": "wide",
+   "framing": "wide view of a quiet desk and a large plain wall; curtain edge at the far left",
+   "initial": "a curtain edge hangs beside the desk",
+   "action": "the curtain edge shifts gently once in a small draft",
+   "end": "the curtain hangs still beside the unchanged empty wall",
+   "contact": "N/A",
+   "scores": [
+    0,
+    0,
+    0
+   ],
+   "face_free": true,
+   "tags": [
+    "environment"
+   ],
+   "reason_ru": "Среда показывает место прерванной работы и оставляет место для абзаца.",
+   "risk": {
+    "raw": 0,
+    "label": "LOW",
+    "adjusted": "LOW",
+    "scores": [
+     0,
+     0,
+     0
+    ],
+    "flags": {
+     "readable_text": false,
+     "lip_sync": false,
+     "many_reference_roles": false
+    },
+    "reduction": null
+   },
+   "duration": 6,
+   "ratio": "9:16",
+   "mode": "T2V",
+   "audio": {
+    "mode": "OFF",
+    "native": false,
+    "dialogue": [],
+    "voiceover": false,
+    "ambience": [],
+    "foley": [],
+    "human_sounds": [],
+    "music": []
+   },
+   "handles": [
+    0.6,
+    0.6
+   ],
+   "camera_moves": [
+    "static"
+   ],
+   "actions": [
+    "the curtain edge shifts gently once in a small draft"
+   ],
+   "gestures": [],
+   "thesis": "спам-звонки",
+   "script_span": null,
+   "script_phrase": "",
+   "refs": [],
+   "phone_screen": "unreadable",
+   "beat_count": 1,
+   "failure_ru": [
+    "Лишний текст или логотип",
+    "Неестественный контакт",
+    "Нет свободной зоны"
+   ],
+   "free_zone": [
+    0.08,
+    0.08,
+    0.84,
+    0.58
+   ],
+   "direction": "right",
+   "prop_hand": "right",
+   "camera": "locked-off static camera",
+   "edit": {
+    "cut": "clean hold",
+    "usable": [
+     0.6,
+     5.4
+    ],
+    "audio": "remove",
+    "speed_ramp": null,
+    "optional": true
+   },
+   "fallback": null
+  },
+  {
+   "id": "S03",
+   "title_ru": "Вернуться к делу",
+   "action_ru": "Рука кладёт простой карандаш рядом с закрытым блокнотом",
+   "job": "process",
+   "scale": "medium",
+   "framing": "medium view of a sleeve and desk below the empty wall; face outside frame",
+   "initial": "one hand holds a plain pencil above a closed unmarked notebook",
+   "action": "the hand lowers the pencil onto the desk next to the notebook",
+   "end": "the pencil rests beside the notebook and the hand is still",
+   "contact": "pencil barrel against wooden desk",
+   "scores": [
+    1,
+    1,
+    0
+   ],
+   "face_free": true,
+   "tags": [
+    "UGC",
+    "human_evidence"
+   ],
+   "reason_ru": "Наблюдаемое действие синтетического демонстратора: продолжение работы, а не отзыв.",
+   "risk": {
+    "raw": 2,
+    "label": "LOW",
+    "adjusted": "LOW",
+    "scores": [
+     1,
+     1,
+     0
+    ],
+    "flags": {
+     "readable_text": false,
+     "lip_sync": false,
+     "many_reference_roles": false
+    },
+    "reduction": null
+   },
+   "duration": 6,
+   "ratio": "9:16",
+   "mode": "T2V",
+   "audio": {
+    "mode": "OFF",
+    "native": false,
+    "dialogue": [],
+    "voiceover": false,
+    "ambience": [],
+    "foley": [],
+    "human_sounds": [],
+    "music": []
+   },
+   "handles": [
+    0.6,
+    0.6
+   ],
+   "camera_moves": [
+    "static"
+   ],
+   "actions": [
+    "the hand lowers the pencil onto the desk next to the notebook"
+   ],
+   "gestures": [],
+   "thesis": "спам-звонки",
+   "script_span": null,
+   "script_phrase": "",
+   "refs": [],
+   "phone_screen": "unreadable",
+   "beat_count": 1,
+   "failure_ru": [
+    "Лишний текст или логотип",
+    "Неестественный контакт",
+    "Нет свободной зоны"
+   ],
+   "free_zone": [
+    0.08,
+    0.08,
+    0.84,
+    0.58
+   ],
+   "direction": "right",
+   "prop_hand": "right",
+   "camera": "locked-off static camera",
+   "edit": {
+    "cut": "clean hold",
+    "usable": [
+     0.6,
+     5.4
+    ],
+    "audio": "remove",
+    "speed_ramp": null,
+    "optional": false
+   },
+   "fallback": null
+  },
+  {
+   "id": "S04",
+   "title_ru": "Закрытая граница",
+   "action_ru": "Пустой конверт скользит под непрозрачную папку",
+   "job": "feature",
+   "scale": "close",
+   "framing": "close view of one blank envelope at the edge of an opaque folder",
+   "initial": "one blank envelope lies half outside an opaque folder",
+   "action": "one hand slides the envelope straight under the folder",
+   "end": "the envelope rests hidden under the folder",
+   "contact": "fingertips against envelope edge; envelope against desk",
+   "scores": [
+    1,
+    1,
+    0
+   ],
+   "face_free": true,
+   "tags": [
+    "metaphor"
+   ],
+   "reason_ru": "Снимаемая метафора ограничения видимости данных; не доказательство удаления данных.",
+   "risk": {
+    "raw": 2,
+    "label": "LOW",
+    "adjusted": "LOW",
+    "scores": [
+     1,
+     1,
+     0
+    ],
+    "flags": {
+     "readable_text": false,
+     "lip_sync": false,
+     "many_reference_roles": false
+    },
+    "reduction": null
+   },
+   "duration": 6,
+   "ratio": "9:16",
+   "mode": "T2V",
+   "audio": {
+    "mode": "OFF",
+    "native": false,
+    "dialogue": [],
+    "voiceover": false,
+    "ambience": [],
+    "foley": [],
+    "human_sounds": [],
+    "music": []
+   },
+   "handles": [
+    0.6,
+    0.6
+   ],
+   "camera_moves": [
+    "static"
+   ],
+   "actions": [
+    "one hand slides the envelope straight under the folder"
+   ],
+   "gestures": [],
+   "thesis": "спам-звонки",
+   "script_span": null,
+   "script_phrase": "",
+   "refs": [],
+   "phone_screen": "unreadable",
+   "beat_count": 1,
+   "failure_ru": [
+    "Лишний текст или логотип",
+    "Неестественный контакт",
+    "Нет свободной зоны"
+   ],
+   "free_zone": [
+    0.08,
+    0.08,
+    0.84,
+    0.58
+   ],
+   "direction": "right",
+   "prop_hand": "right",
+   "camera": "locked-off static camera",
+   "edit": {
+    "cut": "clean hold",
+    "usable": [
+     0.6,
+     5.4
+    ],
+    "audio": "remove",
+    "speed_ramp": null,
+    "optional": false
+   },
+   "fallback": null
+  },
+  {
+   "id": "S05",
+   "title_ru": "Убрать лишнее",
+   "action_ru": "Одна пустая карточка сдвигается из центра к краю",
+   "job": "payoff",
+   "scale": "macro",
+   "framing": "macro view of one blank card on a matte desk, rightward movement",
+   "initial": "one blank card occupies the center of a small desk area",
+   "action": "one hand slides the card to the right edge",
+   "end": "the desk center is empty and the card remains at the right edge",
+   "contact": "fingertip against card edge",
+   "scores": [
+    1,
+    1,
+    0
+   ],
+   "face_free": true,
+   "tags": [
+    "metaphor",
+    "transition"
+   ],
+   "reason_ru": "Физическая метафора освобождения внимания; движение вправо связывает соседние вставки.",
+   "risk": {
+    "raw": 2,
+    "label": "LOW",
+    "adjusted": "LOW",
+    "scores": [
+     1,
+     1,
+     0
+    ],
+    "flags": {
+     "readable_text": false,
+     "lip_sync": false,
+     "many_reference_roles": false
+    },
+    "reduction": null
+   },
+   "duration": 6,
+   "ratio": "9:16",
+   "mode": "T2V",
+   "audio": {
+    "mode": "OFF",
+    "native": false,
+    "dialogue": [],
+    "voiceover": false,
+    "ambience": [],
+    "foley": [],
+    "human_sounds": [],
+    "music": []
+   },
+   "handles": [
+    0.6,
+    0.6
+   ],
+   "camera_moves": [
+    "static"
+   ],
+   "actions": [
+    "one hand slides the card to the right edge"
+   ],
+   "gestures": [],
+   "thesis": "спам-звонки",
+   "script_span": null,
+   "script_phrase": "",
+   "refs": [],
+   "phone_screen": "unreadable",
+   "beat_count": 1,
+   "failure_ru": [
+    "Лишний текст или логотип",
+    "Неестественный контакт",
+    "Нет свободной зоны"
+   ],
+   "free_zone": [
+    0.08,
+    0.08,
+    0.84,
+    0.58
+   ],
+   "direction": "right",
+   "prop_hand": "right",
+   "camera": "locked-off static camera",
+   "edit": {
+    "cut": "match cut",
+    "usable": [
+     0.6,
+     5.4
+    ],
+    "audio": "remove",
+    "speed_ramp": null,
+    "optional": false
+   },
+   "fallback": null
+  },
+  {
+   "id": "S06",
+   "title_ru": "Спокойный выдох",
+   "action_ru": "Частичный силуэт мягко опускает плечи",
+   "job": "human reaction",
+   "scale": "medium",
+   "framing": "medium rear shoulder view, face and lips outside frame, plain wall above",
+   "initial": "a seated synthetic demonstrator holds relaxed shoulders slightly raised",
+   "action": "the shoulders lower gently with one quiet breath",
+   "end": "the shoulders remain relaxed and still",
+   "contact": "body supported by the chair",
+   "scores": [
+    1,
+    0,
+    0
+   ],
+   "face_free": true,
+   "tags": [
+    "emotion"
+   ],
+   "reason_ru": "Эмоциональная пауза без утверждения о личном опыте или результате PersProtect.",
+   "risk": {
+    "raw": 1,
+    "label": "LOW",
+    "adjusted": "LOW",
+    "scores": [
+     1,
+     0,
+     0
+    ],
+    "flags": {
+     "readable_text": false,
+     "lip_sync": false,
+     "many_reference_roles": false
+    },
+    "reduction": null
+   },
+   "duration": 6,
+   "ratio": "9:16",
+   "mode": "T2V",
+   "audio": {
+    "mode": "OFF",
+    "native": false,
+    "dialogue": [],
+    "voiceover": false,
+    "ambience": [],
+    "foley": [],
+    "human_sounds": [],
+    "music": []
+   },
+   "handles": [
+    0.6,
+    0.6
+   ],
+   "camera_moves": [
+    "static"
+   ],
+   "actions": [
+    "the shoulders lower gently with one quiet breath"
+   ],
+   "gestures": [],
+   "thesis": "спам-звонки",
+   "script_span": null,
+   "script_phrase": "",
+   "refs": [],
+   "phone_screen": "unreadable",
+   "beat_count": 1,
+   "failure_ru": [
+    "Лишний текст или логотип",
+    "Неестественный контакт",
+    "Нет свободной зоны"
+   ],
+   "free_zone": [
+    0.08,
+    0.08,
+    0.84,
+    0.58
+   ],
+   "direction": "right",
+   "prop_hand": "right",
+   "camera": "locked-off static camera",
+   "edit": {
+    "cut": "clean hold",
+    "usable": [
+     0.6,
+     5.4
+    ],
+    "audio": "remove",
+    "speed_ramp": null,
+    "optional": false
+   },
+   "fallback": null
+  },
+  {
+   "id": "S07",
+   "title_ru": "Один жест вместо суеты",
+   "action_ru": "Профиль человека спокойно отворачивается от телефона",
+   "job": "proof",
+   "scale": "medium",
+   "framing": "medium partial-profile view with a face-down phone low in frame",
+   "initial": "a synthetic demonstrator looks down toward the face-down phone",
+   "action": "the demonstrator turns their gaze toward a closed notebook",
+   "end": "the demonstrator looks at the notebook with lips closed",
+   "contact": "N/A",
+   "scores": [
+    2,
+    1,
+    1
+   ],
+   "camera": "one slow push forward",
+   "face_free": false,
+   "tags": [
+    "human_evidence"
+   ],
+   "reason_ru": "Подтверждает только видимое переключение внимания; эффективности сервиса не доказывает.",
+   "risk": {
+    "raw": 4,
+    "label": "MEDIUM",
+    "adjusted": "MEDIUM",
+    "scores": [
+     2,
+     1,
+     1
+    ],
+    "flags": {
+     "readable_text": false,
+     "lip_sync": false,
+     "many_reference_roles": false
+    },
+    "reduction": null
+   },
+   "duration": 6,
+   "ratio": "9:16",
+   "mode": "T2V",
+   "audio": {
+    "mode": "OFF",
+    "native": false,
+    "dialogue": [],
+    "voiceover": false,
+    "ambience": [],
+    "foley": [],
+    "human_sounds": [],
+    "music": []
+   },
+   "handles": [
+    0.6,
+    0.6
+   ],
+   "camera_moves": [
+    "push"
+   ],
+   "actions": [
+    "the demonstrator turns their gaze toward a closed notebook"
+   ],
+   "gestures": [],
+   "thesis": "спам-звонки",
+   "script_span": null,
+   "script_phrase": "",
+   "refs": [],
+   "phone_screen": "unreadable",
+   "beat_count": 1,
+   "failure_ru": [
+    "Лишний текст или логотип",
+    "Неестественный контакт",
+    "Нет свободной зоны"
+   ],
+   "free_zone": [
+    0.08,
+    0.08,
+    0.84,
+    0.58
+   ],
+   "direction": "right",
+   "prop_hand": "right",
+   "edit": {
+    "cut": "clean hold",
+    "usable": [
+     0.6,
+     5.4
+    ],
+    "audio": "remove",
+    "speed_ramp": null,
+    "optional": false
+   },
+   "fallback": null
+  },
+  {
+   "id": "S08",
+   "title_ru": "Рука закрывает крышку",
+   "action_ru": "Рука медленно закрывает крышку пустой коробки",
+   "job": "transition",
+   "scale": "close",
+   "framing": "close view of a small plain box lid with rightward closing motion",
+   "initial": "one plain box stands with its lid open",
+   "action": "one hand closes the lid slowly toward the right",
+   "end": "the lid rests closed, its rectangular edge matches the card in S05",
+   "contact": "fingers against lid edge; lid against box rim",
+   "scores": [
+    1,
+    2,
+    1
+   ],
+   "camera": "one slow push forward",
+   "face_free": true,
+   "tags": [
+    "transition"
+   ],
+   "reason_ru": "Геометрия и вектор вправо поддерживают склейку с карточкой; предмет остаётся реквизитом.",
+   "risk": {
+    "raw": 4,
+    "label": "MEDIUM",
+    "adjusted": "MEDIUM",
+    "scores": [
+     1,
+     2,
+     1
+    ],
+    "flags": {
+     "readable_text": false,
+     "lip_sync": false,
+     "many_reference_roles": false
+    },
+    "reduction": null
+   },
+   "duration": 6,
+   "ratio": "9:16",
+   "mode": "T2V",
+   "audio": {
+    "mode": "OFF",
+    "native": false,
+    "dialogue": [],
+    "voiceover": false,
+    "ambience": [],
+    "foley": [],
+    "human_sounds": [],
+    "music": []
+   },
+   "handles": [
+    0.6,
+    0.6
+   ],
+   "camera_moves": [
+    "push"
+   ],
+   "actions": [
+    "one hand closes the lid slowly toward the right"
+   ],
+   "gestures": [],
+   "thesis": "спам-звонки",
+   "script_span": null,
+   "script_phrase": "",
+   "refs": [],
+   "phone_screen": "unreadable",
+   "beat_count": 1,
+   "failure_ru": [
+    "Лишний текст или логотип",
+    "Неестественный контакт",
+    "Нет свободной зоны"
+   ],
+   "free_zone": [
+    0.08,
+    0.08,
+    0.84,
+    0.58
+   ],
+   "direction": "right",
+   "prop_hand": "right",
+   "edit": {
+    "cut": "match cut",
+    "usable": [
+     0.6,
+     5.4
+    ],
+    "audio": "remove",
+    "speed_ramp": null,
+    "optional": true
+   },
+   "fallback": null
+  },
+  {
+   "id": "S09",
+   "title_ru": "Одна спокойная прокрутка",
+   "action_ru": "Рука делает один scroll по нечитаемому экрану",
+   "job": "process",
+   "scale": "close",
+   "framing": "close over-shoulder view; dim screen points away and stays unreadable",
+   "initial": "one hand supports a dim phone with its screen turned away",
+   "action": "one fingertip makes one short scroll and then rests",
+   "end": "the hand holds the dim phone still",
+   "contact": "fingertip against glass screen",
+   "scores": [
+    1,
+    2,
+    0
+   ],
+   "flags": {
+    "exact_fingers": true
+   },
+   "face_free": true,
+   "gestures": [
+    "scroll"
+   ],
+   "tags": [
+    "UGC"
+   ],
+   "reason_ru": "Показывает только жест работы с телефоном, а не интерфейс или физический продукт PersProtect.",
+   "risk": {
+    "raw": 4,
+    "label": "MEDIUM",
+    "adjusted": "MEDIUM",
+    "scores": [
+     1,
+     2,
+     0
+    ],
+    "flags": {
+     "exact_fingers": true,
+     "readable_text": false,
+     "lip_sync": false,
+     "many_reference_roles": false
+    },
+    "reduction": null
+   },
+   "duration": 6,
+   "ratio": "9:16",
+   "mode": "T2V",
+   "audio": {
+    "mode": "OFF",
+    "native": false,
+    "dialogue": [],
+    "voiceover": false,
+    "ambience": [],
+    "foley": [],
+    "human_sounds": [],
+    "music": []
+   },
+   "handles": [
+    0.6,
+    0.6
+   ],
+   "camera_moves": [
+    "static"
+   ],
+   "actions": [
+    "one fingertip makes one short scroll and then rests"
+   ],
+   "thesis": "спам-звонки",
+   "script_span": null,
+   "script_phrase": "",
+   "refs": [],
+   "phone_screen": "unreadable",
+   "beat_count": 1,
+   "failure_ru": [
+    "Лишний текст или логотип",
+    "Неестественный контакт",
+    "Нет свободной зоны"
+   ],
+   "free_zone": [
+    0.08,
+    0.08,
+    0.84,
+    0.58
+   ],
+   "direction": "right",
+   "prop_hand": "right",
+   "camera": "locked-off static camera",
+   "edit": {
+    "cut": "clean hold",
+    "usable": [
+     0.6,
+     5.4
+    ],
+    "audio": "remove",
+    "speed_ramp": null,
+    "optional": false
+   },
+   "fallback": null
+  },
+  {
+   "id": "S10",
+   "title_ru": "Предмет возвращается на место",
+   "action_ru": "Рука ставит матовую кружку на подставку",
+   "job": "payoff",
+   "scale": "close",
+   "framing": "close view of a matte opaque mug and a plain coaster at desk level",
+   "initial": "one hand holds an opaque mug just above a coaster",
+   "action": "the hand lowers the mug until its base contacts the coaster",
+   "end": "the mug rests firmly on the coaster",
+   "contact": "mug base against coaster",
+   "scores": [
+    1,
+    2,
+    1
+   ],
+   "camera": "one small lateral truck to the right",
+   "face_free": true,
+   "tags": [
+    "premium"
+   ],
+   "reason_ru": "Бытовая пауза завершает сцену отвлечения; содержимое кружки не видно.",
+   "risk": {
+    "raw": 4,
+    "label": "MEDIUM",
+    "adjusted": "MEDIUM",
+    "scores": [
+     1,
+     2,
+     1
+    ],
+    "flags": {
+     "readable_text": false,
+     "lip_sync": false,
+     "many_reference_roles": false
+    },
+    "reduction": null
+   },
+   "duration": 6,
+   "ratio": "9:16",
+   "mode": "T2V",
+   "audio": {
+    "mode": "OFF",
+    "native": false,
+    "dialogue": [],
+    "voiceover": false,
+    "ambience": [],
+    "foley": [],
+    "human_sounds": [],
+    "music": []
+   },
+   "handles": [
+    0.6,
+    0.6
+   ],
+   "camera_moves": [
+    "truck"
+   ],
+   "actions": [
+    "the hand lowers the mug until its base contacts the coaster"
+   ],
+   "gestures": [],
+   "thesis": "спам-звонки",
+   "script_span": null,
+   "script_phrase": "",
+   "refs": [],
+   "phone_screen": "unreadable",
+   "beat_count": 1,
+   "failure_ru": [
+    "Лишний текст или логотип",
+    "Неестественный контакт",
+    "Нет свободной зоны"
+   ],
+   "free_zone": [
+    0.08,
+    0.08,
+    0.84,
+    0.58
+   ],
+   "direction": "right",
+   "prop_hand": "right",
+   "edit": {
+    "cut": "clean hold",
+    "usable": [
+     0.6,
+     5.4
+    ],
+    "audio": "remove",
+    "speed_ramp": null,
+    "optional": false
+   },
+   "fallback": null
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "title_ru": "Телефон остаётся внизу кадра",
+   "action_ru": "Телефон коротко вибрирует на столе и замирает",
+   "job": "hook",
+   "scale": "close",
+   "framing": "close view of a face-down phone along the bottom edge; upper two thirds are a plain empty wall",
+   "initial": "one face-down phone rests flat on the desk",
+   "action": "the phone makes one small vibration against the desk and settles in the same position",
+   "end": "the face-down phone rests motionless below the empty wall",
+   "contact": "phone back against wooden desk",
+   "scores": [
+    0,
+    1,
+    0
+   ],
+   "face_free": true,
+   "tags": [
+    "premium",
+    "pattern_interrupt"
+   ],
+   "reason_ru": "Один входящий звонок обозначает отвлечение; никаких обещаний сервиса.",
+   "risk": {
+    "raw": 1,
+    "label": "LOW",
+    "adjusted": "LOW",
+    "scores": [
+     0,
+     1,
+     0
+    ],
+    "flags": {
+     "readable_text": false,
+     "lip_sync": false,
+     "many_reference_roles": false
+    },
+    "reduction": null
+   },
+   "duration": 6,
+   "ratio": "9:16",
+   "mode": "T2V",
+   "audio": {
+    "mode": "OFF",
+    "native": false,
+    "dialogue": [],
+    "voiceover": false,
+    "ambience": [],
+    "foley": [],
+    "human_sounds": [],
+    "music": []
+   },
+   "handles": [
+    0.6,
+    0.6
+   ],
+   "camera_moves": [
+    "static"
+   ],
+   "actions": [
+    "the phone makes one small vibration against the desk and settles in the same position"
+   ],
+   "gestures": [],
+   "thesis": "спам-звонки",
+   "script_span": null,
+   "script_phrase": "",
+   "refs": [],
+   "phone_screen": "unreadable",
+   "beat_count": 1,
+   "failure_ru": [
+    "Лишний текст или логотип",
+    "Неестественный контакт",
+    "Нет свободной зоны"
+   ],
+   "free_zone": [
+    0.08,
+    0.08,
+    0.84,
+    0.58
+   ],
+   "direction": "right",
+   "prop_hand": "right",
+   "camera": "locked-off static camera",
+   "edit": {
+    "cut": "clean hold",
+    "usable": [
+     0.6,
+     5.4
+    ],
+    "audio": "remove",
+    "speed_ramp": null,
+    "optional": false
+   },
+   "fallback": null
+  },
+  {
+   "id": "S02",
+   "title_ru": "Пустая стена над рабочим местом",
+   "action_ru": "Край занавески слегка шевелится у окна",
+   "job": "establish",
+   "scale": "wide",
+   "framing": "wide view of a quiet desk and a large plain wall; curtain edge at the far left",
+   "initial": "a curtain edge hangs beside the desk",
+   "action": "the curtain edge shifts gently once in a small draft",
+   "end": "the curtain hangs still beside the unchanged empty wall",
+   "contact": "N/A",
+   "scores": [
+    0,
+    0,
+    0
+   ],
+   "face_free": true,
+   "tags": [
+    "environment"
+   ],
+   "reason_ru": "Среда показывает место прерванной работы и оставляет место для абзаца.",
+   "risk": {
+    "raw": 0,
+    "label": "LOW",
+    "adjusted": "LOW",
+    "scores": [
+     0,
+     0,
+     0
+    ],
+    "flags": {
+     "readable_text": false,
+     "lip_sync": false,
+     "many_reference_roles": false
+    },
+    "reduction": null
+   },
+   "duration": 6,
+   "ratio": "9:16",
+   "mode": "T2V",
+   "audio": {
+    "mode": "OFF",
+    "native": false,
+    "dialogue": [],
+    "voiceover": false,
+    "ambience": [],
+    "foley": [],
+    "human_sounds": [],
+    "music": []
+   },
+   "handles": [
+    0.6,
+    0.6
+   ],
+   "camera_moves": [
+    "static"
+   ],
+   "actions": [
+    "the curtain edge shifts gently once in a small draft"
+   ],
+   "gestures": [],
+   "thesis": "спам-звонки",
+   "script_span": null,
+   "script_phrase": "",
+   "refs": [],
+   "phone_screen": "unreadable",
+   "beat_count": 1,
+   "failure_ru": [
+    "Лишний текст или логотип",
+    "Неестественный контакт",
+    "Нет свободной зоны"
+   ],
+   "free_zone": [
+    0.08,
+    0.08,
+    0.84,
+    0.58
+   ],
+   "direction": "right",
+   "prop_hand": "right",
+   "camera": "locked-off static camera",
+   "edit": {
+    "cut": "clean hold",
+    "usable": [
+     0.6,
+     5.4
+    ],
+    "audio": "remove",
+    "speed_ramp": null,
+    "optional": true
+   },
+   "fallback": null
+  },
+  {
+   "id": "S03",
+   "title_ru": "Вернуться к делу",
+   "action_ru": "Рука кладёт простой карандаш рядом с закрытым блокнотом",
+   "job": "process",
+   "scale": "medium",
+   "framing": "medium view of a sleeve and desk below the empty wall; face outside frame",
+   "initial": "one hand holds a plain pencil above a closed unmarked notebook",
+   "action": "the hand lowers the pencil onto the desk next to the notebook",
+   "end": "the pencil rests beside the notebook and the hand is still",
+   "contact": "pencil barrel against wooden desk",
+   "scores": [
+    1,
+    1,
+    0
+   ],
+   "face_free": true,
+   "tags": [
+    "UGC",
+    "human_evidence"
+   ],
+   "reason_ru": "Наблюдаемое действие синтетического демонстратора: продолжение работы, а не отзыв.",
+   "risk": {
+    "raw": 2,
+    "label": "LOW",
+    "adjusted": "LOW",
+    "scores": [
+     1,
+     1,
+     0
+    ],
+    "flags": {
+     "readable_text": false,
+     "lip_sync": false,
+     "many_reference_roles": false
+    },
+    "reduction": null
+   },
+   "duration": 6,
+   "ratio": "9:16",
+   "mode": "T2V",
+   "audio": {
+    "mode": "OFF",
+    "native": false,
+    "dialogue": [],
+    "voiceover": false,
+    "ambience": [],
+    "foley": [],
+    "human_sounds": [],
+    "music": []
+   },
+   "handles": [
+    0.6,
+    0.6
+   ],
+   "camera_moves": [
+    "static"
+   ],
+   "actions": [
+    "the hand lowers the pencil onto the desk next to the notebook"
+   ],
+   "gestures": [],
+   "thesis": "спам-звонки",
+   "script_span": null,
+   "script_phrase": "",
+   "refs": [],
+   "phone_screen": "unreadable",
+   "beat_count": 1,
+   "failure_ru": [
+    "Лишний текст или логотип",
+    "Неестественный контакт",
+    "Нет свободной зоны"
+   ],
+   "free_zone": [
+    0.08,
+    0.08,
+    0.84,
+    0.58
+   ],
+   "direction": "right",
+   "prop_hand": "right",
+   "camera": "locked-off static camera",
+   "edit": {
+    "cut": "clean hold",
+    "usable": [
+     0.6,
+     5.4
+    ],
+    "audio": "remove",
+    "speed_ramp": null,
+    "optional": false
+   },
+   "fallback": null
+  },
+  {
+   "id": "S04",
+   "title_ru": "Закрытая граница",
+   "action_ru": "Пустой конверт скользит под непрозрачную папку",
+   "job": "feature",
+   "scale": "close",
+   "framing": "close view of one blank envelope at the edge of an opaque folder",
+   "initial": "one blank envelope lies half outside an opaque folder",
+   "action": "one hand slides the envelope straight under the folder",
+   "end": "the envelope rests hidden under the folder",
+   "contact": "fingertips against envelope edge; envelope against desk",
+   "scores": [
+    1,
+    1,
+    0
+   ],
+   "face_free": true,
+   "tags": [
+    "metaphor"
+   ],
+   "reason_ru": "Снимаемая метафора ограничения видимости данных; не доказательство удаления данных.",
+   "risk": {
+    "raw": 2,
+    "label": "LOW",
+    "adjusted": "LOW",
+    "scores": [
+     1,
+     1,
+     0
+    ],
+    "flags": {
+     "readable_text": false,
+     "lip_sync": false,
+     "many_reference_roles": false
+    },
+    "reduction": null
+   },
+   "duration": 6,
+   "ratio": "9:16",
+   "mode": "T2V",
+   "audio": {
+    "mode": "OFF",
+    "native": false,
+    "dialogue": [],
+    "voiceover": false,
+    "ambience": [],
+    "foley": [],
+    "human_sounds": [],
+    "music": []
+   },
+   "handles": [
+    0.6,
+    0.6
+   ],
+   "camera_moves": [
+    "static"
+   ],
+   "actions": [
+    "one hand slides the envelope straight under the folder"
+   ],
+   "gestures": [],
+   "thesis": "спам-звонки",
+   "script_span": null,
+   "script_phrase": "",
+   "refs": [],
+   "phone_screen": "unreadable",
+   "beat_count": 1,
+   "failure_ru": [
+    "Лишний текст или логотип",
+    "Неестественный контакт",
+    "Нет свободной зоны"
+   ],
+   "free_zone": [
+    0.08,
+    0.08,
+    0.84,
+    0.58
+   ],
+   "direction": "right",
+   "prop_hand": "right",
+   "camera": "locked-off static camera",
+   "edit": {
+    "cut": "clean hold",
+    "usable": [
+     0.6,
+     5.4
+    ],
+    "audio": "remove",
+    "speed_ramp": null,
+    "optional": false
+   },
+   "fallback": null
+  },
+  {
+   "id": "S05",
+   "title_ru": "Убрать лишнее",
+   "action_ru": "Одна пустая карточка сдвигается из центра к краю",
+   "job": "payoff",
+   "scale": "macro",
+   "framing": "macro view of one blank card on a matte desk, rightward movement",
+   "initial": "one blank card occupies the center of a small desk area",
+   "action": "one hand slides the card to the right edge",
+   "end": "the desk center is empty and the card remains at the right edge",
+   "contact": "fingertip against card edge",
+   "scores": [
+    1,
+    1,
+    0
+   ],
+   "face_free": true,
+   "tags": [
+    "metaphor",
+    "transition"
+   ],
+   "reason_ru": "Физическая метафора освобождения внимания; движение вправо связывает соседние вставки.",
+   "risk": {
+    "raw": 2,
+    "label": "LOW",
+    "adjusted": "LOW",
+    "scores": [
+     1,
+     1,
+     0
+    ],
+    "flags": {
+     "readable_text": false,
+     "lip_sync": false,
+     "many_reference_roles": false
+    },
+    "reduction": null
+   },
+   "duration": 6,
+   "ratio": "9:16",
+   "mode": "T2V",
+   "audio": {
+    "mode": "OFF",
+    "native": false,
+    "dialogue": [],
+    "voiceover": false,
+    "ambience": [],
+    "foley": [],
+    "human_sounds": [],
+    "music": []
+   },
+   "handles": [
+    0.6,
+    0.6
+   ],
+   "camera_moves": [
+    "static"
+   ],
+   "actions": [
+    "one hand slides the card to the right edge"
+   ],
+   "gestures": [],
+   "thesis": "спам-звонки",
+   "script_span": null,
+   "script_phrase": "",
+   "refs": [],
+   "phone_screen": "unreadable",
+   "beat_count": 1,
+   "failure_ru": [
+    "Лишний текст или логотип",
+    "Неестественный контакт",
+    "Нет свободной зоны"
+   ],
+   "free_zone": [
+    0.08,
+    0.08,
+    0.84,
+    0.58
+   ],
+   "direction": "right",
+   "prop_hand": "right",
+   "camera": "locked-off static camera",
+   "edit": {
+    "cut": "match cut",
+    "usable": [
+     0.6,
+     5.4
+    ],
+    "audio": "remove",
+    "speed_ramp": null,
+    "optional": false
+   },
+   "fallback": null
+  },
+  {
+   "id": "S06",
+   "title_ru": "Спокойный выдох",
+   "action_ru": "Частичный силуэт мягко опускает плечи",
+   "job": "human reaction",
+   "scale": "medium",
+   "framing": "medium rear shoulder view, face and lips outside frame, plain wall above",
+   "initial": "a seated synthetic demonstrator holds relaxed shoulders slightly raised",
+   "action": "the shoulders lower gently with one quiet breath",
+   "end": "the shoulders remain relaxed and still",
+   "contact": "body supported by the chair",
+   "scores": [
+    1,
+    0,
+    0
+   ],
+   "face_free": true,
+   "tags": [
+    "emotion"
+   ],
+   "reason_ru": "Эмоциональная пауза без утверждения о личном опыте или результате PersProtect.",
+   "risk": {
+    "raw": 1,
+    "label": "LOW",
+    "adjusted": "LOW",
+    "scores": [
+     1,
+     0,
+     0
+    ],
+    "flags": {
+     "readable_text": false,
+     "lip_sync": false,
+     "many_reference_roles": false
+    },
+    "reduction": null
+   },
+   "duration": 6,
+   "ratio": "9:16",
+   "mode": "T2V",
+   "audio": {
+    "mode": "OFF",
+    "native": false,
+    "dialogue": [],
+    "voiceover": false,
+    "ambience": [],
+    "foley": [],
+    "human_sounds": [],
+    "music": []
+   },
+   "handles": [
+    0.6,
+    0.6
+   ],
+   "camera_moves": [
+    "static"
+   ],
+   "actions": [
+    "the shoulders lower gently with one quiet breath"
+   ],
+   "gestures": [],
+   "thesis": "спам-звонки",
+   "script_span": null,
+   "script_phrase": "",
+   "refs": [],
+   "phone_screen": "unreadable",
+   "beat_count": 1,
+   "failure_ru": [
+    "Лишний текст или логотип",
+    "Неестественный контакт",
+    "Нет свободной зоны"
+   ],
+   "free_zone": [
+    0.08,
+    0.08,
+    0.84,
+    0.58
+   ],
+   "direction": "right",
+   "prop_hand": "right",
+   "camera": "locked-off static camera",
+   "edit": {
+    "cut": "clean hold",
+    "usable": [
+     0.6,
+     5.4
+    ],
+    "audio": "remove",
+    "speed_ramp": null,
+    "optional": false
+   },
+   "fallback": null
+  },
+  {
+   "id": "S07",
+   "title_ru": "Один жест вместо суеты",
+   "action_ru": "Профиль человека спокойно отворачивается от телефона",
+   "job": "proof",
+   "scale": "medium",
+   "framing": "medium partial-profile view with a face-down phone low in frame",
+   "initial": "a synthetic demonstrator looks down toward the face-down phone",
+   "action": "the demonstrator turns their gaze toward a closed notebook",
+   "end": "the demonstrator looks at the notebook with lips closed",
+   "contact": "N/A",
+   "scores": [
+    2,
+    1,
+    1
+   ],
+   "camera": "one slow push forward",
+   "face_free": false,
+   "tags": [
+    "human_evidence"
+   ],
+   "reason_ru": "Подтверждает только видимое переключение внимания; эффективности сервиса не доказывает.",
+   "risk": {
+    "raw": 4,
+    "label": "MEDIUM",
+    "adjusted": "MEDIUM",
+    "scores": [
+     2,
+     1,
+     1
+    ],
+    "flags": {
+     "readable_text": false,
+     "lip_sync": false,
+     "many_reference_roles": false
+    },
+    "reduction": null
+   },
+   "duration": 6,
+   "ratio": "9:16",
+   "mode": "T2V",
+   "audio": {
+    "mode": "OFF",
+    "native": false,
+    "dialogue": [],
+    "voiceover": false,
+    "ambience": [],
+    "foley": [],
+    "human_sounds": [],
+    "music": []
+   },
+   "handles": [
+    0.6,
+    0.6
+   ],
+   "camera_moves": [
+    "push"
+   ],
+   "actions": [
+    "the demonstrator turns their gaze toward a closed notebook"
+   ],
+   "gestures": [],
+   "thesis": "спам-звонки",
+   "script_span": null,
+   "script_phrase": "",
+   "refs": [],
+   "phone_screen": "unreadable",
+   "beat_count": 1,
+   "failure_ru": [
+    "Лишний текст или логотип",
+    "Неестественный контакт",
+    "Нет свободной зоны"
+   ],
+   "free_zone": [
+    0.08,
+    0.08,
+    0.84,
+    0.58
+   ],
+   "direction": "right",
+   "prop_hand": "right",
+   "edit": {
+    "cut": "clean hold",
+    "usable": [
+     0.6,
+     5.4
+    ],
+    "audio": "remove",
+    "speed_ramp": null,
+    "optional": false
+   },
+   "fallback": null
+  },
+  {
+   "id": "S08",
+   "title_ru": "Рука закрывает крышку",
+   "action_ru": "Рука медленно закрывает крышку пустой коробки",
+   "job": "transition",
+   "scale": "close",
+   "framing": "close view of a small plain box lid with rightward closing motion",
+   "initial": "one plain box stands with its lid open",
+   "action": "one hand closes the lid slowly toward the right",
+   "end": "the lid rests closed, its rectangular edge matches the card in S05",
+   "contact": "fingers against lid edge; lid against box rim",
+   "scores": [
+    1,
+    2,
+    1
+   ],
+   "camera": "one slow push forward",
+   "face_free": true,
+   "tags": [
+    "transition"
+   ],
+   "reason_ru": "Геометрия и вектор вправо поддерживают склейку с карточкой; предмет остаётся реквизитом.",
+   "risk": {
+    "raw": 4,
+    "label": "MEDIUM",
+    "adjusted": "MEDIUM",
+    "scores": [
+     1,
+     2,
+     1
+    ],
+    "flags": {
+     "readable_text": false,
+     "lip_sync": false,
+     "many_reference_roles": false
+    },
+    "reduction": null
+   },
+   "duration": 6,
+   "ratio": "9:16",
+   "mode": "T2V",
+   "audio": {
+    "mode": "OFF",
+    "native": false,
+    "dialogue": [],
+    "voiceover": false,
+    "ambience": [],
+    "foley": [],
+    "human_sounds": [],
+    "music": []
+   },
+   "handles": [
+    0.6,
+    0.6
+   ],
+   "camera_moves": [
+    "push"
+   ],
+   "actions": [
+    "one hand closes the lid slowly toward the right"
+   ],
+   "gestures": [],
+   "thesis": "спам-звонки",
+   "script_span": null,
+   "script_phrase": "",
+   "refs": [],
+   "phone_screen": "unreadable",
+   "beat_count": 1,
+   "failure_ru": [
+    "Лишний текст или логотип",
+    "Неестественный контакт",
+    "Нет свободной зоны"
+   ],
+   "free_zone": [
+    0.08,
+    0.08,
+    0.84,
+    0.58
+   ],
+   "direction": "right",
+   "prop_hand": "right",
+   "edit": {
+    "cut": "match cut",
+    "usable": [
+     0.6,
+     5.4
+    ],
+    "audio": "remove",
+    "speed_ramp": null,
+    "optional": true
+   },
+   "fallback": null
+  }
+ ],
+ "continuity": {
+  "entities": [
+   {
+    "id": "CHAR-01",
+    "descriptor": "one synthetic demonstrator, face outside frame unless specified",
+    "anchors": [
+     "face and body proportions"
+    ],
+    "allowed": [
+     "shot scale"
+    ],
+    "forbidden": [
+     "identity or material drift"
+    ],
+    "source": "planned synthetic anchor",
+    "shots": [
+     "S03",
+     "S04",
+     "S05",
+     "S06",
+     "S07",
+     "S08",
+     "S09",
+     "S10"
+    ]
+   },
+   {
+    "id": "PRODUCT-01",
+    "descriptor": "PersProtect is a web service; the phone is a prop, not the product",
+    "anchors": [
+     "web service nature"
+    ],
+    "allowed": [
+     "shot scale"
+    ],
+    "forbidden": [
+     "identity or material drift"
+    ],
+    "source": "planned synthetic anchor",
+    "shots": [
+     "S01",
+     "S02",
+     "S03",
+     "S04",
+     "S05",
+     "S06",
+     "S07",
+     "S08",
+     "S09",
+     "S10"
+    ]
+   },
+   {
+    "id": "PROP-01",
+    "descriptor": "one unbranded matte dark phone with an unreadable screen",
+    "anchors": [
+     "shape and finish"
+    ],
+    "allowed": [
+     "shot scale"
+    ],
+    "forbidden": [
+     "identity or material drift"
+    ],
+    "source": "planned synthetic anchor",
+    "shots": [
+     "S01",
+     "S07",
+     "S09"
+    ]
+   },
+   {
+    "id": "LOCATION-01",
+    "descriptor": "a quiet desk below a plain warm neutral wall",
+    "anchors": [
+     "window on the left and wall geometry"
+    ],
+    "allowed": [
+     "shot scale"
+    ],
+    "forbidden": [
+     "identity or material drift"
+    ],
+    "source": "planned synthetic anchor",
+    "shots": [
+     "S01",
+     "S02",
+     "S03",
+     "S04",
+     "S05",
+     "S06",
+     "S07",
+     "S08",
+     "S09",
+     "S10"
+    ]
+   },
+   {
+    "id": "WARDROBE-01",
+    "descriptor": "a plain soft grey long sleeve with natural folds",
+    "anchors": [
+     "colour and fabric"
+    ],
+    "allowed": [
+     "shot scale"
+    ],
+    "forbidden": [
+     "identity or material drift"
+    ],
+    "source": "planned synthetic anchor",
+    "shots": [
+     "S03",
+     "S04",
+     "S05",
+     "S06",
+     "S07",
+     "S08",
+     "S09",
+     "S10"
+    ]
+   }
+  ],
+  "visual": {
+   "style": "photoreal cinematic-practical",
+   "era": "present day",
+   "geometry": "desk below a plain wall, window on the left",
+   "time": "overcast daytime",
+   "light": "soft window light from the left",
+   "palette": "muted warm neutrals with natural contrast",
+   "lens": "natural perspective, restrained depth of field",
+   "height": "desk height",
+   "textures": [
+    "subtle sensor texture",
+    "small surface wear"
+   ],
+   "realism": "believable weight and contact, natural cloth folds and small asymmetries"
+  },
+  "direction": {
+   "entry": "left",
+   "gaze": "right",
+   "travel": "right",
+   "hand": "right",
+   "product_orientation": "N/A: web service",
+   "match_vector": "right"
+  },
+  "style_references": []
+ },
+ "selected_background": "S01",
+ "retry": [
+  {
+   "failure_ru": "Плывёт предмет или герой",
+   "group": "identity/reference mapping",
+   "fix_ru": "Проверить привязку одного опорного файла; остальные признаки сохранить."
+  },
+  {
+   "failure_ru": "Лишний жест или неверный контакт",
+   "group": "action path",
+   "fix_ru": "Упростить только путь одного движения; оставить начало и конец."
+  },
+  {
+   "failure_ru": "Дрожит камера или занята зона абзаца",
+   "group": "camera",
+   "fix_ru": "Заменить движение на неподвижную камеру; сохранить свет и реквизит."
+  }
+ ],
+ "production_approved": false,
+ "auto_spend": false,
+ "image_first": [
+  "Чистые якоря повторяющихся сущностей",
+  "Одобрение библии постоянства",
+  "Независимые ключевые кадры",
+  "QA и одобрение SHA каждого кадра",
+  "Анимация через отдельные денежные ворота"
+ ],
+ "missing": [
+  "Какие ограничения обязательны: лица, текст, речь, предметы?"
+ ],
+ "sha256": "92b6c8c49da58ff3dd9463d8fa2b3b606540d354c2f932c3c2439b62b2aa3038"
+}

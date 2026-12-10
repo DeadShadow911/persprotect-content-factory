@@ -1,0 +1,202 @@
+{
+  "schema": "persprotect.format-samples/v1",
+  "note": "Живой образец каждого формата: файл, дата, кто смотрел. Пути от папки factory. Правит человек или задача разработки. «нет записи» значит, что вердикт не найден, а не что образец плох.",
+  "samples": {
+    "research": {
+      "file": "../outputs/research-dossier-2026-10-02/DOSSIER.md",
+      "date": "2026-10-02",
+      "reviewed_by": "human",
+      "credits": 0,
+      "note": "досье; вход для всех текстов"
+    },
+    "character_static": {
+      "file": "out/AIF-20261009-001/img/AIF_087_v3_9x16.png",
+      "date": "2026-10-09",
+      "reviewed_by": "нет записи",
+      "credits": 0,
+      "note": ""
+    },
+    "avatar": {
+      "file": "out-vif/demo-l2v2/seedance-ugc-v2.mp4",
+      "date": "2026-10-21",
+      "reviewed_by": "нет записи",
+      "credits": null,
+      "note": "демо урока 2"
+    },
+    "grid": {
+      "file": "out/AIF-20261102-009/img/AIF_129_v1_9x16.png",
+      "date": "2026-11-02",
+      "reviewed_by": "нет записи",
+      "credits": 0,
+      "note": ""
+    },
+    "physical_hook": {
+      "file": "out-vif/LESSON-e5d1adb8a12a/media/LESSON-e5d1adb8a12a-01.54325714.mp4",
+      "date": "2026-10-10",
+      "reviewed_by": "нет записи",
+      "credits": null,
+      "note": ""
+    },
+    "surface": {
+      "file": "out/AIF-20261021-009/img/AIF_105_v1_4x5.png",
+      "date": "2026-10-21",
+      "reviewed_by": "нет записи",
+      "credits": 0,
+      "note": ""
+    },
+    "emotion_hook": {
+      "file": "out-vif/LESSON-10f46e86f585/media/LESSON-10f46e86f585-01.49103d3a.mp4",
+      "date": "2026-10-21",
+      "reviewed_by": "нет записи",
+      "credits": null,
+      "note": ""
+    },
+    "diagnostic": {
+      "file": "out/AIF-20261021-017/stills/AIF_114_v1_9x16.png",
+      "date": "2026-10-21",
+      "reviewed_by": "нет записи",
+      "credits": 0,
+      "note": ""
+    },
+    "ugc_story": {
+      "file": "out-vif/wf-paid/run-l8/LESSON-483778150e7e/media/LESSON-483778150e7e-01.ef1c1caa.mp4",
+      "date": "2026-11-03",
+      "reviewed_by": "max",
+      "credits": null,
+      "note": "образец урока 8 одобрен Max 03.11"
+    },
+    "static_edit": {
+      "file": "out/AIF-20261028-006/img/AIF_120_v1_1x1.png",
+      "date": "2026-10-28",
+      "reviewed_by": "нет записи",
+      "credits": 0,
+      "note": "ждёт вердикта Max по T1–T3"
+    },
+    "wall_text": {
+      "file": "out-wall-text/WT-225c4316aa3414dc/H174/output.mp4",
+      "date": "2026-11-02",
+      "reviewed_by": "нет записи",
+      "credits": 0,
+      "note": ""
+    },
+    "broll": {
+      "file": "out-vif/wf-paid/run-l10/wall/WT-7d9e2f2d5a4f4f40/H174/qa-frames/6.png",
+      "date": "2026-11-03",
+      "reviewed_by": "max",
+      "credits": null,
+      "note": "образец урока 10B одобрен Max 03.11; здесь кадр ролика"
+    },
+    "comparison": {
+      "file": "out/AIF-20261102-007/img/AIF_127_v1_4x5.png",
+      "date": "2026-11-02",
+      "reviewed_by": "нет записи",
+      "credits": 0,
+      "note": ""
+    },
+    "animated_static": {
+      "file": "state/etalon/cc_dare/anim/SP-01/TEST-PROTOTYPE-NOT-AD.mp4",
+      "date": "2026-11-04",
+      "reviewed_by": "claude",
+      "credits": 0,
+      "note": "статика плюс зум, проба"
+    },
+    "explainer": {
+      "file": "out-explainer/EXP-20261030-01/explainer-wide.mp4",
+      "date": "2026-10-30",
+      "reviewed_by": "нет записи",
+      "credits": 0,
+      "note": "для посадки Google"
+    },
+    "video_recipe": {
+      "file": "out-vif/video/VIV-20261021-002/renders/VIV_008/VIV_008.mp4",
+      "date": "2026-10-21",
+      "reviewed_by": "нет записи",
+      "credits": null,
+      "note": ""
+    },
+    "text_video": {
+      "file": "state/vcopy/textvid/SP/out/textvid_SP.mp4",
+      "date": "2026-11-04",
+      "reviewed_by": "claude",
+      "credits": 0,
+      "note": "текст на видео; линия рецептов отдельно, кадры VIV"
+    },
+    "static_library": {
+      "file": "out/AIF-20261008-001/img/AIF_065_v1_9x16.png",
+      "date": "2026-10-08",
+      "reviewed_by": "нет записи",
+      "credits": 0,
+      "note": ""
+    },
+    "pain_matrix": {
+      "file": "format_samples/out/alert_s0_0.png",
+      "date": "2026-11-03",
+      "reviewed_by": "нет записи",
+      "credits": 0,
+      "note": ""
+    },
+    "reference": {
+      "file": "out/AIF-20261104-003/img/AIF_132_v1_4x5.png",
+      "date": "2026-11-04",
+      "reviewed_by": "нет записи",
+      "credits": 0,
+      "note": ""
+    },
+    "podcast": {
+      "file": "out-vif/podcast-l12/POD-7076ba019832/POD-7076ba019832-final.mp4",
+      "date": "2026-11-04",
+      "reviewed_by": "claude",
+      "credits": 60,
+      "note": "голос и губы человек ещё не слушал"
+    },
+    "etalon_copy": {
+      "file": "state/etalon/guardio_hands/out/board.png",
+      "date": "2026-11-04",
+      "reviewed_by": "claude",
+      "credits": 0,
+      "note": "Guardio, 189 дней, 125 копий; всего 18 образцов"
+    },
+    "video_copy": {
+      "file": "state/vcopy/textvid/SP/out/textvid_SP.mp4",
+      "date": "2026-11-04",
+      "reviewed_by": "claude",
+      "credits": 0,
+      "note": "текст на видео по ClarityCheck; копия Guardio ждёт «го»"
+    },
+    "infographic": {
+      "file": "out/AIF-20261123-005/stills/AIF_8883_v1_4x5.png",
+      "date": "2026-11-23",
+      "reviewed_by": "нет записи",
+      "credits": 0,
+      "note": "урок 13, идея IG05 (кольца AARP), локальный рендер, все проверки машины PASS; ещё 7 идей — out/AIF-20261123-001…008; вердикта Max нет"
+    },
+    "rescue": {
+      "file": "out-vif/rescue-l14/podcast-noisy.clean.mp4",
+      "date": "2026-11-23",
+      "reviewed_by": "нет записи",
+      "credits": 0,
+      "note": "урок 14: подкаст урока 12 с шумом → бесплатный шумодав, шум −41,9 → −56,3 дБ, check PASS; немой → одобренная музыка — podcast-silent.music.mp4"
+    },
+    "callout": {
+      "file": "out/AIF-20261123-013/stills/AIF_8893_v1_9x16.png",
+      "date": "2026-11-23",
+      "reviewed_by": "нет записи",
+      "credits": 0,
+      "note": "урок 15, CO3 (героиня на кухне, колонка «For the one who protects everyone else.»); ещё CO1, CO2, CO4 в той же партии; все проверки PASS; вердикта Max нет"
+    },
+    "mascot_story": {
+      "file": "out-vif/mascot-l16/A/animatic-A.mp4",
+      "date": "2026-11-23",
+      "reviewed_by": "нет записи",
+      "credits": 0,
+      "note": "урок 16: бесплатный аниматик черновика A (голос Microsoft, маскот-заглушка), 61 с, речь 100 % по сценарию; клипы не генерировались"
+    },
+    "longread": {
+      "file": "out/longread-l17/post-A.png",
+      "date": "2026-11-23",
+      "reviewed_by": "нет записи",
+      "credits": 0,
+      "note": "урок 17: превью поста A в ленте (страница PersProtect, Sponsored, фото реестра); ещё B и C там же; посты — черновики до слов Max"
+    }
+  }
+}

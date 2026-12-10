@@ -1,0 +1,105 @@
+{
+  "source": "REVIEW-40-r4.md",
+  "method": "review statuses applied to the unchanged 131-item denominator",
+  "coverage": {
+    "total": 131,
+    "decided_out": 6,
+    "implemented": 119,
+    "missing": 0,
+    "partial": 6,
+    "points": 122.0,
+    "defaults": 97,
+    "coverage_pct": 93.13,
+    "default_pct": 74.05,
+    "lessons": {
+      "CALL": {
+        "total": 12,
+        "decided_out": 1,
+        "implemented": 10,
+        "missing": 0,
+        "partial": 1,
+        "points": 10.5,
+        "defaults": 8,
+        "coverage_pct": 87.5,
+        "default_pct": 66.67
+      },
+      "KL": {
+        "total": 9,
+        "decided_out": 1,
+        "implemented": 8,
+        "missing": 0,
+        "partial": 0,
+        "points": 8.0,
+        "defaults": 6,
+        "coverage_pct": 88.89,
+        "default_pct": 66.67
+      },
+      "L0": {
+        "total": 21,
+        "decided_out": 0,
+        "implemented": 20,
+        "missing": 0,
+        "partial": 1,
+        "points": 20.5,
+        "defaults": 17,
+        "coverage_pct": 97.62,
+        "default_pct": 80.95
+      },
+      "L1": {
+        "total": 30,
+        "decided_out": 3,
+        "implemented": 26,
+        "missing": 0,
+        "partial": 1,
+        "points": 26.5,
+        "defaults": 18,
+        "coverage_pct": 88.33,
+        "default_pct": 60.0
+      },
+      "L2": {
+        "total": 17,
+        "decided_out": 1,
+        "implemented": 15,
+        "missing": 0,
+        "partial": 1,
+        "points": 15.5,
+        "defaults": 13,
+        "coverage_pct": 91.18,
+        "default_pct": 76.47
+      },
+      "L3": {
+        "total": 15,
+        "decided_out": 0,
+        "implemented": 15,
+        "missing": 0,
+        "partial": 0,
+        "points": 15.0,
+        "defaults": 14,
+        "coverage_pct": 100.0,
+        "default_pct": 93.33
+      },
+      "L4": {
+        "total": 18,
+        "decided_out": 0,
+        "implemented": 17,
+        "missing": 0,
+        "partial": 1,
+        "points": 17.5,
+        "defaults": 16,
+        "coverage_pct": 97.22,
+        "default_pct": 88.89
+      },
+      "SD": {
+        "total": 9,
+        "decided_out": 0,
+        "implemented": 8,
+        "missing": 0,
+        "partial": 1,
+        "points": 8.5,
+        "defaults": 5,
+        "coverage_pct": 94.44,
+        "default_pct": 55.56
+      }
+    }
+  }
+}

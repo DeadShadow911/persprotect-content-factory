@@ -1,0 +1,15 @@
+{
+  "model": "seedance_2_0",
+  "prompt_spec": {
+    "duration": 6,
+    "ratio": "9:16",
+    "mode": "t2v",
+    "camera": "locked",
+    "action": "one blank paper card bends under one blunt wooden stamp",
+    "beats": ["stamp starts downward immediately", "one corner bends under the stamp", "stamp stops and the crease settles"],
+    "invariants": ["one card", "one stamp", "soft daylight"],
+    "references": [],
+    "sound": "synchronized paper creak; no voice, no music",
+    "constraints": ["no text or logos", "no morphing", "no duplicate objects"]
+  }
+}

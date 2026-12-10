@@ -1,0 +1,57 @@
+{
+ "captured_at": "2026-10-19",
+ "source": "Higgsfield MCP models_explore get (read-only)",
+ "kling3_0": {
+  "name": "Kling v3.0",
+  "params": {
+   "duration": "3-15 integer, default 5",
+   "mode": [
+    "std",
+    "pro",
+    "4k"
+   ],
+   "sound": [
+    "on",
+    "off"
+   ]
+  },
+  "medias": [
+   "start_image",
+   "end_image"
+  ],
+  "aspect_ratios": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "multi_prompt": false,
+  "note": "auto multi-scene only through Scene tags inside the prompt; no negative_prompt parameter (exclusions go into the prompt text)"
+ },
+ "kling_o3_image_reference": {
+  "name": "Kling 3.0 Omni",
+  "params": {
+   "duration": "3-15 integer",
+   "mode": [
+    "std",
+    "pro",
+    "4k"
+   ],
+   "sound": [
+    "on",
+    "off"
+   ],
+   "multi_shots": "bool",
+   "multi_prompt": "[{prompt: str, duration: int}] required when multi_shots"
+  },
+  "medias": [
+   "image_references (up to 7)"
+  ],
+  "aspect_ratios": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "note": "custom multi-scene with per-shot prompt and duration; image references = elements; no start_image role"
+ },
+ "video_reference_elements": "Kling on Higgsfield takes no video references; seedance_2_0 does (video_references role)"
+}

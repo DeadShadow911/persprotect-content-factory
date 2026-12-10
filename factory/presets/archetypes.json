@@ -1,0 +1,43 @@
+{
+  "peer": {
+    "id": "peer",
+    "person": "optional",
+    "prompt": "",
+    "default": true
+  },
+  "aspirational": {
+    "id": "aspirational",
+    "person": "required",
+    "arc_roles": [
+      "after",
+      "either"
+    ],
+    "prompt": "The composed, in-control version of the viewer in everyday clothing."
+  },
+  "expert": {
+    "id": "expert",
+    "person": "required",
+    "arc_roles": [
+      "after",
+      "either"
+    ],
+    "prompt": "A trustworthy plain-clothes explainer, approachable and composed, wearing an ordinary knit shirt; no uniform, no badge, no lanyard, no agency, FTC or police resemblance."
+  },
+  "striking": {
+    "id": "striking",
+    "person": "required",
+    "prompt": "An unusual, memorable but respectful look: a geometric scarf and sculptural earrings, preserving the specified hair and age."
+  },
+  "object": {
+    "id": "object",
+    "person": "none",
+    "prompt": "Use the exact scene object as the central subject."
+  },
+  "stylized": {
+    "id": "stylized",
+    "person": "required",
+    "medium": "illustration",
+    "prompt": "An original illustrated animated-series character with expressive drawn features.",
+    "render_prompt": "Use an original animated-series illustration with drawn outlines, soft colour blocks and no photographic rendering."
+  }
+}

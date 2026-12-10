@@ -1,0 +1,508 @@
+{
+  "grids": [
+    {
+      "id": "G01",
+      "name": "Case file: what scam callers already know",
+      "framework": "facts_collection",
+      "angle": "spam_calls",
+      "dossier_angle": "A18",
+      "awareness": "PA",
+      "personas": [
+        "P1",
+        "P2"
+      ],
+      "hook_id": "H170",
+      "cta": "Check your email free",
+      "look": {
+        "background": "Background: dark ink #16181B board with subtle paper texture, cinematic warm desk-lamp light. Five paper index cards pinned to the board with teal (#0E93B8) tape, asymmetric collage, generous margins. Each card has one small red (#C23B3B) accent (underline or circle). Photo-like objects on the cards.",
+        "tile_style": "CONCEPT — 'Case file' collage.",
+        "palette": "brand",
+        "lighting": "cinematic warm desk-lamp light",
+        "final_tile": "largest, bottom, calm teal light",
+        "headline_prefix": "MAIN HEADLINE (top, large white bold): "
+      },
+      "tiles": [
+        {
+          "title": "YOUR NAME",
+          "lines": [
+            "Spelled right, middle initial too.",
+            "That's why they sound so sure."
+          ],
+          "dominant": false,
+          "icon": "+ ID-card line icon. Text:",
+          "visual": "a typed name line reading exactly 'Name: Alex J. Carter' with a red underline",
+          "prompt_prefix": "CARD 1 — title ",
+          "prompt_cue": " + ID-card line icon. Text: "
+        },
+        {
+          "title": "YOUR ADDRESS",
+          "lines": [
+            "Street, city, even past homes.",
+            "Listed for anyone who pays."
+          ],
+          "dominant": false,
+          "icon": "+ house-pin icon. Text:",
+          "visual": "small paper street map with a red-circled house",
+          "prompt_prefix": "CARD 2 — title ",
+          "prompt_cue": " + house-pin icon. Text: "
+        },
+        {
+          "title": "YOUR RELATIVES",
+          "lines": [
+            "Names of kids and grandkids.",
+            "Perfect for the 'I'm in trouble' call."
+          ],
+          "dominant": false,
+          "icon": "+ family-tree icon. Text:",
+          "visual": "hand-drawn family tree with exactly these names and no others: 'Grandma' on top; 'Jamie' and 'Chris' below; 'Avery', 'Noah' and 'Riley' at the bottom; 'Riley' circled in red",
+          "prompt_prefix": "CARD 3 — title ",
+          "prompt_cue": " + family-tree icon. Text: "
+        },
+        {
+          "title": "YOUR EMAIL",
+          "lines": [
+            "Maybe exposed in an old breach.",
+            "A quick check shows where."
+          ],
+          "dominant": false,
+          "icon": "+ envelope icon. Text:",
+          "visual": "a plain envelope with a small red alert sticker, nothing written on it",
+          "prompt_prefix": "CARD 4 — title ",
+          "prompt_cue": " + envelope icon. Text: "
+        },
+        {
+          "title": "WHERE THEY GOT IT",
+          "lines": [
+            "Sites that sell your number.",
+            "We send removal requests for you.",
+            "And re-check every 30 days."
+          ],
+          "dominant": true,
+          "icon": "+ shield-check icon. Text:",
+          "visual": "the case-file papers going into a closed folder stamped \"REMOVAL REQUESTED\"",
+          "prompt_prefix": "CARD 5 (largest, bottom, brighter, calm teal glow) — title ",
+          "prompt_cue": " + shield-check icon. Text: "
+        }
+      ],
+      "status": "approved",
+      "reference": "assets/grid_refs/G01_case_file_9x16.png",
+      "source": "AI challenge lesson 3 · approved by Max 05.10.2026",
+      "golden_rules": "no logos or brand names, no government or Medicare imagery, no real-looking personal data beyond the generic examples, no prices, no extra text besides what is written above. Strong hierarchy, high contrast, no clutter.",
+      "prop_text": [
+        "Name: Alex J. Carter",
+        "Grandma",
+        "Jamie",
+        "Chris",
+        "Avery",
+        "Noah",
+        "Riley",
+        "REMOVAL REQUESTED"
+      ],
+      "prop_numbers": false
+    },
+    {
+      "id": "G02",
+      "name": "Myths vs Facts",
+      "framework": "myths_facts",
+      "angle": "spam_calls",
+      "dossier_angle": "A1",
+      "awareness": "SA",
+      "personas": [
+        "P1"
+      ],
+      "hook_id": "H171",
+      "cta": "Check your email free",
+      "look": {
+        "background": "Background: light #F4F6F8 surface, clean soft studio light, photo-real hands, phones and paper props. Four myth cards in a 2x2 asymmetric grid: each card is muted grey with a small red (#C23B3B) X badge on the myth title and a teal (#0E93B8) line for the fact. One large full-width final card at the bottom in bright teal light.",
+        "tile_style": "CONCEPT — 'Myths vs Facts' collage.",
+        "palette": "brand",
+        "lighting": "clean soft studio light",
+        "final_tile": "largest, bottom, calm teal light",
+        "headline_prefix": "MAIN HEADLINE (top, large bold ink #16181B): "
+      },
+      "tiles": [
+        {
+          "title": "Block every number",
+          "lines": [
+            "They switch numbers daily.",
+            "Your phone is still listed."
+          ],
+          "dominant": false,
+          "icon": "(red X). Fact:",
+          "visual": "a thumb tapping a red 'Block' button on a phone screen titled 'Blocked Numbers' with a list of fictional (555) phone numbers",
+          "prompt_prefix": "CARD 1 — myth title ",
+          "prompt_cue": " (red X). Fact: "
+        },
+        {
+          "title": "Join Do Not Call",
+          "lines": [
+            "FTC: it won't stop scammers.",
+            "Scammers ignore the list."
+          ],
+          "dominant": false,
+          "icon": "(red X). Fact:",
+          "visual": "a crumpled blank paper form with no title next to a ringing phone whose screen reads 'Incoming call'",
+          "prompt_prefix": "CARD 2 — myth title ",
+          "prompt_cue": " (red X). Fact: "
+        },
+        {
+          "title": "Answer and yell",
+          "lines": [
+            "Picking up confirms a live number.",
+            "More calls follow."
+          ],
+          "dominant": false,
+          "icon": "(red X). Fact:",
+          "visual": "a frustrated man in his 60s shouting into a phone, muted tones",
+          "prompt_prefix": "CARD 3 — myth title ",
+          "prompt_cue": " (red X). Fact: "
+        },
+        {
+          "title": "Opt out once",
+          "lines": [
+            "Listings come back in months.",
+            "One-time cleanup fades."
+          ],
+          "dominant": false,
+          "icon": "(red X). Fact:",
+          "visual": "a sticky note reading 'done!' on a generic calendar page with plausible sequential dates",
+          "prompt_prefix": "CARD 4 — myth title ",
+          "prompt_cue": " (red X). Fact: "
+        },
+        {
+          "title": "What helps instead",
+          "lines": [
+            "Get off the sites that sell your number.",
+            "Removal requests sent for you.",
+            "Re-checked every 30 days."
+          ],
+          "dominant": true,
+          "icon": ". Text:",
+          "visual": "a calm woman in her late 60s setting her phone face-down on a sunny kitchen table with a relieved smile",
+          "prompt_prefix": "CARD 5 (largest, bottom, teal check badge) — title ",
+          "prompt_cue": ". Text: "
+        }
+      ],
+      "status": "approved",
+      "reference": "assets/grid_refs/G02_myths_facts_9x16.png",
+      "source": "AI challenge lesson 3 · approved by Max 05.10.2026",
+      "golden_rules": "no logos or brand names, no government imagery, no prices, no extra text besides what is written above. Strong hierarchy, high contrast, generous margins, no clutter.",
+      "prop_text": [
+        "Blocked Numbers",
+        "Block",
+        "Incoming call",
+        "done!"
+      ],
+      "prop_numbers": true
+    },
+    {
+      "id": "G03",
+      "name": "routine_challenge",
+      "framework": "routine_challenge",
+      "angle": "spam_calls",
+      "dossier_angle": "A1",
+      "awareness": "SA",
+      "personas": [
+        "P1"
+      ],
+      "hook_id": "H081",
+      "cta": "Check your email free",
+      "look": {
+        "background": "Pastel mint-and-sky collage, soft morning light.",
+        "tile_style": "CONCEPT — 'routine_challenge' collage.",
+        "palette": "brand",
+        "lighting": "soft readable lighting",
+        "final_tile": "full-width, larger, bright teal light",
+        "headline_prefix": "MAIN HEADLINE (top, large bold): "
+      },
+      "tiles": [
+        {
+          "title": "Day one: Look",
+          "lines": [
+            "See what's already out there.",
+            "Run an email breach check.",
+            "Five minutes, plain-English result."
+          ],
+          "icon": "magnifier",
+          "visual": "a calm woman checking email at a kitchen table",
+          "dominant": false
+        },
+        {
+          "title": "Day two: Pause",
+          "lines": [
+            "Unknown number? Let it ring.",
+            "Real callers leave a message.",
+            "Scammers rarely do."
+          ],
+          "icon": "hourglass",
+          "visual": "a ringing phone beside a newspaper",
+          "dominant": false
+        },
+        {
+          "title": "Day three: Code word",
+          "lines": [
+            "Pick a family code word.",
+            "Anyone 'in trouble' must say it.",
+            "Stops the 'grandkid' panic call."
+          ],
+          "icon": "key",
+          "visual": "a grandparent and adult daughter writing a blank note",
+          "dominant": false
+        },
+        {
+          "title": "Day four: Search yourself",
+          "lines": [
+            "Type your name + city.",
+            "See your phone, address, relatives?",
+            "That's how callers found you."
+          ],
+          "icon": "user-search",
+          "visual": "a blurred generic people-search page",
+          "dominant": false
+        },
+        {
+          "title": "Day five: Delegate",
+          "lines": [
+            "Removal requests filed for you.",
+            "Re-checked every 30 days.",
+            "You get your evenings back."
+          ],
+          "icon": "shield-check",
+          "visual": "a couple on a porch with the phone face-down",
+          "dominant": true
+        }
+      ],
+      "status": "draft",
+      "reference": "assets/grid_refs/lesson3-concepts.md",
+      "source": "AI challenge lesson 3 concepts 1, draft adaptation; bank hook H081"
+    },
+    {
+      "id": "G04",
+      "name": "test_grid",
+      "framework": "test_grid",
+      "angle": "spam_calls",
+      "dossier_angle": "A18",
+      "awareness": "UA",
+      "personas": [
+        "P1"
+      ],
+      "hook_id": "H091",
+      "cta": "Check your email free",
+      "look": {
+        "background": "Minimalist white #FBFCFD grid with cartoon-realism portraits.",
+        "tile_style": "CONCEPT — 'test_grid' collage.",
+        "palette": "brand",
+        "lighting": "soft readable lighting",
+        "final_tile": "full-width, larger, bright teal light",
+        "headline_prefix": "MAIN HEADLINE (top, large bold): "
+      },
+      "tiles": [
+        {
+          "title": "The Screener",
+          "lines": [
+            "Never picks up unknown numbers.",
+            "Still hears it buzz all day."
+          ],
+          "icon": "eye",
+          "visual": "a woman side-eyeing a buzzing phone",
+          "dominant": false
+        },
+        {
+          "title": "The Blocker",
+          "lines": [
+            "Blocked many numbers this year.",
+            "They call from new ones."
+          ],
+          "icon": "block",
+          "visual": "a man tapping a blank phone screen",
+          "dominant": false
+        },
+        {
+          "title": "The Polite One",
+          "lines": [
+            "Answers, says 'no thank you'.",
+            "Now marked as 'live number'."
+          ],
+          "icon": "speech bubble",
+          "visual": "a smiling woman talking on a landline",
+          "dominant": false
+        },
+        {
+          "title": "The Hang-Upper",
+          "lines": [
+            "Hangs up in two seconds.",
+            "Phone rings again tomorrow."
+          ],
+          "icon": "phone-off",
+          "visual": "a man pressing a red hang-up button",
+          "dominant": false
+        },
+        {
+          "title": "All four: same leak",
+          "lines": [
+            "Your number may be listed online.",
+            "Removal requests sent for you."
+          ],
+          "icon": "unlink",
+          "visual": "four characters viewing a generic listing card",
+          "dominant": true
+        }
+      ],
+      "status": "draft",
+      "reference": "assets/grid_refs/lesson3-concepts.md",
+      "source": "AI challenge lesson 3 concepts 3, draft adaptation; bank hook H091"
+    },
+    {
+      "id": "G05",
+      "name": "decision_map",
+      "framework": "decision_map",
+      "angle": "spam_calls",
+      "dossier_angle": "A18",
+      "awareness": "PA",
+      "personas": [
+        "P1"
+      ],
+      "hook_id": "H069",
+      "cta": "Check your email free",
+      "look": {
+        "background": "Fridge-magnet flowchart on warm cream, bold arrows, flat icons.",
+        "tile_style": "CONCEPT — 'decision_map' collage.",
+        "palette": "brand",
+        "lighting": "soft readable lighting",
+        "final_tile": "full-width, larger, bright teal light",
+        "headline_prefix": "MAIN HEADLINE (top, large bold): "
+      },
+      "tiles": [
+        {
+          "title": "'Your bank'",
+          "lines": [
+            "Hang up.",
+            "Call the number on your card."
+          ],
+          "icon": "bank",
+          "visual": "a generic payment card and phone with no extra words",
+          "dominant": false
+        },
+        {
+          "title": "Fake 'Medicare' calls",
+          "lines": [
+            "Real agencies don't cold-call for numbers.",
+            "Never read out your ID."
+          ],
+          "icon": "shield",
+          "visual": "a blank clipboard with a question mark, no agency imagery",
+          "dominant": false
+        },
+        {
+          "title": "'Grandma, it's me'",
+          "lines": [
+            "Ask for the family code word.",
+            "Then call them back directly."
+          ],
+          "icon": "heart-lock",
+          "visual": "a worried grandparent and a blank speech bubble",
+          "dominant": false
+        },
+        {
+          "title": "'You won a prize'",
+          "lines": [
+            "Real prizes never need a fee.",
+            "Decline the request."
+          ],
+          "icon": "gift-x",
+          "visual": "a gift box with a red X",
+          "dominant": false
+        },
+        {
+          "title": "Why so many?",
+          "lines": [
+            "FTC: Do Not Call won't stop scammers.",
+            "They buy your number from listings.",
+            "Removal requests sent for you."
+          ],
+          "icon": "map-pin-off",
+          "visual": "arrows converging on a generic listing card",
+          "dominant": true
+        }
+      ],
+      "status": "draft",
+      "reference": "assets/grid_refs/lesson3-concepts.md",
+      "source": "AI challenge lesson 3 concepts 4, draft adaptation; bank hook H069"
+    },
+    {
+      "id": "G06",
+      "name": "metaphor",
+      "framework": "metaphor",
+      "angle": "spam_calls",
+      "dossier_angle": "A18",
+      "awareness": "PA",
+      "personas": [
+        "P2"
+      ],
+      "hook_id": "H117",
+      "cta": "Check your email free",
+      "look": {
+        "background": "Cinematic dusk, warm porch lights and cool blue shadows.",
+        "tile_style": "CONCEPT — 'metaphor' collage.",
+        "palette": "brand",
+        "lighting": "soft readable lighting",
+        "final_tile": "full-width, larger, bright teal light",
+        "headline_prefix": "MAIN HEADLINE (top, large bold): "
+      },
+      "tiles": [
+        {
+          "title": "Locked door",
+          "lines": [
+            "You check it twice every night."
+          ],
+          "icon": "lock",
+          "visual": "an older hand turning a deadbolt",
+          "dominant": false
+        },
+        {
+          "title": "First spare key",
+          "lines": [
+            "Your phone on a people-search site."
+          ],
+          "icon": "key",
+          "visual": "a key under a doormat, blank tag",
+          "dominant": false
+        },
+        {
+          "title": "Second spare key",
+          "lines": [
+            "Your address, sold with your name."
+          ],
+          "icon": "key",
+          "visual": "a key in a mailbox, blank tag",
+          "dominant": false
+        },
+        {
+          "title": "Third spare key",
+          "lines": [
+            "Your email from an old breach."
+          ],
+          "icon": "key",
+          "visual": "a key beside an envelope",
+          "dominant": false
+        },
+        {
+          "title": "Collect the keys",
+          "lines": [
+            "We request removal for you.",
+            "Re-check every 30 days."
+          ],
+          "icon": "home-shield",
+          "visual": "three keys in a bowl inside a warmly lit home",
+          "dominant": true,
+          "disclosure_lines": [
+            "Dramatization."
+          ]
+        }
+      ],
+      "status": "draft",
+      "reference": "assets/grid_refs/lesson3-concepts.md",
+      "source": "AI challenge lesson 3 concepts 6, draft adaptation; bank hook H117"
+    }
+  ]
+}
